@@ -56,14 +56,14 @@ $CLI_EXE \
     --sn ugc \
     --op SingleAdminGetChannel \
     --namespace $AB_NAMESPACE \
-    --limit '18' \
-    --offset '64' \
+    --limit '51' \
+    --offset '62' \
     > test.out 2>&1
 eval_tap $? 2 'SingleAdminGetChannel' test.out
 
 #- 3 AdminCreateChannel
 # body param: body
-echo '{"id": "O4Ak4jbK", "name": "0aR4uFdC"}' > $TEMP_JSON_INPUT
+echo '{"id": "m7BIGu5L", "name": "a78JSPaZ"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminCreateChannel \
@@ -74,11 +74,11 @@ eval_tap $? 3 'AdminCreateChannel' test.out
 
 #- 4 SingleAdminUpdateChannel
 # body param: body
-echo '{"name": "jHpqDfNj"}' > $TEMP_JSON_INPUT
+echo '{"name": "XzpmdsbN"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op SingleAdminUpdateChannel \
-    --channelId 'AkVaI7Q0' \
+    --channelId 'ANrGHGlh' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -88,7 +88,7 @@ eval_tap $? 4 'SingleAdminUpdateChannel' test.out
 $CLI_EXE \
     --sn ugc \
     --op SingleAdminDeleteChannel \
-    --channelId 'q6uWosdf' \
+    --channelId 'cWonaS7o' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 5 'SingleAdminDeleteChannel' test.out
@@ -98,11 +98,11 @@ eval_tap 0 6 'AdminUploadContentDirect # SKIP deprecated' test.out
 
 #- 7 AdminUploadContentS3
 # body param: body
-echo '{"contentType": "ExgKCJ9C", "customAttributes": {"54OsnOJ7": {}, "HtHQsnEY": {}, "gasmnG50": {}}, "fileExtension": "i3Pva7Bc", "name": "W7Zpc1wc", "preview": "8xnrOS17", "previewMetadata": {"previewContentType": "Er2LgWs5", "previewFileExtension": "U1lXNpM0"}, "shareCode": "Ow0x0dDm", "subType": "XoTsznko", "tags": ["CbxlB3yp", "8fEIrWj3", "1YL3s4TM"], "type": "2TPjshaP"}' > $TEMP_JSON_INPUT
+echo '{"contentType": "HThHQebA", "customAttributes": {"8M5hc1Rh": {}, "1SxCZjvk": {}, "97j5G2lH": {}}, "fileExtension": "RbcFjSI4", "name": "VRhkXJqy", "preview": "I8VGO3Uo", "previewMetadata": {"previewContentType": "UBkJa7Ar", "previewFileExtension": "OdKGnbiJ"}, "shareCode": "VelWryf9", "subType": "F9UfxP4s", "tags": ["saz92DSN", "MIm5tt8W", "WCh68IJ2"], "type": "RhBtNelu"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUploadContentS3 \
-    --channelId 'QQ1edyqC' \
+    --channelId 'eVP8VXoK' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -110,12 +110,12 @@ eval_tap $? 7 'AdminUploadContentS3' test.out
 
 #- 8 SingleAdminUpdateContentS3
 # body param: body
-echo '{"contentType": "4p2sMfiE", "customAttributes": {"44Qxq7tR": {}, "mX4mNDs7": {}, "rVDSV2cf": {}}, "fileExtension": "3KN2LheW", "name": "N5oacYBy", "payload": "sZJlvSDg", "preview": "JU50Ft6d", "previewMetadata": {"previewContentType": "3MoUAmBs", "previewFileExtension": "qI6dCBHG"}, "shareCode": "Ds68sRUV", "subType": "gJ7Jhsvw", "tags": ["Z488QrSy", "Y59lyVZK", "y3omO65F"], "type": "L1g0FSqk", "updateContentFile": true}' > $TEMP_JSON_INPUT
+echo '{"contentType": "mVJkM7L6", "customAttributes": {"wwPaADVQ": {}, "mdiN7EZE": {}, "Zd0jiTdi": {}}, "fileExtension": "Ta908j6y", "name": "VBvVGAm2", "payload": "aeykIM1k", "preview": "IU6lnhyK", "previewMetadata": {"previewContentType": "z3yk85C8", "previewFileExtension": "pqR6d6dY"}, "shareCode": "YjJ44wJ5", "subType": "R78lpawz", "tags": ["G09C6Fil", "3pgB9QMa", "ahQvpzty"], "type": "6pd6ByrI", "updateContentFile": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op SingleAdminUpdateContentS3 \
-    --channelId 'gwjjeplo' \
-    --contentId 'GvIDcTRo' \
+    --channelId 'F1zrDSMJ' \
+    --contentId 'ovMHG7t2' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -125,20 +125,20 @@ eval_tap $? 8 'SingleAdminUpdateContentS3' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminSearchChannelSpecificContent \
-    --channelId '2FEnuAVh' \
+    --channelId 'T2OI2m06' \
     --namespace $AB_NAMESPACE \
-    --creator '35mLvK6B' \
-    --ishidden 'HPCzzuhL' \
-    --isofficial 'LavBqxeK' \
-    --limit '51' \
-    --name 'OsDwOPhF' \
-    --offset '70' \
-    --orderby 'WVWpPTgC' \
-    --sortby 'qAcyJrRM' \
-    --subtype 'hINvLLri' \
-    --tags '["kJELGvws", "3oNcFjaS", "aZX0Dqee"]' \
-    --type 'ytWCBZ5B' \
-    --userId '7SPA4MPQ' \
+    --creator 'hRHFuaaS' \
+    --ishidden 'Uevryv4b' \
+    --isofficial 'fgFjE7Ks' \
+    --limit '9' \
+    --name '5aVst5BM' \
+    --offset '5' \
+    --orderby 'V4hPNAUq' \
+    --sortby 'N558VgqJ' \
+    --subtype 'fGtWgJFJ' \
+    --tags '["QVsJRHkV", "CqNjzFt0", "N7WZhD1p"]' \
+    --type 'ZegHSSb1' \
+    --userId 'IDlepxNG' \
     > test.out 2>&1
 eval_tap $? 9 'AdminSearchChannelSpecificContent' test.out
 
@@ -149,8 +149,8 @@ eval_tap 0 10 'SingleAdminUpdateContentDirect # SKIP deprecated' test.out
 $CLI_EXE \
     --sn ugc \
     --op SingleAdminDeleteContent \
-    --channelId 'L2tRUedd' \
-    --contentId 'CXcL8WQ9' \
+    --channelId 'fF7yS0kf' \
+    --contentId 'aXGOAjQQ' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 11 'SingleAdminDeleteContent' test.out
@@ -160,14 +160,14 @@ $CLI_EXE \
     --sn ugc \
     --op SingleAdminGetContent \
     --namespace $AB_NAMESPACE \
-    --limit '45' \
-    --offset '89' \
+    --limit '29' \
+    --offset '75' \
     > test.out 2>&1
 eval_tap $? 12 'SingleAdminGetContent' test.out
 
 #- 13 AdminGetContentBulk
 # body param: body
-echo '{"contentIds": ["lwJ2Zvg1", "YEI9GG44", "bK4BJHoY"]}' > $TEMP_JSON_INPUT
+echo '{"contentIds": ["0Pjmot3U", "EPwPLff3", "gDfg9U3b"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminGetContentBulk \
@@ -181,24 +181,24 @@ $CLI_EXE \
     --sn ugc \
     --op AdminSearchContent \
     --namespace $AB_NAMESPACE \
-    --creator 'rOaoWz4B' \
-    --ishidden '2DF1wGVq' \
-    --isofficial 'uwwZwwTv' \
-    --limit '32' \
-    --name '70gquNgT' \
-    --offset '19' \
-    --orderby 'ECagHMfQ' \
-    --sortby 'muTcF0zn' \
-    --subtype 'n5Po423p' \
-    --tags '["r2aVCnIl", "sbKmlPD2", "eKaWw4lb"]' \
-    --type 'OI8BGqgM' \
-    --userId '5IwyddtL' \
+    --creator 'EMl1Zh2j' \
+    --ishidden '4uQeV9qc' \
+    --isofficial 'uCFNywBH' \
+    --limit '33' \
+    --name 'lXr0lwS6' \
+    --offset '53' \
+    --orderby 'q4NCFMN6' \
+    --sortby 'AzihTClG' \
+    --subtype 'U0ebB27e' \
+    --tags '["1rn12FcC", "x70yMbi5", "mIACKuJX"]' \
+    --type '4IJgcfTQ' \
+    --userId 'KuFwFiHn' \
     > test.out 2>&1
 eval_tap $? 14 'AdminSearchContent' test.out
 
 #- 15 AdminGetContentBulkByShareCodes
 # body param: body
-echo '{"shareCodes": ["sXmxJETL", "wqXWTtVk", "9Rn13mwt"]}' > $TEMP_JSON_INPUT
+echo '{"shareCodes": ["I89F68mm", "DKgcMiOj", "oIZrNWSi"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminGetContentBulkByShareCodes \
@@ -212,7 +212,7 @@ $CLI_EXE \
     --sn ugc \
     --op AdminGetUserContentByShareCode \
     --namespace $AB_NAMESPACE \
-    --shareCode '76yFRZnB' \
+    --shareCode 'IS0e9G5d' \
     > test.out 2>&1
 eval_tap $? 16 'AdminGetUserContentByShareCode' test.out
 
@@ -220,7 +220,7 @@ eval_tap $? 16 'AdminGetUserContentByShareCode' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminGetSpecificContent \
-    --contentId 'c3yAZSU0' \
+    --contentId 'ILG6BTKm' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 17 'AdminGetSpecificContent' test.out
@@ -229,7 +229,7 @@ eval_tap $? 17 'AdminGetSpecificContent' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminDownloadContentPreview \
-    --contentId 'bAykjT1t' \
+    --contentId 'Vq9PNYQq' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 18 'AdminDownloadContentPreview' test.out
@@ -238,19 +238,19 @@ eval_tap $? 18 'AdminDownloadContentPreview' test.out
 $CLI_EXE \
     --sn ugc \
     --op RollbackContentVersion \
-    --contentId 'eJ1GqGpS' \
+    --contentId 'fhLUAq03' \
     --namespace $AB_NAMESPACE \
-    --versionId 'Z7txuq9Q' \
+    --versionId 'mQQ5rtNE' \
     > test.out 2>&1
 eval_tap $? 19 'RollbackContentVersion' test.out
 
 #- 20 AdminUpdateScreenshots
 # body param: body
-echo '{"screenshots": [{"description": "9eDzT5FV", "screenshotId": "oj1YrTHS"}, {"description": "1L5HPGDa", "screenshotId": "m956Mklm"}, {"description": "L2sobmrT", "screenshotId": "QeTefJFc"}]}' > $TEMP_JSON_INPUT
+echo '{"screenshots": [{"description": "3wj6jxLV", "screenshotId": "EakpXiux"}, {"description": "Qhc3s7Qw", "screenshotId": "i3NgPbJJ"}, {"description": "FK1tfqm4", "screenshotId": "GaO9XXGZ"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUpdateScreenshots \
-    --contentId 'unRQLLcj' \
+    --contentId '1I355nNk' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -258,11 +258,11 @@ eval_tap $? 20 'AdminUpdateScreenshots' test.out
 
 #- 21 AdminUploadContentScreenshot
 # body param: body
-echo '{"screenshots": [{"contentType": "sESWFfex", "description": "9YU87iTi", "fileExtension": "jpeg"}, {"contentType": "PDEcUNxD", "description": "CqQg7dnL", "fileExtension": "jpeg"}, {"contentType": "GKYVAjCe", "description": "whvwswKg", "fileExtension": "bmp"}]}' > $TEMP_JSON_INPUT
+echo '{"screenshots": [{"contentType": "KXGydaPk", "description": "400IVEi4", "fileExtension": "bmp"}, {"contentType": "zrGNKu3X", "description": "kWT35LFf", "fileExtension": "bmp"}, {"contentType": "3HY8E8Yb", "description": "QTPBobDy", "fileExtension": "pjp"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUploadContentScreenshot \
-    --contentId 'g5tjMjIW' \
+    --contentId 'VmoxQ7NJ' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -272,9 +272,9 @@ eval_tap $? 21 'AdminUploadContentScreenshot' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminDeleteContentScreenshot \
-    --contentId 'AEu1pnZR' \
+    --contentId 'ezg4xmAn' \
     --namespace $AB_NAMESPACE \
-    --screenshotId '1s2FToLD' \
+    --screenshotId 'PN1LQD3s' \
     > test.out 2>&1
 eval_tap $? 22 'AdminDeleteContentScreenshot' test.out
 
@@ -282,7 +282,7 @@ eval_tap $? 22 'AdminDeleteContentScreenshot' test.out
 $CLI_EXE \
     --sn ugc \
     --op ListContentVersions \
-    --contentId 'EdM2Jlwl' \
+    --contentId 'knVOYLNF' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 23 'ListContentVersions' test.out
@@ -292,14 +292,14 @@ $CLI_EXE \
     --sn ugc \
     --op SingleAdminGetAllGroups \
     --namespace $AB_NAMESPACE \
-    --limit '86' \
-    --offset '90' \
+    --limit '84' \
+    --offset '13' \
     > test.out 2>&1
 eval_tap $? 24 'SingleAdminGetAllGroups' test.out
 
 #- 25 AdminCreateGroup
 # body param: body
-echo '{"contents": ["lSufHqYy", "u9qUyGxC", "b4qGmY5h"], "name": "m7OmB1o2"}' > $TEMP_JSON_INPUT
+echo '{"contents": ["HbfCtwAM", "R3zjeyK6", "oynqlNGD"], "name": "8HXJWAMN"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminCreateGroup \
@@ -312,18 +312,18 @@ eval_tap $? 25 'AdminCreateGroup' test.out
 $CLI_EXE \
     --sn ugc \
     --op SingleAdminGetGroup \
-    --groupId 'FGaGAam7' \
+    --groupId 'pjLInORE' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 26 'SingleAdminGetGroup' test.out
 
 #- 27 SingleAdminUpdateGroup
 # body param: body
-echo '{"contents": ["V4urjkKf", "XQVkiNfv", "uL6clmPK"], "name": "upEhI8dL"}' > $TEMP_JSON_INPUT
+echo '{"contents": ["g6E4FKu1", "2fZk8nw9", "9GMH6pb7"], "name": "yAtqk7OR"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op SingleAdminUpdateGroup \
-    --groupId 'nNbqoPrN' \
+    --groupId 'Uz7DiYmg' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -333,7 +333,7 @@ eval_tap $? 27 'SingleAdminUpdateGroup' test.out
 $CLI_EXE \
     --sn ugc \
     --op SingleAdminDeleteGroup \
-    --groupId 'k4caSyx3' \
+    --groupId 'pCbueY6n' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 28 'SingleAdminDeleteGroup' test.out
@@ -342,10 +342,10 @@ eval_tap $? 28 'SingleAdminDeleteGroup' test.out
 $CLI_EXE \
     --sn ugc \
     --op SingleAdminGetGroupContents \
-    --groupId 'cYQrbHmO' \
+    --groupId 'FXCnpS5p' \
     --namespace $AB_NAMESPACE \
-    --limit '67' \
-    --offset '5' \
+    --limit '63' \
+    --offset '70' \
     > test.out 2>&1
 eval_tap $? 29 'SingleAdminGetGroupContents' test.out
 
@@ -354,14 +354,14 @@ $CLI_EXE \
     --sn ugc \
     --op AdminGetTag \
     --namespace $AB_NAMESPACE \
-    --limit '11' \
-    --offset '23' \
+    --limit '49' \
+    --offset '12' \
     > test.out 2>&1
 eval_tap $? 30 'AdminGetTag' test.out
 
 #- 31 AdminCreateTag
 # body param: body
-echo '{"tag": "Xl7Onq7A"}' > $TEMP_JSON_INPUT
+echo '{"tag": "rVtRcJiF"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminCreateTag \
@@ -372,12 +372,12 @@ eval_tap $? 31 'AdminCreateTag' test.out
 
 #- 32 AdminUpdateTag
 # body param: body
-echo '{"tag": "aMdbwTN8"}' > $TEMP_JSON_INPUT
+echo '{"tag": "njOwGmiU"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUpdateTag \
     --namespace $AB_NAMESPACE \
-    --tagId 'pf6Bdj3B' \
+    --tagId 'MZ5vTkMz' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 32 'AdminUpdateTag' test.out
@@ -387,7 +387,7 @@ $CLI_EXE \
     --sn ugc \
     --op AdminDeleteTag \
     --namespace $AB_NAMESPACE \
-    --tagId '73tx6ZvT' \
+    --tagId 'ICSUn1zH' \
     > test.out 2>&1
 eval_tap $? 33 'AdminDeleteTag' test.out
 
@@ -396,14 +396,14 @@ $CLI_EXE \
     --sn ugc \
     --op AdminGetType \
     --namespace $AB_NAMESPACE \
-    --limit '42' \
-    --offset '36' \
+    --limit '67' \
+    --offset '83' \
     > test.out 2>&1
 eval_tap $? 34 'AdminGetType' test.out
 
 #- 35 AdminCreateType
 # body param: body
-echo '{"subtype": ["xjJ2TlIu", "cno1tEZX", "AXz9HxMy"], "type": "geiiQejE"}' > $TEMP_JSON_INPUT
+echo '{"subtype": ["kzZ5pELk", "iztyKvzv", "hZTQG3e3"], "type": "mPtjRYG3"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminCreateType \
@@ -414,12 +414,12 @@ eval_tap $? 35 'AdminCreateType' test.out
 
 #- 36 AdminUpdateType
 # body param: body
-echo '{"subtype": ["9OCNxowH", "CRnvPdMa", "V4UmdNUn"], "type": "A64igCd3"}' > $TEMP_JSON_INPUT
+echo '{"subtype": ["A3RFZEwd", "aloyyfLQ", "sEYrvgWE"], "type": "gWfnJjVs"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUpdateType \
     --namespace $AB_NAMESPACE \
-    --typeId 'vS5Hbngj' \
+    --typeId 'WwE7jjJF' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 36 'AdminUpdateType' test.out
@@ -429,7 +429,7 @@ $CLI_EXE \
     --sn ugc \
     --op AdminDeleteType \
     --namespace $AB_NAMESPACE \
-    --typeId 'h35oIzh7' \
+    --typeId 'HDxpSP0s' \
     > test.out 2>&1
 eval_tap $? 37 'AdminDeleteType' test.out
 
@@ -438,10 +438,10 @@ $CLI_EXE \
     --sn ugc \
     --op AdminGetChannel \
     --namespace $AB_NAMESPACE \
-    --userId 'xmrtyl6v' \
-    --limit '64' \
-    --name 'HPyN4qz3' \
-    --offset '15' \
+    --userId 'IkFMaY3D' \
+    --limit '51' \
+    --name 'VbAem1ik' \
+    --offset '69' \
     > test.out 2>&1
 eval_tap $? 38 'AdminGetChannel' test.out
 
@@ -450,19 +450,19 @@ $CLI_EXE \
     --sn ugc \
     --op AdminDeleteAllUserChannels \
     --namespace $AB_NAMESPACE \
-    --userId 'KHzBg1re' \
+    --userId 'g9mOvNvp' \
     > test.out 2>&1
 eval_tap $? 39 'AdminDeleteAllUserChannels' test.out
 
 #- 40 AdminUpdateChannel
 # body param: body
-echo '{"name": "8DjrfKa4"}' > $TEMP_JSON_INPUT
+echo '{"name": "r2ckqxuw"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUpdateChannel \
-    --channelId 'jmGQj8rK' \
+    --channelId 'TFmCroXS' \
     --namespace $AB_NAMESPACE \
-    --userId 'T0141k23' \
+    --userId 'nMk4hqr2' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 40 'AdminUpdateChannel' test.out
@@ -471,36 +471,36 @@ eval_tap $? 40 'AdminUpdateChannel' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminDeleteChannel \
-    --channelId 'x1ehuNr9' \
+    --channelId 'zJ9geJPc' \
     --namespace $AB_NAMESPACE \
-    --userId 'WAa1V6yT' \
+    --userId 'eyv1zQ7j' \
     > test.out 2>&1
 eval_tap $? 41 'AdminDeleteChannel' test.out
 
 #- 42 AdminUpdateContentS3ByShareCode
 # body param: body
-echo '{"contentType": "qeblzWUz", "customAttributes": {"vsuXkOWh": {}, "HIUitkrH": {}, "Azl8gjTA": {}}, "fileExtension": "JUxDYEHM", "name": "MoOZ5z7b", "payload": "FsPmBupz", "preview": "1Mh7svp8", "previewMetadata": {"previewContentType": "bUYQvRl5", "previewFileExtension": "oXbc4Ews"}, "shareCode": "X8tWoBkf", "subType": "mOnfUGAF", "tags": ["IEA7vjOR", "WhQTSUrq", "RAdpy6Ra"], "type": "nW7AYhGy", "updateContentFile": true}' > $TEMP_JSON_INPUT
+echo '{"contentType": "tt3pkp3M", "customAttributes": {"H8qhDdwv": {}, "wL8xhARm": {}, "eyishVsU": {}}, "fileExtension": "LYOviCYl", "name": "kNd8pKcU", "payload": "NIxFVXR8", "preview": "WlmpBUl7", "previewMetadata": {"previewContentType": "JbMC6CG4", "previewFileExtension": "xhTWHBtc"}, "shareCode": "CLO3m1pv", "subType": "ojhwzX66", "tags": ["AEQKZBqL", "NyhJDTIv", "H61uGIan"], "type": "GWTBRqTL", "updateContentFile": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUpdateContentS3ByShareCode \
-    --channelId 'OvnDGmof' \
+    --channelId 'qQzZtOJ0' \
     --namespace $AB_NAMESPACE \
-    --shareCode 'ZRR5rF6W' \
-    --userId 'BM68USxo' \
+    --shareCode 'uK0L4UST' \
+    --userId 'EmF9ErVy' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 42 'AdminUpdateContentS3ByShareCode' test.out
 
 #- 43 AdminUpdateContentS3
 # body param: body
-echo '{"contentType": "tdYgQbq1", "customAttributes": {"OVgKrFid": {}, "c4Wp03et": {}, "iyE6Vmux": {}}, "fileExtension": "lsSKrYvc", "name": "CPZn6dkc", "payload": "ih9zSxUQ", "preview": "43N6VtNL", "previewMetadata": {"previewContentType": "6hH2dueQ", "previewFileExtension": "Xbvq7dwj"}, "shareCode": "h4kF0m2D", "subType": "OTMMqCsX", "tags": ["SHpwmKZJ", "txwJzs7O", "9Ou4whWw"], "type": "GJFU0ixJ", "updateContentFile": false}' > $TEMP_JSON_INPUT
+echo '{"contentType": "b1Nefutp", "customAttributes": {"xBD0fVOv": {}, "HfPSpBlv": {}, "Xqh1E8sG": {}}, "fileExtension": "nWFs9Rue", "name": "REeqPaLo", "payload": "zWVhOVxU", "preview": "znxgbwTB", "previewMetadata": {"previewContentType": "TZZtD4iD", "previewFileExtension": "kB4LWiwA"}, "shareCode": "pDYGcVe9", "subType": "esCbxQSK", "tags": ["XrNnuyqP", "T6TincTK", "F3p1c3ZA"], "type": "QYmn6Gyy", "updateContentFile": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUpdateContentS3 \
-    --channelId 'XvGc04Gm' \
-    --contentId '8RsPV6KC' \
+    --channelId '9MGuEkxE' \
+    --contentId 'RFXSswHI' \
     --namespace $AB_NAMESPACE \
-    --userId 'FklaEAAF' \
+    --userId 'l3GVrhdM' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 43 'AdminUpdateContentS3' test.out
@@ -509,10 +509,10 @@ eval_tap $? 43 'AdminUpdateContentS3' test.out
 $CLI_EXE \
     --sn ugc \
     --op DeleteContentByShareCode \
-    --channelId 'OMRGGGoB' \
+    --channelId 'VwqB8ADq' \
     --namespace $AB_NAMESPACE \
-    --shareCode 'FULr2xbX' \
-    --userId '26dhV7mx' \
+    --shareCode 'FTTciSIG' \
+    --userId '71cLrrsk' \
     > test.out 2>&1
 eval_tap $? 44 'DeleteContentByShareCode' test.out
 
@@ -523,10 +523,10 @@ eval_tap 0 45 'AdminUpdateContentDirect # SKIP deprecated' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminDeleteContent \
-    --channelId 'QrkMhvjE' \
-    --contentId 'HEFAvb0Z' \
+    --channelId '1vrJRLyQ' \
+    --contentId 'DXVfjANh' \
     --namespace $AB_NAMESPACE \
-    --userId 'FKPlTZAN' \
+    --userId 'v3QTN02p' \
     > test.out 2>&1
 eval_tap $? 46 'AdminDeleteContent' test.out
 
@@ -535,9 +535,9 @@ $CLI_EXE \
     --sn ugc \
     --op AdminGetContent \
     --namespace $AB_NAMESPACE \
-    --userId 'zzZD2s7G' \
-    --limit '34' \
-    --offset '82' \
+    --userId '2nMrcmOQ' \
+    --limit '92' \
+    --offset '33' \
     > test.out 2>&1
 eval_tap $? 47 'AdminGetContent' test.out
 
@@ -546,7 +546,7 @@ $CLI_EXE \
     --sn ugc \
     --op AdminDeleteAllUserContents \
     --namespace $AB_NAMESPACE \
-    --userId 'Xd1ZAvMb' \
+    --userId 'nkNe1ZJE' \
     > test.out 2>&1
 eval_tap $? 48 'AdminDeleteAllUserContents' test.out
 
@@ -556,9 +556,9 @@ echo '{"isHidden": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminHideUserContent \
-    --contentId 'KYs5d8yO' \
+    --contentId 'ZY92JeqA' \
     --namespace $AB_NAMESPACE \
-    --userId 'YHdmapVR' \
+    --userId 's9w44ym2' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 49 'AdminHideUserContent' test.out
@@ -568,9 +568,9 @@ $CLI_EXE \
     --sn ugc \
     --op AdminGetAllGroups \
     --namespace $AB_NAMESPACE \
-    --userId 'DGoIVSi4' \
-    --limit '24' \
-    --offset '33' \
+    --userId 'X9jCxHeT' \
+    --limit '6' \
+    --offset '91' \
     > test.out 2>&1
 eval_tap $? 50 'AdminGetAllGroups' test.out
 
@@ -579,7 +579,7 @@ $CLI_EXE \
     --sn ugc \
     --op AdminDeleteAllUserGroup \
     --namespace $AB_NAMESPACE \
-    --userId 'iIUQ9LIi' \
+    --userId 'U1Rx7v3j' \
     > test.out 2>&1
 eval_tap $? 51 'AdminDeleteAllUserGroup' test.out
 
@@ -587,21 +587,21 @@ eval_tap $? 51 'AdminDeleteAllUserGroup' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminGetGroup \
-    --groupId 'P98zOX0l' \
+    --groupId '6GsQTyJR' \
     --namespace $AB_NAMESPACE \
-    --userId 'CKkFlhWD' \
+    --userId 'NpixVDNe' \
     > test.out 2>&1
 eval_tap $? 52 'AdminGetGroup' test.out
 
 #- 53 AdminUpdateGroup
 # body param: body
-echo '{"contents": ["Xaegt5hk", "P5Tx2FJV", "xAF6KCuU"], "name": "bbJ6ht3p"}' > $TEMP_JSON_INPUT
+echo '{"contents": ["6CksJg2s", "82XmnhIa", "0vxV3vFV"], "name": "3R2E2k7f"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUpdateGroup \
-    --groupId '2sUvdMmy' \
+    --groupId 'n59hxxIF' \
     --namespace $AB_NAMESPACE \
-    --userId 'rH697rrh' \
+    --userId 'XHum5643' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 53 'AdminUpdateGroup' test.out
@@ -610,9 +610,9 @@ eval_tap $? 53 'AdminUpdateGroup' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminDeleteGroup \
-    --groupId 'aw6TLD49' \
+    --groupId 'MrzotpgG' \
     --namespace $AB_NAMESPACE \
-    --userId 'YtEjrKZH' \
+    --userId '2KmWAtrR' \
     > test.out 2>&1
 eval_tap $? 54 'AdminDeleteGroup' test.out
 
@@ -620,11 +620,11 @@ eval_tap $? 54 'AdminDeleteGroup' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminGetGroupContents \
-    --groupId 'IXokFZiw' \
+    --groupId 'UTAub9mr' \
     --namespace $AB_NAMESPACE \
-    --userId 'FrBugnco' \
-    --limit '26' \
-    --offset '83' \
+    --userId 'smBrJuwf' \
+    --limit '85' \
+    --offset '96' \
     > test.out 2>&1
 eval_tap $? 55 'AdminGetGroupContents' test.out
 
@@ -633,7 +633,7 @@ $CLI_EXE \
     --sn ugc \
     --op AdminDeleteAllUserStates \
     --namespace $AB_NAMESPACE \
-    --userId '26FDEcRP' \
+    --userId 'HoHi1CD3' \
     > test.out 2>&1
 eval_tap $? 56 'AdminDeleteAllUserStates' test.out
 
@@ -641,20 +641,20 @@ eval_tap $? 56 'AdminDeleteAllUserStates' test.out
 $CLI_EXE \
     --sn ugc \
     --op SearchChannelSpecificContent \
-    --channelId 'JQc1eyD7' \
+    --channelId '1DOm2uVf' \
     --namespace $AB_NAMESPACE \
-    --creator 'pJwRVqPS' \
-    --ishidden 'GDustpYp' \
-    --isofficial 'VzUFj5qN' \
-    --limit '26' \
-    --name 'e69ql2RJ' \
-    --offset '17' \
-    --orderby 'K2l8VBu7' \
-    --sortby 'uWMxrdEe' \
-    --subtype 'JJnh5er0' \
-    --tags '["MFyLHVEU", "xzwZqfN0", "usp5ybe7"]' \
-    --type 'hHG3TJ9B' \
-    --userId 'hHBPGrzk' \
+    --creator 'iSCwdacP' \
+    --ishidden 'PH777grA' \
+    --isofficial 'P9wQGwxm' \
+    --limit '45' \
+    --name '5teC5y4e' \
+    --offset '96' \
+    --orderby 'CAdVjsZP' \
+    --sortby 'irScfUBL' \
+    --subtype 'KLnYyCuA' \
+    --tags '["xtpJCLsc", "sWvzU88s", "sp8Xn1gx"]' \
+    --type 'x4smHKVH' \
+    --userId 'JNZYfn2N' \
     > test.out 2>&1
 eval_tap $? 57 'SearchChannelSpecificContent' test.out
 
@@ -663,24 +663,24 @@ $CLI_EXE \
     --sn ugc \
     --op PublicSearchContent \
     --namespace $AB_NAMESPACE \
-    --creator '9LhKSmaY' \
-    --ishidden 'CnazF1tM' \
-    --isofficial 'IqDVdRkP' \
-    --limit '41' \
-    --name 'Vxsy4FFP' \
-    --offset '54' \
-    --orderby 'E0Rr78GY' \
-    --sortby 'Z134CrMr' \
-    --subtype 'xMrFzZle' \
-    --tags '["RDKq0hwm", "V4dbj55R", "Fby4sUtf"]' \
-    --type 'mQRlLiJ2' \
-    --userId 'EzODiQx4' \
+    --creator 'KF4t0Emb' \
+    --ishidden 'lVIoSZtj' \
+    --isofficial 'qyI9q7UE' \
+    --limit '87' \
+    --name 'VVd9SIUW' \
+    --offset '20' \
+    --orderby 'W7PHLIxx' \
+    --sortby 'fuFZ8mzc' \
+    --subtype 'aIPSiyuR' \
+    --tags '["Y3owsZO8", "qjh6nOwE", "0TVsEjQ9"]' \
+    --type 'hOBuFgpH' \
+    --userId '5cJMRN0m' \
     > test.out 2>&1
 eval_tap $? 58 'PublicSearchContent' test.out
 
 #- 59 PublicGetContentBulk
 # body param: body
-echo '{"contentIds": ["Ui9fZvfO", "3VMiE01D", "77ZOYmGB"]}' > $TEMP_JSON_INPUT
+echo '{"contentIds": ["3uiofeCV", "IVqMrvQa", "amj40JB9"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op PublicGetContentBulk \
@@ -694,8 +694,8 @@ $CLI_EXE \
     --sn ugc \
     --op GetFollowedContent \
     --namespace $AB_NAMESPACE \
-    --limit '38' \
-    --offset '65' \
+    --limit '14' \
+    --offset '8' \
     > test.out 2>&1
 eval_tap $? 60 'GetFollowedContent' test.out
 
@@ -704,21 +704,21 @@ $CLI_EXE \
     --sn ugc \
     --op GetLikedContent \
     --namespace $AB_NAMESPACE \
-    --isofficial 'false' \
-    --limit '1' \
-    --name 'qmff7a4m' \
-    --offset '72' \
-    --orderby 'CHsdDFty' \
-    --sortby 'gNfqABER' \
-    --subtype '38S2Nd1l' \
-    --tags '["QuKh5Z8E", "zYEdofib", "TnPbtzWg"]' \
-    --type 'X4Mt6xa3' \
+    --isofficial 'true' \
+    --limit '66' \
+    --name '5Xcv8ay2' \
+    --offset '16' \
+    --orderby 'irzBPy0g' \
+    --sortby 'aVzhzDaL' \
+    --subtype 'dysnn8di' \
+    --tags '["82lvXOEI", "BxMliA1s", "KmTcGp8h"]' \
+    --type 'aQu7o92i' \
     > test.out 2>&1
 eval_tap $? 61 'GetLikedContent' test.out
 
 #- 62 PublicGetContentBulkByShareCodes
 # body param: body
-echo '{"shareCodes": ["Z3SeJix5", "CvuXusIs", "7xSNeXbJ"]}' > $TEMP_JSON_INPUT
+echo '{"shareCodes": ["ATv93cu7", "WOL25y07", "8xoravfW"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op PublicGetContentBulkByShareCodes \
@@ -732,7 +732,7 @@ $CLI_EXE \
     --sn ugc \
     --op PublicDownloadContentByShareCode \
     --namespace $AB_NAMESPACE \
-    --shareCode 'JrHsesin' \
+    --shareCode 'qR2qVtlx' \
     > test.out 2>&1
 eval_tap $? 63 'PublicDownloadContentByShareCode' test.out
 
@@ -740,7 +740,7 @@ eval_tap $? 63 'PublicDownloadContentByShareCode' test.out
 $CLI_EXE \
     --sn ugc \
     --op PublicDownloadContentByContentID \
-    --contentId 'fKNDYrE8' \
+    --contentId 'akD5OboC' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 64 'PublicDownloadContentByContentID' test.out
@@ -749,18 +749,18 @@ eval_tap $? 64 'PublicDownloadContentByContentID' test.out
 $CLI_EXE \
     --sn ugc \
     --op AddDownloadCount \
-    --contentId 'o5zSeaKX' \
+    --contentId 'DbNeBTC1' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 65 'AddDownloadCount' test.out
 
 #- 66 UpdateContentLikeStatus
 # body param: body
-echo '{"likeStatus": true}' > $TEMP_JSON_INPUT
+echo '{"likeStatus": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op UpdateContentLikeStatus \
-    --contentId '2Lcvualv' \
+    --contentId '3Lu3gEOx' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -770,7 +770,7 @@ eval_tap $? 66 'UpdateContentLikeStatus' test.out
 $CLI_EXE \
     --sn ugc \
     --op PublicDownloadContentPreview \
-    --contentId 'YGn81uCj' \
+    --contentId 'cNU25baG' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 67 'PublicDownloadContentPreview' test.out
@@ -780,8 +780,8 @@ $CLI_EXE \
     --sn ugc \
     --op GetTag \
     --namespace $AB_NAMESPACE \
-    --limit '5' \
-    --offset '79' \
+    --limit '80' \
+    --offset '94' \
     > test.out 2>&1
 eval_tap $? 68 'GetTag' test.out
 
@@ -790,8 +790,8 @@ $CLI_EXE \
     --sn ugc \
     --op GetType \
     --namespace $AB_NAMESPACE \
-    --limit '23' \
-    --offset '25' \
+    --limit '78' \
+    --offset '91' \
     > test.out 2>&1
 eval_tap $? 69 'GetType' test.out
 
@@ -800,10 +800,10 @@ $CLI_EXE \
     --sn ugc \
     --op PublicSearchCreator \
     --namespace $AB_NAMESPACE \
-    --limit '66' \
-    --offset '99' \
-    --orderby 'Xt2HXX1L' \
-    --sortby 'EZ3SIWLM' \
+    --limit '89' \
+    --offset '79' \
+    --orderby 'z6g9JfPD' \
+    --sortby 'SiA4gPsu' \
     > test.out 2>&1
 eval_tap $? 70 'PublicSearchCreator' test.out
 
@@ -812,8 +812,8 @@ $CLI_EXE \
     --sn ugc \
     --op GetFollowedUsers \
     --namespace $AB_NAMESPACE \
-    --limit '24' \
-    --offset '28' \
+    --limit '5' \
+    --offset '57' \
     > test.out 2>&1
 eval_tap $? 71 'GetFollowedUsers' test.out
 
@@ -822,7 +822,7 @@ $CLI_EXE \
     --sn ugc \
     --op PublicGetCreator \
     --namespace $AB_NAMESPACE \
-    --userId 'D2HXec0A' \
+    --userId 'Cqra4DdK' \
     > test.out 2>&1
 eval_tap $? 72 'PublicGetCreator' test.out
 
@@ -831,21 +831,21 @@ $CLI_EXE \
     --sn ugc \
     --op GetChannels \
     --namespace $AB_NAMESPACE \
-    --userId 'E45a0KZd' \
-    --limit '17' \
-    --name 'C39acj7B' \
-    --offset '96' \
+    --userId '1kp89BW0' \
+    --limit '81' \
+    --name 'FukjYCUf' \
+    --offset '32' \
     > test.out 2>&1
 eval_tap $? 73 'GetChannels' test.out
 
 #- 74 PublicCreateChannel
 # body param: body
-echo '{"name": "mG9QvNuc"}' > $TEMP_JSON_INPUT
+echo '{"name": "UMm9pTe6"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op PublicCreateChannel \
     --namespace $AB_NAMESPACE \
-    --userId 'JfIuvC7S' \
+    --userId 'pwdEfok5' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 74 'PublicCreateChannel' test.out
@@ -855,19 +855,19 @@ $CLI_EXE \
     --sn ugc \
     --op DeleteAllUserChannel \
     --namespace $AB_NAMESPACE \
-    --userId 'faSz3gdi' \
+    --userId 'FXtYoc0M' \
     > test.out 2>&1
 eval_tap $? 75 'DeleteAllUserChannel' test.out
 
 #- 76 UpdateChannel
 # body param: body
-echo '{"name": "9fbpVqYl"}' > $TEMP_JSON_INPUT
+echo '{"name": "LzeQtuip"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op UpdateChannel \
-    --channelId 'pLXKreII' \
+    --channelId 'y8dC6WNH' \
     --namespace $AB_NAMESPACE \
-    --userId 'OMUo8tma' \
+    --userId 'IFAfLZcq' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 76 'UpdateChannel' test.out
@@ -876,9 +876,9 @@ eval_tap $? 76 'UpdateChannel' test.out
 $CLI_EXE \
     --sn ugc \
     --op DeleteChannel \
-    --channelId 'Jm0XqiwV' \
+    --channelId '44AWcEld' \
     --namespace $AB_NAMESPACE \
-    --userId 'UvzEkASI' \
+    --userId 'VZGP6GPu' \
     > test.out 2>&1
 eval_tap $? 77 'DeleteChannel' test.out
 
@@ -887,41 +887,41 @@ eval_tap 0 78 'CreateContentDirect # SKIP deprecated' test.out
 
 #- 79 CreateContentS3
 # body param: body
-echo '{"contentType": "mF52ZkgL", "customAttributes": {"JRjPDWiB": {}, "WbIJkCzr": {}, "bGMw4RVT": {}}, "fileExtension": "8LEoeQmY", "name": "4ignvy3w", "preview": "2tzOao2V", "previewMetadata": {"previewContentType": "DjMJ83SF", "previewFileExtension": "khpkyQhg"}, "subType": "o74Q9kUe", "tags": ["yd0Rk9Rs", "amgbPhig", "BOHMNQ9r"], "type": "oIHs3u54"}' > $TEMP_JSON_INPUT
+echo '{"contentType": "VMo25PX5", "customAttributes": {"tZFZplg2": {}, "EdGALmjI": {}, "VAoEUkKd": {}}, "fileExtension": "ywdpmzdH", "name": "mcDlwT7T", "preview": "OpFAUCDh", "previewMetadata": {"previewContentType": "Ejwp3Wo3", "previewFileExtension": "VSgRqihD"}, "subType": "qB2JouB3", "tags": ["kMlC0qOA", "z8l6AAaW", "hSULnSKs"], "type": "groxUDz7"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op CreateContentS3 \
-    --channelId 'KoPlds0a' \
+    --channelId '65IpXygy' \
     --namespace $AB_NAMESPACE \
-    --userId 'ExNRlQoz' \
+    --userId 'yEAnyTbQ' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 79 'CreateContentS3' test.out
 
 #- 80 PublicUpdateContentByShareCode
 # body param: body
-echo '{"contentType": "HPnbVQ8s", "customAttributes": {"3ma0Rq8x": {}, "YgQ5mxC7": {}, "HNSwPrv7": {}}, "fileExtension": "dzJHH2hg", "name": "RFfSSO4W", "payload": "BKFUvVsE", "preview": "NZ7kI335", "previewMetadata": {"previewContentType": "H4iv0Lk4", "previewFileExtension": "HbLRRgtW"}, "subType": "b5inllnf", "tags": ["HdbZNOd6", "1KvaSvSM", "1b6X0M9m"], "type": "U9soLyFQ", "updateContentFile": true}' > $TEMP_JSON_INPUT
+echo '{"contentType": "fGPU3Ql2", "customAttributes": {"PJfkTW0C": {}, "8qrMXyhn": {}, "pWbKYuqx": {}}, "fileExtension": "FZV4t0Os", "name": "TQiPQ5d9", "payload": "X6uYQg52", "preview": "gE6CNlpA", "previewMetadata": {"previewContentType": "XbfgvlJf", "previewFileExtension": "dRj3gmUZ"}, "subType": "AWTLLctD", "tags": ["bY5l6YLW", "2cweVlnW", "Qgvo5xhL"], "type": "b6ft1SlW", "updateContentFile": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op PublicUpdateContentByShareCode \
-    --channelId 'WdPoG6Ns' \
+    --channelId 'X4StVyol' \
     --namespace $AB_NAMESPACE \
-    --shareCode 'McEwJzjC' \
-    --userId 'wLz7A5sw' \
+    --shareCode 'BG4Rbqwl' \
+    --userId 'xoERDHls' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 80 'PublicUpdateContentByShareCode' test.out
 
 #- 81 UpdateContentS3
 # body param: body
-echo '{"contentType": "HzJCCFxo", "customAttributes": {"MGWq6t7X": {}, "XKTcnTyK": {}, "ql9BaX3H": {}}, "fileExtension": "SxRx6D67", "name": "N93PnGu0", "payload": "YFvKt0dJ", "preview": "9unlpPkR", "previewMetadata": {"previewContentType": "xqto2l0u", "previewFileExtension": "LzyHhTeR"}, "subType": "FjtbK9mb", "tags": ["URmTPS7h", "1ENKAuJy", "VZt8P3Ye"], "type": "GLJPAfS0", "updateContentFile": false}' > $TEMP_JSON_INPUT
+echo '{"contentType": "pIo4dwry", "customAttributes": {"ugdUKel7": {}, "vWmwyKWr": {}, "Tbs03UPE": {}}, "fileExtension": "XZhuM4Z3", "name": "kKLBNXSg", "payload": "V0t7tuA6", "preview": "STrlSx1s", "previewMetadata": {"previewContentType": "LqajWyVq", "previewFileExtension": "7JhaUsaM"}, "subType": "c98b5TUM", "tags": ["paAo8qRx", "7HZGAZwz", "CFtF8WXv"], "type": "Tas7zyLo", "updateContentFile": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op UpdateContentS3 \
-    --channelId '3O5Prsv1' \
-    --contentId 'gBCYqlHM' \
+    --channelId 'vF79z7uP' \
+    --contentId 'AW9YRNPt' \
     --namespace $AB_NAMESPACE \
-    --userId 'bOYheLKz' \
+    --userId 'YOlac2EF' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 81 'UpdateContentS3' test.out
@@ -930,10 +930,10 @@ eval_tap $? 81 'UpdateContentS3' test.out
 $CLI_EXE \
     --sn ugc \
     --op PublicDeleteContentByShareCode \
-    --channelId 'jg2gd57T' \
+    --channelId '5xERdu31' \
     --namespace $AB_NAMESPACE \
-    --shareCode '1HVeBcUC' \
-    --userId '1VWrOYd9' \
+    --shareCode 'XXx38bDD' \
+    --userId 'saiqUM0p' \
     > test.out 2>&1
 eval_tap $? 82 'PublicDeleteContentByShareCode' test.out
 
@@ -944,23 +944,23 @@ eval_tap 0 83 'UpdateContentDirect # SKIP deprecated' test.out
 $CLI_EXE \
     --sn ugc \
     --op DeleteContent \
-    --channelId 'stzcTin6' \
-    --contentId 'ZBUCLkms' \
+    --channelId 'noRm94Gw' \
+    --contentId 'QMxiPr2n' \
     --namespace $AB_NAMESPACE \
-    --userId '5pLy4bQP' \
+    --userId 'ci4OlOtu' \
     > test.out 2>&1
 eval_tap $? 84 'DeleteContent' test.out
 
 #- 85 UpdateContentShareCode
 # body param: body
-echo '{"shareCode": "gEfaFpiX"}' > $TEMP_JSON_INPUT
+echo '{"shareCode": "8GdoEeeh"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op UpdateContentShareCode \
-    --channelId 'gEK8fpNg' \
-    --contentId 'zkjbkTNt' \
+    --channelId '1FEMSV2N' \
+    --contentId 'TzDrejs9' \
     --namespace $AB_NAMESPACE \
-    --userId 'DSjXQx2s' \
+    --userId 'ohCjsR15' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 85 'UpdateContentShareCode' test.out
@@ -970,9 +970,9 @@ $CLI_EXE \
     --sn ugc \
     --op PublicGetUserContent \
     --namespace $AB_NAMESPACE \
-    --userId 'W7GgyvRD' \
-    --limit '17' \
-    --offset '62' \
+    --userId 'CZLRdByG' \
+    --limit '86' \
+    --offset '37' \
     > test.out 2>&1
 eval_tap $? 86 'PublicGetUserContent' test.out
 
@@ -981,32 +981,32 @@ $CLI_EXE \
     --sn ugc \
     --op DeleteAllUserContents \
     --namespace $AB_NAMESPACE \
-    --userId 'tzf8To50' \
+    --userId 'mM6UfaFX' \
     > test.out 2>&1
 eval_tap $? 87 'DeleteAllUserContents' test.out
 
 #- 88 UpdateScreenshots
 # body param: body
-echo '{"screenshots": [{"description": "YoImVOjO", "screenshotId": "QFphKUur"}, {"description": "TijmLzGM", "screenshotId": "K5RNi9YM"}, {"description": "ycGDvSeP", "screenshotId": "UdoZglHj"}]}' > $TEMP_JSON_INPUT
+echo '{"screenshots": [{"description": "aXXJQAGV", "screenshotId": "MD8ySB0L"}, {"description": "upDFVckN", "screenshotId": "2fcMBszi"}, {"description": "8m9rMKZW", "screenshotId": "AWOUWHz5"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op UpdateScreenshots \
-    --contentId 'stfaJwVn' \
+    --contentId 'f2BvBUO8' \
     --namespace $AB_NAMESPACE \
-    --userId 'IBn2cmK2' \
+    --userId 'rWCibdd9' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 88 'UpdateScreenshots' test.out
 
 #- 89 UploadContentScreenshot
 # body param: body
-echo '{"screenshots": [{"contentType": "BQ2P2goK", "description": "5HQO8Cmn", "fileExtension": "pjp"}, {"contentType": "h2U8A7GM", "description": "LZYRNQnJ", "fileExtension": "jpeg"}, {"contentType": "Fejor2eo", "description": "zZGI1yzo", "fileExtension": "jfif"}]}' > $TEMP_JSON_INPUT
+echo '{"screenshots": [{"contentType": "c15mnKwU", "description": "Jz0AfKoU", "fileExtension": "jpeg"}, {"contentType": "pMcOivX1", "description": "SA8zNlVb", "fileExtension": "pjp"}, {"contentType": "IsSETvv8", "description": "3AfDyRAU", "fileExtension": "pjp"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op UploadContentScreenshot \
-    --contentId '0LCZJghX' \
+    --contentId 'QE8KO1xI' \
     --namespace $AB_NAMESPACE \
-    --userId 'mWLF24zG' \
+    --userId 'K91jRP2Q' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 89 'UploadContentScreenshot' test.out
@@ -1015,21 +1015,21 @@ eval_tap $? 89 'UploadContentScreenshot' test.out
 $CLI_EXE \
     --sn ugc \
     --op DeleteContentScreenshot \
-    --contentId 'qESE7blI' \
+    --contentId 'rP9XkH0R' \
     --namespace $AB_NAMESPACE \
-    --screenshotId 'W76qbxmS' \
-    --userId 'rxUbF0zf' \
+    --screenshotId 'jWjqGE0w' \
+    --userId 'IOLBOGX1' \
     > test.out 2>&1
 eval_tap $? 90 'DeleteContentScreenshot' test.out
 
 #- 91 UpdateUserFollowStatus
 # body param: body
-echo '{"followStatus": false}' > $TEMP_JSON_INPUT
+echo '{"followStatus": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op UpdateUserFollowStatus \
     --namespace $AB_NAMESPACE \
-    --userId 'Ziah33aU' \
+    --userId 'BQVT3yVT' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 91 'UpdateUserFollowStatus' test.out
@@ -1039,9 +1039,9 @@ $CLI_EXE \
     --sn ugc \
     --op GetPublicFollowers \
     --namespace $AB_NAMESPACE \
-    --userId 'UJ0HXi3U' \
-    --limit '13' \
-    --offset '56' \
+    --userId '0CepUBz0' \
+    --limit '35' \
+    --offset '55' \
     > test.out 2>&1
 eval_tap $? 92 'GetPublicFollowers' test.out
 
@@ -1050,9 +1050,9 @@ $CLI_EXE \
     --sn ugc \
     --op GetPublicFollowing \
     --namespace $AB_NAMESPACE \
-    --userId 'kJeL06v5' \
-    --limit '33' \
-    --offset '27' \
+    --userId 'LdBdFflP' \
+    --limit '88' \
+    --offset '82' \
     > test.out 2>&1
 eval_tap $? 93 'GetPublicFollowing' test.out
 
@@ -1061,20 +1061,20 @@ $CLI_EXE \
     --sn ugc \
     --op GetGroups \
     --namespace $AB_NAMESPACE \
-    --userId 'HkmNm0LY' \
-    --limit '15' \
-    --offset '17' \
+    --userId 'kANOmeGX' \
+    --limit '64' \
+    --offset '77' \
     > test.out 2>&1
 eval_tap $? 94 'GetGroups' test.out
 
 #- 95 CreateGroup
 # body param: body
-echo '{"contents": ["FSFRsA2Z", "nZ421uxZ", "DjM6fJ99"], "name": "vDnVWOpa"}' > $TEMP_JSON_INPUT
+echo '{"contents": ["ytPESLuE", "hiCRbiJY", "uAaw5pxh"], "name": "ZIzdwGys"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op CreateGroup \
     --namespace $AB_NAMESPACE \
-    --userId 'S4J6HNcn' \
+    --userId 'NV74Wjwq' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 95 'CreateGroup' test.out
@@ -1084,7 +1084,7 @@ $CLI_EXE \
     --sn ugc \
     --op DeleteAllUserGroup \
     --namespace $AB_NAMESPACE \
-    --userId '4Alaw38E' \
+    --userId 'AjpuOgmM' \
     > test.out 2>&1
 eval_tap $? 96 'DeleteAllUserGroup' test.out
 
@@ -1092,21 +1092,21 @@ eval_tap $? 96 'DeleteAllUserGroup' test.out
 $CLI_EXE \
     --sn ugc \
     --op GetGroup \
-    --groupId 'kVox9dEG' \
+    --groupId 'BkASrZZE' \
     --namespace $AB_NAMESPACE \
-    --userId '3KFdceep' \
+    --userId 'ofbqLXWa' \
     > test.out 2>&1
 eval_tap $? 97 'GetGroup' test.out
 
 #- 98 UpdateGroup
 # body param: body
-echo '{"contents": ["tpJUva6k", "r37YZsvB", "KwMsdp9D"], "name": "e4szE0J0"}' > $TEMP_JSON_INPUT
+echo '{"contents": ["FnPoiNJL", "31KxdNoT", "P6oFFCGh"], "name": "5vf1dLC3"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op UpdateGroup \
-    --groupId '0r7yw8X3' \
+    --groupId 't8Lmx1zs' \
     --namespace $AB_NAMESPACE \
-    --userId '6WWbJsRH' \
+    --userId 'xP9Ck5MW' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 98 'UpdateGroup' test.out
@@ -1115,9 +1115,9 @@ eval_tap $? 98 'UpdateGroup' test.out
 $CLI_EXE \
     --sn ugc \
     --op DeleteGroup \
-    --groupId '66iQBjHl' \
+    --groupId 'Br73rdNi' \
     --namespace $AB_NAMESPACE \
-    --userId 'DPuQ5xiD' \
+    --userId 'T79Phehr' \
     > test.out 2>&1
 eval_tap $? 99 'DeleteGroup' test.out
 
@@ -1125,11 +1125,11 @@ eval_tap $? 99 'DeleteGroup' test.out
 $CLI_EXE \
     --sn ugc \
     --op GetGroupContent \
-    --groupId 'q9vv1mpP' \
+    --groupId 'GLutacOE' \
     --namespace $AB_NAMESPACE \
-    --userId 'WHZPIQpm' \
-    --limit '95' \
-    --offset '98' \
+    --userId 'aY5o6q81' \
+    --limit '75' \
+    --offset '18' \
     > test.out 2>&1
 eval_tap $? 100 'GetGroupContent' test.out
 
@@ -1138,7 +1138,7 @@ $CLI_EXE \
     --sn ugc \
     --op DeleteAllUserStates \
     --namespace $AB_NAMESPACE \
-    --userId 'DwHoojNY' \
+    --userId 'XgejLlED' \
     > test.out 2>&1
 eval_tap $? 101 'DeleteAllUserStates' test.out
 
@@ -1146,22 +1146,22 @@ eval_tap $? 101 'DeleteAllUserStates' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminGetContentByChannelIDV2 \
-    --channelId '1nVPhO3a' \
+    --channelId 'fU8QIkRE' \
     --namespace $AB_NAMESPACE \
-    --limit '78' \
-    --name 'cccuytMt' \
-    --offset '1' \
-    --sortBy '0nXEBigp' \
+    --limit '63' \
+    --name 'cfJi61W2' \
+    --offset '14' \
+    --sortBy 'BCH8OvzD' \
     > test.out 2>&1
 eval_tap $? 102 'AdminGetContentByChannelIDV2' test.out
 
 #- 103 AdminCreateContentV2
 # body param: body
-echo '{"contentType": "UMcwRGlE", "customAttributes": {"SzseFLqW": {}, "0tZrwHyl": {}, "syeNsPEV": {}}, "fileExtension": "dLKNsWQu", "name": "WmrPGywH", "shareCode": "viByB9YW", "subType": "0LxPuRKX", "tags": ["QG5zVhOU", "G1jv6sHN", "H9mrgZWh"], "type": "uY1rbaTP"}' > $TEMP_JSON_INPUT
+echo '{"contentType": "e5CKqh9m", "customAttributes": {"v4W9MWSa": {}, "7GDSBikW": {}, "OrCeeO1H": {}}, "fileExtension": "szdr5yMG", "name": "P0XAszhN", "shareCode": "BBVnlMD5", "subType": "lxjzVRz9", "tags": ["ROmEdpwC", "454Q8Kcr", "bd4fXni6"], "type": "cUVcXT13"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminCreateContentV2 \
-    --channelId 'sV5zesHn' \
+    --channelId 'p1AnscIq' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -1171,20 +1171,20 @@ eval_tap $? 103 'AdminCreateContentV2' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminDeleteOfficialContentV2 \
-    --channelId 'wMLbym4G' \
-    --contentId 'yNi86Jb5' \
+    --channelId 'mrbZl8u5' \
+    --contentId '54rjoht3' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 104 'AdminDeleteOfficialContentV2' test.out
 
 #- 105 AdminUpdateOfficialContentV2
 # body param: body
-echo '{"customAttributes": {"SG6QRzG9": {}, "gMmJrFQ5": {}, "GA7yyz1w": {}}, "name": "CDNBLtY3", "shareCode": "noL9JvLv", "subType": "uhHg3nRD", "tags": ["NfUS8lTx", "76uohZkT", "pdHxljyh"], "type": "EwtXEIIX"}' > $TEMP_JSON_INPUT
+echo '{"customAttributes": {"FCtLM5IY": {}, "qnVFUnDN": {}, "owfr4KCq": {}}, "name": "dP5iSxHj", "shareCode": "0cnEzkD7", "subType": "LRg2ZWsh", "tags": ["1sbGWbZh", "QduOMVaj", "cguLEcYX"], "type": "cZ1KFVUk"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUpdateOfficialContentV2 \
-    --channelId 'AzqfCnWG' \
-    --contentId 'X2uQkdtQ' \
+    --channelId 'ICBt7P3H' \
+    --contentId 'vwWZO4MK' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -1192,12 +1192,12 @@ eval_tap $? 105 'AdminUpdateOfficialContentV2' test.out
 
 #- 106 AdminCopyContent
 # body param: body
-echo '{"customAttributes": {"2IjSxIR7": {}, "jPjY7col": {}, "UBANp2Yp": {}}, "name": "QDUaQsy8", "subType": "IE1xXKRK", "tags": ["Hk63OdJd", "1blC8DJu", "OiQwU0gt"], "targetChannelId": "s2MiCV15", "type": "sIsSflNX"}' > $TEMP_JSON_INPUT
+echo '{"customAttributes": {"5iTkrzGy": {}, "HpE6pjKo": {}, "y0IgMyBx": {}}, "name": "23U80P9E", "subType": "bD2bQ7jK", "tags": ["TZvs2Nqr", "2Wb4ySJP", "saXTO2TK"], "targetChannelId": "1QCyWLDR", "type": "a6Nffrbg"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminCopyContent \
-    --channelId 'SC4Uc8J6' \
-    --contentId '0jF3pFrO' \
+    --channelId 'H31aFEyU' \
+    --contentId 'RPyq9Z9s' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -1205,12 +1205,12 @@ eval_tap $? 106 'AdminCopyContent' test.out
 
 #- 107 AdminUpdateOfficialContentFileLocation
 # body param: body
-echo '{"fileExtension": "b4iUJTdA", "fileLocation": "jrzpEuVD"}' > $TEMP_JSON_INPUT
+echo '{"fileExtension": "SjjODh7j", "fileLocation": "xIyOZSHt"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUpdateOfficialContentFileLocation \
-    --channelId 'w2vq5e7p' \
-    --contentId 'v2qU3nQF' \
+    --channelId 'kTdPBGK5' \
+    --contentId '0fpa6fmx' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -1218,12 +1218,12 @@ eval_tap $? 107 'AdminUpdateOfficialContentFileLocation' test.out
 
 #- 108 AdminGenerateOfficialContentUploadURLV2
 # body param: body
-echo '{"contentType": "vb2JX6nV", "fileExtension": "cV7qujkW"}' > $TEMP_JSON_INPUT
+echo '{"contentType": "VIYKhET7", "fileExtension": "NkQB6637"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminGenerateOfficialContentUploadURLV2 \
-    --channelId 'fvXGIGQN' \
-    --contentId 'l0QVi5m4' \
+    --channelId 'KF4MTsxa' \
+    --contentId 'i4LFqSnn' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -1234,18 +1234,18 @@ $CLI_EXE \
     --sn ugc \
     --op AdminGetConfigs \
     --namespace $AB_NAMESPACE \
-    --limit '13' \
-    --offset '74' \
+    --limit '24' \
+    --offset '69' \
     > test.out 2>&1
 eval_tap $? 109 'AdminGetConfigs' test.out
 
 #- 110 AdminUpdateConfig
 # body param: body
-echo '{"value": "eAwN8BRT"}' > $TEMP_JSON_INPUT
+echo '{"value": "OnOnhl4R"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUpdateConfig \
-    --key 'GIZpXFCQ' \
+    --key 'H3cI4SYt' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -1256,20 +1256,20 @@ $CLI_EXE \
     --sn ugc \
     --op AdminListContentV2 \
     --namespace $AB_NAMESPACE \
-    --isOfficial 'false' \
-    --limit '12' \
-    --name 'ttrtXcQL' \
-    --offset '32' \
-    --sortBy 'Lplr30Tn' \
-    --subType 'vOsy3ZZE' \
-    --tags '["HGlJA3cz", "rUmLeayb", "Bcx3mQHK"]' \
-    --type 'imnIoFBq' \
+    --isOfficial 'true' \
+    --limit '4' \
+    --name 'HZj7Mfbw' \
+    --offset '30' \
+    --sortBy '0qgZjmge' \
+    --subType 'I4syPHsV' \
+    --tags '["x91ChCBK", "JrKTsiJd", "tEwS7Ho6"]' \
+    --type 'THUB56zO' \
     > test.out 2>&1
 eval_tap $? 111 'AdminListContentV2' test.out
 
 #- 112 AdminBulkGetContentByIDsV2
 # body param: body
-echo '{"contentIds": ["lOdg6P8i", "NdqfcJTW", "xDgl8UsF"]}' > $TEMP_JSON_INPUT
+echo '{"contentIds": ["TDMTxDej", "kb7J38j7", "F7bPmnB7"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminBulkGetContentByIDsV2 \
@@ -1280,7 +1280,7 @@ eval_tap $? 112 'AdminBulkGetContentByIDsV2' test.out
 
 #- 113 AdminGetContentBulkByShareCodesV2
 # body param: body
-echo '{"shareCodes": ["vsOvrrdy", "qtqJVGhU", "WIwg20Zk"]}' > $TEMP_JSON_INPUT
+echo '{"shareCodes": ["9KkJT10o", "y9M89o1T", "pGC4kmQf"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminGetContentBulkByShareCodesV2 \
@@ -1294,7 +1294,7 @@ $CLI_EXE \
     --sn ugc \
     --op AdminGetContentByShareCodeV2 \
     --namespace $AB_NAMESPACE \
-    --shareCode 'pNmhgdeg' \
+    --shareCode 'yGlIgaRs' \
     > test.out 2>&1
 eval_tap $? 114 'AdminGetContentByShareCodeV2' test.out
 
@@ -1302,7 +1302,7 @@ eval_tap $? 114 'AdminGetContentByShareCodeV2' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminGetContentByContentIDV2 \
-    --contentId 'LOqw14RW' \
+    --contentId 'xWkGff33' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 115 'AdminGetContentByContentIDV2' test.out
@@ -1311,19 +1311,19 @@ eval_tap $? 115 'AdminGetContentByContentIDV2' test.out
 $CLI_EXE \
     --sn ugc \
     --op RollbackContentVersionV2 \
-    --contentId '2gJYqntc' \
+    --contentId 'lhKeQQAM' \
     --namespace $AB_NAMESPACE \
-    --versionId 'TKpXTB6S' \
+    --versionId 'DvxHuzi6' \
     > test.out 2>&1
 eval_tap $? 116 'RollbackContentVersionV2' test.out
 
 #- 117 AdminUpdateScreenshotsV2
 # body param: body
-echo '{"screenshots": [{"description": "rKMyFeGR", "screenshotId": "oOHlXqU3"}, {"description": "ZAN12mDU", "screenshotId": "hwl7J03e"}, {"description": "6AhNiGA5", "screenshotId": "478R6Qmx"}]}' > $TEMP_JSON_INPUT
+echo '{"screenshots": [{"description": "JK060dMm", "screenshotId": "8wLPwEIj"}, {"description": "ITfEheRW", "screenshotId": "Wl3ap5fq"}, {"description": "ugrlrbJa", "screenshotId": "5WnRQT2Z"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUpdateScreenshotsV2 \
-    --contentId '6rZl8FZr' \
+    --contentId '7vl9Aai8' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -1331,11 +1331,11 @@ eval_tap $? 117 'AdminUpdateScreenshotsV2' test.out
 
 #- 118 AdminUploadContentScreenshotV2
 # body param: body
-echo '{"screenshots": [{"contentType": "h4dHviUA", "description": "HEfqTcrq", "fileExtension": "png"}, {"contentType": "6AL79XFJ", "description": "QmVxTn9t", "fileExtension": "png"}, {"contentType": "UBynv6WC", "description": "oYefERZH", "fileExtension": "jpeg"}]}' > $TEMP_JSON_INPUT
+echo '{"screenshots": [{"contentType": "vgjHo0WX", "description": "WXGRuQXI", "fileExtension": "jpeg"}, {"contentType": "GFCLnzGQ", "description": "cRLg27sA", "fileExtension": "jfif"}, {"contentType": "9FOk28yq", "description": "uEy5VtqH", "fileExtension": "jfif"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUploadContentScreenshotV2 \
-    --contentId 'ZgOnOlW3' \
+    --contentId 'ST7gCRSv' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -1345,9 +1345,9 @@ eval_tap $? 118 'AdminUploadContentScreenshotV2' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminDeleteContentScreenshotV2 \
-    --contentId '0X3iICwy' \
+    --contentId 'K4dB3fIS' \
     --namespace $AB_NAMESPACE \
-    --screenshotId 'cSw2kYVh' \
+    --screenshotId 'e6S1XYMG' \
     > test.out 2>&1
 eval_tap $? 119 'AdminDeleteContentScreenshotV2' test.out
 
@@ -1355,7 +1355,7 @@ eval_tap $? 119 'AdminDeleteContentScreenshotV2' test.out
 $CLI_EXE \
     --sn ugc \
     --op ListContentVersionsV2 \
-    --contentId 'iktuLyrk' \
+    --contentId '7RL4zUwR' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 120 'ListContentVersionsV2' test.out
@@ -1364,10 +1364,10 @@ eval_tap $? 120 'ListContentVersionsV2' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminGetOfficialGroupContentsV2 \
-    --groupId '7cStwrjz' \
+    --groupId 'SEZVQyIN' \
     --namespace $AB_NAMESPACE \
-    --limit '43' \
-    --offset '85' \
+    --limit '15' \
+    --offset '14' \
     > test.out 2>&1
 eval_tap $? 121 'AdminGetOfficialGroupContentsV2' test.out
 
@@ -1376,10 +1376,10 @@ $CLI_EXE \
     --sn ugc \
     --op AdminListStagingContents \
     --namespace $AB_NAMESPACE \
-    --limit '27' \
-    --offset '70' \
-    --sortBy 'DDSL6S3N' \
-    --status 'dszxbB9v' \
+    --limit '25' \
+    --offset '99' \
+    --sortBy 'Cia95FJD' \
+    --status 'H12u0pqI' \
     > test.out 2>&1
 eval_tap $? 122 'AdminListStagingContents' test.out
 
@@ -1387,18 +1387,18 @@ eval_tap $? 122 'AdminListStagingContents' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminGetStagingContentByID \
-    --contentId 'xBUwqkbH' \
+    --contentId 'nBV9RkTv' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 123 'AdminGetStagingContentByID' test.out
 
 #- 124 AdminApproveStagingContent
 # body param: body
-echo '{"approved": true, "note": "BXBVSi4W"}' > $TEMP_JSON_INPUT
+echo '{"approved": false, "note": "RYCcBcVK"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminApproveStagingContent \
-    --contentId 'sLGXnH66' \
+    --contentId 'i31URspi' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -1406,14 +1406,14 @@ eval_tap $? 124 'AdminApproveStagingContent' test.out
 
 #- 125 AdminUpdateContentByShareCodeV2
 # body param: body
-echo '{"customAttributes": {"vlzF0S5H": {}, "T9SeAzxU": {}, "OdOmjjPc": {}}, "name": "tQcQp4pF", "shareCode": "nlZtfsLT", "subType": "dumyVKya", "tags": ["IvqinBZr", "YqT2zTE2", "5PYxrIj5"], "type": "cJBwBOZU"}' > $TEMP_JSON_INPUT
+echo '{"customAttributes": {"DsqI67vq": {}, "ozXUKecu": {}, "p3aMhDKh": {}}, "name": "afwXAKg1", "shareCode": "QKmBaZY5", "subType": "aqGUfx5x", "tags": ["nbDHhgCI", "xLwn4PJx", "FtNHzmH4"], "type": "2AWZPa5b"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUpdateContentByShareCodeV2 \
-    --channelId '6fB8EZL7' \
+    --channelId 'ifgpGWLD' \
     --namespace $AB_NAMESPACE \
-    --shareCode '4qZQOz72' \
-    --userId 'i7e9AZjF' \
+    --shareCode 'UTJymkVP' \
+    --userId 'uSYvYT4o' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 125 'AdminUpdateContentByShareCodeV2' test.out
@@ -1422,10 +1422,10 @@ eval_tap $? 125 'AdminUpdateContentByShareCodeV2' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminDeleteContentByShareCodeV2 \
-    --channelId '5kILsCuI' \
+    --channelId '8C5yZ8EQ' \
     --namespace $AB_NAMESPACE \
-    --shareCode 'KffX49D1' \
-    --userId '2dawhwKv' \
+    --shareCode 'yYSMjkTz' \
+    --userId '4HCeO3zb' \
     > test.out 2>&1
 eval_tap $? 126 'AdminDeleteContentByShareCodeV2' test.out
 
@@ -1433,51 +1433,51 @@ eval_tap $? 126 'AdminDeleteContentByShareCodeV2' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminDeleteUserContentV2 \
-    --channelId 'tL6AhlUZ' \
-    --contentId 'eLDYNtwl' \
+    --channelId 'Ja9sTEMv' \
+    --contentId 'CbsBWt2w' \
     --namespace $AB_NAMESPACE \
-    --userId 'ePc9f1Bm' \
+    --userId 'LaHzdxM2' \
     > test.out 2>&1
 eval_tap $? 127 'AdminDeleteUserContentV2' test.out
 
 #- 128 AdminUpdateUserContentV2
 # body param: body
-echo '{"customAttributes": {"zma1hhlZ": {}, "29M3QAUS": {}, "EFQzp0rc": {}}, "name": "qeuuaq3Q", "shareCode": "idI4iugr", "subType": "WaVoxXuV", "tags": ["If3zWVom", "lUKE7h6R", "cJnj25n8"], "type": "b51J1R04"}' > $TEMP_JSON_INPUT
+echo '{"customAttributes": {"M7qQzyLv": {}, "x1YPNmOF": {}, "e65Zqz3g": {}}, "name": "jP5wjOK4", "shareCode": "SqXifHKM", "subType": "UFY54OR2", "tags": ["X05zuZjW", "XqovYKBI", "hlWtkKtX"], "type": "2LLHP8g9"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUpdateUserContentV2 \
-    --channelId 'sFb4JLGJ' \
-    --contentId 'OCXH8oam' \
+    --channelId '6gFeWyqO' \
+    --contentId 'gDOy5iPt' \
     --namespace $AB_NAMESPACE \
-    --userId 'Ecv7Wipu' \
+    --userId 'GqTjphaW' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 128 'AdminUpdateUserContentV2' test.out
 
 #- 129 AdminUpdateUserContentFileLocation
 # body param: body
-echo '{"fileExtension": "b8CBOJVu", "fileLocation": "s88Uv4JC"}' > $TEMP_JSON_INPUT
+echo '{"fileExtension": "qKgiaXcz", "fileLocation": "VTeZjRCj"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUpdateUserContentFileLocation \
-    --channelId 'nGCSbIUY' \
-    --contentId '8ZALTyJe' \
+    --channelId 'NFxb7uDj' \
+    --contentId '4ZNcl7JZ' \
     --namespace $AB_NAMESPACE \
-    --userId 'pD6oGNaE' \
+    --userId 'a7qtAq3m' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 129 'AdminUpdateUserContentFileLocation' test.out
 
 #- 130 AdminGenerateUserContentUploadURLV2
 # body param: body
-echo '{"contentType": "xE9ehTt4", "fileExtension": "GCTKNDmn"}' > $TEMP_JSON_INPUT
+echo '{"contentType": "HCEeRiEL", "fileExtension": "MotwG9H7"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminGenerateUserContentUploadURLV2 \
-    --channelId 'Jw2YDowt' \
-    --contentId 'QHCb9wim' \
+    --channelId '4a7Svk5h' \
+    --contentId 'oAy4RdPP' \
     --namespace $AB_NAMESPACE \
-    --userId 'WaGe8d1B' \
+    --userId 'uUALGdld' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 130 'AdminGenerateUserContentUploadURLV2' test.out
@@ -1487,10 +1487,10 @@ $CLI_EXE \
     --sn ugc \
     --op AdminGetContentByUserIDV2 \
     --namespace $AB_NAMESPACE \
-    --userId 'JDTkQmnn' \
-    --limit '90' \
-    --offset '90' \
-    --sortBy 'ybP7AlCm' \
+    --userId 'gdfpNzvI' \
+    --limit '37' \
+    --offset '47' \
+    --sortBy '5I8lBuCL' \
     > test.out 2>&1
 eval_tap $? 131 'AdminGetContentByUserIDV2' test.out
 
@@ -1500,9 +1500,9 @@ echo '{"isHidden": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op AdminUpdateContentHideStatusV2 \
-    --contentId 'etaoIyC8' \
+    --contentId 'sCIBhXpD' \
     --namespace $AB_NAMESPACE \
-    --userId '0RSRgxzM' \
+    --userId 'E6QuJIwL' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 132 'AdminUpdateContentHideStatusV2' test.out
@@ -1511,11 +1511,11 @@ eval_tap $? 132 'AdminUpdateContentHideStatusV2' test.out
 $CLI_EXE \
     --sn ugc \
     --op AdminGetUserGroupContentsV2 \
-    --groupId 'QXeIO1UP' \
+    --groupId 'p7onbnj3' \
     --namespace $AB_NAMESPACE \
-    --userId 'I2yw5Nb9' \
-    --limit '97' \
-    --offset '24' \
+    --userId 'dMtjw6wu' \
+    --limit '51' \
+    --offset '10' \
     > test.out 2>&1
 eval_tap $? 133 'AdminGetUserGroupContentsV2' test.out
 
@@ -1524,11 +1524,11 @@ $CLI_EXE \
     --sn ugc \
     --op AdminListUserStagingContents \
     --namespace $AB_NAMESPACE \
-    --userId 'H81iu4NU' \
-    --limit '55' \
-    --offset '18' \
-    --sortBy 'm0Ogf94v' \
-    --status '1rfgIub7' \
+    --userId 'NnHD0AIM' \
+    --limit '59' \
+    --offset '67' \
+    --sortBy 'r58EMGgY' \
+    --status 'thxlbIKG' \
     > test.out 2>&1
 eval_tap $? 134 'AdminListUserStagingContents' test.out
 
@@ -1536,12 +1536,12 @@ eval_tap $? 134 'AdminListUserStagingContents' test.out
 $CLI_EXE \
     --sn ugc \
     --op PublicGetContentByChannelIDV2 \
-    --channelId 'pcTKcgdH' \
+    --channelId '332KQ0vU' \
     --namespace $AB_NAMESPACE \
-    --limit '83' \
-    --name 'ifOtChOk' \
-    --offset '4' \
-    --sortBy 'XO3nWoXd' \
+    --limit '24' \
+    --name 'f0Kpksxq' \
+    --offset '96' \
+    --sortBy '2i2L3RnG' \
     > test.out 2>&1
 eval_tap $? 135 'PublicGetContentByChannelIDV2' test.out
 
@@ -1551,19 +1551,19 @@ $CLI_EXE \
     --op PublicListContentV2 \
     --namespace $AB_NAMESPACE \
     --isOfficial 'false' \
-    --limit '35' \
-    --name 'A7r4yVE5' \
-    --offset '35' \
-    --sortBy 'bd4WqCfY' \
-    --subType 'C7be75wK' \
-    --tags '["FlPdL9Br", "Gvfceymm", "dGyh6dD3"]' \
-    --type 'siVHKBcJ' \
+    --limit '74' \
+    --name 'XAa8eelW' \
+    --offset '38' \
+    --sortBy 'qVs913D4' \
+    --subType 'oCx5Kcm4' \
+    --tags '["nQDCL71t", "fEJ7ZTIB", "W2Oe5v56"]' \
+    --type 'hnW3ThlU' \
     > test.out 2>&1
 eval_tap $? 136 'PublicListContentV2' test.out
 
 #- 137 PublicBulkGetContentByIDV2
 # body param: body
-echo '{"contentIds": ["QH7ZKNgY", "d5NoIRR3", "xx3hcudz"]}' > $TEMP_JSON_INPUT
+echo '{"contentIds": ["p3vMj5Nc", "K22Lw3zG", "q1uMCbNY"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op PublicBulkGetContentByIDV2 \
@@ -1574,7 +1574,7 @@ eval_tap $? 137 'PublicBulkGetContentByIDV2' test.out
 
 #- 138 PublicGetContentBulkByShareCodesV2
 # body param: body
-echo '{"shareCodes": ["aB0hLInh", "kcXGBhup", "IdQaewCV"]}' > $TEMP_JSON_INPUT
+echo '{"shareCodes": ["8LOwk7CS", "E6KyaEMu", "K9jhwG1x"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op PublicGetContentBulkByShareCodesV2 \
@@ -1588,7 +1588,7 @@ $CLI_EXE \
     --sn ugc \
     --op PublicGetContentByShareCodeV2 \
     --namespace $AB_NAMESPACE \
-    --shareCode 'QQdfbC7O' \
+    --shareCode 'dktzPyIt' \
     > test.out 2>&1
 eval_tap $? 139 'PublicGetContentByShareCodeV2' test.out
 
@@ -1596,7 +1596,7 @@ eval_tap $? 139 'PublicGetContentByShareCodeV2' test.out
 $CLI_EXE \
     --sn ugc \
     --op PublicGetContentByIDV2 \
-    --contentId 'gf75ALkW' \
+    --contentId 'NfY284yd' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 140 'PublicGetContentByIDV2' test.out
@@ -1605,7 +1605,7 @@ eval_tap $? 140 'PublicGetContentByIDV2' test.out
 $CLI_EXE \
     --sn ugc \
     --op PublicAddDownloadCountV2 \
-    --contentId '9kNDE297' \
+    --contentId 'WemKylxl' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 141 'PublicAddDownloadCountV2' test.out
@@ -1614,12 +1614,12 @@ eval_tap $? 141 'PublicAddDownloadCountV2' test.out
 $CLI_EXE \
     --sn ugc \
     --op PublicListContentDownloaderV2 \
-    --contentId 'XaUjkiGe' \
+    --contentId '4ETsfkx8' \
     --namespace $AB_NAMESPACE \
-    --limit '57' \
-    --offset '5' \
-    --sortBy 'xuURCRxq' \
-    --userId 'kPmTeyq7' \
+    --limit '52' \
+    --offset '34' \
+    --sortBy 'K4nqPZ3o' \
+    --userId 'JrRHRPc0' \
     > test.out 2>&1
 eval_tap $? 142 'PublicListContentDownloaderV2' test.out
 
@@ -1627,21 +1627,21 @@ eval_tap $? 142 'PublicListContentDownloaderV2' test.out
 $CLI_EXE \
     --sn ugc \
     --op PublicListContentLikeV2 \
-    --contentId 'QELqzcL1' \
+    --contentId 'YIVppe50' \
     --namespace $AB_NAMESPACE \
-    --limit '71' \
-    --offset '4' \
-    --sortBy 'ewhjeVrB' \
+    --limit '74' \
+    --offset '90' \
+    --sortBy 'VmAh1osc' \
     > test.out 2>&1
 eval_tap $? 143 'PublicListContentLikeV2' test.out
 
 #- 144 UpdateContentLikeStatusV2
 # body param: body
-echo '{"likeStatus": true}' > $TEMP_JSON_INPUT
+echo '{"likeStatus": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op UpdateContentLikeStatusV2 \
-    --contentId 'go3wIeY7' \
+    --contentId 'btibpISJ' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -1649,27 +1649,27 @@ eval_tap $? 144 'UpdateContentLikeStatusV2' test.out
 
 #- 145 PublicCreateContentV2
 # body param: body
-echo '{"contentType": "pNByBzlx", "customAttributes": {"abGqIqSg": {}, "BOf6R7OR": {}, "SQrJj1K2": {}}, "fileExtension": "EkX1LEcs", "name": "jD5yfKoI", "subType": "oZrJRi6g", "tags": ["QxMbkpZK", "ZxV1vLuO", "LzJ9uCN8"], "type": "baq8F5tq"}' > $TEMP_JSON_INPUT
+echo '{"contentType": "d5DjjiVV", "customAttributes": {"EZqmgXw5": {}, "eUPohbbd": {}, "HqWd96uK": {}}, "fileExtension": "amHtmFZC", "name": "rWvpWfAY", "subType": "ELf0EN6k", "tags": ["QjPE0V3q", "c7h6FJWN", "jmh5qalK"], "type": "wcpwXqFT"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op PublicCreateContentV2 \
-    --channelId 'XtrdDIe3' \
+    --channelId 'p1BrTh8r' \
     --namespace $AB_NAMESPACE \
-    --userId '9WjwR0tc' \
+    --userId '870QQENa' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 145 'PublicCreateContentV2' test.out
 
 #- 146 PublicUpdateContentByShareCodeV2
 # body param: body
-echo '{"customAttributes": {"SujYhyEG": {}, "9UHlZOhK": {}, "Y6sfrPoz": {}}, "name": "GqBRVFl5", "subType": "sqpmT4xQ", "tags": ["jR4gxzWi", "9BHeJTTx", "VVsqw8ZP"], "type": "j9alAUPr"}' > $TEMP_JSON_INPUT
+echo '{"customAttributes": {"rKuyEpdL": {}, "NS4XjZ4Y": {}, "0lPthTJi": {}}, "name": "DIm8btGX", "subType": "fGs5H4Zq", "tags": ["VLaZf2HC", "1JPTmDJ2", "uOEpb0ca"], "type": "NcA4PNcD"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op PublicUpdateContentByShareCodeV2 \
-    --channelId 'zLCx1AT1' \
+    --channelId 'Ztwmfna5' \
     --namespace $AB_NAMESPACE \
-    --shareCode 'yZXyQDtW' \
-    --userId 'lc1locCU' \
+    --shareCode 'OtffhIbA' \
+    --userId 'YCcqU9s4' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 146 'PublicUpdateContentByShareCodeV2' test.out
@@ -1678,10 +1678,10 @@ eval_tap $? 146 'PublicUpdateContentByShareCodeV2' test.out
 $CLI_EXE \
     --sn ugc \
     --op PublicDeleteContentByShareCodeV2 \
-    --channelId 'TjXUIB88' \
+    --channelId 'DV5wZCOC' \
     --namespace $AB_NAMESPACE \
-    --shareCode 'Qez3XAI0' \
-    --userId 'BsMuVDRa' \
+    --shareCode 'WsBXY8Rd' \
+    --userId 'TcWjbhOR' \
     > test.out 2>&1
 eval_tap $? 147 'PublicDeleteContentByShareCodeV2' test.out
 
@@ -1689,65 +1689,65 @@ eval_tap $? 147 'PublicDeleteContentByShareCodeV2' test.out
 $CLI_EXE \
     --sn ugc \
     --op PublicDeleteContentV2 \
-    --channelId 'spdBKnH5' \
-    --contentId '30t1UntR' \
+    --channelId '7QFJZQHT' \
+    --contentId 'dRv9ni3U' \
     --namespace $AB_NAMESPACE \
-    --userId 'sMEMsIi2' \
+    --userId 'MbPt6Hrr' \
     > test.out 2>&1
 eval_tap $? 148 'PublicDeleteContentV2' test.out
 
 #- 149 PublicUpdateContentV2
 # body param: body
-echo '{"customAttributes": {"KvO3FtV9": {}, "tDOAd2AP": {}, "5ByNEHJh": {}}, "name": "eCuZaY3p", "subType": "Vh6hnNKT", "tags": ["O4b5ku08", "aGJJZeHg", "488ZRgCE"], "type": "mfajNEj9"}' > $TEMP_JSON_INPUT
+echo '{"customAttributes": {"YtQ5OgZ4": {}, "FFnwoq3P": {}, "0LLbDzAQ": {}}, "name": "nA8Pjr5l", "subType": "1mf5Z0vc", "tags": ["EsTp6xfJ", "GUrwviQf", "wCVFS7QH"], "type": "O8lMtOpE"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op PublicUpdateContentV2 \
-    --channelId '75yR0XkF' \
-    --contentId 'CWMUmDCP' \
+    --channelId '2olst4J0' \
+    --contentId 'rtmPsQpT' \
     --namespace $AB_NAMESPACE \
-    --userId 'UcQqv5vT' \
+    --userId 'mWkFmvUK' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 149 'PublicUpdateContentV2' test.out
 
 #- 150 PublicUpdateContentFileLocation
 # body param: body
-echo '{"fileExtension": "zNPnN308", "fileLocation": "75cc4AYt"}' > $TEMP_JSON_INPUT
+echo '{"fileExtension": "Ub1IV3Nc", "fileLocation": "KYspXETZ"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op PublicUpdateContentFileLocation \
-    --channelId '4WQBnEN0' \
-    --contentId 'aVcdifrC' \
+    --channelId 'iFybvyPs' \
+    --contentId 'TOblyhS9' \
     --namespace $AB_NAMESPACE \
-    --userId 'zHhzuIBU' \
+    --userId 'm5zT9M5S' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 150 'PublicUpdateContentFileLocation' test.out
 
 #- 151 UpdateContentShareCodeV2
 # body param: body
-echo '{"shareCode": "6Fzcd2gh"}' > $TEMP_JSON_INPUT
+echo '{"shareCode": "6ba4yrr2"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op UpdateContentShareCodeV2 \
-    --channelId 'nBRksYHg' \
-    --contentId 'xTiSkkgR' \
+    --channelId 'LkAk54qk' \
+    --contentId 'SRhFBkLp' \
     --namespace $AB_NAMESPACE \
-    --userId 'hS3kZm3Q' \
+    --userId 'Q0odWTaI' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 151 'UpdateContentShareCodeV2' test.out
 
 #- 152 PublicGenerateContentUploadURLV2
 # body param: body
-echo '{"contentType": "QRzYqaeZ", "fileExtension": "U1a2pnEZ"}' > $TEMP_JSON_INPUT
+echo '{"contentType": "xuYEJE3A", "fileExtension": "b3qmWQSM"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op PublicGenerateContentUploadURLV2 \
-    --channelId '2KhXZCQt' \
-    --contentId 'uG7ehFuL' \
+    --channelId 'k0nmk5px' \
+    --contentId 'pjeMejzC' \
     --namespace $AB_NAMESPACE \
-    --userId '0cbdJCTS' \
+    --userId 'JyRs1wGZ' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 152 'PublicGenerateContentUploadURLV2' test.out
@@ -1757,35 +1757,35 @@ $CLI_EXE \
     --sn ugc \
     --op PublicGetContentByUserIDV2 \
     --namespace $AB_NAMESPACE \
-    --userId 'rjYxeySJ' \
-    --limit '86' \
-    --offset '73' \
-    --sortBy '0ANNfCIU' \
+    --userId 'SR0CABB4' \
+    --limit '44' \
+    --offset '84' \
+    --sortBy 'UHWqj6BW' \
     > test.out 2>&1
 eval_tap $? 153 'PublicGetContentByUserIDV2' test.out
 
 #- 154 UpdateScreenshotsV2
 # body param: body
-echo '{"screenshots": [{"description": "MYBhoybl", "screenshotId": "WbH1Fp1L"}, {"description": "i0u6ERlQ", "screenshotId": "usghf74Y"}, {"description": "ye0Ozvvj", "screenshotId": "Bm8KhpMC"}]}' > $TEMP_JSON_INPUT
+echo '{"screenshots": [{"description": "WrolT2Fc", "screenshotId": "KgFWG8e8"}, {"description": "6MbzHCgr", "screenshotId": "U3MEk6Xn"}, {"description": "fwOInqQT", "screenshotId": "9Wrd1pEh"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op UpdateScreenshotsV2 \
-    --contentId 'X7v81cP1' \
+    --contentId 'hmHS95e9' \
     --namespace $AB_NAMESPACE \
-    --userId 'sbdBvRw3' \
+    --userId 'eadiOxhk' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 154 'UpdateScreenshotsV2' test.out
 
 #- 155 UploadContentScreenshotV2
 # body param: body
-echo '{"screenshots": [{"contentType": "hUhXl3QI", "description": "qCU33jj5", "fileExtension": "jfif"}, {"contentType": "sPGKGghG", "description": "dK7evnx5", "fileExtension": "png"}, {"contentType": "dMl1aGTs", "description": "deQCZGbo", "fileExtension": "jfif"}]}' > $TEMP_JSON_INPUT
+echo '{"screenshots": [{"contentType": "QgiZfvG3", "description": "iJVGl6dg", "fileExtension": "jfif"}, {"contentType": "DhM5ypjm", "description": "e3KOxF9n", "fileExtension": "jfif"}, {"contentType": "lg2dKpjN", "description": "tVbW3GsT", "fileExtension": "jpeg"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op UploadContentScreenshotV2 \
-    --contentId 'xnSmQ2yd' \
+    --contentId '1qWakP8S' \
     --namespace $AB_NAMESPACE \
-    --userId 'Dvgwuo7K' \
+    --userId 'ShJ1jjmc' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 155 'UploadContentScreenshotV2' test.out
@@ -1794,10 +1794,10 @@ eval_tap $? 155 'UploadContentScreenshotV2' test.out
 $CLI_EXE \
     --sn ugc \
     --op DeleteContentScreenshotV2 \
-    --contentId 'g79cejDx' \
+    --contentId 'IStZJQ56' \
     --namespace $AB_NAMESPACE \
-    --screenshotId 'abzrwXF1' \
-    --userId 'Fl0uoRIn' \
+    --screenshotId 'vTF35VTT' \
+    --userId 'vh05yTK0' \
     > test.out 2>&1
 eval_tap $? 156 'DeleteContentScreenshotV2' test.out
 
@@ -1805,11 +1805,11 @@ eval_tap $? 156 'DeleteContentScreenshotV2' test.out
 $CLI_EXE \
     --sn ugc \
     --op PublicGetGroupContentsV2 \
-    --groupId 'ItsPV6y2' \
+    --groupId 'n8CW2tCW' \
     --namespace $AB_NAMESPACE \
-    --userId 'eWz1Gm1J' \
-    --limit '3' \
-    --offset '44' \
+    --userId 'AHh5XpIW' \
+    --limit '53' \
+    --offset '16' \
     > test.out 2>&1
 eval_tap $? 157 'PublicGetGroupContentsV2' test.out
 
@@ -1818,11 +1818,11 @@ $CLI_EXE \
     --sn ugc \
     --op ListUserStagingContents \
     --namespace $AB_NAMESPACE \
-    --userId 'Z5fBtBqT' \
-    --limit '94' \
-    --offset '93' \
-    --sortBy 'eG8AIsRA' \
-    --status 'MDwTKQVF' \
+    --userId 'rl3AKIZE' \
+    --limit '30' \
+    --offset '83' \
+    --sortBy 'BUA8lPbJ' \
+    --status '4ejRKBOS' \
     > test.out 2>&1
 eval_tap $? 158 'ListUserStagingContents' test.out
 
@@ -1830,21 +1830,21 @@ eval_tap $? 158 'ListUserStagingContents' test.out
 $CLI_EXE \
     --sn ugc \
     --op GetUserStagingContentByID \
-    --contentId 'YuvOLq6v' \
+    --contentId 'qCPezy96' \
     --namespace $AB_NAMESPACE \
-    --userId 'eaJLK1rV' \
+    --userId 'KUVraLya' \
     > test.out 2>&1
 eval_tap $? 159 'GetUserStagingContentByID' test.out
 
 #- 160 UpdateStagingContent
 # body param: body
-echo '{"fileExtension": "5aJ9RS6k", "fileLocation": "DUs2dZrs"}' > $TEMP_JSON_INPUT
+echo '{"fileExtension": "U3va6scW", "fileLocation": "yPs7vRyv"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ugc \
     --op UpdateStagingContent \
-    --contentId 'JuZq8UVa' \
+    --contentId 'yWP0ngwb' \
     --namespace $AB_NAMESPACE \
-    --userId '8i067MJr' \
+    --userId 'pCTezVng' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 160 'UpdateStagingContent' test.out
@@ -1853,9 +1853,9 @@ eval_tap $? 160 'UpdateStagingContent' test.out
 $CLI_EXE \
     --sn ugc \
     --op DeleteUserStagingContentByID \
-    --contentId 'QxFg8e7K' \
+    --contentId 'VRtXGkBx' \
     --namespace $AB_NAMESPACE \
-    --userId '0ZauMDOO' \
+    --userId 'nXbVYh6X' \
     > test.out 2>&1
 eval_tap $? 161 'DeleteUserStagingContentByID' test.out
 

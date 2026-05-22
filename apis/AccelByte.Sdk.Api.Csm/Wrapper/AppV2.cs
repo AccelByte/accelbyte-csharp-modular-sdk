@@ -89,6 +89,17 @@ namespace AccelByte.Sdk.Api.Csm.Wrapper
                     return opBuilder;
             }
         }
+        public ApplyAppConfigV2.ApplyAppConfigV2Builder ApplyAppConfigV2Op
+        {
+            get
+            {
+                var opBuilder = new Operation.ApplyAppConfigV2.ApplyAppConfigV2Builder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
         public UpdateAppResourcesV2.UpdateAppResourcesV2Builder UpdateAppResourcesV2Op
         {
             get
@@ -208,6 +219,22 @@ namespace AccelByte.Sdk.Api.Csm.Wrapper
                     response.Payload);
         }
         public async Task<UpdateAppV2.Response> UpdateAppV2Async(UpdateAppV2 input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public ApplyAppConfigV2.Response ApplyAppConfigV2(ApplyAppConfigV2 input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<ApplyAppConfigV2.Response> ApplyAppConfigV2Async(ApplyAppConfigV2 input)
         {
             var response = await _sdk.RunRequestAsync(input);
             return input.ParseResponse(

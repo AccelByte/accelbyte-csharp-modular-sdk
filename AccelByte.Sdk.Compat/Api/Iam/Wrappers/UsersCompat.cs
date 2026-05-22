@@ -4074,12 +4074,14 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
             }
         }
 
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class AdminDeleteUserRolesV3BuilderCompat : AdminDeleteUserRolesV3.AdminDeleteUserRolesV3AbstractBuilder<AdminDeleteUserRolesV3BuilderCompat>
         {
             internal AdminDeleteUserRolesV3BuilderCompat() : base() { }
 
             internal AdminDeleteUserRolesV3BuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public void Execute(
                 List<string> body,
                 string namespace_,
@@ -4142,12 +4144,14 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
             }
         }
 
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class AdminAddUserRoleV3BuilderCompat : AdminAddUserRoleV3.AdminAddUserRoleV3AbstractBuilder<AdminAddUserRoleV3BuilderCompat>
         {
             internal AdminAddUserRoleV3BuilderCompat() : base() { }
 
             internal AdminAddUserRoleV3BuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public void Execute(
                 string namespace_,
                 string roleId,
@@ -4176,12 +4180,14 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
             }
         }
 
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class AdminDeleteUserRoleV3BuilderCompat : AdminDeleteUserRoleV3.AdminDeleteUserRoleV3AbstractBuilder<AdminDeleteUserRoleV3BuilderCompat>
         {
             internal AdminDeleteUserRoleV3BuilderCompat() : base() { }
 
             internal AdminDeleteUserRoleV3BuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public void Execute(
                 string namespace_,
                 string roleId,
@@ -5652,12 +5658,14 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
             }
         }
 
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class PublicLinkPlatformAccountBuilderCompat : PublicLinkPlatformAccount.PublicLinkPlatformAccountAbstractBuilder<PublicLinkPlatformAccountBuilderCompat>
         {
             internal PublicLinkPlatformAccountBuilderCompat() : base() { }
 
             internal PublicLinkPlatformAccountBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public void Execute(
                 ModelLinkPlatformAccountRequest body,
                 string namespace_,
@@ -7050,6 +7058,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                 return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminDeleteUserRolesV3BuilderCompat AdminDeleteUserRolesV3Op
         {
             get
@@ -7066,6 +7075,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                 return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminAddUserRoleV3BuilderCompat AdminAddUserRoleV3Op
         {
             get
@@ -7074,6 +7084,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                 return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminDeleteUserRoleV3BuilderCompat AdminDeleteUserRoleV3Op
         {
             get
@@ -7431,6 +7442,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                 return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public PublicLinkPlatformAccountBuilderCompat PublicLinkPlatformAccountOp
         {
             get

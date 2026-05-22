@@ -874,11 +874,13 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
             internal JoinGameSessionBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
             public AccelByte.Sdk.Api.Session.Model.ApimodelsGameSessionResponse? Execute(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string sessionId
             )
             {
                 var response = InternalExecute(
+                    body,
                     namespace_,
                     sessionId
                 );
@@ -886,11 +888,13 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
                 return response.Data;
             }
             public async Task<AccelByte.Sdk.Api.Session.Model.ApimodelsGameSessionResponse?> ExecuteAsync(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string sessionId
             )
             {
                 var response = await InternalExecuteAsync(
+                    body,
                     namespace_,
                     sessionId
                 );
@@ -899,11 +903,13 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
             }
 
             public AccelByte.Sdk.Api.Session.Model.ApimodelsGameSessionResponse<T1, T2>? Execute<T1, T2>(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string sessionId
             )
             {
                 var response = InternalExecute<T1, T2>(
+                    body,
                     namespace_,
                     sessionId
                 );
@@ -911,11 +917,13 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
                 return response.Data;
             }
             public async Task<AccelByte.Sdk.Api.Session.Model.ApimodelsGameSessionResponse<T1, T2>?> ExecuteAsync<T1, T2>(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string sessionId
             )
             {
                 var response = await InternalExecuteAsync<T1, T2>(
+                    body,
                     namespace_,
                     sessionId
                 );
@@ -1046,6 +1054,72 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
             {
                 var response = await InternalExecuteAsync(
                     memberId,
+                    namespace_,
+                    sessionId
+                );
+                response.ThrowHttpExceptionIfError();
+            }
+        }
+
+        public class PublicGetGameSessionPasswordBuilderCompat : PublicGetGameSessionPassword.PublicGetGameSessionPasswordAbstractBuilder<PublicGetGameSessionPasswordBuilderCompat>
+        {
+            internal PublicGetGameSessionPasswordBuilderCompat() : base() { }
+
+            internal PublicGetGameSessionPasswordBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public AccelByte.Sdk.Api.Session.Model.ApimodelsGetPasswordResponse? Execute(
+                string namespace_,
+                string sessionId
+            )
+            {
+                var response = InternalExecute(
+                    namespace_,
+                    sessionId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<AccelByte.Sdk.Api.Session.Model.ApimodelsGetPasswordResponse?> ExecuteAsync(
+                string namespace_,
+                string sessionId
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    namespace_,
+                    sessionId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
+
+        public class PublicUpdateGameSessionPasswordBuilderCompat : PublicUpdateGameSessionPassword.PublicUpdateGameSessionPasswordAbstractBuilder<PublicUpdateGameSessionPasswordBuilderCompat>
+        {
+            internal PublicUpdateGameSessionPasswordBuilderCompat() : base() { }
+
+            internal PublicUpdateGameSessionPasswordBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public void Execute(
+                ApimodelsUpdatePasswordRequest body,
+                string namespace_,
+                string sessionId
+            )
+            {
+                var response = InternalExecute(
+                    body,
+                    namespace_,
+                    sessionId
+                );
+                response.ThrowHttpExceptionIfError();
+            }
+            public async Task ExecuteAsync(
+                ApimodelsUpdatePasswordRequest body,
+                string namespace_,
+                string sessionId
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    body,
                     namespace_,
                     sessionId
                 );
@@ -1427,6 +1501,22 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
             get
             {
                 var opBuilder = new PublicKickGameSessionMemberBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public PublicGetGameSessionPasswordBuilderCompat PublicGetGameSessionPasswordOp
+        {
+            get
+            {
+                var opBuilder = new PublicGetGameSessionPasswordBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public PublicUpdateGameSessionPasswordBuilderCompat PublicUpdateGameSessionPasswordOp
+        {
+            get
+            {
+                var opBuilder = new PublicUpdateGameSessionPasswordBuilderCompat(_sdk);
                 return opBuilder;
             }
         }

@@ -45,6 +45,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldRetrieveAcceptedAgreements.OldRetrieveAcceptedAgreementsBuilder OldRetrieveAcceptedAgreementsOp
         {
             get
@@ -56,6 +57,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldRetrieveAllUsersByPolicyVersion.OldRetrieveAllUsersByPolicyVersionBuilder OldRetrieveAllUsersByPolicyVersionOp
         {
             get
@@ -153,6 +155,8 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldRetrieveAcceptedAgreements.Response OldRetrieveAcceptedAgreements(OldRetrieveAcceptedAgreements input)
         {
             var response = _sdk.RunRequest(input);
@@ -169,6 +173,9 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldRetrieveAllUsersByPolicyVersion.Response OldRetrieveAllUsersByPolicyVersion(OldRetrieveAllUsersByPolicyVersion input)
         {
             var response = _sdk.RunRequest(input);
@@ -185,6 +192,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
         public PublicChangePreferenceConsent.Response PublicChangePreferenceConsent(PublicChangePreferenceConsent input)
         {
             var response = _sdk.RunRequest(input);

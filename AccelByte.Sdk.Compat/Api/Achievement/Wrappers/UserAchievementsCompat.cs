@@ -59,6 +59,42 @@ namespace AccelByte.Sdk.Api.Achievement.Wrapper
             }
         }
 
+        public class AdminBatchQueryUserAchievementsBuilderCompat : AdminBatchQueryUserAchievements.AdminBatchQueryUserAchievementsAbstractBuilder<AdminBatchQueryUserAchievementsBuilderCompat>
+        {
+            internal AdminBatchQueryUserAchievementsBuilderCompat() : base() { }
+
+            internal AdminBatchQueryUserAchievementsBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public List<AccelByte.Sdk.Api.Achievement.Model.ModelsUserAchievementResponse>? Execute(
+                ModelsBatchQueryUserAchievementRequest body,
+                string namespace_,
+                string userId
+            )
+            {
+                var response = InternalExecute(
+                    body,
+                    namespace_,
+                    userId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<List<AccelByte.Sdk.Api.Achievement.Model.ModelsUserAchievementResponse>?> ExecuteAsync(
+                ModelsBatchQueryUserAchievementRequest body,
+                string namespace_,
+                string userId
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    body,
+                    namespace_,
+                    userId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
+
         public class AdminBulkUnlockAchievementBuilderCompat : AdminBulkUnlockAchievement.AdminBulkUnlockAchievementAbstractBuilder<AdminBulkUnlockAchievementBuilderCompat>
         {
             internal AdminBulkUnlockAchievementBuilderCompat() : base() { }
@@ -272,6 +308,14 @@ namespace AccelByte.Sdk.Api.Achievement.Wrapper
             get
             {
                 var opBuilder = new AdminListUserAchievementsBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public AdminBatchQueryUserAchievementsBuilderCompat AdminBatchQueryUserAchievementsOp
+        {
+            get
+            {
+                var opBuilder = new AdminBatchQueryUserAchievementsBuilderCompat(_sdk);
                 return opBuilder;
             }
         }

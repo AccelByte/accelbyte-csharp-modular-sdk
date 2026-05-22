@@ -155,6 +155,28 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
                     return opBuilder;
             }
         }
+        public PublicGetPartyPassword.PublicGetPartyPasswordBuilder PublicGetPartyPasswordOp
+        {
+            get
+            {
+                var opBuilder = new Operation.PublicGetPartyPassword.PublicGetPartyPasswordBuilder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
+        public PublicUpdatePartyPassword.PublicUpdatePartyPasswordBuilder PublicUpdatePartyPasswordOp
+        {
+            get
+            {
+                var opBuilder = new Operation.PublicUpdatePartyPassword.PublicUpdatePartyPasswordBuilder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
         public PublicPartyJoin.PublicPartyJoinBuilder PublicPartyJoinOp
         {
             get
@@ -508,6 +530,38 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
         {
             var response = await _sdk.RunRequestAsync(input);
             return input.ParseResponse<T1, T2>(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public PublicGetPartyPassword.Response PublicGetPartyPassword(PublicGetPartyPassword input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<PublicGetPartyPassword.Response> PublicGetPartyPasswordAsync(PublicGetPartyPassword input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public PublicUpdatePartyPassword.Response PublicUpdatePartyPassword(PublicUpdatePartyPassword input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<PublicUpdatePartyPassword.Response> PublicUpdatePartyPasswordAsync(PublicUpdatePartyPassword input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
                     response.Code,
                     response.ContentType,
                     response.Payload);

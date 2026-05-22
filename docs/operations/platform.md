@@ -323,6 +323,7 @@
 | `/platform/admin/namespaces/{namespace}/users/{userId}/iap/orders/{iapOrderNo}/line_items` | GET | AdminGetIAPOrderLineItems | [AdminGetIAPOrderLineItems](../../apis/AccelByte.Sdk.Api.Platform/Operation/IAP/AdminGetIAPOrderLineItems.cs) | [AdminGetIAPOrderLineItems](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Platform/IAP/AdminGetIAPOrderLineItems.cs) |
 | `/platform/admin/namespaces/{namespace}/users/{userId}/iap/steam/syncAbnormalTransaction` | PUT | AdminSyncSteamAbnormalTransaction | [AdminSyncSteamAbnormalTransaction](../../apis/AccelByte.Sdk.Api.Platform/Operation/IAP/AdminSyncSteamAbnormalTransaction.cs) | [AdminSyncSteamAbnormalTransaction](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Platform/IAP/AdminSyncSteamAbnormalTransaction.cs) |
 | `/platform/admin/namespaces/{namespace}/users/{userId}/iap/steam/syncByTransaction` | PUT | AdminSyncSteamIAPByTransaction | [AdminSyncSteamIAPByTransaction](../../apis/AccelByte.Sdk.Api.Platform/Operation/IAP/AdminSyncSteamIAPByTransaction.cs) | [AdminSyncSteamIAPByTransaction](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Platform/IAP/AdminSyncSteamIAPByTransaction.cs) |
+| `/platform/admin/namespaces/{namespace}/users/{userId}/iap/twitch/sync` | PUT | AdminSyncTwitchDropsEntitlement | [AdminSyncTwitchDropsEntitlement](../../apis/AccelByte.Sdk.Api.Platform/Operation/IAP/AdminSyncTwitchDropsEntitlement.cs) | [AdminSyncTwitchDropsEntitlement](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Platform/IAP/AdminSyncTwitchDropsEntitlement.cs) |
 | `/platform/public/namespaces/{namespace}/iap/apple/config/version` | GET | GetAppleConfigVersion | [GetAppleConfigVersion](../../apis/AccelByte.Sdk.Api.Platform/Operation/IAP/GetAppleConfigVersion.cs) | [GetAppleConfigVersion](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Platform/IAP/GetAppleConfigVersion.cs) |
 | `/platform/public/namespaces/{namespace}/iap/item/mapping` | GET | GetIAPItemMapping | [GetIAPItemMapping](../../apis/AccelByte.Sdk.Api.Platform/Operation/IAP/GetIAPItemMapping.cs) | [GetIAPItemMapping](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Platform/IAP/GetIAPItemMapping.cs) |
 | `/platform/public/namespaces/{namespace}/users/me/iap/twitch/sync` | PUT | SyncTwitchDropsEntitlement | [SyncTwitchDropsEntitlement](../../apis/AccelByte.Sdk.Api.Platform/Operation/IAP/SyncTwitchDropsEntitlement.cs) | [SyncTwitchDropsEntitlement](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Platform/IAP/SyncTwitchDropsEntitlement.cs) |
@@ -867,7 +868,6 @@
 | `BillingAccount` | [BillingAccount](../../apis/AccelByte.Sdk.Api.Platform/Model/BillingAccount.cs) |
 | `BillingHistoryInfo` | [BillingHistoryInfo](../../apis/AccelByte.Sdk.Api.Platform/Model/BillingHistoryInfo.cs) |
 | `BillingHistoryPagingSlicedResult` | [BillingHistoryPagingSlicedResult](../../apis/AccelByte.Sdk.Api.Platform/Model/BillingHistoryPagingSlicedResult.cs) |
-| `BinarySchema` | [BinarySchema](../../apis/AccelByte.Sdk.Api.Platform/Model/BinarySchema.cs) |
 | `BoxItem` | [BoxItem](../../apis/AccelByte.Sdk.Api.Platform/Model/BoxItem.cs) |
 | `BulkCreditRequest` | [BulkCreditRequest](../../apis/AccelByte.Sdk.Api.Platform/Model/BulkCreditRequest.cs) |
 | `BulkCreditResult` | [BulkCreditResult](../../apis/AccelByte.Sdk.Api.Platform/Model/BulkCreditResult.cs) |
@@ -898,6 +898,7 @@
 | `CategoryInfo` | [CategoryInfo](../../apis/AccelByte.Sdk.Api.Platform/Model/CategoryInfo.cs) |
 | `CategoryUpdate` | [CategoryUpdate](../../apis/AccelByte.Sdk.Api.Platform/Model/CategoryUpdate.cs) |
 | `ChangeStatusItemRequest` | [ChangeStatusItemRequest](../../apis/AccelByte.Sdk.Api.Platform/Model/ChangeStatusItemRequest.cs) |
+| `CheckBalanceResponse` | [CheckBalanceResponse](../../apis/AccelByte.Sdk.Api.Platform/Model/CheckBalanceResponse.cs) |
 | `CheckoutConfig` | [CheckoutConfig](../../apis/AccelByte.Sdk.Api.Platform/Model/CheckoutConfig.cs) |
 | `ClawbackInfo` | [ClawbackInfo](../../apis/AccelByte.Sdk.Api.Platform/Model/ClawbackInfo.cs) |
 | `ClientRequestParameter` | [ClientRequestParameter](../../apis/AccelByte.Sdk.Api.Platform/Model/ClientRequestParameter.cs) |

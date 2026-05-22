@@ -17,6 +17,17 @@ namespace AccelByte.Sdk.Api.Iam
 
         private string _CustomBasePath = "";
 
+        public Wrapper.OAuth20 OAuth20
+        {
+            get
+            {
+                if (_OAuth20 == null)
+                    _OAuth20 = new Wrapper.OAuth20(_Sdk, _CustomBasePath);
+                return _OAuth20;
+            }
+        }
+        private Wrapper.OAuth20? _OAuth20 = null;
+
         public Wrapper.Bans Bans
         {
             get
@@ -192,17 +203,6 @@ namespace AccelByte.Sdk.Api.Iam
             }
         }
         private Wrapper.OAuth20Extension? _OAuth20Extension = null;
-
-        public Wrapper.OAuth20 OAuth20
-        {
-            get
-            {
-                if (_OAuth20 == null)
-                    _OAuth20 = new Wrapper.OAuth20(_Sdk, _CustomBasePath);
-                return _OAuth20;
-            }
-        }
-        private Wrapper.OAuth20? _OAuth20 = null;
 
         public Wrapper.SSOSAML20 SSOSAML20
         {

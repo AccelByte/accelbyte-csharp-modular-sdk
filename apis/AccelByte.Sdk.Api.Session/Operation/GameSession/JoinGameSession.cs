@@ -61,11 +61,13 @@ namespace AccelByte.Sdk.Api.Session.Operation
 
 
             public JoinGameSession Build(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string sessionId
             )
             {
                 JoinGameSession op = new JoinGameSession(this,
+                    body,
                     namespace_,
                     sessionId
                 );
@@ -75,11 +77,13 @@ namespace AccelByte.Sdk.Api.Session.Operation
             }
 
             protected JoinGameSession.Response InternalExecute(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string sessionId
             )
             {
                 JoinGameSession op = Build(
+                    body,
                     namespace_,
                     sessionId
                 );
@@ -94,11 +98,13 @@ namespace AccelByte.Sdk.Api.Session.Operation
                     response.Payload);
             }
             protected async Task<JoinGameSession.Response> InternalExecuteAsync(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string sessionId
             )
             {
                 JoinGameSession op = Build(
+                    body,
                     namespace_,
                     sessionId
                 );
@@ -114,11 +120,13 @@ namespace AccelByte.Sdk.Api.Session.Operation
             }
 
             protected JoinGameSession.Response<T1, T2> InternalExecute<T1, T2>(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string sessionId
             )
             {
                 JoinGameSession op = Build(
+                    body,
                     namespace_,
                     sessionId
                 );
@@ -133,11 +141,13 @@ namespace AccelByte.Sdk.Api.Session.Operation
                     response.Payload);
             }
             protected async Task<JoinGameSession.Response<T1, T2>> InternalExecuteAsync<T1, T2>(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string sessionId
             )
             {
                 JoinGameSession op = Build(
+                    body,
                     namespace_,
                     sessionId
                 );
@@ -160,42 +170,50 @@ namespace AccelByte.Sdk.Api.Session.Operation
             public JoinGameSessionBuilder(IAccelByteSdk sdk) : base(sdk) { }
 
             public JoinGameSession.Response Execute(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string sessionId
             )
             {
                 return InternalExecute(
+                    body,
                     namespace_,
                     sessionId
                 );
             }
             public async Task<JoinGameSession.Response> ExecuteAsync(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string sessionId
             )
             {
                 return await InternalExecuteAsync(
+                    body,
                     namespace_,
                     sessionId
                 );
             }
 
             public JoinGameSession.Response<T1, T2> Execute<T1, T2>(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string sessionId
             )
             {
                 return InternalExecute<T1, T2>(
+                    body,
                     namespace_,
                     sessionId
                 );
             }
             public async Task<JoinGameSession.Response<T1, T2>> ExecuteAsync<T1, T2>(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string sessionId
             )
             {
                 return await InternalExecuteAsync<T1, T2>(
+                    body,
                     namespace_,
                     sessionId
                 );
@@ -204,6 +222,7 @@ namespace AccelByte.Sdk.Api.Session.Operation
 
 
         public JoinGameSession(IJoinGameSessionBuilder builder,
+            ApimodelsJoinSessionRequest body,
             string namespace_,
             string sessionId
         )
@@ -215,6 +234,7 @@ namespace AccelByte.Sdk.Api.Session.Operation
 
 
 
+            BodyParams = body;
 
 
             Securities.Add(AccelByte.Sdk.Core.Operation.SECURITY_BEARER);
@@ -258,7 +278,8 @@ namespace AccelByte.Sdk.Api.Session.Operation
 
         public JoinGameSession(
             string namespace_,
-            string sessionId
+            string sessionId,
+            Model.ApimodelsJoinSessionRequest body
         )
         {
             PathParams["namespace"] = namespace_;
@@ -268,6 +289,7 @@ namespace AccelByte.Sdk.Api.Session.Operation
 
 
 
+            BodyParams = body;
 
 
             Securities.Add(AccelByte.Sdk.Core.Operation.SECURITY_BEARER);
@@ -277,7 +299,7 @@ namespace AccelByte.Sdk.Api.Session.Operation
 
         public override HttpMethod Method => HttpMethod.Post;
 
-        public override List<string> Consumes => new() { };
+        public override List<string> Consumes => new() { "application/json" };
 
         public override List<string> Produces => new() { "application/json" };
 

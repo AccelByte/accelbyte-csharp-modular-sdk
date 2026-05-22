@@ -23,8 +23,11 @@ namespace AccelByte.Sdk.Api.Iam.Operation
     /// <summary>
     /// AdminDeleteUserRolesV3
     ///
-    /// Delete User Roles
+    /// **Deprecated.** Only removes roles from the legacy roles entity.
+    /// 
+    /// **Substitute endpoint:** /iam/v4/admin/namespaces/{namespace}/users/{userId}/roles [DELETE]
     /// </summary>
+    [Obsolete(DiagnosticId = "ab_deprecated_operation")]
     public class AdminDeleteUserRolesV3 : AccelByte.Sdk.Core.Operation
     {
         #region Builder Part
@@ -76,6 +79,7 @@ namespace AccelByte.Sdk.Api.Iam.Operation
                 return op;
             }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             protected AdminDeleteUserRolesV3.Response InternalExecute(
                 List<string> body,
                 string namespace_,
@@ -126,6 +130,7 @@ namespace AccelByte.Sdk.Api.Iam.Operation
 
             public AdminDeleteUserRolesV3Builder(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public AdminDeleteUserRolesV3.Response Execute(
                 List<string> body,
                 string namespace_,

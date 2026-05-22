@@ -34,6 +34,18 @@ namespace AccelByte.Sdk.Api.Csm.Wrapper
         }
 
         #region Operation Builders
+        public CreateNewNoSQLDatabaseCredentialV2.CreateNewNoSQLDatabaseCredentialV2Builder CreateNewNoSQLDatabaseCredentialV2Op
+        {
+            get
+            {
+                var opBuilder = new Operation.CreateNewNoSQLDatabaseCredentialV2.CreateNewNoSQLDatabaseCredentialV2Builder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public CreateNoSQLDatabaseCredentialV2.CreateNoSQLDatabaseCredentialV2Builder CreateNoSQLDatabaseCredentialV2Op
         {
             get
@@ -168,6 +180,24 @@ namespace AccelByte.Sdk.Api.Csm.Wrapper
         }
         #endregion
 
+        public CreateNewNoSQLDatabaseCredentialV2.Response CreateNewNoSQLDatabaseCredentialV2(CreateNewNoSQLDatabaseCredentialV2 input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<CreateNewNoSQLDatabaseCredentialV2.Response> CreateNewNoSQLDatabaseCredentialV2Async(CreateNewNoSQLDatabaseCredentialV2 input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public CreateNoSQLDatabaseCredentialV2.Response CreateNoSQLDatabaseCredentialV2(CreateNoSQLDatabaseCredentialV2 input)
         {
             var response = _sdk.RunRequest(input);
@@ -184,6 +214,7 @@ namespace AccelByte.Sdk.Api.Csm.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
         public GetNoSQLDatabaseV2.Response GetNoSQLDatabaseV2(GetNoSQLDatabaseV2 input)
         {
             var response = _sdk.RunRequest(input);

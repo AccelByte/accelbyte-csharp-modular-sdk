@@ -25,6 +25,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
     ///
     /// Update a localized version policy to be the default.
     /// </summary>
+    [Obsolete(DiagnosticId = "ab_deprecated_operation")]
     public class OldSetDefaultLocalizedPolicy : AccelByte.Sdk.Core.Operation
     {
         #region Builder Part
@@ -72,6 +73,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
                 return op;
             }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             protected OldSetDefaultLocalizedPolicy.Response InternalExecute(
                 string localizedPolicyVersionId
             )
@@ -114,6 +116,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
 
             public OldSetDefaultLocalizedPolicyBuilder(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public OldSetDefaultLocalizedPolicy.Response Execute(
                 string localizedPolicyVersionId
             )

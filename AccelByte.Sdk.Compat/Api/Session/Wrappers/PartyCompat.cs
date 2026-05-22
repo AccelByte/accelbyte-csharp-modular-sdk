@@ -549,13 +549,13 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
             }
         }
 
-        public class PublicPartyJoinBuilderCompat : PublicPartyJoin.PublicPartyJoinAbstractBuilder<PublicPartyJoinBuilderCompat>
+        public class PublicGetPartyPasswordBuilderCompat : PublicGetPartyPassword.PublicGetPartyPasswordAbstractBuilder<PublicGetPartyPasswordBuilderCompat>
         {
-            internal PublicPartyJoinBuilderCompat() : base() { }
+            internal PublicGetPartyPasswordBuilderCompat() : base() { }
 
-            internal PublicPartyJoinBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+            internal PublicGetPartyPasswordBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
-            public AccelByte.Sdk.Api.Session.Model.ApimodelsPartySessionResponse? Execute(
+            public AccelByte.Sdk.Api.Session.Model.ApimodelsGetPasswordResponse? Execute(
                 string namespace_,
                 string partyId
             )
@@ -567,7 +567,7 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
                 response.ThrowHttpExceptionIfError();
                 return response.Data;
             }
-            public async Task<AccelByte.Sdk.Api.Session.Model.ApimodelsPartySessionResponse?> ExecuteAsync(
+            public async Task<AccelByte.Sdk.Api.Session.Model.ApimodelsGetPasswordResponse?> ExecuteAsync(
                 string namespace_,
                 string partyId
             )
@@ -579,13 +579,85 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
                 response.ThrowHttpExceptionIfError();
                 return response.Data;
             }
+        }
+
+        public class PublicUpdatePartyPasswordBuilderCompat : PublicUpdatePartyPassword.PublicUpdatePartyPasswordAbstractBuilder<PublicUpdatePartyPasswordBuilderCompat>
+        {
+            internal PublicUpdatePartyPasswordBuilderCompat() : base() { }
+
+            internal PublicUpdatePartyPasswordBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public void Execute(
+                ApimodelsUpdatePasswordRequest body,
+                string namespace_,
+                string partyId
+            )
+            {
+                var response = InternalExecute(
+                    body,
+                    namespace_,
+                    partyId
+                );
+                response.ThrowHttpExceptionIfError();
+            }
+            public async Task ExecuteAsync(
+                ApimodelsUpdatePasswordRequest body,
+                string namespace_,
+                string partyId
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    body,
+                    namespace_,
+                    partyId
+                );
+                response.ThrowHttpExceptionIfError();
+            }
+        }
+
+        public class PublicPartyJoinBuilderCompat : PublicPartyJoin.PublicPartyJoinAbstractBuilder<PublicPartyJoinBuilderCompat>
+        {
+            internal PublicPartyJoinBuilderCompat() : base() { }
+
+            internal PublicPartyJoinBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public AccelByte.Sdk.Api.Session.Model.ApimodelsPartySessionResponse? Execute(
+                ApimodelsJoinSessionRequest body,
+                string namespace_,
+                string partyId
+            )
+            {
+                var response = InternalExecute(
+                    body,
+                    namespace_,
+                    partyId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<AccelByte.Sdk.Api.Session.Model.ApimodelsPartySessionResponse?> ExecuteAsync(
+                ApimodelsJoinSessionRequest body,
+                string namespace_,
+                string partyId
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    body,
+                    namespace_,
+                    partyId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
 
             public AccelByte.Sdk.Api.Session.Model.ApimodelsPartySessionResponse<T1, T2>? Execute<T1, T2>(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string partyId
             )
             {
                 var response = InternalExecute<T1, T2>(
+                    body,
                     namespace_,
                     partyId
                 );
@@ -593,11 +665,13 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
                 return response.Data;
             }
             public async Task<AccelByte.Sdk.Api.Session.Model.ApimodelsPartySessionResponse<T1, T2>?> ExecuteAsync<T1, T2>(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string partyId
             )
             {
                 var response = await InternalExecuteAsync<T1, T2>(
+                    body,
                     namespace_,
                     partyId
                 );
@@ -908,6 +982,22 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
             get
             {
                 var opBuilder = new PublicPromotePartyLeaderBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public PublicGetPartyPasswordBuilderCompat PublicGetPartyPasswordOp
+        {
+            get
+            {
+                var opBuilder = new PublicGetPartyPasswordBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public PublicUpdatePartyPasswordBuilderCompat PublicUpdatePartyPasswordOp
+        {
+            get
+            {
+                var opBuilder = new PublicUpdatePartyPasswordBuilderCompat(_sdk);
                 return opBuilder;
             }
         }

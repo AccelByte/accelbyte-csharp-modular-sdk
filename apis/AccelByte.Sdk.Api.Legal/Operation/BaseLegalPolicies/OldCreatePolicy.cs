@@ -33,6 +33,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
     /// 
     /// * policy with COUNTRY_GROUP type include multiple countries and apply the same policy across the entire list of countries
     /// </summary>
+    [Obsolete(DiagnosticId = "ab_deprecated_operation")]
     public class OldCreatePolicy : AccelByte.Sdk.Core.Operation
     {
         #region Builder Part
@@ -88,6 +89,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
                 return op;
             }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             protected OldCreatePolicy.Response InternalExecute(
             )
             {
@@ -126,6 +128,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
 
             public OldCreatePolicyBuilder(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public OldCreatePolicy.Response Execute(
             )
             {

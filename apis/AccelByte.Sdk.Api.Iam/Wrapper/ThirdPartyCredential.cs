@@ -144,6 +144,17 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     return opBuilder;
             }
         }
+        public GetThirdPartyLoginPlatformDefaultsV3.GetThirdPartyLoginPlatformDefaultsV3Builder GetThirdPartyLoginPlatformDefaultsV3Op
+        {
+            get
+            {
+                var opBuilder = new Operation.GetThirdPartyLoginPlatformDefaultsV3.GetThirdPartyLoginPlatformDefaultsV3Builder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
         public RetrieveAllActiveThirdPartyLoginPlatformCredentialPublicV3.RetrieveAllActiveThirdPartyLoginPlatformCredentialPublicV3Builder RetrieveAllActiveThirdPartyLoginPlatformCredentialPublicV3Op
         {
             get
@@ -321,6 +332,22 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     response.Payload);
         }
         public async Task<AdminCheckThirdPartyLoginPlatformAvailabilityV3.Response> AdminCheckThirdPartyLoginPlatformAvailabilityV3Async(AdminCheckThirdPartyLoginPlatformAvailabilityV3 input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public GetThirdPartyLoginPlatformDefaultsV3.Response GetThirdPartyLoginPlatformDefaultsV3(GetThirdPartyLoginPlatformDefaultsV3 input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<GetThirdPartyLoginPlatformDefaultsV3.Response> GetThirdPartyLoginPlatformDefaultsV3Async(GetThirdPartyLoginPlatformDefaultsV3 input)
         {
             var response = await _sdk.RunRequestAsync(input);
             return input.ParseResponse(

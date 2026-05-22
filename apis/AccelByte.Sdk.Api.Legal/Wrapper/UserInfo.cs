@@ -34,6 +34,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
         }
 
         #region Operation Builders
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public GetUserInfoStatus.GetUserInfoStatusBuilder GetUserInfoStatusOp
         {
             get
@@ -71,6 +72,8 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
         }
         #endregion
 
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public GetUserInfoStatus.Response GetUserInfoStatus(GetUserInfoStatus input)
         {
             var response = _sdk.RunRequest(input);
@@ -87,6 +90,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
 #pragma warning disable ab_deprecated_operation
         [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public SyncUserInfo.Response SyncUserInfo(SyncUserInfo input)

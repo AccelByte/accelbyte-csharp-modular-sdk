@@ -34,6 +34,17 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
         }
 
         #region Operation Builders
+        public GetAuthorizationServerMetadataWithNamespace.GetAuthorizationServerMetadataWithNamespaceBuilder GetAuthorizationServerMetadataWithNamespaceOp
+        {
+            get
+            {
+                var opBuilder = new Operation.GetAuthorizationServerMetadataWithNamespace.GetAuthorizationServerMetadataWithNamespaceBuilder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
         public AdminRetrieveUserThirdPartyPlatformTokenV3.AdminRetrieveUserThirdPartyPlatformTokenV3Builder AdminRetrieveUserThirdPartyPlatformTokenV3Op
         {
             get
@@ -133,6 +144,17 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     return opBuilder;
             }
         }
+        public OAuthDynamicClientRegisterWithNamespaceV3.OAuthDynamicClientRegisterWithNamespaceV3Builder OAuthDynamicClientRegisterWithNamespaceV3Op
+        {
+            get
+            {
+                var opBuilder = new Operation.OAuthDynamicClientRegisterWithNamespaceV3.OAuthDynamicClientRegisterWithNamespaceV3Builder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
         public RetrieveUserThirdPartyPlatformTokenV3.RetrieveUserThirdPartyPlatformTokenV3Builder RetrieveUserThirdPartyPlatformTokenV3Op
         {
             get
@@ -223,6 +245,22 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
         }
         #endregion
 
+        public GetAuthorizationServerMetadataWithNamespace.Response GetAuthorizationServerMetadataWithNamespace(GetAuthorizationServerMetadataWithNamespace input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<GetAuthorizationServerMetadataWithNamespace.Response> GetAuthorizationServerMetadataWithNamespaceAsync(GetAuthorizationServerMetadataWithNamespace input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
         public AdminRetrieveUserThirdPartyPlatformTokenV3.Response AdminRetrieveUserThirdPartyPlatformTokenV3(AdminRetrieveUserThirdPartyPlatformTokenV3 input)
         {
             var response = _sdk.RunRequest(input);
@@ -360,6 +398,22 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     response.Payload);
         }
         public async Task<Verify2faCodeForward.Response> Verify2faCodeForwardAsync(Verify2faCodeForward input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public OAuthDynamicClientRegisterWithNamespaceV3.Response OAuthDynamicClientRegisterWithNamespaceV3(OAuthDynamicClientRegisterWithNamespaceV3 input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<OAuthDynamicClientRegisterWithNamespaceV3.Response> OAuthDynamicClientRegisterWithNamespaceV3Async(OAuthDynamicClientRegisterWithNamespaceV3 input)
         {
             var response = await _sdk.RunRequestAsync(input);
             return input.ParseResponse(

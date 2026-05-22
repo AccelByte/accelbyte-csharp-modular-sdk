@@ -34,6 +34,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
         }
 
         #region Operation Builders
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminGetInputValidations.AdminGetInputValidationsBuilder AdminGetInputValidationsOp
         {
             get
@@ -45,6 +46,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminUpdateInputValidations.AdminUpdateInputValidationsBuilder AdminUpdateInputValidationsOp
         {
             get
@@ -56,6 +58,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminResetInputValidations.AdminResetInputValidationsBuilder AdminResetInputValidationsOp
         {
             get
@@ -67,6 +70,40 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     return opBuilder;
             }
         }
+        public AdminGetNamespaceScopedInputValidations.AdminGetNamespaceScopedInputValidationsBuilder AdminGetNamespaceScopedInputValidationsOp
+        {
+            get
+            {
+                var opBuilder = new Operation.AdminGetNamespaceScopedInputValidations.AdminGetNamespaceScopedInputValidationsBuilder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
+        public AdminUpdateNamespaceScopedInputValidations.AdminUpdateNamespaceScopedInputValidationsBuilder AdminUpdateNamespaceScopedInputValidationsOp
+        {
+            get
+            {
+                var opBuilder = new Operation.AdminUpdateNamespaceScopedInputValidations.AdminUpdateNamespaceScopedInputValidationsBuilder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
+        public AdminResetNamespaceScopedInputValidations.AdminResetNamespaceScopedInputValidationsBuilder AdminResetNamespaceScopedInputValidationsOp
+        {
+            get
+            {
+                var opBuilder = new Operation.AdminResetNamespaceScopedInputValidations.AdminResetNamespaceScopedInputValidationsBuilder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public PublicGetInputValidations.PublicGetInputValidationsBuilder PublicGetInputValidationsOp
         {
             get
@@ -78,6 +115,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public PublicGetInputValidationByField.PublicGetInputValidationByFieldBuilder PublicGetInputValidationByFieldOp
         {
             get
@@ -89,8 +127,32 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     return opBuilder;
             }
         }
+        public PublicGetNamespaceScopedInputValidations.PublicGetNamespaceScopedInputValidationsBuilder PublicGetNamespaceScopedInputValidationsOp
+        {
+            get
+            {
+                var opBuilder = new Operation.PublicGetNamespaceScopedInputValidations.PublicGetNamespaceScopedInputValidationsBuilder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
+        public PublicGetNamespaceScopedInputValidationByField.PublicGetNamespaceScopedInputValidationByFieldBuilder PublicGetNamespaceScopedInputValidationByFieldOp
+        {
+            get
+            {
+                var opBuilder = new Operation.PublicGetNamespaceScopedInputValidationByField.PublicGetNamespaceScopedInputValidationByFieldBuilder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
         #endregion
 
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminGetInputValidations.Response AdminGetInputValidations(AdminGetInputValidations input)
         {
             var response = _sdk.RunRequest(input);
@@ -107,6 +169,9 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminUpdateInputValidations.Response AdminUpdateInputValidations(AdminUpdateInputValidations input)
         {
             var response = _sdk.RunRequest(input);
@@ -123,6 +188,9 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminResetInputValidations.Response AdminResetInputValidations(AdminResetInputValidations input)
         {
             var response = _sdk.RunRequest(input);
@@ -139,6 +207,57 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
+        public AdminGetNamespaceScopedInputValidations.Response AdminGetNamespaceScopedInputValidations(AdminGetNamespaceScopedInputValidations input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<AdminGetNamespaceScopedInputValidations.Response> AdminGetNamespaceScopedInputValidationsAsync(AdminGetNamespaceScopedInputValidations input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public AdminUpdateNamespaceScopedInputValidations.Response AdminUpdateNamespaceScopedInputValidations(AdminUpdateNamespaceScopedInputValidations input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<AdminUpdateNamespaceScopedInputValidations.Response> AdminUpdateNamespaceScopedInputValidationsAsync(AdminUpdateNamespaceScopedInputValidations input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public AdminResetNamespaceScopedInputValidations.Response AdminResetNamespaceScopedInputValidations(AdminResetNamespaceScopedInputValidations input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<AdminResetNamespaceScopedInputValidations.Response> AdminResetNamespaceScopedInputValidationsAsync(AdminResetNamespaceScopedInputValidations input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public PublicGetInputValidations.Response PublicGetInputValidations(PublicGetInputValidations input)
         {
             var response = _sdk.RunRequest(input);
@@ -155,6 +274,9 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public PublicGetInputValidationByField.Response PublicGetInputValidationByField(PublicGetInputValidationByField input)
         {
             var response = _sdk.RunRequest(input);
@@ -164,6 +286,39 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     response.Payload);
         }
         public async Task<PublicGetInputValidationByField.Response> PublicGetInputValidationByFieldAsync(PublicGetInputValidationByField input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+#pragma warning restore ab_deprecated_operation
+        public PublicGetNamespaceScopedInputValidations.Response PublicGetNamespaceScopedInputValidations(PublicGetNamespaceScopedInputValidations input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<PublicGetNamespaceScopedInputValidations.Response> PublicGetNamespaceScopedInputValidationsAsync(PublicGetNamespaceScopedInputValidations input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public PublicGetNamespaceScopedInputValidationByField.Response PublicGetNamespaceScopedInputValidationByField(PublicGetNamespaceScopedInputValidationByField input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<PublicGetNamespaceScopedInputValidationByField.Response> PublicGetNamespaceScopedInputValidationByFieldAsync(PublicGetNamespaceScopedInputValidationByField input)
         {
             var response = await _sdk.RunRequestAsync(input);
             return input.ParseResponse(

@@ -23,10 +23,11 @@ namespace AccelByte.Sdk.Api.Iam.Operation
     /// <summary>
     /// PublicGetInputValidations
     ///
-    /// No role required
-    /// This endpoint is to get list of input validation configuration.
+    /// Returns the list of input validation configuration.
     /// `regex` parameter will be returned if `isCustomRegex` is true. Otherwise, it will be empty.
+    /// **Substitute endpoint:** /iam/v3/public/namespaces/{namespace}/inputValidations[GET]
     /// </summary>
+    [Obsolete(DiagnosticId = "ab_deprecated_operation")]
     public class PublicGetInputValidations : AccelByte.Sdk.Core.Operation
     {
         #region Builder Part
@@ -92,6 +93,7 @@ namespace AccelByte.Sdk.Api.Iam.Operation
                 return op;
             }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             protected PublicGetInputValidations.Response InternalExecute(
             )
             {
@@ -130,6 +132,7 @@ namespace AccelByte.Sdk.Api.Iam.Operation
 
             public PublicGetInputValidationsBuilder(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public PublicGetInputValidations.Response Execute(
             )
             {

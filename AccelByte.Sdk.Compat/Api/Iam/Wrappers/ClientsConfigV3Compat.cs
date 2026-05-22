@@ -103,6 +103,32 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
             }
         }
 
+        public class AdminUpdateModulePackageBuilderCompat : AdminUpdateModulePackage.AdminUpdateModulePackageAbstractBuilder<AdminUpdateModulePackageBuilderCompat>
+        {
+            internal AdminUpdateModulePackageBuilderCompat() : base() { }
+
+            internal AdminUpdateModulePackageBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public void Execute(
+                ClientmodelUpsertPermissionModulePackageRequest body
+            )
+            {
+                var response = InternalExecute(
+                    body
+                );
+                response.ThrowHttpExceptionIfError();
+            }
+            public async Task ExecuteAsync(
+                ClientmodelUpsertPermissionModulePackageRequest body
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    body
+                );
+                response.ThrowHttpExceptionIfError();
+            }
+        }
+
         public class AdminListClientTemplatesBuilderCompat : AdminListClientTemplates.AdminListClientTemplatesAbstractBuilder<AdminListClientTemplatesBuilderCompat>
         {
             internal AdminListClientTemplatesBuilderCompat() : base() { }
@@ -150,6 +176,14 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
             get
             {
                 var opBuilder = new AdminDeleteConfigPermissionsByGroupBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public AdminUpdateModulePackageBuilderCompat AdminUpdateModulePackageOp
+        {
+            get
+            {
+                var opBuilder = new AdminUpdateModulePackageBuilderCompat(_sdk);
                 return opBuilder;
             }
         }

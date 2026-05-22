@@ -34,6 +34,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
         }
 
         #region Operation Builders
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public RetrievePolicies.RetrievePoliciesBuilder RetrievePoliciesOp
         {
             get
@@ -45,6 +46,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldUpdatePolicy.OldUpdatePolicyBuilder OldUpdatePolicyOp
         {
             get
@@ -56,6 +58,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldSetDefaultPolicy.OldSetDefaultPolicyBuilder OldSetDefaultPolicyOp
         {
             get
@@ -113,6 +116,8 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
         }
         #endregion
 
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public RetrievePolicies.Response RetrievePolicies(RetrievePolicies input)
         {
             var response = _sdk.RunRequest(input);
@@ -129,6 +134,9 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldUpdatePolicy.Response OldUpdatePolicy(OldUpdatePolicy input)
         {
             var response = _sdk.RunRequest(input);
@@ -145,6 +153,9 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldSetDefaultPolicy.Response OldSetDefaultPolicy(OldSetDefaultPolicy input)
         {
             var response = _sdk.RunRequest(input);
@@ -161,6 +172,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
         public RetrieveCountryListWithPolicies.Response RetrieveCountryListWithPolicies(RetrieveCountryListWithPolicies input)
         {
             var response = _sdk.RunRequest(input);

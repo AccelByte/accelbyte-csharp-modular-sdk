@@ -25,6 +25,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
     ///
     /// This API will return all accepted Legal Agreements for specified user
     /// </summary>
+    [Obsolete(DiagnosticId = "ab_deprecated_operation")]
     public class OldRetrieveAcceptedAgreements : AccelByte.Sdk.Core.Operation
     {
         #region Builder Part
@@ -72,6 +73,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
                 return op;
             }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             protected OldRetrieveAcceptedAgreements.Response InternalExecute(
                 string userId
             )
@@ -114,6 +116,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
 
             public OldRetrieveAcceptedAgreementsBuilder(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public OldRetrieveAcceptedAgreements.Response Execute(
                 string userId
             )

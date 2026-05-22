@@ -133,6 +133,50 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
                     return opBuilder;
             }
         }
+        public PublicReplaceSessionStorageLeaderV2.PublicReplaceSessionStorageLeaderV2Builder PublicReplaceSessionStorageLeaderV2Op
+        {
+            get
+            {
+                var opBuilder = new Operation.PublicReplaceSessionStorageLeaderV2.PublicReplaceSessionStorageLeaderV2Builder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
+        public PublicUpdateInsertSessionStorageLeaderV2.PublicUpdateInsertSessionStorageLeaderV2Builder PublicUpdateInsertSessionStorageLeaderV2Op
+        {
+            get
+            {
+                var opBuilder = new Operation.PublicUpdateInsertSessionStorageLeaderV2.PublicUpdateInsertSessionStorageLeaderV2Builder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
+        public PublicReplaceSessionStorageUserV2.PublicReplaceSessionStorageUserV2Builder PublicReplaceSessionStorageUserV2Op
+        {
+            get
+            {
+                var opBuilder = new Operation.PublicReplaceSessionStorageUserV2.PublicReplaceSessionStorageUserV2Builder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
+        public PublicUpdateInsertSessionStorageUserV2.PublicUpdateInsertSessionStorageUserV2Builder PublicUpdateInsertSessionStorageUserV2Op
+        {
+            get
+            {
+                var opBuilder = new Operation.PublicUpdateInsertSessionStorageUserV2.PublicUpdateInsertSessionStorageUserV2Builder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
         #endregion
 
         public AdminReadPartySessionStorage.Response AdminReadPartySessionStorage(AdminReadPartySessionStorage input)
@@ -272,6 +316,70 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
                     response.Payload);
         }
         public async Task<PublicUpdateInsertSessionStorage.Response> PublicUpdateInsertSessionStorageAsync(PublicUpdateInsertSessionStorage input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public PublicReplaceSessionStorageLeaderV2.Response PublicReplaceSessionStorageLeaderV2(PublicReplaceSessionStorageLeaderV2 input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<PublicReplaceSessionStorageLeaderV2.Response> PublicReplaceSessionStorageLeaderV2Async(PublicReplaceSessionStorageLeaderV2 input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public PublicUpdateInsertSessionStorageLeaderV2.Response PublicUpdateInsertSessionStorageLeaderV2(PublicUpdateInsertSessionStorageLeaderV2 input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<PublicUpdateInsertSessionStorageLeaderV2.Response> PublicUpdateInsertSessionStorageLeaderV2Async(PublicUpdateInsertSessionStorageLeaderV2 input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public PublicReplaceSessionStorageUserV2.Response PublicReplaceSessionStorageUserV2(PublicReplaceSessionStorageUserV2 input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<PublicReplaceSessionStorageUserV2.Response> PublicReplaceSessionStorageUserV2Async(PublicReplaceSessionStorageUserV2 input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public PublicUpdateInsertSessionStorageUserV2.Response PublicUpdateInsertSessionStorageUserV2(PublicUpdateInsertSessionStorageUserV2 input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<PublicUpdateInsertSessionStorageUserV2.Response> PublicUpdateInsertSessionStorageUserV2Async(PublicUpdateInsertSessionStorageUserV2 input)
         {
             var response = await _sdk.RunRequestAsync(input);
             return input.ParseResponse(

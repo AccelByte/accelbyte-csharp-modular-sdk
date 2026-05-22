@@ -45,6 +45,7 @@ namespace AccelByte.Sdk.Sample.Cli.ApiCommand.Csm
         {
             AccelByte.Sdk.Api.Csm.Wrapper.ManagedResources wrapper = new AccelByte.Sdk.Api.Csm.Wrapper.ManagedResources(_SDK);
 
+#pragma warning disable ab_deprecated_operation
             var opBuilder = AccelByte.Sdk.Api.Csm.Operation.CreateNoSQLDatabaseCredentialV2.Builder;
 
 
@@ -57,7 +58,9 @@ namespace AccelByte.Sdk.Sample.Cli.ApiCommand.Csm
                 Namespace
             );
 
+#pragma warning restore ab_deprecated_operation
 
+#pragma warning disable ab_deprecated_operation_wrapper
             var response = wrapper.CreateNoSQLDatabaseCredentialV2(operation);
             if (response.IsSuccess)
             {
@@ -70,6 +73,7 @@ namespace AccelByte.Sdk.Sample.Cli.ApiCommand.Csm
                 return CommandResult.Fail(response.Error.Code, response.Error.Message);
             else
                 return CommandResult.Fail("-", "Valid error message unavailable");
+#pragma warning restore ab_deprecated_operation_wrapper
         }
     }
 }

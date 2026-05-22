@@ -27,12 +27,14 @@ namespace AccelByte.Sdk.Api.Inventory.Wrapper
 
         #region Compat Operation Builders
 
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class AdminCreateChainingOperationsBuilderCompat : AdminCreateChainingOperations.AdminCreateChainingOperationsAbstractBuilder<AdminCreateChainingOperationsBuilderCompat>
         {
             internal AdminCreateChainingOperationsBuilderCompat() : base() { }
 
             internal AdminCreateChainingOperationsBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public AccelByte.Sdk.Api.Inventory.Model.ApimodelsChainingOperationResp? Execute(
                 ApimodelsChainingOperationReq body,
                 string namespace_
@@ -61,6 +63,7 @@ namespace AccelByte.Sdk.Api.Inventory.Wrapper
         #endregion
 
         #region Operation Builders
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminCreateChainingOperationsBuilderCompat AdminCreateChainingOperationsOp
         {
             get

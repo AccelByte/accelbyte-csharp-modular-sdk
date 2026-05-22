@@ -27,6 +27,34 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
 
         #region Compat Operation Builders
 
+        public class GetAuthorizationServerMetadataWithNamespaceBuilderCompat : GetAuthorizationServerMetadataWithNamespace.GetAuthorizationServerMetadataWithNamespaceAbstractBuilder<GetAuthorizationServerMetadataWithNamespaceBuilderCompat>
+        {
+            internal GetAuthorizationServerMetadataWithNamespaceBuilderCompat() : base() { }
+
+            internal GetAuthorizationServerMetadataWithNamespaceBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public AccelByte.Sdk.Api.Iam.Model.OauthcommonASMetadataResponse? Execute(
+                string namespace_
+            )
+            {
+                var response = InternalExecute(
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<AccelByte.Sdk.Api.Iam.Model.OauthcommonASMetadataResponse?> ExecuteAsync(
+                string namespace_
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
+
         public class AdminRetrieveUserThirdPartyPlatformTokenV3BuilderCompat : AdminRetrieveUserThirdPartyPlatformTokenV3.AdminRetrieveUserThirdPartyPlatformTokenV3AbstractBuilder<AdminRetrieveUserThirdPartyPlatformTokenV3BuilderCompat>
         {
             internal AdminRetrieveUserThirdPartyPlatformTokenV3BuilderCompat() : base() { }
@@ -321,6 +349,38 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
             }
         }
 
+        public class OAuthDynamicClientRegisterWithNamespaceV3BuilderCompat : OAuthDynamicClientRegisterWithNamespaceV3.OAuthDynamicClientRegisterWithNamespaceV3AbstractBuilder<OAuthDynamicClientRegisterWithNamespaceV3BuilderCompat>
+        {
+            internal OAuthDynamicClientRegisterWithNamespaceV3BuilderCompat() : base() { }
+
+            internal OAuthDynamicClientRegisterWithNamespaceV3BuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public AccelByte.Sdk.Api.Iam.Model.OauthmodelClientRegisterResponse? Execute(
+                OauthmodelClientRegistrationRequest body,
+                string namespace_
+            )
+            {
+                var response = InternalExecute(
+                    body,
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<AccelByte.Sdk.Api.Iam.Model.OauthmodelClientRegisterResponse?> ExecuteAsync(
+                OauthmodelClientRegistrationRequest body,
+                string namespace_
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    body,
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
+
         public class RetrieveUserThirdPartyPlatformTokenV3BuilderCompat : RetrieveUserThirdPartyPlatformTokenV3.RetrieveUserThirdPartyPlatformTokenV3AbstractBuilder<RetrieveUserThirdPartyPlatformTokenV3BuilderCompat>
         {
             internal RetrieveUserThirdPartyPlatformTokenV3BuilderCompat() : base() { }
@@ -557,6 +617,14 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
         #endregion
 
         #region Operation Builders
+        public GetAuthorizationServerMetadataWithNamespaceBuilderCompat GetAuthorizationServerMetadataWithNamespaceOp
+        {
+            get
+            {
+                var opBuilder = new GetAuthorizationServerMetadataWithNamespaceBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
         public AdminRetrieveUserThirdPartyPlatformTokenV3BuilderCompat AdminRetrieveUserThirdPartyPlatformTokenV3Op
         {
             get
@@ -626,6 +694,14 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
             get
             {
                 var opBuilder = new Verify2faCodeForwardBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public OAuthDynamicClientRegisterWithNamespaceV3BuilderCompat OAuthDynamicClientRegisterWithNamespaceV3Op
+        {
+            get
+            {
+                var opBuilder = new OAuthDynamicClientRegisterWithNamespaceV3BuilderCompat(_sdk);
                 return opBuilder;
             }
         }

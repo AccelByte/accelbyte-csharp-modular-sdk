@@ -25,6 +25,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
     ///
     /// Retrieve a base policy.
     /// </summary>
+    [Obsolete(DiagnosticId = "ab_deprecated_operation")]
     public class OldRetrieveSinglePolicy : AccelByte.Sdk.Core.Operation
     {
         #region Builder Part
@@ -72,6 +73,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
                 return op;
             }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             protected OldRetrieveSinglePolicy.Response InternalExecute(
                 string basePolicyId
             )
@@ -114,6 +116,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
 
             public OldRetrieveSinglePolicyBuilder(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public OldRetrieveSinglePolicy.Response Execute(
                 string basePolicyId
             )

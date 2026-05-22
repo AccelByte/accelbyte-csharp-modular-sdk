@@ -8,10 +8,13 @@ using System.Collections.Generic;
 using System.Text;
 using System.Text.Json.Serialization;
 
-namespace AccelByte.Sdk.Api.Platform.Model
+namespace AccelByte.Sdk.Api.Csm.Model
 {
-    public class BinarySchema : AccelByte.Sdk.Core.Model
+    public class ApimodelUploadFileResponse : AccelByte.Sdk.Core.Model
     {
+        [JsonPropertyName("appUI")]
+        public ApimodelAppUIResponse? AppUI { get; set; }
+
     }
 
 

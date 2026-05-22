@@ -57,12 +57,14 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
             }
         }
 
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class OldRetrieveAcceptedAgreementsBuilderCompat : OldRetrieveAcceptedAgreements.OldRetrieveAcceptedAgreementsAbstractBuilder<OldRetrieveAcceptedAgreementsBuilderCompat>
         {
             internal OldRetrieveAcceptedAgreementsBuilderCompat() : base() { }
 
             internal OldRetrieveAcceptedAgreementsBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public List<AccelByte.Sdk.Api.Legal.Model.RetrieveAcceptedAgreementResponse>? Execute(
                 string userId
             )
@@ -85,12 +87,14 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
             }
         }
 
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class OldRetrieveAllUsersByPolicyVersionBuilderCompat : OldRetrieveAllUsersByPolicyVersion.OldRetrieveAllUsersByPolicyVersionAbstractBuilder<OldRetrieveAllUsersByPolicyVersionBuilderCompat>
         {
             internal OldRetrieveAllUsersByPolicyVersionBuilderCompat() : base() { }
 
             internal OldRetrieveAllUsersByPolicyVersionBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public AccelByte.Sdk.Api.Legal.Model.PagedRetrieveUserAcceptedAgreementResponse? Execute(
                 string policyVersionId
             )
@@ -291,6 +295,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                 return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldRetrieveAcceptedAgreementsBuilderCompat OldRetrieveAcceptedAgreementsOp
         {
             get
@@ -299,6 +304,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                 return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldRetrieveAllUsersByPolicyVersionBuilderCompat OldRetrieveAllUsersByPolicyVersionOp
         {
             get

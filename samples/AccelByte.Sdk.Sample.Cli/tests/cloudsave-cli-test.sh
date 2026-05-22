@@ -56,16 +56,16 @@ $CLI_EXE \
     --sn cloudsave \
     --op AdminListAdminGameRecordV1 \
     --namespace $AB_NAMESPACE \
-    --limit '22' \
-    --offset '91' \
-    --query 'wSXmltzX' \
-    --tags '["m6CJyjzX", "3iZhp0DZ", "b158PEsA"]' \
+    --limit '64' \
+    --offset '52' \
+    --query 'P5OzHkLH' \
+    --tags '["abpEyrFz", "W1uQg2F2", "ln0merRe"]' \
     > test.out 2>&1
 eval_tap $? 2 'AdminListAdminGameRecordV1' test.out
 
 #- 3 AdminBulkGetAdminGameRecordV1
 # body param: body
-echo '{"keys": ["pZ3hCsA3", "4ACcDxlZ", "J4Ze3SsR"]}' > $TEMP_JSON_INPUT
+echo '{"keys": ["hVp2ZleB", "wAOMp9rY", "RiTPDpjs"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminBulkGetAdminGameRecordV1 \
@@ -78,7 +78,7 @@ eval_tap $? 3 'AdminBulkGetAdminGameRecordV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op AdminGetAdminGameRecordV1 \
-    --key '7clMmOrQ' \
+    --key 'BlZYwEOs' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 4 'AdminGetAdminGameRecordV1' test.out
@@ -89,7 +89,7 @@ echo '{}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPutAdminGameRecordV1 \
-    --key 'hyMk7qXE' \
+    --key 'CCnY2a6I' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -101,7 +101,7 @@ echo '{}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPostAdminGameRecordV1 \
-    --key 'kq9vGmS8' \
+    --key 'AKD5kzwj' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -111,7 +111,7 @@ eval_tap $? 6 'AdminPostAdminGameRecordV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op AdminDeleteAdminGameRecordV1 \
-    --key 'BddoqdrB' \
+    --key 'LCV84GRE' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 7 'AdminDeleteAdminGameRecordV1' test.out
@@ -120,7 +120,7 @@ eval_tap $? 7 'AdminDeleteAdminGameRecordV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op DeleteAdminGameRecordTTLConfig \
-    --key 'mm6KSS06' \
+    --key 'iJnSbEZB' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 8 'DeleteAdminGameRecordTTLConfig' test.out
@@ -130,16 +130,16 @@ $CLI_EXE \
     --sn cloudsave \
     --op AdminListGameBinaryRecordsV1 \
     --namespace $AB_NAMESPACE \
-    --limit '6' \
-    --offset '79' \
-    --query 'WB8HdU7n' \
-    --tags '["AuZyBf1u", "RPfKFIlu", "PINLcsDV"]' \
+    --limit '15' \
+    --offset '32' \
+    --query 'JfgWWpW7' \
+    --tags '["JNe7XrOh", "XsTprZLD", "3ISXMmni"]' \
     > test.out 2>&1
 eval_tap $? 9 'AdminListGameBinaryRecordsV1' test.out
 
 #- 10 AdminPostGameBinaryRecordV1
 # body param: body
-echo '{"file_type": "1Mh53PlC", "key": "CM33mQWH", "set_by": "CLIENT", "ttl_config": {"action": "DELETE", "expires_at": "1977-05-01T00:00:00Z"}}' > $TEMP_JSON_INPUT
+echo '{"file_type": "ycs8oDwW", "key": "hqlLmlxV", "set_by": "SERVER", "ttl_config": {"action": "DELETE", "expires_at": "1985-07-03T00:00:00Z"}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPostGameBinaryRecordV1 \
@@ -152,18 +152,18 @@ eval_tap $? 10 'AdminPostGameBinaryRecordV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op AdminGetGameBinaryRecordV1 \
-    --key 'Ih8emr25' \
+    --key 'nRVpgLQZ' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 11 'AdminGetGameBinaryRecordV1' test.out
 
 #- 12 AdminPutGameBinaryRecordV1
 # body param: body
-echo '{"content_type": "MkA0rMT6", "file_location": "EJfTYWyZ"}' > $TEMP_JSON_INPUT
+echo '{"content_type": "wMla3Lnt", "file_location": "6xpnXWWC"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPutGameBinaryRecordV1 \
-    --key 'LHTzYvHy' \
+    --key 'hqfNpNTK' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -173,18 +173,18 @@ eval_tap $? 12 'AdminPutGameBinaryRecordV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op AdminDeleteGameBinaryRecordV1 \
-    --key 'BVv7igkQ' \
+    --key 'rdBmSU8P' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 13 'AdminDeleteGameBinaryRecordV1' test.out
 
 #- 14 AdminPutGameBinaryRecorMetadataV1
 # body param: body
-echo '{"set_by": "CLIENT", "tags": ["OH0K7bxx", "6V9Xaevc", "LmQzo9bs"], "ttl_config": {"action": "DELETE", "expires_at": "1989-11-19T00:00:00Z"}}' > $TEMP_JSON_INPUT
+echo '{"set_by": "SERVER", "tags": ["PX3wk1If", "W79zmqwM", "jqUTc2ne"], "ttl_config": {"action": "DELETE", "expires_at": "1978-12-10T00:00:00Z"}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPutGameBinaryRecorMetadataV1 \
-    --key 'eLm2n9mW' \
+    --key 'ke6oQouM' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -192,11 +192,11 @@ eval_tap $? 14 'AdminPutGameBinaryRecorMetadataV1' test.out
 
 #- 15 AdminPostGameBinaryPresignedURLV1
 # body param: body
-echo '{"file_type": "fKrMBWQx"}' > $TEMP_JSON_INPUT
+echo '{"file_type": "Pu7AO0ix"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPostGameBinaryPresignedURLV1 \
-    --key 'A8gqrPwu' \
+    --key 'fiahztW1' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -206,18 +206,18 @@ eval_tap $? 15 'AdminPostGameBinaryPresignedURLV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op DeleteGameBinaryRecordTTLConfig \
-    --key 'lSLQHx0T' \
+    --key 'yjp03p5G' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 16 'DeleteGameBinaryRecordTTLConfig' test.out
 
 #- 17 AdminPutAdminGameRecordConcurrentHandlerV1
 # body param: body
-echo '{"tags": ["El1ipzxF", "V0r4pYHY", "jIU8HGL8"], "ttl_config": {"action": "DELETE", "expires_at": "1982-11-20T00:00:00Z"}, "updatedAt": "1971-03-28T00:00:00Z", "value": {"bBr3hWz7": {}, "hrVjWevU": {}, "B914DUcm": {}}}' > $TEMP_JSON_INPUT
+echo '{"tags": ["eSYlJfdY", "oBkD1Jdy", "MuHg7eUi"], "ttl_config": {"action": "DELETE", "expires_at": "1998-11-07T00:00:00Z"}, "updatedAt": "1989-06-05T00:00:00Z", "value": {"tgfSRGSZ": {}, "l5dJbZdm": {}, "YWsb4Q7W": {}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPutAdminGameRecordConcurrentHandlerV1 \
-    --key 'OwiCHjfK' \
+    --key '6D2e0Qzn' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -225,11 +225,11 @@ eval_tap $? 17 'AdminPutAdminGameRecordConcurrentHandlerV1' test.out
 
 #- 18 AdminPutGameRecordConcurrentHandlerV1
 # body param: body
-echo '{"set_by": "SERVER", "tags": ["zIJmEqkT", "skynf3Gk", "YMdTDrJl"], "ttl_config": {"action": "DELETE", "expires_at": "1986-10-05T00:00:00Z"}, "updatedAt": "1986-06-21T00:00:00Z", "value": {"uXdJg4PK": {}, "7o6ZoAA5": {}, "LLp1nKpg": {}}}' > $TEMP_JSON_INPUT
+echo '{"set_by": "SERVER", "tags": ["r505NARa", "ZFSl448h", "AbGwO7cs"], "ttl_config": {"action": "DELETE", "expires_at": "1990-10-10T00:00:00Z"}, "updatedAt": "1976-06-30T00:00:00Z", "value": {"DYPdozHh": {}, "VZC8bamt": {}, "rNnZxEtU": {}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPutGameRecordConcurrentHandlerV1 \
-    --key 'Sc5gtQoe' \
+    --key 'dcSt2oYh' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -245,7 +245,7 @@ eval_tap $? 19 'GetPluginConfig' test.out
 
 #- 20 CreatePluginConfig
 # body param: body
-echo '{"appConfig": {"appName": "wPhjZNU4"}, "customConfig": {"GRPCAddress": "5lnntehU"}, "customFunction": {"afterBulkReadGameBinaryRecord": false, "afterBulkReadGameRecord": false, "afterBulkReadPlayerBinaryRecord": true, "afterBulkReadPlayerRecord": false, "afterReadGameBinaryRecord": true, "afterReadGameRecord": false, "afterReadPlayerBinaryRecord": false, "afterReadPlayerRecord": true, "beforeWriteAdminGameRecord": true, "beforeWriteAdminPlayerRecord": false, "beforeWriteGameBinaryRecord": true, "beforeWriteGameRecord": false, "beforeWritePlayerBinaryRecord": true, "beforeWritePlayerRecord": true}, "extendType": "CUSTOM"}' > $TEMP_JSON_INPUT
+echo '{"appConfig": {"appName": "9AfoPWI5"}, "customConfig": {"GRPCAddress": "uEFLcPBM"}, "customFunction": {"afterBulkReadGameBinaryRecord": false, "afterBulkReadGameRecord": true, "afterBulkReadPlayerBinaryRecord": true, "afterBulkReadPlayerRecord": false, "afterReadGameBinaryRecord": false, "afterReadGameRecord": true, "afterReadPlayerBinaryRecord": true, "afterReadPlayerRecord": false, "beforeWriteAdminGameRecord": true, "beforeWriteAdminPlayerRecord": false, "beforeWriteGameBinaryRecord": true, "beforeWriteGameRecord": false, "beforeWritePlayerBinaryRecord": true, "beforeWritePlayerRecord": false}, "extendType": "CUSTOM"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op CreatePluginConfig \
@@ -264,7 +264,7 @@ eval_tap $? 21 'DeletePluginConfig' test.out
 
 #- 22 UpdatePluginConfig
 # body param: body
-echo '{"appConfig": {"appName": "cPyYaLb7"}, "customConfig": {"GRPCAddress": "PtB0h2b9"}, "customFunction": {"afterBulkReadGameBinaryRecord": false, "afterBulkReadGameRecord": true, "afterBulkReadPlayerBinaryRecord": false, "afterBulkReadPlayerRecord": true, "afterReadGameBinaryRecord": true, "afterReadGameRecord": false, "afterReadPlayerBinaryRecord": false, "afterReadPlayerRecord": false, "beforeWriteAdminGameRecord": false, "beforeWriteAdminPlayerRecord": false, "beforeWriteGameBinaryRecord": false, "beforeWriteGameRecord": true, "beforeWritePlayerBinaryRecord": true, "beforeWritePlayerRecord": true}, "extendType": "APP"}' > $TEMP_JSON_INPUT
+echo '{"appConfig": {"appName": "PVe5Tsw1"}, "customConfig": {"GRPCAddress": "QUTl3Ipt"}, "customFunction": {"afterBulkReadGameBinaryRecord": true, "afterBulkReadGameRecord": false, "afterBulkReadPlayerBinaryRecord": true, "afterBulkReadPlayerRecord": true, "afterReadGameBinaryRecord": true, "afterReadGameRecord": false, "afterReadPlayerBinaryRecord": true, "afterReadPlayerRecord": false, "beforeWriteAdminGameRecord": false, "beforeWriteAdminPlayerRecord": true, "beforeWriteGameBinaryRecord": true, "beforeWriteGameRecord": true, "beforeWritePlayerBinaryRecord": true, "beforeWritePlayerRecord": true}, "extendType": "CUSTOM"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op UpdatePluginConfig \
@@ -278,10 +278,10 @@ $CLI_EXE \
     --sn cloudsave \
     --op ListGameRecordsHandlerV1 \
     --namespace $AB_NAMESPACE \
-    --query 'BocfrrGn' \
-    --tags '["sWdj2rhp", "ggCIv537", "FXsVOL8T"]' \
-    --limit '79' \
-    --offset '95' \
+    --query '2AH5Hw05' \
+    --tags '["a7XNNkJC", "z5QWfL52", "2hG3gaWg"]' \
+    --limit '6' \
+    --offset '98' \
     > test.out 2>&1
 eval_tap $? 23 'ListGameRecordsHandlerV1' test.out
 
@@ -289,7 +289,7 @@ eval_tap $? 23 'ListGameRecordsHandlerV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op AdminGetGameRecordHandlerV1 \
-    --key 'm98IKrrg' \
+    --key 's82f1hwP' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 24 'AdminGetGameRecordHandlerV1' test.out
@@ -300,7 +300,7 @@ echo '{}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPutGameRecordHandlerV1 \
-    --key 'EhyRi3tk' \
+    --key 'dycQ07Kr' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -312,7 +312,7 @@ echo '{}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPostGameRecordHandlerV1 \
-    --key 'nJVgMdmY' \
+    --key 'Wpm198E9' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -322,7 +322,7 @@ eval_tap $? 26 'AdminPostGameRecordHandlerV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op AdminDeleteGameRecordHandlerV1 \
-    --key 'v79Aoauk' \
+    --key 'eqUv3V8q' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 27 'AdminDeleteGameRecordHandlerV1' test.out
@@ -331,7 +331,7 @@ eval_tap $? 27 'AdminDeleteGameRecordHandlerV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op DeleteGameRecordTTLConfig \
-    --key 'bddMPBhB' \
+    --key 'RMGQELDM' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 28 'DeleteGameRecordTTLConfig' test.out
@@ -341,14 +341,14 @@ $CLI_EXE \
     --sn cloudsave \
     --op AdminListTagsHandlerV1 \
     --namespace $AB_NAMESPACE \
-    --limit '84' \
-    --offset '51' \
+    --limit '62' \
+    --offset '5' \
     > test.out 2>&1
 eval_tap $? 29 'AdminListTagsHandlerV1' test.out
 
 #- 30 AdminPostTagHandlerV1
 # body param: body
-echo '{"tag": "MecFoxjG"}' > $TEMP_JSON_INPUT
+echo '{"tag": "AgiGcmX1"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPostTagHandlerV1 \
@@ -362,17 +362,17 @@ $CLI_EXE \
     --sn cloudsave \
     --op AdminDeleteTagHandlerV1 \
     --namespace $AB_NAMESPACE \
-    --tag 'uq48FC44' \
+    --tag 'maccPeFy' \
     > test.out 2>&1
 eval_tap $? 31 'AdminDeleteTagHandlerV1' test.out
 
 #- 32 BulkGetAdminPlayerRecordByUserIdsV1
 # body param: body
-echo '{"userIds": ["29G7VSQq", "iuZu8ksb", "EeGmRJzD"]}' > $TEMP_JSON_INPUT
+echo '{"userIds": ["Z956tBA3", "eX8R58nh", "PjvCkc9X"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op BulkGetAdminPlayerRecordByUserIdsV1 \
-    --key 'SFaHWKQu' \
+    --key '3I5GDdYo' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -380,7 +380,7 @@ eval_tap $? 32 'BulkGetAdminPlayerRecordByUserIdsV1' test.out
 
 #- 33 BulkGetPlayerRecordSizeHandlerV1
 # body param: body
-echo '{"data": [{"keys": ["afmx5Hmh", "y8sHhsvJ", "nzfTGPAI"], "user_id": "YF9rTLJl"}, {"keys": ["6GqDvnYt", "ZMB509ln", "SH2JhZ6W"], "user_id": "6CAp3bg6"}, {"keys": ["b1QUizCu", "Q35wKwg9", "WFeGQxuU"], "user_id": "70G0pRnM"}]}' > $TEMP_JSON_INPUT
+echo '{"data": [{"keys": ["OLxtthXY", "LR4BVlEp", "NCWbZaRr"], "user_id": "35wzrCxX"}, {"keys": ["XghQv3x3", "C9TIaYmO", "UVQp93bz"], "user_id": "vt5tlLTD"}, {"keys": ["SnfTdVT5", "oO2raTnq", "jjk13xTN"], "user_id": "4fGaKEFC"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op BulkGetPlayerRecordSizeHandlerV1 \
@@ -394,11 +394,11 @@ eval_tap 0 34 'ListPlayerRecordHandlerV1 # SKIP deprecated' test.out
 
 #- 35 AdminBulkPutPlayerRecordsByKeyHandlerV1
 # body param: body
-echo '{"data": [{"user_id": "td2z17Mv", "value": {"9A3C5HnW": {}, "YviKF3Hn": {}, "83L2qeWN": {}}}, {"user_id": "S8VudKAV", "value": {"SbseLMGD": {}, "lXk0LN7K": {}, "F47wLasC": {}}}, {"user_id": "vrgdtCW7", "value": {"2DwxMuq7": {}, "h1RsHbpQ": {}, "vZschfPl": {}}}]}' > $TEMP_JSON_INPUT
+echo '{"data": [{"user_id": "RETdfDZZ", "value": {"QncDxbXi": {}, "LrXEji2R": {}, "BCLcutj1": {}}}, {"user_id": "2fl54UQ9", "value": {"MHS8xLJS": {}, "Np2Ht1OP": {}, "vACeEyF7": {}}}, {"user_id": "eVgTfrH3", "value": {"5P5GcuzJ": {}, "2mWtZTjd": {}, "akqhsG7Q": {}}}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminBulkPutPlayerRecordsByKeyHandlerV1 \
-    --key 'bhdNJAC6' \
+    --key 'pAHKai6k' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -406,11 +406,11 @@ eval_tap $? 35 'AdminBulkPutPlayerRecordsByKeyHandlerV1' test.out
 
 #- 36 AdminBulkGetPlayerRecordsByUserIDsHandlerV1
 # body param: body
-echo '{"userIds": ["JDF9AZTs", "7sOMm0hV", "NoEWegB4"]}' > $TEMP_JSON_INPUT
+echo '{"userIds": ["JsTVwkDm", "hCExiNl7", "V1efaa3h"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminBulkGetPlayerRecordsByUserIDsHandlerV1 \
-    --key '44uPGgJf' \
+    --key 'aYVWNGsD' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -421,22 +421,22 @@ $CLI_EXE \
     --sn cloudsave \
     --op AdminListAdminUserRecordsV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'fQaeWkff' \
-    --limit '60' \
-    --offset '82' \
-    --query 'bMkoDGM8' \
-    --tags '["I5zWaFhT", "VM79rliX", "2XD4DPbN"]' \
+    --userId 'eQqoFOSq' \
+    --limit '11' \
+    --offset '100' \
+    --query 'u09KHgni' \
+    --tags '["mM79MAGS", "W08iY9uF", "9hqulODr"]' \
     > test.out 2>&1
 eval_tap $? 37 'AdminListAdminUserRecordsV1' test.out
 
 #- 38 AdminBulkGetAdminPlayerRecordV1
 # body param: body
-echo '{"keys": ["vhvvgOdX", "caR5qazL", "uG0mibq1"]}' > $TEMP_JSON_INPUT
+echo '{"keys": ["R7YdaW3F", "ENDUiflD", "aOtvDvjf"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminBulkGetAdminPlayerRecordV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'jZZqRrmh' \
+    --userId '0AAKU4vL' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 38 'AdminBulkGetAdminPlayerRecordV1' test.out
@@ -445,9 +445,9 @@ eval_tap $? 38 'AdminBulkGetAdminPlayerRecordV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op AdminGetAdminPlayerRecordV1 \
-    --key '544u3dIh' \
+    --key 'xYFdNmFC' \
     --namespace $AB_NAMESPACE \
-    --userId 'KWwdE6aq' \
+    --userId 'njFXQvKE' \
     > test.out 2>&1
 eval_tap $? 39 'AdminGetAdminPlayerRecordV1' test.out
 
@@ -457,9 +457,9 @@ echo '{}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPutAdminPlayerRecordV1 \
-    --key 'liUd7zgP' \
+    --key 'BFPyLLbD' \
     --namespace $AB_NAMESPACE \
-    --userId 'muhUf7C5' \
+    --userId 'aA5BfY2F' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 40 'AdminPutAdminPlayerRecordV1' test.out
@@ -470,9 +470,9 @@ echo '{}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPostPlayerAdminRecordV1 \
-    --key 'YLBpzRrl' \
+    --key 'crdOZHAw' \
     --namespace $AB_NAMESPACE \
-    --userId 'uG9BidHx' \
+    --userId '38v5Dx5z' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 41 'AdminPostPlayerAdminRecordV1' test.out
@@ -481,9 +481,9 @@ eval_tap $? 41 'AdminPostPlayerAdminRecordV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op AdminDeleteAdminPlayerRecordV1 \
-    --key 'N16K8tvA' \
+    --key 'ch0Vq7Hr' \
     --namespace $AB_NAMESPACE \
-    --userId 'Vrxit7Nl' \
+    --userId 'ityUY5Pe' \
     > test.out 2>&1
 eval_tap $? 42 'AdminDeleteAdminPlayerRecordV1' test.out
 
@@ -492,22 +492,22 @@ $CLI_EXE \
     --sn cloudsave \
     --op AdminListPlayerBinaryRecordsV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'uxVMqJrg' \
-    --limit '66' \
-    --offset '74' \
-    --query 'PmL3A4al' \
-    --tags '["bwBL6j4T", "fATAXyXf", "b87G2n52"]' \
+    --userId 'Zt82GuPY' \
+    --limit '61' \
+    --offset '20' \
+    --query 'uN1o6uVi' \
+    --tags '["RO31Mzb5", "dJSLX9WZ", "DqAvfK6k"]' \
     > test.out 2>&1
 eval_tap $? 43 'AdminListPlayerBinaryRecordsV1' test.out
 
 #- 44 AdminPostPlayerBinaryRecordV1
 # body param: body
-echo '{"file_type": "JGpOeNmr", "is_public": false, "key": "7PbhcamF", "set_by": "SERVER"}' > $TEMP_JSON_INPUT
+echo '{"file_type": "crSqxd1w", "is_public": false, "key": "RlT0QlSr", "set_by": "CLIENT"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPostPlayerBinaryRecordV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'gN79KCyG' \
+    --userId 'i6QIFktO' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 44 'AdminPostPlayerBinaryRecordV1' test.out
@@ -516,21 +516,21 @@ eval_tap $? 44 'AdminPostPlayerBinaryRecordV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op AdminGetPlayerBinaryRecordV1 \
-    --key 'RqmCXLyE' \
+    --key 'tWqHBXN7' \
     --namespace $AB_NAMESPACE \
-    --userId 'GXRDQN0C' \
+    --userId 'obVcoXX9' \
     > test.out 2>&1
 eval_tap $? 45 'AdminGetPlayerBinaryRecordV1' test.out
 
 #- 46 AdminPutPlayerBinaryRecordV1
 # body param: body
-echo '{"content_type": "z9QB9aSv", "file_location": "ZOXY7US2"}' > $TEMP_JSON_INPUT
+echo '{"content_type": "lXTKwIOA", "file_location": "lKfrRWiV"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPutPlayerBinaryRecordV1 \
-    --key '3U1unIf0' \
+    --key 'L9HoSCye' \
     --namespace $AB_NAMESPACE \
-    --userId '7m2zdHTg' \
+    --userId '8WHlbk2j' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 46 'AdminPutPlayerBinaryRecordV1' test.out
@@ -539,75 +539,75 @@ eval_tap $? 46 'AdminPutPlayerBinaryRecordV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op AdminDeletePlayerBinaryRecordV1 \
-    --key '1Y2yaUGL' \
+    --key '16g6EpvE' \
     --namespace $AB_NAMESPACE \
-    --userId 'CjuI0qpp' \
+    --userId '9q8fgBLv' \
     > test.out 2>&1
 eval_tap $? 47 'AdminDeletePlayerBinaryRecordV1' test.out
 
 #- 48 AdminPutPlayerBinaryRecorMetadataV1
 # body param: body
-echo '{"is_public": true, "set_by": "SERVER", "tags": ["v7W70SeP", "RJFUBzni", "pcoUGJTq"]}' > $TEMP_JSON_INPUT
+echo '{"is_public": true, "set_by": "CLIENT", "tags": ["9NVdFCbc", "8zIGh2Ki", "6d1OOP5f"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPutPlayerBinaryRecorMetadataV1 \
-    --key '90JSwh2A' \
+    --key 'ZxGSrWjC' \
     --namespace $AB_NAMESPACE \
-    --userId 'zRIhGenU' \
+    --userId 'SsuwexEw' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 48 'AdminPutPlayerBinaryRecorMetadataV1' test.out
 
 #- 49 AdminPostPlayerBinaryPresignedURLV1
 # body param: body
-echo '{"file_type": "JPQU8zFe"}' > $TEMP_JSON_INPUT
+echo '{"file_type": "l8V7swr9"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPostPlayerBinaryPresignedURLV1 \
-    --key 'oWFiPiGa' \
+    --key 'tnFSylO3' \
     --namespace $AB_NAMESPACE \
-    --userId 'pDEHp5Ub' \
+    --userId 't0NtXp4C' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 49 'AdminPostPlayerBinaryPresignedURLV1' test.out
 
 #- 50 AdminPutAdminPlayerRecordConcurrentHandlerV1
 # body param: body
-echo '{"tags": ["QeNQb97n", "j8Ef50j8", "tYeBAuIT"], "updatedAt": "1999-04-02T00:00:00Z", "value": {"VMV3SqUz": {}, "zUZBhBUX": {}, "SRumMjKF": {}}}' > $TEMP_JSON_INPUT
+echo '{"tags": ["UOWrTQ02", "PqwLJjKq", "ABG219ne"], "updatedAt": "1997-06-17T00:00:00Z", "value": {"PmGkmGTo": {}, "P5vzp1pf": {}, "E7Tv7eOt": {}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPutAdminPlayerRecordConcurrentHandlerV1 \
-    --key 'iy89uuOO' \
+    --key '4zr2wcvR' \
     --namespace $AB_NAMESPACE \
-    --userId 'OmBokIuE' \
-    --responseBody 'true' \
+    --userId 'AkqGLbKG' \
+    --responseBody 'false' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 50 'AdminPutAdminPlayerRecordConcurrentHandlerV1' test.out
 
 #- 51 AdminPutPlayerRecordConcurrentHandlerV1
 # body param: body
-echo '{"set_by": "SERVER", "tags": ["HShi1aas", "JVfQV446", "x3BNSoFR"], "ttl_config": {"action": "DELETE", "expires_at": "1995-01-06T00:00:00Z"}, "updatedAt": "1989-10-31T00:00:00Z", "value": {"8PI130Rt": {}, "fGiRGxae": {}, "iuToMn1k": {}}}' > $TEMP_JSON_INPUT
+echo '{"set_by": "CLIENT", "tags": ["xml5UvJl", "Xnjijc3A", "SqYGNzzk"], "ttl_config": {"action": "DELETE", "expires_at": "1978-10-04T00:00:00Z"}, "updatedAt": "1991-09-27T00:00:00Z", "value": {"bhwe9u0j": {}, "riorxMDh": {}, "4HSESuGS": {}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPutPlayerRecordConcurrentHandlerV1 \
-    --key 'jb2Fjz5U' \
+    --key 'uYwg2JB8' \
     --namespace $AB_NAMESPACE \
-    --userId 'U2oCKFZ3' \
-    --responseBody 'false' \
+    --userId '1xexmCa8' \
+    --responseBody 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 51 'AdminPutPlayerRecordConcurrentHandlerV1' test.out
 
 #- 52 AdminPutPlayerPublicRecordConcurrentHandlerV1
 # body param: body
-echo '{"set_by": "SERVER", "tags": ["mPtlDYAD", "ROwagqC5", "PxL00eQ5"], "ttl_config": {"action": "DELETE", "expires_at": "1988-08-09T00:00:00Z"}, "updatedAt": "1976-02-29T00:00:00Z", "value": {"Eu8d9RhX": {}, "hc47Kz70": {}, "ogQOZXYL": {}}}' > $TEMP_JSON_INPUT
+echo '{"set_by": "CLIENT", "tags": ["tZINoQpk", "5M2WcTL1", "MnHxOYOV"], "ttl_config": {"action": "DELETE", "expires_at": "1977-04-27T00:00:00Z"}, "updatedAt": "1979-04-30T00:00:00Z", "value": {"dqowMfum": {}, "03XUOmxT": {}, "voxLqkTZ": {}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPutPlayerPublicRecordConcurrentHandlerV1 \
-    --key '3sAyDFXd' \
+    --key 'r4CvcHJb' \
     --namespace $AB_NAMESPACE \
-    --userId 'W9S8JBjH' \
+    --userId 'GgQqX0ii' \
     --responseBody 'false' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -618,34 +618,34 @@ $CLI_EXE \
     --sn cloudsave \
     --op AdminRetrievePlayerRecords \
     --namespace $AB_NAMESPACE \
-    --userId 'WxSR3gGc' \
-    --limit '87' \
-    --offset '2' \
-    --query 'xkJBZSyt' \
-    --tags '["vcWlKVP4", "oisWnGfc", "9I5dmbrY"]' \
+    --userId 'QS5GPPea' \
+    --limit '73' \
+    --offset '42' \
+    --query 'jLLMPQjg' \
+    --tags '["DtbQK7uw", "Rt3fbchR", "WY61qrNw"]' \
     > test.out 2>&1
 eval_tap $? 53 'AdminRetrievePlayerRecords' test.out
 
 #- 54 AdminPutPlayerRecordsHandlerV1
 # body param: body
-echo '{"data": [{"key": "GYnBMq9H", "value": {"k6CrLdqg": {}, "N2sRCsDY": {}, "36YR0qbz": {}}}, {"key": "oFtlRJvg", "value": {"3c9aYpdF": {}, "JwnLrdr6": {}, "osdu8wfK": {}}}, {"key": "h80CZUm5", "value": {"guQI6bqW": {}, "kfd3KaKd": {}, "nSzJ76DN": {}}}]}' > $TEMP_JSON_INPUT
+echo '{"data": [{"key": "I0WUuL0T", "value": {"p8mnw3l6": {}, "yN6XI7OY": {}, "KVTyNVus": {}}}, {"key": "uw4lzMDb", "value": {"howBxYbl": {}, "VJCoIp45": {}, "x7IoA1Uw": {}}}, {"key": "3JgBArMs", "value": {"5DEkfnyg": {}, "ZzlvTV22": {}, "Xhs694Lq": {}}}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPutPlayerRecordsHandlerV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'ifwQ3xeL' \
+    --userId 'cYn7MLrL' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 54 'AdminPutPlayerRecordsHandlerV1' test.out
 
 #- 55 AdminGetPlayerRecordsHandlerV1
 # body param: body
-echo '{"keys": ["MsEUidYf", "fQ3RMSof", "5citx6DJ"]}' > $TEMP_JSON_INPUT
+echo '{"keys": ["SMmEjiCU", "l8fghKzP", "M6KAwYUO"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminGetPlayerRecordsHandlerV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'OwB1Vkcc' \
+    --userId 'cas797WQ' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 55 'AdminGetPlayerRecordsHandlerV1' test.out
@@ -654,9 +654,9 @@ eval_tap $? 55 'AdminGetPlayerRecordsHandlerV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op AdminGetPlayerRecordHandlerV1 \
-    --key 'QkB1Z28m' \
+    --key '5Sf6ZFCM' \
     --namespace $AB_NAMESPACE \
-    --userId 'x6CrfQz5' \
+    --userId '1cfuWm9V' \
     > test.out 2>&1
 eval_tap $? 56 'AdminGetPlayerRecordHandlerV1' test.out
 
@@ -666,9 +666,9 @@ echo '{}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPutPlayerRecordHandlerV1 \
-    --key 'GJr4K0nP' \
+    --key 'psiYKZvL' \
     --namespace $AB_NAMESPACE \
-    --userId 'wcNuvUB4' \
+    --userId 'cPj1MOUb' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 57 'AdminPutPlayerRecordHandlerV1' test.out
@@ -679,9 +679,9 @@ echo '{}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPostPlayerRecordHandlerV1 \
-    --key 'E3T6VOge' \
+    --key 'zEC0a4wY' \
     --namespace $AB_NAMESPACE \
-    --userId 'lj3daebu' \
+    --userId 'tntvagSE' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 58 'AdminPostPlayerRecordHandlerV1' test.out
@@ -690,9 +690,9 @@ eval_tap $? 58 'AdminPostPlayerRecordHandlerV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op AdminDeletePlayerRecordHandlerV1 \
-    --key 'cAE4G4z1' \
+    --key 'L1hT1lCL' \
     --namespace $AB_NAMESPACE \
-    --userId 'gCLJJuGo' \
+    --userId 'eBzEHEJu' \
     > test.out 2>&1
 eval_tap $? 59 'AdminDeletePlayerRecordHandlerV1' test.out
 
@@ -700,9 +700,9 @@ eval_tap $? 59 'AdminDeletePlayerRecordHandlerV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op AdminGetPlayerPublicRecordHandlerV1 \
-    --key 'kvbykBFz' \
+    --key 'doMQ2AIt' \
     --namespace $AB_NAMESPACE \
-    --userId 'pyZQ30pT' \
+    --userId 'yJuy0MiN' \
     > test.out 2>&1
 eval_tap $? 60 'AdminGetPlayerPublicRecordHandlerV1' test.out
 
@@ -712,9 +712,9 @@ echo '{}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPutPlayerPublicRecordHandlerV1 \
-    --key 'FoHElHrO' \
+    --key 'OBd5w8Lp' \
     --namespace $AB_NAMESPACE \
-    --userId 'DCHbP6gN' \
+    --userId 'rpE2kB5c' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 61 'AdminPutPlayerPublicRecordHandlerV1' test.out
@@ -725,9 +725,9 @@ echo '{}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op AdminPostPlayerPublicRecordHandlerV1 \
-    --key 'R4F7XMgl' \
+    --key '4X2ApOQZ' \
     --namespace $AB_NAMESPACE \
-    --userId 'ECWUQ4bb' \
+    --userId 'uDMtyD3A' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 62 'AdminPostPlayerPublicRecordHandlerV1' test.out
@@ -736,9 +736,9 @@ eval_tap $? 62 'AdminPostPlayerPublicRecordHandlerV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op AdminDeletePlayerPublicRecordHandlerV1 \
-    --key '9Vxf6Wjk' \
+    --key 'vSjRnOlO' \
     --namespace $AB_NAMESPACE \
-    --userId 'lkfICL6K' \
+    --userId 'PXpqLPTF' \
     > test.out 2>&1
 eval_tap $? 63 'AdminDeletePlayerPublicRecordHandlerV1' test.out
 
@@ -746,9 +746,9 @@ eval_tap $? 63 'AdminDeletePlayerPublicRecordHandlerV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op AdminGetPlayerRecordSizeHandlerV1 \
-    --key 'JyOwzvXY' \
+    --key 'ZiFnTu2U' \
     --namespace $AB_NAMESPACE \
-    --userId '8kkDqXmY' \
+    --userId 'TA1cCbd5' \
     > test.out 2>&1
 eval_tap $? 64 'AdminGetPlayerRecordSizeHandlerV1' test.out
 
@@ -757,16 +757,16 @@ $CLI_EXE \
     --sn cloudsave \
     --op ListGameBinaryRecordsV1 \
     --namespace $AB_NAMESPACE \
-    --limit '28' \
-    --offset '72' \
-    --query '3KR00bFh' \
-    --tags '["nsribbSu", "xfJRbdIM", "mTckbRdP"]' \
+    --limit '41' \
+    --offset '29' \
+    --query 'rtFjOAi2' \
+    --tags '["R7qDToHn", "lBjOAvh3", "dxTfgYVU"]' \
     > test.out 2>&1
 eval_tap $? 65 'ListGameBinaryRecordsV1' test.out
 
 #- 66 PostGameBinaryRecordV1
 # body param: body
-echo '{"file_type": "5GGNmHaO", "key": "tYw6XSKz"}' > $TEMP_JSON_INPUT
+echo '{"file_type": "nw5DnbNI", "key": "F2gGVgoI"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op PostGameBinaryRecordV1 \
@@ -777,7 +777,7 @@ eval_tap $? 66 'PostGameBinaryRecordV1' test.out
 
 #- 67 BulkGetGameBinaryRecordV1
 # body param: body
-echo '{"keys": ["VQlp99v5", "gcXxvcHh", "ah22usdQ"]}' > $TEMP_JSON_INPUT
+echo '{"keys": ["7FpPMQRU", "nrIEAcwd", "LV25g2fs"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op BulkGetGameBinaryRecordV1 \
@@ -790,18 +790,18 @@ eval_tap $? 67 'BulkGetGameBinaryRecordV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op GetGameBinaryRecordV1 \
-    --key 'LJnx83O8' \
+    --key 'DGKab5H4' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 68 'GetGameBinaryRecordV1' test.out
 
 #- 69 PutGameBinaryRecordV1
 # body param: body
-echo '{"content_type": "xAKfFWdo", "file_location": "x3BoHBT6"}' > $TEMP_JSON_INPUT
+echo '{"content_type": "PLUzefmJ", "file_location": "z1fYwkCi"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op PutGameBinaryRecordV1 \
-    --key 'jKAc0J2e' \
+    --key 'OYZGI3oC' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -811,18 +811,18 @@ eval_tap $? 69 'PutGameBinaryRecordV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op DeleteGameBinaryRecordV1 \
-    --key 'MmmJXUr0' \
+    --key 'svQDwyRC' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 70 'DeleteGameBinaryRecordV1' test.out
 
 #- 71 PostGameBinaryPresignedURLV1
 # body param: body
-echo '{"file_type": "6QS7S63M"}' > $TEMP_JSON_INPUT
+echo '{"file_type": "JunRhkb0"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op PostGameBinaryPresignedURLV1 \
-    --key 'EysrbLOD' \
+    --key 'snZBRrnq' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -830,11 +830,11 @@ eval_tap $? 71 'PostGameBinaryPresignedURLV1' test.out
 
 #- 72 PutGameRecordConcurrentHandlerV1
 # body param: body
-echo '{"updatedAt": "1997-02-06T00:00:00Z", "value": {"utbPGNlk": {}, "uOMoopc5": {}, "uvKwQy1z": {}}}' > $TEMP_JSON_INPUT
+echo '{"updatedAt": "1983-12-29T00:00:00Z", "value": {"kcCbHrm0": {}, "UEMwSuIy": {}, "J0m1vapv": {}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op PutGameRecordConcurrentHandlerV1 \
-    --key 'ra6vT1Yc' \
+    --key 'yVW45SWP' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -842,7 +842,7 @@ eval_tap $? 72 'PutGameRecordConcurrentHandlerV1' test.out
 
 #- 73 GetGameRecordsBulk
 # body param: body
-echo '{"keys": ["ubXZ02jz", "qaNKB4J9", "0DnPdpi8"]}' > $TEMP_JSON_INPUT
+echo '{"keys": ["zM5yDjJO", "AnvNHyof", "AahJPwNf"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op GetGameRecordsBulk \
@@ -855,7 +855,7 @@ eval_tap $? 73 'GetGameRecordsBulk' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op GetGameRecordHandlerV1 \
-    --key 'r1U3rQeH' \
+    --key 'p9jykZka' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 74 'GetGameRecordHandlerV1' test.out
@@ -866,7 +866,7 @@ echo '{}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op PutGameRecordHandlerV1 \
-    --key 'i1kcmInf' \
+    --key 'Olj0vMsm' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -878,7 +878,7 @@ echo '{}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op PostGameRecordHandlerV1 \
-    --key 'T4MBnoIk' \
+    --key '69r5uuUY' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -888,7 +888,7 @@ eval_tap $? 76 'PostGameRecordHandlerV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op DeleteGameRecordHandlerV1 \
-    --key 'xLCXa2nT' \
+    --key 'BBXKDH8v' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 77 'DeleteGameRecordHandlerV1' test.out
@@ -898,18 +898,18 @@ $CLI_EXE \
     --sn cloudsave \
     --op PublicListTagsHandlerV1 \
     --namespace $AB_NAMESPACE \
-    --limit '40' \
-    --offset '26' \
+    --limit '59' \
+    --offset '82' \
     > test.out 2>&1
 eval_tap $? 78 'PublicListTagsHandlerV1' test.out
 
 #- 79 BulkGetPlayerPublicBinaryRecordsV1
 # body param: body
-echo '{"userIds": ["JV5mLW1b", "YZw2O4Jm", "PsTVm5VQ"]}' > $TEMP_JSON_INPUT
+echo '{"userIds": ["YUSIjfzA", "T2caNgvW", "Sluzr3eV"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op BulkGetPlayerPublicBinaryRecordsV1 \
-    --key '3NetKBJr' \
+    --key '0r2vRQ4g' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -917,11 +917,11 @@ eval_tap $? 79 'BulkGetPlayerPublicBinaryRecordsV1' test.out
 
 #- 80 BulkGetPlayerPublicRecordHandlerV1
 # body param: body
-echo '{"userIds": ["fuf6QgP1", "ZL1NA92u", "784z7vT6"]}' > $TEMP_JSON_INPUT
+echo '{"userIds": ["UiNDG59W", "sfgchw9j", "brwsPvGT"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op BulkGetPlayerPublicRecordHandlerV1 \
-    --key 'H7O5tSzT' \
+    --key '2jfuzjbV' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -932,16 +932,16 @@ $CLI_EXE \
     --sn cloudsave \
     --op ListMyBinaryRecordsV1 \
     --namespace $AB_NAMESPACE \
-    --limit '97' \
-    --offset '3' \
-    --query 'EiWpRhgK' \
-    --tags '["buXNj3h3", "p44CJGis", "5yPZGFKS"]' \
+    --limit '86' \
+    --offset '63' \
+    --query 'R9MIt5vr' \
+    --tags '["cx1vDbNH", "OwwYUZ8Y", "FQ4ctlRT"]' \
     > test.out 2>&1
 eval_tap $? 81 'ListMyBinaryRecordsV1' test.out
 
 #- 82 BulkGetMyBinaryRecordV1
 # body param: body
-echo '{"keys": ["gOQKcA5o", "xY0VFNzc", "322fBdwt"]}' > $TEMP_JSON_INPUT
+echo '{"keys": ["1DTuJYCO", "h7LcXDF9", "SVkmqadF"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op BulkGetMyBinaryRecordV1 \
@@ -955,15 +955,15 @@ $CLI_EXE \
     --sn cloudsave \
     --op RetrievePlayerRecords \
     --namespace $AB_NAMESPACE \
-    --limit '54' \
-    --offset '17' \
-    --tags '["MIz1oLSm", "KU1Aaeme", "XKYQW8V4"]' \
+    --limit '18' \
+    --offset '65' \
+    --tags '["ESt8mPOj", "ahuwGpb5", "fgyr5B4A"]' \
     > test.out 2>&1
 eval_tap $? 83 'RetrievePlayerRecords' test.out
 
 #- 84 GetPlayerRecordsBulkHandlerV1
 # body param: body
-echo '{"keys": ["aXI4Wdoc", "VJWkK2ZA", "1NZ4wS3H"]}' > $TEMP_JSON_INPUT
+echo '{"keys": ["jmwQY7Ed", "ebb3577T", "KAu09YrR"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op GetPlayerRecordsBulkHandlerV1 \
@@ -976,19 +976,19 @@ eval_tap $? 84 'GetPlayerRecordsBulkHandlerV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op PublicDeletePlayerPublicRecordHandlerV1 \
-    --key 'vDHyR21q' \
+    --key 'Rmz7m1O0' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 85 'PublicDeletePlayerPublicRecordHandlerV1' test.out
 
 #- 86 PostPlayerBinaryRecordV1
 # body param: body
-echo '{"file_type": "d1ALLEnm", "is_public": false, "key": "aHi7ZK9F"}' > $TEMP_JSON_INPUT
+echo '{"file_type": "9sfi9y9R", "is_public": true, "key": "20k0Yp2P"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op PostPlayerBinaryRecordV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'hWsGROU8' \
+    --userId 'rXqZN68t' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 86 'PostPlayerBinaryRecordV1' test.out
@@ -998,21 +998,21 @@ $CLI_EXE \
     --sn cloudsave \
     --op ListOtherPlayerPublicBinaryRecordsV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'eCqYq3Zl' \
-    --limit '12' \
-    --offset '63' \
-    --tags '["45Sw4fI6", "hmN2vRfT", "vqIHiBZp"]' \
+    --userId 'f8TXfqdM' \
+    --limit '22' \
+    --offset '70' \
+    --tags '["PiqyRShE", "N7iThPTr", "kYTYfIxn"]' \
     > test.out 2>&1
 eval_tap $? 87 'ListOtherPlayerPublicBinaryRecordsV1' test.out
 
 #- 88 BulkGetOtherPlayerPublicBinaryRecordsV1
 # body param: body
-echo '{"keys": ["EshoZkeO", "SVsjAvvs", "htm2fhMf"]}' > $TEMP_JSON_INPUT
+echo '{"keys": ["mNE2vYWp", "APjqVAJF", "ATNCSNf5"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op BulkGetOtherPlayerPublicBinaryRecordsV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'BrwUnWz6' \
+    --userId 'yhQAyu2l' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 88 'BulkGetOtherPlayerPublicBinaryRecordsV1' test.out
@@ -1021,21 +1021,21 @@ eval_tap $? 88 'BulkGetOtherPlayerPublicBinaryRecordsV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op GetPlayerBinaryRecordV1 \
-    --key 'GmoN6ANO' \
+    --key 'gA6UPgAQ' \
     --namespace $AB_NAMESPACE \
-    --userId 'oaeXAL4v' \
+    --userId 'ag1q534a' \
     > test.out 2>&1
 eval_tap $? 89 'GetPlayerBinaryRecordV1' test.out
 
 #- 90 PutPlayerBinaryRecordV1
 # body param: body
-echo '{"content_type": "8alw041u", "file_location": "wtoIUIDe"}' > $TEMP_JSON_INPUT
+echo '{"content_type": "yGH7Zi4j", "file_location": "Yv72hT6L"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op PutPlayerBinaryRecordV1 \
-    --key '49ybGnbK' \
+    --key 'NGAYgLCV' \
     --namespace $AB_NAMESPACE \
-    --userId 'MBmuwpYZ' \
+    --userId 'zpgyUJvr' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 90 'PutPlayerBinaryRecordV1' test.out
@@ -1044,34 +1044,34 @@ eval_tap $? 90 'PutPlayerBinaryRecordV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op DeletePlayerBinaryRecordV1 \
-    --key 'gs3Kp8Xz' \
+    --key 'JpfFQOil' \
     --namespace $AB_NAMESPACE \
-    --userId 'm8E7DHgz' \
+    --userId 'RcdFzwtz' \
     > test.out 2>&1
 eval_tap $? 91 'DeletePlayerBinaryRecordV1' test.out
 
 #- 92 PutPlayerBinaryRecorMetadataV1
 # body param: body
-echo '{"is_public": false}' > $TEMP_JSON_INPUT
+echo '{"is_public": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op PutPlayerBinaryRecorMetadataV1 \
-    --key 'dElWTvwv' \
+    --key 'h49hvfXu' \
     --namespace $AB_NAMESPACE \
-    --userId 'DJQ4nUZ7' \
+    --userId 'JN5syw76' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 92 'PutPlayerBinaryRecorMetadataV1' test.out
 
 #- 93 PostPlayerBinaryPresignedURLV1
 # body param: body
-echo '{"file_type": "MerJT7RN"}' > $TEMP_JSON_INPUT
+echo '{"file_type": "9ShP80Bz"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op PostPlayerBinaryPresignedURLV1 \
-    --key '4UqmQxHx' \
+    --key '5oHd8OmQ' \
     --namespace $AB_NAMESPACE \
-    --userId 'vKbsEUQv' \
+    --userId 't9r0Gy5e' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 93 'PostPlayerBinaryPresignedURLV1' test.out
@@ -1080,35 +1080,35 @@ eval_tap $? 93 'PostPlayerBinaryPresignedURLV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op GetPlayerPublicBinaryRecordsV1 \
-    --key 'hvlDKNRh' \
+    --key 'QfquXJk6' \
     --namespace $AB_NAMESPACE \
-    --userId 'L5CX2mB6' \
+    --userId 'VkxCMrzh' \
     > test.out 2>&1
 eval_tap $? 94 'GetPlayerPublicBinaryRecordsV1' test.out
 
 #- 95 PutPlayerRecordConcurrentHandlerV1
 # body param: body
-echo '{"updatedAt": "1991-11-20T00:00:00Z", "value": {"zH6CgfvL": {}, "EUlk0JMR": {}, "EsIQnlxY": {}}}' > $TEMP_JSON_INPUT
+echo '{"updatedAt": "1981-01-27T00:00:00Z", "value": {"V8iPjdsP": {}, "qmueXCwc": {}, "pkiiVMsh": {}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op PutPlayerRecordConcurrentHandlerV1 \
-    --key '4rdMZi3v' \
+    --key 'HmKqrM9d' \
     --namespace $AB_NAMESPACE \
-    --userId 'jSBkanBE' \
-    --responseBody 'false' \
+    --userId 'bfsF44Yj' \
+    --responseBody 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 95 'PutPlayerRecordConcurrentHandlerV1' test.out
 
 #- 96 PutPlayerPublicRecordConcurrentHandlerV1
 # body param: body
-echo '{"updatedAt": "1973-10-31T00:00:00Z", "value": {"DDHDqejo": {}, "sfXZESUl": {}, "NabYfEZJ": {}}}' > $TEMP_JSON_INPUT
+echo '{"updatedAt": "1974-06-29T00:00:00Z", "value": {"loaMBFan": {}, "pbQXVocy": {}, "KCNehEbS": {}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op PutPlayerPublicRecordConcurrentHandlerV1 \
-    --key '4EnQyTlt' \
+    --key 'hgrDbbtg' \
     --namespace $AB_NAMESPACE \
-    --userId 'NIEAGEWe' \
+    --userId 'BeP2uiUm' \
     --responseBody 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -1119,21 +1119,21 @@ $CLI_EXE \
     --sn cloudsave \
     --op GetOtherPlayerPublicRecordKeyHandlerV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'DGIg1qdH' \
-    --limit '63' \
-    --offset '72' \
-    --tags '["yIzy2HiJ", "2PwpGRl3", "AnRM32tf"]' \
+    --userId 'oXNmwYvR' \
+    --limit '85' \
+    --offset '78' \
+    --tags '["DhRx7JhU", "6OK9vhxY", "mecGRNSm"]' \
     > test.out 2>&1
 eval_tap $? 97 'GetOtherPlayerPublicRecordKeyHandlerV1' test.out
 
 #- 98 GetOtherPlayerPublicRecordHandlerV1
 # body param: body
-echo '{"keys": ["0KaGQ7fk", "CMcoNMAj", "9yEnRlvy"]}' > $TEMP_JSON_INPUT
+echo '{"keys": ["5Aq4C0IZ", "kthhFAbw", "4cRWrXV8"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op GetOtherPlayerPublicRecordHandlerV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'qQ0QVjSW' \
+    --userId 'pUb0Z3qz' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 98 'GetOtherPlayerPublicRecordHandlerV1' test.out
@@ -1142,9 +1142,9 @@ eval_tap $? 98 'GetOtherPlayerPublicRecordHandlerV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op GetPlayerRecordHandlerV1 \
-    --key 'GsOi6e7l' \
+    --key '2MhocEM4' \
     --namespace $AB_NAMESPACE \
-    --userId 'hcMV54s5' \
+    --userId 'TZ1qjIDn' \
     > test.out 2>&1
 eval_tap $? 99 'GetPlayerRecordHandlerV1' test.out
 
@@ -1154,9 +1154,9 @@ echo '{}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op PutPlayerRecordHandlerV1 \
-    --key 'YAxutTKA' \
+    --key 'lMuUGnk1' \
     --namespace $AB_NAMESPACE \
-    --userId 'Znc9hbkQ' \
+    --userId 'q3uBM2Rj' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 100 'PutPlayerRecordHandlerV1' test.out
@@ -1167,9 +1167,9 @@ echo '{}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op PostPlayerRecordHandlerV1 \
-    --key 'oNifx3gK' \
+    --key 'xHPXnYTd' \
     --namespace $AB_NAMESPACE \
-    --userId 'N7goq3co' \
+    --userId 'l6ZzEAkV' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 101 'PostPlayerRecordHandlerV1' test.out
@@ -1178,9 +1178,9 @@ eval_tap $? 101 'PostPlayerRecordHandlerV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op DeletePlayerRecordHandlerV1 \
-    --key 'GCPvGa64' \
+    --key 'EJmb0pIj' \
     --namespace $AB_NAMESPACE \
-    --userId 'uxxK07rP' \
+    --userId 'RW8y5fSL' \
     > test.out 2>&1
 eval_tap $? 102 'DeletePlayerRecordHandlerV1' test.out
 
@@ -1188,9 +1188,9 @@ eval_tap $? 102 'DeletePlayerRecordHandlerV1' test.out
 $CLI_EXE \
     --sn cloudsave \
     --op GetPlayerPublicRecordHandlerV1 \
-    --key 'ZROmyvF4' \
+    --key 'td9h9ra2' \
     --namespace $AB_NAMESPACE \
-    --userId 'InAtCPHf' \
+    --userId '9apbNgDo' \
     > test.out 2>&1
 eval_tap $? 103 'GetPlayerPublicRecordHandlerV1' test.out
 
@@ -1200,9 +1200,9 @@ echo '{}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op PutPlayerPublicRecordHandlerV1 \
-    --key 'MtEdRlH1' \
+    --key 'JervT8rk' \
     --namespace $AB_NAMESPACE \
-    --userId 'DwxGDa9a' \
+    --userId 'oiBobSeh' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 104 'PutPlayerPublicRecordHandlerV1' test.out
@@ -1213,9 +1213,9 @@ echo '{}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn cloudsave \
     --op PostPlayerPublicRecordHandlerV1 \
-    --key 'ua9NoSPm' \
+    --key 'cvr1EHjd' \
     --namespace $AB_NAMESPACE \
-    --userId 'hSvhkPHx' \
+    --userId 'qZAWG2IC' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 105 'PostPlayerPublicRecordHandlerV1' test.out

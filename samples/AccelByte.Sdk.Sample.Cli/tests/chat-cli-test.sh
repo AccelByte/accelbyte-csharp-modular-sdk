@@ -53,12 +53,12 @@ fi
 
 #- 2 AdminFilterChatMessage
 # body param: body
-echo '{"message": "eNr6SlHP", "timestamp": 20, "topicId": "KSS8Xj6j", "topicType": "PERSONAL", "userId": "DOTd6Wkb"}' > $TEMP_JSON_INPUT
+echo '{"message": "0ZKEFuGR", "timestamp": 14, "topicId": "4mXHvxkQ", "topicType": "GROUP", "userId": "WPZG8KxY"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminFilterChatMessage \
     --namespace $AB_NAMESPACE \
-    --detail 'false' \
+    --detail 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 2 'AdminFilterChatMessage' test.out
@@ -68,23 +68,23 @@ $CLI_EXE \
     --sn chat \
     --op AdminChatHistory \
     --namespace $AB_NAMESPACE \
-    --chatId '["vQHEPRTi", "gzkDWk4c", "jBLjOj60"]' \
-    --endCreatedAt '21' \
-    --keyword 'q1JX9LaU' \
-    --limit '49' \
-    --offset '6' \
-    --order '6ekGx2wB' \
-    --senderUserId '1wUFclCo' \
-    --shardId 'WUqdh7qc' \
-    --startCreatedAt '28' \
-    --topic '["7hJTOyNS", "ZABKDE7G", "8NlqHSi4"]' \
+    --chatId '["FBYcSkJ1", "fEqQP4qw", "fDtmZKN9"]' \
+    --endCreatedAt '25' \
+    --keyword 'z5qjxCB4' \
+    --limit '4' \
+    --offset '1' \
+    --order '88VIP94s' \
+    --senderUserId '0mLyMJhH' \
+    --shardId 'vyZlWjEH' \
+    --startCreatedAt '87' \
+    --topic '["4wyxs7oT", "nDg99LiZ", "mo1E9DdJ"]' \
     --unfiltered 'true' \
     > test.out 2>&1
 eval_tap $? 3 'AdminChatHistory' test.out
 
 #- 4 AdminCreateNamespaceTopic
 # body param: body
-echo '{"description": "zCP5dQj4", "name": "zHAhG8Fs"}' > $TEMP_JSON_INPUT
+echo '{"description": "onTzdmMf", "name": "Tsow0YU3"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminCreateNamespaceTopic \
@@ -98,15 +98,15 @@ $CLI_EXE \
     --sn chat \
     --op AdminTopicList \
     --namespace $AB_NAMESPACE \
-    --limit '86' \
-    --offset '7' \
-    --topicType 'PRnTqHij' \
+    --limit '66' \
+    --offset '6' \
+    --topicType 'ZKD6Dw3s' \
     > test.out 2>&1
 eval_tap $? 5 'AdminTopicList' test.out
 
 #- 6 AdminCreateTopic
 # body param: body
-echo '{"admins": ["oNVcNA02", "X8DvELsz", "OuWQny0b"], "description": "JG1qgoZ1", "isChannel": true, "isJoinable": false, "members": ["brV56Ry7", "KH6QhLih", "CBCdh2jf"], "name": "z5SxN9P5", "shardLimit": 30, "type": "gZyD9hcr"}' > $TEMP_JSON_INPUT
+echo '{"admins": ["ihNmIoqq", "kZmO8rmd", "r1HYRQEy"], "description": "MSWYquR8", "isChannel": false, "isJoinable": false, "members": ["IsDmpdDJ", "ghu8UJeF", "Eb8ZoRDA"], "name": "aBkhE5Xi", "shardLimit": 37, "type": "odmGM7Wi"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminCreateTopic \
@@ -120,9 +120,9 @@ $CLI_EXE \
     --sn chat \
     --op AdminChannelTopicList \
     --namespace $AB_NAMESPACE \
-    --limit '28' \
-    --offset '84' \
-    --topicName 't5NFllfj' \
+    --limit '4' \
+    --offset '29' \
+    --topicName 'nc8ImVC8' \
     > test.out 2>&1
 eval_tap $? 7 'AdminChannelTopicList' test.out
 
@@ -139,25 +139,25 @@ $CLI_EXE \
     --sn chat \
     --op AdminQueryTopicLog \
     --namespace $AB_NAMESPACE \
-    --endCreatedAt '72' \
-    --limit '99' \
-    --offset '8' \
-    --senderUserId 'tFG11PAW' \
-    --startCreatedAt '53' \
-    --topicId 'kCIJ7NTV' \
-    --topicIds '["bT7j0GNs", "U9h6zbEt", "XRldGuCR"]' \
-    --userId 'I2ADwF4u' \
+    --endCreatedAt '26' \
+    --limit '69' \
+    --offset '26' \
+    --senderUserId '4qwvFIFb' \
+    --startCreatedAt '60' \
+    --topicId 'mida5XpN' \
+    --topicIds '["IXhxOp0X", "a2nhlfVr", "q0cahNk2"]' \
+    --userId 'OyN0Omzk' \
     > test.out 2>&1
 eval_tap $? 9 'AdminQueryTopicLog' test.out
 
 #- 10 AdminUpdateTopic
 # body param: body
-echo '{"description": "4IW9q5Ce", "isJoinable": false, "name": "lMcFpZuG"}' > $TEMP_JSON_INPUT
+echo '{"description": "ZqY30ENp", "isJoinable": false, "name": "0c9p7tTx"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminUpdateTopic \
     --namespace $AB_NAMESPACE \
-    --topic 'qhmGfwyh' \
+    --topic 'PlQjoB0n' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 10 'AdminUpdateTopic' test.out
@@ -167,18 +167,18 @@ $CLI_EXE \
     --sn chat \
     --op AdminDeleteTopic \
     --namespace $AB_NAMESPACE \
-    --topic 'pSM8tFoF' \
+    --topic 'fzDZxdCg' \
     > test.out 2>&1
 eval_tap $? 11 'AdminDeleteTopic' test.out
 
 #- 12 AdminBanTopicMembers
 # body param: body
-echo '{"userIds": ["DVqPgN8X", "1eLFyabu", "aBHhYEN3"]}' > $TEMP_JSON_INPUT
+echo '{"userIds": ["FCXsUq9U", "n5ztmHpH", "63ArMcOq"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminBanTopicMembers \
     --namespace $AB_NAMESPACE \
-    --topic 'o8Rsov9w' \
+    --topic 'j41jBi1v' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 12 'AdminBanTopicMembers' test.out
@@ -188,7 +188,7 @@ $CLI_EXE \
     --sn chat \
     --op AdminChannelTopicInfo \
     --namespace $AB_NAMESPACE \
-    --topic 'VUFQJJ1z' \
+    --topic 'gItY22h5' \
     > test.out 2>&1
 eval_tap $? 13 'AdminChannelTopicInfo' test.out
 
@@ -197,12 +197,12 @@ eval_tap 0 14 'AdminTopicChatHistory # SKIP deprecated' test.out
 
 #- 15 AdminSendChat
 # body param: body
-echo '{"message": "UjxFScdp"}' > $TEMP_JSON_INPUT
+echo '{"message": "kOX0oYVh"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminSendChat \
     --namespace $AB_NAMESPACE \
-    --topic 'bpQVc39y' \
+    --topic 'DgJDMMlK' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 15 'AdminSendChat' test.out
@@ -211,9 +211,9 @@ eval_tap $? 15 'AdminSendChat' test.out
 $CLI_EXE \
     --sn chat \
     --op AdminDeleteChat \
-    --chatId 'TAGOgOLb' \
+    --chatId 'np6vrRMn' \
     --namespace $AB_NAMESPACE \
-    --topic 'iL80nAc7' \
+    --topic '8oHuCRjK' \
     > test.out 2>&1
 eval_tap $? 16 'AdminDeleteChat' test.out
 
@@ -222,12 +222,12 @@ $CLI_EXE \
     --sn chat \
     --op AdminTopicMembers \
     --namespace $AB_NAMESPACE \
-    --topic 'pTnk3RgC' \
+    --topic 'EUhnb5aW' \
     --isBanned 'true' \
-    --isModerator 'false' \
-    --limit '0' \
-    --offset '9' \
-    --shardId 'kROpjWpi' \
+    --isModerator 'true' \
+    --limit '30' \
+    --offset '45' \
+    --shardId '7cL52ssb' \
     > test.out 2>&1
 eval_tap $? 17 'AdminTopicMembers' test.out
 
@@ -236,18 +236,18 @@ $CLI_EXE \
     --sn chat \
     --op AdminTopicShards \
     --namespace $AB_NAMESPACE \
-    --topic '59yJVpBH' \
+    --topic 'cuMczueB' \
     > test.out 2>&1
 eval_tap $? 18 'AdminTopicShards' test.out
 
 #- 19 AdminUnbanTopicMembers
 # body param: body
-echo '{"userIds": ["i5XPz6V5", "1SVajEbD", "FBkfwBxP"]}' > $TEMP_JSON_INPUT
+echo '{"userIds": ["4rE4hciC", "wtaFOWCO", "s8LFH7Vb"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminUnbanTopicMembers \
     --namespace $AB_NAMESPACE \
-    --topic 'zQDluwiX' \
+    --topic 'WvqWOZjC' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 19 'AdminUnbanTopicMembers' test.out
@@ -259,8 +259,8 @@ $CLI_EXE \
     --sn chat \
     --op AdminAddTopicMember \
     --namespace $AB_NAMESPACE \
-    --topic 'rm5Nu6kV' \
-    --userId 'vldjCyFP' \
+    --topic 'o0W63iHH' \
+    --userId 'lJmtMjzI' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 20 'AdminAddTopicMember' test.out
@@ -270,8 +270,8 @@ $CLI_EXE \
     --sn chat \
     --op AdminRemoveTopicMember \
     --namespace $AB_NAMESPACE \
-    --topic 'ZRQ3Wo8H' \
-    --userId 'FPvMjJtv' \
+    --topic 'PmYUgwyB' \
+    --userId 'ENPKEbHC' \
     > test.out 2>&1
 eval_tap $? 21 'AdminRemoveTopicMember' test.out
 
@@ -281,14 +281,14 @@ $CLI_EXE \
     --op AdminQueryTopic \
     --namespace $AB_NAMESPACE \
     --includeMembers 'false' \
-    --includePastMembers 'false' \
+    --includePastMembers 'true' \
     --includePastTopics 'false' \
-    --limit '28' \
-    --offset '10' \
-    --topic '["7uTYAOGf", "p9pnZnXx", "LrS1FNrK"]' \
-    --topicSubType 'NAMESPACE' \
+    --limit '19' \
+    --offset '43' \
+    --topic '["gBgSVeHB", "OZzuASVY", "89XkKUrj"]' \
+    --topicSubType 'CLAN' \
     --topicType 'PERSONAL' \
-    --userId '9vHhWuWG' \
+    --userId 'gxpjWQJv' \
     > test.out 2>&1
 eval_tap $? 22 'AdminQueryTopic' test.out
 
@@ -297,12 +297,12 @@ $CLI_EXE \
     --sn chat \
     --op AdminQueryUsersTopic \
     --namespace $AB_NAMESPACE \
-    --userId 'jtKMCpyj' \
+    --userId 'lUkdmI1r' \
     --includePastTopics 'false' \
-    --limit '54' \
-    --offset '88' \
-    --topicSubType 'SESSION' \
-    --topicType 'PERSONAL' \
+    --limit '24' \
+    --offset '72' \
+    --topicSubType 'PARTY' \
+    --topicType 'GROUP' \
     > test.out 2>&1
 eval_tap $? 23 'AdminQueryUsersTopic' test.out
 
@@ -319,20 +319,20 @@ $CLI_EXE \
     --sn chat \
     --op PublicTopicList \
     --namespace $AB_NAMESPACE \
-    --limit '56' \
-    --offset '22' \
-    --topicType 'RJU73EJk' \
+    --limit '19' \
+    --offset '61' \
+    --topicType 'ZmazfZi6' \
     > test.out 2>&1
 eval_tap $? 25 'PublicTopicList' test.out
 
 #- 26 PublicBanTopicMembers
 # body param: body
-echo '{"userIDs": ["p0fP4ZLb", "0wt6C5Ou", "azjJZqDO"]}' > $TEMP_JSON_INPUT
+echo '{"userIDs": ["XYuvQX98", "yO9Q7gms", "1iTjihbI"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op PublicBanTopicMembers \
     --namespace $AB_NAMESPACE \
-    --topic 'QOWUgt8s' \
+    --topic '2yu5r3t9' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 26 'PublicBanTopicMembers' test.out
@@ -342,10 +342,10 @@ $CLI_EXE \
     --sn chat \
     --op PublicChatHistory \
     --namespace $AB_NAMESPACE \
-    --topic 'LNaVIuyD' \
-    --limit '27' \
-    --order 'MX2aOjSP' \
-    --startCreatedAt '11' \
+    --topic 'prEGu1nu' \
+    --limit '36' \
+    --order 'O8KOkBHg' \
+    --startCreatedAt '86' \
     > test.out 2>&1
 eval_tap $? 27 'PublicChatHistory' test.out
 
@@ -353,44 +353,44 @@ eval_tap $? 27 'PublicChatHistory' test.out
 $CLI_EXE \
     --sn chat \
     --op PublicDeleteChat \
-    --chatId 'N459Kjri' \
+    --chatId 'lS9gsp0d' \
     --namespace $AB_NAMESPACE \
-    --topic 'HJWNiOgz' \
+    --topic 'OoHvSemo' \
     > test.out 2>&1
 eval_tap $? 28 'PublicDeleteChat' test.out
 
 #- 29 PublicMuteUser
 # body param: body
-echo '{"duration": 20, "userId": "BHIPqLB9"}' > $TEMP_JSON_INPUT
+echo '{"duration": 23, "userId": "VMFnQUkf"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op PublicMuteUser \
     --namespace $AB_NAMESPACE \
-    --topic 'z0oDnfoo' \
+    --topic 'EqgQxTTg' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 29 'PublicMuteUser' test.out
 
 #- 30 PublicUnbanTopicMembers
 # body param: body
-echo '{"userIDs": ["whIRdk5n", "d4Kkjxhh", "SlwNVos0"]}' > $TEMP_JSON_INPUT
+echo '{"userIDs": ["jbCETKVp", "kOK1z5qm", "QVdPqxam"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op PublicUnbanTopicMembers \
     --namespace $AB_NAMESPACE \
-    --topic 'ozmhnjZU' \
+    --topic 'gAY2xsaf' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 30 'PublicUnbanTopicMembers' test.out
 
 #- 31 PublicUnmuteUser
 # body param: body
-echo '{"userId": "HDr8oOQ4"}' > $TEMP_JSON_INPUT
+echo '{"userId": "xBFxlQ5Z"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op PublicUnmuteUser \
     --namespace $AB_NAMESPACE \
-    --topic 'bJpC8P60' \
+    --topic 'kgtZ1rGu' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 31 'PublicUnmuteUser' test.out
@@ -411,7 +411,7 @@ eval_tap $? 33 'AdminGetLogConfig' test.out
 
 #- 34 AdminPatchUpdateLogConfig
 # body param: body
-echo '{"internalAccessLogEnabled": true, "logLevel": "warning", "logLevelDB": "fatal", "slowQueryThreshold": 26, "socketLogEnabled": true}' > $TEMP_JSON_INPUT
+echo '{"internalAccessLogEnabled": true, "logLevel": "debug", "logLevelDB": "error", "slowQueryThreshold": 33, "socketLogEnabled": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminPatchUpdateLogConfig \
@@ -429,7 +429,7 @@ eval_tap $? 35 'AdminGetConfigV1' test.out
 
 #- 36 AdminUpdateConfigV1
 # body param: body
-echo '{"chatRateLimitBurst": 67, "chatRateLimitDuration": 29, "concurrentUsersLimit": 32, "enableClanChat": false, "enableManualTopicCreation": false, "enablePmSendPlatformId": true, "enableProfanityFilter": false, "filterAppName": "Wqw18tDS", "filterParam": "Wx2LTrBV", "filterType": "96rUNTzD", "generalRateLimitBurst": 46, "generalRateLimitDuration": 46, "maxChatMessageLength": 84, "shardCapacityLimit": 57, "shardDefaultLimit": 97, "shardHardLimit": 97, "spamChatBurst": 14, "spamChatDuration": 5, "spamMuteDuration": 68}' > $TEMP_JSON_INPUT
+echo '{"chatRateLimitBurst": 100, "chatRateLimitDuration": 42, "concurrentUsersLimit": 7, "enableClanChat": true, "enableManualTopicCreation": false, "enablePmSendPlatformId": false, "enableProfanityFilter": true, "filterAppName": "bNAQaCVi", "filterParam": "1KfoxwlA", "filterType": "qtbFIXAa", "generalRateLimitBurst": 29, "generalRateLimitDuration": 32, "maxChatMessageLength": 27, "shardCapacityLimit": 45, "shardDefaultLimit": 66, "shardHardLimit": 84, "spamChatBurst": 35, "spamChatDuration": 35, "spamMuteDuration": 1}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminUpdateConfigV1 \
@@ -467,7 +467,7 @@ eval_tap $? 39 'AdminGetInboxCategories' test.out
 
 #- 40 AdminAddInboxCategory
 # body param: body
-echo '{"enabled": true, "expiresIn": 35, "hook": {"driver": "8rKGgOc2", "params": {"dhoplWTr": {}, "gWK3Hi35": {}, "3ekgq06V": {}}}, "jsonSchema": {"PiLkECgM": {}, "ImpSnZ1m": {}, "K1bEft2p": {}}, "name": "TVYuVyt0", "saveInbox": true, "sendNotification": true}' > $TEMP_JSON_INPUT
+echo '{"enabled": false, "expiresIn": 24, "hook": {"driver": "OPMIExyd", "params": {"REQS3VYo": {}, "BvJ4ZaXN": {}, "SnvAWEm1": {}}}, "jsonSchema": {"tUc3Ckx8": {}, "Siowbmqf": {}, "14WHzrKj": {}}, "name": "xsWQSPjg", "saveInbox": false, "sendNotification": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminAddInboxCategory \
@@ -480,18 +480,18 @@ eval_tap $? 40 'AdminAddInboxCategory' test.out
 $CLI_EXE \
     --sn chat \
     --op AdminDeleteInboxCategory \
-    --category '5GetnoXd' \
+    --category 'Hi8AEGa8' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 41 'AdminDeleteInboxCategory' test.out
 
 #- 42 AdminUpdateInboxCategory
 # body param: body
-echo '{"enabled": false, "expiresIn": 10, "hook": {"driver": "J8ifIuv4", "params": {"Lrm6Tvjf": {}, "PgWjr7Cx": {}, "BuLU0unR": {}}}, "jsonSchema": {"F9MTRxxq": {}, "0B7MRhCs": {}, "iuU49OOZ": {}}, "saveInbox": false, "sendNotification": true}' > $TEMP_JSON_INPUT
+echo '{"enabled": true, "expiresIn": 49, "hook": {"driver": "yAiDrEUY", "params": {"W7H81sGx": {}, "T7X1G36p": {}, "bV7qrCzH": {}}}, "jsonSchema": {"skn2gNeb": {}, "8L0MltWV": {}, "tCuzIirE": {}}, "saveInbox": false, "sendNotification": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminUpdateInboxCategory \
-    --category 'iqfNFiyK' \
+    --category 'qDzxd2id' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -501,7 +501,7 @@ eval_tap $? 42 'AdminUpdateInboxCategory' test.out
 $CLI_EXE \
     --sn chat \
     --op AdminGetCategorySchema \
-    --category 'uByHO1Ni' \
+    --category 'yqYoYzJT' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 43 'AdminGetCategorySchema' test.out
@@ -518,7 +518,7 @@ eval_tap $? 44 'AdminListKafkaTopic' test.out
 $CLI_EXE \
     --sn chat \
     --op AdminDeleteInboxMessage \
-    --messageId 'YWWQZNMi' \
+    --messageId 'oNCjJbS8' \
     --namespace $AB_NAMESPACE \
     --force 'true' \
     > test.out 2>&1
@@ -530,21 +530,21 @@ $CLI_EXE \
     --op AdminGetInboxMessages \
     --namespace $AB_NAMESPACE \
     --activeOnly 'true' \
-    --endCreatedAt '42' \
-    --limit '12' \
-    --messageId '["LHFa3jCp", "fvWIYVBb", "LJI9TetO"]' \
-    --offset '49' \
-    --order 'L8BOwfCX' \
-    --scope 'USER' \
-    --startCreatedAt '86' \
-    --status 'DRAFT' \
-    --transient 'true' \
+    --endCreatedAt '13' \
+    --limit '11' \
+    --messageId '["BgVq5dkb", "WyICAS0b", "b4yVf323"]' \
+    --offset '17' \
+    --order 'XksVXQuj' \
+    --scope 'NAMESPACE' \
+    --startCreatedAt '49' \
+    --status 'UNSENT' \
+    --transient 'false' \
     > test.out 2>&1
 eval_tap $? 46 'AdminGetInboxMessages' test.out
 
 #- 47 AdminSaveInboxMessage
 # body param: body
-echo '{"category": "dTUP4kQf", "expiredAt": 2, "message": {"Mg4pqpTi": {}, "uTBVkhMu": {}, "7Q24FUDH": {}}, "scope": "NAMESPACE", "status": "SENT", "userIds": ["ChtRBCwX", "1qeH87Nx", "x1p5wHM1"]}' > $TEMP_JSON_INPUT
+echo '{"category": "lW7tgo43", "expiredAt": 18, "message": {"7VYuxr4V": {}, "YH4KTggB": {}, "mfsDpdBS": {}}, "scope": "NAMESPACE", "status": "DRAFT", "userIds": ["4IxYKBTe", "DvYroD4t", "y0oHel6K"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminSaveInboxMessage \
@@ -555,11 +555,11 @@ eval_tap $? 47 'AdminSaveInboxMessage' test.out
 
 #- 48 AdminUnsendInboxMessage
 # body param: body
-echo '{"userIds": ["tB8RBvVO", "j6iOgtuS", "Ja13MFfi"]}' > $TEMP_JSON_INPUT
+echo '{"userIds": ["yhbGOEBp", "0rP0w1op", "m4BhsN4a"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminUnsendInboxMessage \
-    --inbox 'pg036Kat' \
+    --inbox 'ooZ2yp82' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -569,22 +569,22 @@ eval_tap $? 48 'AdminUnsendInboxMessage' test.out
 $CLI_EXE \
     --sn chat \
     --op AdminGetInboxUsers \
-    --inbox 'llabXhV7' \
+    --inbox '5UVHFQzp' \
     --namespace $AB_NAMESPACE \
-    --limit '87' \
-    --offset '12' \
-    --status 'UNREAD' \
-    --userId 'qbijzFba' \
+    --limit '48' \
+    --offset '86' \
+    --status 'READ' \
+    --userId 'wybEAXnl' \
     > test.out 2>&1
 eval_tap $? 49 'AdminGetInboxUsers' test.out
 
 #- 50 AdminUpdateInboxMessage
 # body param: body
-echo '{"expiredAt": 63, "message": {"YilZ70lH": {}, "E5ZF0Y7M": {}, "b1vJcAE4": {}}, "scope": "USER", "userIds": ["waakH5Au", "Nz6h1EWS", "kckHj90g"]}' > $TEMP_JSON_INPUT
+echo '{"expiredAt": 98, "message": {"L1v3leoe": {}, "n2s6OZQs": {}, "10SsdfKr": {}}, "scope": "USER", "userIds": ["YGXuiuUY", "KQ4BRh9A", "SjowMkQf"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminUpdateInboxMessage \
-    --messageId '4S91O2gF' \
+    --messageId 'TXDrIPvW' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -596,7 +596,7 @@ echo '{}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminSendInboxMessage \
-    --messageId 'aAp0Lr85' \
+    --messageId 'prEdAgbT' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -607,7 +607,7 @@ $CLI_EXE \
     --sn chat \
     --op AdminGetInboxStats \
     --namespace $AB_NAMESPACE \
-    --messageId '["Rnpe6ofs", "ot3pFMPQ", "8P5RhkTB"]' \
+    --messageId '["A04VpHvS", "9pBxVj1Q", "QImvcAoS"]' \
     > test.out 2>&1
 eval_tap $? 52 'AdminGetInboxStats' test.out
 
@@ -615,7 +615,7 @@ eval_tap $? 52 'AdminGetInboxStats' test.out
 $CLI_EXE \
     --sn chat \
     --op AdminGetChatSnapshot \
-    --chatId 'bCVNOJzE' \
+    --chatId 'bfi13Jbk' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 53 'AdminGetChatSnapshot' test.out
@@ -624,7 +624,7 @@ eval_tap $? 53 'AdminGetChatSnapshot' test.out
 $CLI_EXE \
     --sn chat \
     --op AdminDeleteChatSnapshot \
-    --chatId 'CkaVxaPu' \
+    --chatId 'Wu1twVYi' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 54 'AdminDeleteChatSnapshot' test.out
@@ -634,19 +634,19 @@ $CLI_EXE \
     --sn chat \
     --op AdminProfanityQuery \
     --namespace $AB_NAMESPACE \
-    --filterMask 'xlLoeM1J' \
-    --includeChildren 'false' \
-    --limit '49' \
-    --offset '57' \
-    --parentId 'LoVEmYGC' \
-    --startWith 'JASE8CKv' \
-    --wordType 'lyivaBXv' \
+    --filterMask 'a1BUHSiA' \
+    --includeChildren 'true' \
+    --limit '5' \
+    --offset '94' \
+    --parentId 'rFADccdZ' \
+    --startWith '4FJxZ1vY' \
+    --wordType '4kicaVyR' \
     > test.out 2>&1
 eval_tap $? 55 'AdminProfanityQuery' test.out
 
 #- 56 AdminProfanityCreate
 # body param: body
-echo '{"falseNegative": ["aOwIJY6g", "B4eGY1gq", "Z9qBmF5T"], "falsePositive": ["kAc0kHKD", "XclGvA8j", "eRk4L3HN"], "word": "HJQ9Onsd", "wordType": "SGN5qMYK"}' > $TEMP_JSON_INPUT
+echo '{"falseNegative": ["nDyBnBQa", "Z1jXxnvv", "ocmdJXx0"], "falsePositive": ["0sSZgHeI", "yAOmRA8b", "g3TOJGHq"], "word": "64kzv0pe", "wordType": "giYpVRVm"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminProfanityCreate \
@@ -657,7 +657,7 @@ eval_tap $? 56 'AdminProfanityCreate' test.out
 
 #- 57 AdminProfanityCreateBulk
 # body param: body
-echo '{"dictionaries": [{"falseNegative": ["z17MoSkV", "HxS70dv7", "s9ee2aGE"], "falsePositive": ["PrRKYAAE", "BSaBz106", "DqsZildu"], "word": "LwW0pAWR", "wordType": "kpM1eOXu"}, {"falseNegative": ["IQSU09KA", "o8A9BKir", "5M7MK3K2"], "falsePositive": ["Hosslwc5", "0X9s8XUw", "afGqYXPL"], "word": "8U2NF4uf", "wordType": "UCLvOTtx"}, {"falseNegative": ["gJQ4LIHZ", "M8VmJYbG", "HuSBk0nn"], "falsePositive": ["072yiTol", "LqgoldY3", "xSjyCHxg"], "word": "2n4meJcE", "wordType": "5akRV3y7"}]}' > $TEMP_JSON_INPUT
+echo '{"dictionaries": [{"falseNegative": ["YxXdwKgC", "JNY3m92e", "T5l2H4AW"], "falsePositive": ["bZbIHK0r", "mEF0AHgX", "OxZsR45J"], "word": "Kpk7NRuM", "wordType": "O4g0mTUI"}, {"falseNegative": ["eo8QOEot", "2LMck8B4", "JJFP35Le"], "falsePositive": ["5zmmbmOL", "ZTpSUhOh", "yRdSlUQH"], "word": "iHAVHSwp", "wordType": "aXR701eC"}, {"falseNegative": ["BYcal7Ee", "a2KSEeiS", "U42ySwfg"], "falsePositive": ["caH0R9tU", "V63Q9cft", "D9bhQfUP"], "word": "LHOEOEJn", "wordType": "bh4nHIEX"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminProfanityCreateBulk \
@@ -679,8 +679,8 @@ $CLI_EXE \
     --sn chat \
     --op AdminProfanityGroup \
     --namespace $AB_NAMESPACE \
-    --limit '95' \
-    --offset '86' \
+    --limit '16' \
+    --offset '67' \
     > test.out 2>&1
 eval_tap $? 59 'AdminProfanityGroup' test.out
 
@@ -691,19 +691,19 @@ $CLI_EXE \
     --sn chat \
     --op AdminProfanityImport \
     --namespace $AB_NAMESPACE \
-    --action 'REPLACE' \
-    --showResult 'false' \
+    --action 'LEAVEOUT' \
+    --showResult 'true' \
     --upload file $TEMP_FILE_UPLOAD \
     > test.out 2>&1
 eval_tap $? 60 'AdminProfanityImport' test.out
 
 #- 61 AdminProfanityUpdate
 # body param: body
-echo '{"falseNegative": ["MaKOZ1mt", "9J9td7A6", "OBWFJ4c0"], "falsePositive": ["iWYqBDPN", "sBpcg7SW", "yv5rk77t"], "word": "UStNibLM", "wordType": "4NKesBq6"}' > $TEMP_JSON_INPUT
+echo '{"falseNegative": ["N6UUMjbe", "bC1uMtx0", "35S9D3mb"], "falsePositive": ["HCAbQ2fg", "cNo6M5rR", "d8jbwMU0"], "word": "vy42ExEk", "wordType": "SHxIRJvc"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn chat \
     --op AdminProfanityUpdate \
-    --id '4x2i7CGa' \
+    --id 'OjaIGBbJ' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -713,7 +713,7 @@ eval_tap $? 61 'AdminProfanityUpdate' test.out
 $CLI_EXE \
     --sn chat \
     --op AdminProfanityDelete \
-    --id 'cokgc0hn' \
+    --id 'ba0xRTuK' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 62 'AdminProfanityDelete' test.out
@@ -737,9 +737,9 @@ eval_tap $? 64 'PublicGetConfigV1' test.out
 $CLI_EXE \
     --sn chat \
     --op PublicGetChatSnapshot \
-    --chatId '7PT8dcbK' \
+    --chatId 'cYFV34Oh' \
     --namespace $AB_NAMESPACE \
-    --topic 'VGHlgmHW' \
+    --topic 'RTowbR1x' \
     > test.out 2>&1
 eval_tap $? 65 'PublicGetChatSnapshot' test.out
 

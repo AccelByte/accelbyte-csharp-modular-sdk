@@ -25,6 +25,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
     ///
     /// Update country-specific and country-group policy.
     /// </summary>
+    [Obsolete(DiagnosticId = "ab_deprecated_operation")]
     public class OldUpdatePolicy : AccelByte.Sdk.Core.Operation
     {
         #region Builder Part
@@ -82,6 +83,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
                 return op;
             }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             protected OldUpdatePolicy.Response InternalExecute(
                 string policyId
             )
@@ -124,6 +126,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
 
             public OldUpdatePolicyBuilder(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public OldUpdatePolicy.Response Execute(
                 string policyId
             )

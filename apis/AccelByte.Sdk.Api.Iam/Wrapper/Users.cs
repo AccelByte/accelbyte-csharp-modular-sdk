@@ -1387,6 +1387,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminDeleteUserRolesV3.AdminDeleteUserRolesV3Builder AdminDeleteUserRolesV3Op
         {
             get
@@ -1409,6 +1410,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminAddUserRoleV3.AdminAddUserRoleV3Builder AdminAddUserRoleV3Op
         {
             get
@@ -1420,6 +1422,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminDeleteUserRoleV3.AdminDeleteUserRoleV3Builder AdminDeleteUserRoleV3Op
         {
             get
@@ -1909,6 +1912,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public PublicLinkPlatformAccount.PublicLinkPlatformAccountBuilder PublicLinkPlatformAccountOp
         {
             get
@@ -4152,6 +4156,8 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminDeleteUserRolesV3.Response AdminDeleteUserRolesV3(AdminDeleteUserRolesV3 input)
         {
             var response = _sdk.RunRequest(input);
@@ -4168,6 +4174,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
         public AdminSaveUserRoleV3.Response AdminSaveUserRoleV3(AdminSaveUserRoleV3 input)
         {
             var response = _sdk.RunRequest(input);
@@ -4184,6 +4191,8 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminAddUserRoleV3.Response AdminAddUserRoleV3(AdminAddUserRoleV3 input)
         {
             var response = _sdk.RunRequest(input);
@@ -4200,6 +4209,9 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminDeleteUserRoleV3.Response AdminDeleteUserRoleV3(AdminDeleteUserRoleV3 input)
         {
             var response = _sdk.RunRequest(input);
@@ -4216,6 +4228,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
         public AdminGetUserStateByUserIdV3.Response AdminGetUserStateByUserIdV3(AdminGetUserStateByUserIdV3 input)
         {
             var response = _sdk.RunRequest(input);
@@ -4953,6 +4966,8 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public PublicLinkPlatformAccount.Response PublicLinkPlatformAccount(PublicLinkPlatformAccount input)
         {
             var response = _sdk.RunRequest(input);
@@ -4969,6 +4984,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
         public PublicForceLinkPlatformWithProgression.Response PublicForceLinkPlatformWithProgression(PublicForceLinkPlatformWithProgression input)
         {
             var response = _sdk.RunRequest(input);

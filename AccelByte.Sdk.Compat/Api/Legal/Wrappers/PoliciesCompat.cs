@@ -27,12 +27,14 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
 
         #region Compat Operation Builders
 
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class RetrievePoliciesBuilderCompat : RetrievePolicies.RetrievePoliciesAbstractBuilder<RetrievePoliciesBuilderCompat>
         {
             internal RetrievePoliciesBuilderCompat() : base() { }
 
             internal RetrievePoliciesBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public List<AccelByte.Sdk.Api.Legal.Model.RetrievePolicyResponse>? Execute(
                 string countryCode
             )
@@ -55,12 +57,14 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
             }
         }
 
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class OldUpdatePolicyBuilderCompat : OldUpdatePolicy.OldUpdatePolicyAbstractBuilder<OldUpdatePolicyBuilderCompat>
         {
             internal OldUpdatePolicyBuilderCompat() : base() { }
 
             internal OldUpdatePolicyBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public void Execute(
                 string policyId
             )
@@ -81,12 +85,14 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
             }
         }
 
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class OldSetDefaultPolicyBuilderCompat : OldSetDefaultPolicy.OldSetDefaultPolicyAbstractBuilder<OldSetDefaultPolicyBuilderCompat>
         {
             internal OldSetDefaultPolicyBuilderCompat() : base() { }
 
             internal OldSetDefaultPolicyBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public void Execute(
                 string policyId
             )
@@ -221,6 +227,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
         #endregion
 
         #region Operation Builders
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public RetrievePoliciesBuilderCompat RetrievePoliciesOp
         {
             get
@@ -229,6 +236,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                 return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldUpdatePolicyBuilderCompat OldUpdatePolicyOp
         {
             get
@@ -237,6 +245,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                 return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldSetDefaultPolicyBuilderCompat OldSetDefaultPolicyOp
         {
             get

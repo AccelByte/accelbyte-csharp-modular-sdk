@@ -56,18 +56,18 @@ $CLI_EXE \
     --sn challenge \
     --op AdminGetChallenges \
     --namespace $AB_NAMESPACE \
-    --keyword 'WoH9PvM6' \
-    --limit '10' \
-    --offset '34' \
-    --sortBy 'createdAt:asc' \
+    --keyword 'y0yNUai5' \
+    --limit '50' \
+    --offset '11' \
+    --sortBy 'updatedAt:desc' \
     --status 'RETIRED' \
-    --tags '["fodIz5CZ", "21lfCrE5", "SFLIJIbz"]' \
+    --tags '["vSIQrRoH", "CiVYXIep", "PEZ88T2z"]' \
     > test.out 2>&1
 eval_tap $? 2 'AdminGetChallenges' test.out
 
 #- 3 AdminCreateChallenge
 # body param: body
-echo '{"activeGoalsPerRotation": 53, "assignmentRule": "CUSTOM", "code": "ByKO41cn", "description": "ORDLriis", "endAfter": 59, "endDate": "1983-04-17T00:00:00Z", "goalsVisibility": "SHOWALL", "name": "PgUv5nSB", "randomizedPerRotation": false, "repeatAfter": 22, "resetConfig": {"resetDate": 25, "resetDay": 100, "resetTime": "butUJEFQ"}, "rotation": "WEEKLY", "startDate": "1993-01-19T00:00:00Z", "tags": ["2NvTMtN1", "MS0OHFFo", "YmVaTPUR"]}' > $TEMP_JSON_INPUT
+echo '{"activeGoalsPerRotation": 36, "assignmentRule": "UNSCHEDULED", "code": "ShB2VSKN", "description": "SjOeDxq7", "endAfter": 61, "endDate": "1971-02-06T00:00:00Z", "goalsVisibility": "PERIODONLY", "name": "EAN02AG4", "randomizedPerRotation": false, "repeatAfter": 73, "resetConfig": {"resetDate": 61, "resetDay": 38, "resetTime": "oa5u8Daa"}, "rotation": "DAILY", "startDate": "1976-10-21T00:00:00Z", "tags": ["tU9ntNuF", "hJVFug08", "SqE7RDsE"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn challenge \
     --op AdminCreateChallenge \
@@ -81,7 +81,7 @@ $CLI_EXE \
     --sn challenge \
     --op AdminGetItemReferences \
     --namespace $AB_NAMESPACE \
-    --itemId 'EB1L74nN' \
+    --itemId 'VjCKEQvd' \
     > test.out 2>&1
 eval_tap $? 4 'AdminGetItemReferences' test.out
 
@@ -90,9 +90,9 @@ $CLI_EXE \
     --sn challenge \
     --op AdminGetActiveChallenges \
     --namespace $AB_NAMESPACE \
-    --userId 'I4OHq0ZU' \
-    --limit '9' \
-    --offset '39' \
+    --userId 'awuX76px' \
+    --limit '89' \
+    --offset '31' \
     > test.out 2>&1
 eval_tap $? 5 'AdminGetActiveChallenges' test.out
 
@@ -100,18 +100,18 @@ eval_tap $? 5 'AdminGetActiveChallenges' test.out
 $CLI_EXE \
     --sn challenge \
     --op AdminGetChallenge \
-    --challengeCode 'h6EVGbWB' \
+    --challengeCode 'xCPwl18N' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 6 'AdminGetChallenge' test.out
 
 #- 7 AdminUpdateChallenge
 # body param: body
-echo '{"activeGoalsPerRotation": 16, "assignmentRule": "CUSTOM", "description": "Iey1GE40", "endAfter": 83, "endDate": "1981-10-06T00:00:00Z", "goalsVisibility": "PERIODONLY", "name": "1JDpsk00", "randomizedPerRotation": false, "repeatAfter": 100, "resetConfig": {"resetDate": 77, "resetDay": 73, "resetTime": "UynfRDMs"}, "rotation": "DAILY", "startDate": "1972-06-01T00:00:00Z", "tags": ["tAgJ5v6F", "eKvffxPW", "0rjdXBjY"]}' > $TEMP_JSON_INPUT
+echo '{"activeGoalsPerRotation": 77, "assignmentRule": "UNSCHEDULED", "description": "E7ijbMBU", "endAfter": 8, "endDate": "1992-08-02T00:00:00Z", "goalsVisibility": "SHOWALL", "name": "T4StkFe5", "randomizedPerRotation": false, "repeatAfter": 81, "resetConfig": {"resetDate": 63, "resetDay": 80, "resetTime": "RsypfEOt"}, "rotation": "NONE", "startDate": "1973-11-18T00:00:00Z", "tags": ["Ly8VIOAo", "EoslLp80", "j8L8hVyT"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn challenge \
     --op AdminUpdateChallenge \
-    --challengeCode 'MWof1ior' \
+    --challengeCode 'NaEulsEY' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -121,7 +121,7 @@ eval_tap $? 7 'AdminUpdateChallenge' test.out
 $CLI_EXE \
     --sn challenge \
     --op AdminDeleteChallenge \
-    --challengeCode 'r44FXdc6' \
+    --challengeCode 'KQaxRU37' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 8 'AdminDeleteChallenge' test.out
@@ -130,22 +130,22 @@ eval_tap $? 8 'AdminDeleteChallenge' test.out
 $CLI_EXE \
     --sn challenge \
     --op AdminGetGoals \
-    --challengeCode 'BwTgKGYT' \
+    --challengeCode 'rfewX5qz' \
     --namespace $AB_NAMESPACE \
-    --limit '42' \
-    --offset '1' \
-    --sortBy 'createdAt' \
-    --tags '["tlbfPzfY", "95h2NEMP", "41kfGrFz"]' \
+    --limit '39' \
+    --offset '93' \
+    --sortBy 'updatedAt:desc' \
+    --tags '["sxcbzgyP", "UG55tmbV", "CZTs6a2x"]' \
     > test.out 2>&1
 eval_tap $? 9 'AdminGetGoals' test.out
 
 #- 10 AdminCreateGoal
 # body param: body
-echo '{"code": "CrXSX387", "description": "UGElZL2x", "isActive": true, "name": "kBA2SAG7", "requirementGroups": [{"operator": "AND", "predicates": [{"id": "iUYG13YG", "matcher": "EQUAL", "parameterName": "qewD4Qsp", "parameterType": "USERACCOUNT", "statCycleId": "eTXEMiSo", "targetValue": 0.6165071955908681}, {"id": "XCEqPotm", "matcher": "GREATER_THAN_EQUAL", "parameterName": "Sr0ZkELA", "parameterType": "ACHIEVEMENT", "statCycleId": "tg0PGia9", "targetValue": 0.08754984965707968}, {"id": "qFRfJmO3", "matcher": "EQUAL", "parameterName": "24Zo1TdT", "parameterType": "STATISTIC_CYCLE", "statCycleId": "Lt01TVHg", "targetValue": 0.6778084681940618}]}, {"operator": "AND", "predicates": [{"id": "74qS2JLK", "matcher": "GREATER_THAN_EQUAL", "parameterName": "hTFRtJuI", "parameterType": "STATISTIC", "statCycleId": "OMhXAfnE", "targetValue": 0.8041290485425537}, {"id": "qZhUXIC8", "matcher": "GREATER_THAN", "parameterName": "xJrd3TCy", "parameterType": "ACHIEVEMENT", "statCycleId": "tB71WpmW", "targetValue": 0.7052036440231142}, {"id": "6GsdOGtZ", "matcher": "GREATER_THAN", "parameterName": "3z8V186I", "parameterType": "STATISTIC_CYCLE", "statCycleId": "iAuHB3Jt", "targetValue": 0.27584837017586894}]}, {"operator": "AND", "predicates": [{"id": "qeLw9Qc6", "matcher": "LESS_THAN_EQUAL", "parameterName": "k1oim9pH", "parameterType": "STATISTIC_CYCLE", "statCycleId": "Dgr9rA0O", "targetValue": 0.8344540425880844}, {"id": "sMzqvcGK", "matcher": "GREATER_THAN_EQUAL", "parameterName": "vvoodjcf", "parameterType": "STATISTIC_CYCLE", "statCycleId": "yJUrPBcY", "targetValue": 0.184274105140797}, {"id": "aQrweANQ", "matcher": "LESS_THAN", "parameterName": "zsNe3oMs", "parameterType": "STATISTIC_CYCLE", "statCycleId": "seJr2Oft", "targetValue": 0.08986549824453371}]}], "rewards": [{"itemId": "ZBxtfBcN", "itemName": "yClcQZ9a", "qty": 0.42279548175143644, "type": "STATISTIC"}, {"itemId": "ULt6ggRF", "itemName": "rjd0BoUI", "qty": 0.13518129133180556, "type": "STATISTIC"}, {"itemId": "3eIfhFnn", "itemName": "OhMzzmZx", "qty": 0.8120739141272391, "type": "STATISTIC"}], "schedule": {"endTime": "1993-06-28T00:00:00Z", "order": 21, "startTime": "1988-12-24T00:00:00Z"}, "tags": ["7Y3HHWAG", "WXgduaai", "Y9WFCW6q"]}' > $TEMP_JSON_INPUT
+echo '{"code": "FKfuhlWO", "description": "ohq5fw7N", "isActive": true, "name": "vg5eWTLW", "requirementGroups": [{"operator": "AND", "predicates": [{"id": "0C4Yi8jN", "matcher": "GREATER_THAN_EQUAL", "parameterName": "3t5xT4YF", "parameterType": "STATISTIC", "statCycleId": "PS5dYh4M", "targetValue": 0.16487535694411748}, {"id": "tPxs7art", "matcher": "EQUAL", "parameterName": "Cc7PF530", "parameterType": "STATISTIC", "statCycleId": "CbL8NK5s", "targetValue": 0.47598458818573164}, {"id": "Dvc5olWf", "matcher": "EQUAL", "parameterName": "yYjBfegR", "parameterType": "USERACCOUNT", "statCycleId": "FetYY0kx", "targetValue": 0.8851348089547174}]}, {"operator": "AND", "predicates": [{"id": "oMJRGS7I", "matcher": "EQUAL", "parameterName": "C6BASLcP", "parameterType": "USERACCOUNT", "statCycleId": "NmP9qV1V", "targetValue": 0.9933456512034917}, {"id": "522tAhDQ", "matcher": "LESS_THAN_EQUAL", "parameterName": "7rqZUWad", "parameterType": "STATISTIC", "statCycleId": "NFw0Y3It", "targetValue": 0.2540510111715374}, {"id": "UOYM4tFk", "matcher": "GREATER_THAN_EQUAL", "parameterName": "CyjP9PT7", "parameterType": "STATISTIC", "statCycleId": "unjc1QwW", "targetValue": 0.31895424197326117}]}, {"operator": "AND", "predicates": [{"id": "A0Ef6bV4", "matcher": "GREATER_THAN", "parameterName": "2L1uU5zK", "parameterType": "STATISTIC_CYCLE", "statCycleId": "bva3G5Yb", "targetValue": 0.5905750408968354}, {"id": "9vnn9QHY", "matcher": "GREATER_THAN", "parameterName": "CGR7vOHc", "parameterType": "USERACCOUNT", "statCycleId": "e32M4TcL", "targetValue": 0.04533650897148178}, {"id": "t63MMmik", "matcher": "GREATER_THAN_EQUAL", "parameterName": "zxIl0yeE", "parameterType": "STATISTIC", "statCycleId": "jR8b3hrU", "targetValue": 0.5731995951646978}]}], "rewards": [{"itemId": "CCouPLuf", "itemName": "ud0aitrE", "qty": 0.8976915407422694, "type": "ENTITLEMENT"}, {"itemId": "nfPBFYi6", "itemName": "avfaQJkA", "qty": 0.6673537740261242, "type": "STATISTIC"}, {"itemId": "AURF6NlP", "itemName": "AHMRXnCb", "qty": 0.4221024263333387, "type": "STATISTIC"}], "schedule": {"endTime": "1993-03-06T00:00:00Z", "order": 86, "startTime": "1985-06-26T00:00:00Z"}, "tags": ["X18GMrB3", "RLWuABi9", "ZKzue4Qf"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn challenge \
     --op AdminCreateGoal \
-    --challengeCode 'Re6PNSSk' \
+    --challengeCode 'rOQ4VDJG' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -155,20 +155,20 @@ eval_tap $? 10 'AdminCreateGoal' test.out
 $CLI_EXE \
     --sn challenge \
     --op AdminGetGoal \
-    --challengeCode 'EF5uz8w6' \
-    --code 'ZQzlghoH' \
+    --challengeCode 'HBchHuZV' \
+    --code '1Nbq5DXJ' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 11 'AdminGetGoal' test.out
 
 #- 12 AdminUpdateGoals
 # body param: body
-echo '{"description": "qWClMC2t", "isActive": true, "name": "NvMVfc13", "requirementGroups": [{"operator": "AND", "predicates": [{"id": "SYth8JmY", "matcher": "GREATER_THAN_EQUAL", "parameterName": "cI5W8jvL", "parameterType": "STATISTIC_CYCLE", "statCycleId": "QhDsRsah", "targetValue": 0.4520533516192978}, {"id": "kGmMxLmk", "matcher": "EQUAL", "parameterName": "N2bIFFUq", "parameterType": "ENTITLEMENT", "statCycleId": "LXUDgadi", "targetValue": 0.43760224401802883}, {"id": "SETCvx9a", "matcher": "LESS_THAN", "parameterName": "mOiua8Fm", "parameterType": "STATISTIC_CYCLE", "statCycleId": "qS13H2qI", "targetValue": 0.6786620742765035}]}, {"operator": "AND", "predicates": [{"id": "A12VaLSP", "matcher": "GREATER_THAN_EQUAL", "parameterName": "9JH2ebTo", "parameterType": "STATISTIC", "statCycleId": "7bdTyyun", "targetValue": 0.11699717128048914}, {"id": "frohsM3w", "matcher": "LESS_THAN", "parameterName": "OMxhIe5L", "parameterType": "STATISTIC", "statCycleId": "5tEHUh4u", "targetValue": 0.4610912337456261}, {"id": "dwDxwx2y", "matcher": "LESS_THAN", "parameterName": "vLl1koIH", "parameterType": "STATISTIC_CYCLE", "statCycleId": "QZghHIGU", "targetValue": 0.7911869855131888}]}, {"operator": "AND", "predicates": [{"id": "jyyrwQqR", "matcher": "LESS_THAN_EQUAL", "parameterName": "cNnVwBV3", "parameterType": "ENTITLEMENT", "statCycleId": "28Nq8GcA", "targetValue": 0.35445248294463905}, {"id": "in0lTRc6", "matcher": "EQUAL", "parameterName": "sqYXJygY", "parameterType": "USERACCOUNT", "statCycleId": "YqRvrZPB", "targetValue": 0.026337811662540456}, {"id": "HXb2hwE2", "matcher": "LESS_THAN_EQUAL", "parameterName": "daaRXPEa", "parameterType": "ENTITLEMENT", "statCycleId": "DRQ1CnXc", "targetValue": 0.8206849677203413}]}], "rewards": [{"itemId": "9phCDMfA", "itemName": "ef3CQKNK", "qty": 0.8148787092370772, "type": "STATISTIC"}, {"itemId": "TFNVmdVZ", "itemName": "Kq75jIrH", "qty": 0.17244935072684675, "type": "STATISTIC"}, {"itemId": "0LPCUjyg", "itemName": "7JjTENFR", "qty": 0.9143768971722422, "type": "ENTITLEMENT"}], "schedule": {"endTime": "1980-06-19T00:00:00Z", "order": 32, "startTime": "1975-04-24T00:00:00Z"}, "tags": ["FAWuMSrI", "w9AwUOvL", "VrMb57PS"]}' > $TEMP_JSON_INPUT
+echo '{"description": "6XeFXG9D", "isActive": false, "name": "YWMHMlgT", "requirementGroups": [{"operator": "AND", "predicates": [{"id": "FNpLdxgE", "matcher": "GREATER_THAN_EQUAL", "parameterName": "pXvDTV4Y", "parameterType": "STATISTIC_CYCLE", "statCycleId": "q0iN8nc2", "targetValue": 0.8275644401056803}, {"id": "CVFSWHfu", "matcher": "LESS_THAN", "parameterName": "NqkvzL0u", "parameterType": "USERACCOUNT", "statCycleId": "wL2BhfxM", "targetValue": 0.8041640166457081}, {"id": "EJmn31Au", "matcher": "LESS_THAN", "parameterName": "I1YHUaml", "parameterType": "ENTITLEMENT", "statCycleId": "CG4Wo9ap", "targetValue": 0.3644168287491252}]}, {"operator": "AND", "predicates": [{"id": "ppBxGHyg", "matcher": "GREATER_THAN", "parameterName": "RDQZMcj5", "parameterType": "STATISTIC", "statCycleId": "mvLpLU3e", "targetValue": 0.7264746084596896}, {"id": "MHVJXFE6", "matcher": "GREATER_THAN_EQUAL", "parameterName": "mWIRm3Yj", "parameterType": "USERACCOUNT", "statCycleId": "BpbvOxjZ", "targetValue": 0.26823132588827836}, {"id": "ka8QW2L3", "matcher": "GREATER_THAN_EQUAL", "parameterName": "jIQ6zCn5", "parameterType": "STATISTIC_CYCLE", "statCycleId": "uwPMvYbd", "targetValue": 0.698240105522324}]}, {"operator": "AND", "predicates": [{"id": "C4ffPeej", "matcher": "EQUAL", "parameterName": "xqc70JmL", "parameterType": "ACHIEVEMENT", "statCycleId": "kuAwxlDT", "targetValue": 0.9407593638955881}, {"id": "jn3dDwRo", "matcher": "LESS_THAN_EQUAL", "parameterName": "hyDUg5Mf", "parameterType": "ENTITLEMENT", "statCycleId": "yJ4r8TjM", "targetValue": 0.8459248592841156}, {"id": "JfGZaY3q", "matcher": "GREATER_THAN", "parameterName": "YrvJJVPh", "parameterType": "STATISTIC_CYCLE", "statCycleId": "vMVGvN2d", "targetValue": 0.3353253757595388}]}], "rewards": [{"itemId": "x8dLY4J9", "itemName": "JNrpP2fG", "qty": 0.19614355076319268, "type": "ENTITLEMENT"}, {"itemId": "hZqwu7nn", "itemName": "sd6909Yd", "qty": 0.3399639149544499, "type": "ENTITLEMENT"}, {"itemId": "IKo8CDVi", "itemName": "noFRhIPU", "qty": 0.6396375440966863, "type": "ENTITLEMENT"}], "schedule": {"endTime": "1983-05-25T00:00:00Z", "order": 99, "startTime": "1994-01-16T00:00:00Z"}, "tags": ["ivJaXZT8", "tbEa9t4X", "2LkMxQpR"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn challenge \
     --op AdminUpdateGoals \
-    --challengeCode '7MlwETxu' \
-    --code 'b2YV3bYW' \
+    --challengeCode 'M765AhrS' \
+    --code 'O87ZaNCt' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -178,8 +178,8 @@ eval_tap $? 12 'AdminUpdateGoals' test.out
 $CLI_EXE \
     --sn challenge \
     --op AdminDeleteGoal \
-    --challengeCode 'HrbIyxji' \
-    --code 'rLHlQYEF' \
+    --challengeCode 'e1uNznpo' \
+    --code 'aqU7Upzg' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 13 'AdminDeleteGoal' test.out
@@ -188,12 +188,12 @@ eval_tap $? 13 'AdminDeleteGoal' test.out
 $CLI_EXE \
     --sn challenge \
     --op AdminListSchedulesByGoal \
-    --challengeCode 'eIzSvSow' \
-    --code 'yOEOYGa5' \
+    --challengeCode 'AeUcQVhx' \
+    --code 'pRQkoSfL' \
     --namespace $AB_NAMESPACE \
-    --limit '53' \
-    --offset '22' \
-    --userId 'Gi2fiA0B' \
+    --limit '2' \
+    --offset '47' \
+    --userId 'EgomRrey' \
     > test.out 2>&1
 eval_tap $? 14 'AdminListSchedulesByGoal' test.out
 
@@ -201,10 +201,10 @@ eval_tap $? 14 'AdminListSchedulesByGoal' test.out
 $CLI_EXE \
     --sn challenge \
     --op AdminGetPeriods \
-    --challengeCode 'FzVoe0pZ' \
+    --challengeCode 'yPP5zn6o' \
     --namespace $AB_NAMESPACE \
-    --limit '94' \
-    --offset '39' \
+    --limit '56' \
+    --offset '68' \
     > test.out 2>&1
 eval_tap $? 15 'AdminGetPeriods' test.out
 
@@ -212,7 +212,7 @@ eval_tap $? 15 'AdminGetPeriods' test.out
 $CLI_EXE \
     --sn challenge \
     --op AdminRandomizeChallenge \
-    --challengeCode 'O4IQlLgh' \
+    --challengeCode 'WJ2gjvDk' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 16 'AdminRandomizeChallenge' test.out
@@ -221,12 +221,12 @@ eval_tap $? 16 'AdminRandomizeChallenge' test.out
 $CLI_EXE \
     --sn challenge \
     --op AdminListSchedules \
-    --challengeCode 'MugwxbWV' \
+    --challengeCode 'uO6XmV5D' \
     --namespace $AB_NAMESPACE \
-    --dateTime '1990-09-30T00:00:00Z' \
-    --limit '12' \
-    --offset '18' \
-    --userId 'BrWBXZF5' \
+    --dateTime '1982-05-10T00:00:00Z' \
+    --limit '80' \
+    --offset '100' \
+    --userId 'jlZgDcIt' \
     > test.out 2>&1
 eval_tap $? 17 'AdminListSchedules' test.out
 
@@ -234,18 +234,19 @@ eval_tap $? 17 'AdminListSchedules' test.out
 $CLI_EXE \
     --sn challenge \
     --op AdminDeleteTiedChallenge \
-    --challengeCode '35qezSij' \
+    --challengeCode 'IMppbnNl' \
     --namespace $AB_NAMESPACE \
+    --safeDelete 'v0m84o7B' \
     > test.out 2>&1
 eval_tap $? 18 'AdminDeleteTiedChallenge' test.out
 
 #- 19 AdminUpdateTiedChallengeSchedule
 # body param: body
-echo '{"action": "ACCELERATE", "endDate": "1992-02-21T00:00:00Z"}' > $TEMP_JSON_INPUT
+echo '{"action": "STOP", "endDate": "1993-09-02T00:00:00Z"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn challenge \
     --op AdminUpdateTiedChallengeSchedule \
-    --challengeCode 'i29Vt58V' \
+    --challengeCode '1CzFN0qr' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -261,7 +262,7 @@ eval_tap $? 20 'AdminGetAssignmentPlugin' test.out
 
 #- 21 AdminUpdateAssignmentPlugin
 # body param: body
-echo '{"appName": "dyh0x1pL", "extendType": "CUSTOM", "grpcServerAddress": "CKwgSECw"}' > $TEMP_JSON_INPUT
+echo '{"appName": "MMPWTnS2", "extendType": "APP", "grpcServerAddress": "cbb6s9R2"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn challenge \
     --op AdminUpdateAssignmentPlugin \
@@ -272,7 +273,7 @@ eval_tap $? 21 'AdminUpdateAssignmentPlugin' test.out
 
 #- 22 AdminCreateAssignmentPlugin
 # body param: body
-echo '{"appName": "REL2fVp3", "extendType": "CUSTOM", "grpcServerAddress": "klei1Av5"}' > $TEMP_JSON_INPUT
+echo '{"appName": "pZyiFoCn", "extendType": "CUSTOM", "grpcServerAddress": "RpiodHOd"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn challenge \
     --op AdminCreateAssignmentPlugin \
@@ -291,20 +292,20 @@ eval_tap $? 23 'AdminDeleteAssignmentPlugin' test.out
 
 #- 24 AdminEvaluateProgress
 # body param: body
-echo '{"userIds": ["oh7bPqrI", "rafgaesN", "3zAcdIYK"]}' > $TEMP_JSON_INPUT
+echo '{"userIds": ["Zo9bO0hP", "2ICv9N6o", "VdNtK7Ec"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn challenge \
     --op AdminEvaluateProgress \
     --namespace $AB_NAMESPACE \
-    --challengeCode '["HDAXME6r", "a8JeFhBB", "s23E5rOF"]' \
-    --includeOneTimeEvent 'cp00cemV' \
+    --challengeCode '["C59gyC17", "ari64M4j", "Vy7ZtdTB"]' \
+    --includeOneTimeEvent '2NOJPOCr' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 24 'AdminEvaluateProgress' test.out
 
 #- 25 AdminClaimUsersRewards
 # body param: body
-echo '[{"rewardIds": ["YY5ST4ja", "aJUVI8QB", "Ne69iK6g"], "userId": "HWiMn9tB"}, {"rewardIds": ["pTAmByGv", "VAmWsdg6", "cvojeZSC"], "userId": "QsbiQt44"}, {"rewardIds": ["RuJUbaUX", "Dci9Rs5i", "Tx8DM9wC"], "userId": "36JEAH7d"}]' > $TEMP_JSON_INPUT
+echo '[{"rewardIds": ["xXcCXEtq", "umqGf8ho", "Zyn3abIb"], "userId": "8qTSsMDV"}, {"rewardIds": ["nWUw1OS2", "vwAkGmFb", "I7fJEjLp"], "userId": "bJSasOkD"}, {"rewardIds": ["CAEJbFk5", "O6sb5d1O", "lj3Jbx8n"], "userId": "RQIUWV4P"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn challenge \
     --op AdminClaimUsersRewards \
@@ -315,13 +316,13 @@ eval_tap $? 25 'AdminClaimUsersRewards' test.out
 
 #- 26 AdminClaimUserRewardsByGoalCode
 # body param: body
-echo '{"goalCode": "eo6rmtCN"}' > $TEMP_JSON_INPUT
+echo '{"goalCode": "q6bRgg4M"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn challenge \
     --op AdminClaimUserRewardsByGoalCode \
-    --challengeCode 'kjUdI0Rs' \
+    --challengeCode 'TRqEwjdZ' \
     --namespace $AB_NAMESPACE \
-    --userId 'eIqxGGd2' \
+    --userId 'EoziuMc6' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 26 'AdminClaimUserRewardsByGoalCode' test.out
@@ -330,14 +331,14 @@ eval_tap $? 26 'AdminClaimUserRewardsByGoalCode' test.out
 $CLI_EXE \
     --sn challenge \
     --op AdminGetUserProgression \
-    --challengeCode 'EGkXQ8zp' \
+    --challengeCode 'D9gieBZg' \
     --namespace $AB_NAMESPACE \
-    --userId 'nVEIRXlZ' \
-    --dateTime '1979-05-03T00:00:00Z' \
-    --goalCode 'JTEFj5YY' \
-    --limit '51' \
-    --offset '97' \
-    --tags '["HLsqsQU7", "HYAbztq7", "uRsdfIEm"]' \
+    --userId 'pQNk2VGK' \
+    --dateTime '1996-12-14T00:00:00Z' \
+    --goalCode 'W1aNsAT9' \
+    --limit '0' \
+    --offset '40' \
+    --tags '["ocIIx3uE", "Rmke5JJv", "lheUtRim"]' \
     > test.out 2>&1
 eval_tap $? 27 'AdminGetUserProgression' test.out
 
@@ -346,24 +347,24 @@ $CLI_EXE \
     --sn challenge \
     --op AdminGetUserRewards \
     --namespace $AB_NAMESPACE \
-    --userId 'TV6oPqYw' \
-    --challengeCode 'fj98nQKt' \
-    --goalProgressionId 'qEOSUA3o' \
-    --limit '96' \
-    --offset '52' \
-    --sortBy 'updatedAt:desc' \
-    --status 'CLAIMED' \
+    --userId 'ivaovIPw' \
+    --challengeCode 'fgie2DAK' \
+    --goalProgressionId 'nx1lGDMc' \
+    --limit '16' \
+    --offset '14' \
+    --sortBy 'createdAt:desc' \
+    --status 'UNCLAIMED' \
     > test.out 2>&1
 eval_tap $? 28 'AdminGetUserRewards' test.out
 
 #- 29 AdminClaimUserRewards
 # body param: body
-echo '{"rewardIDs": ["dFyDnXe5", "iR7N7MEJ", "jssldWby"]}' > $TEMP_JSON_INPUT
+echo '{"rewardIDs": ["8565C8YN", "HOz10jRI", "8a6ATBqJ"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn challenge \
     --op AdminClaimUserRewards \
     --namespace $AB_NAMESPACE \
-    --userId 'MS0wZ4VR' \
+    --userId 'UOse7Dec' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 29 'AdminClaimUserRewards' test.out
@@ -373,12 +374,12 @@ $CLI_EXE \
     --sn challenge \
     --op GetChallenges \
     --namespace $AB_NAMESPACE \
-    --keyword 'rtgVGdCB' \
-    --limit '93' \
-    --offset '89' \
-    --sortBy 'name:asc' \
-    --status 'RETIRED' \
-    --tags '["yuCd2y9z", "tjSYBQoi", "gc4IKwUa"]' \
+    --keyword 'iyjLHd6i' \
+    --limit '29' \
+    --offset '30' \
+    --sortBy 'code:desc' \
+    --status 'TIED' \
+    --tags '["oqrPZk2o", "kMrKdjNX", "wAGnXH9L"]' \
     > test.out 2>&1
 eval_tap $? 30 'GetChallenges' test.out
 
@@ -386,12 +387,12 @@ eval_tap $? 30 'GetChallenges' test.out
 $CLI_EXE \
     --sn challenge \
     --op PublicGetScheduledGoals \
-    --challengeCode 'PvKHG6FC' \
+    --challengeCode 'otxnnWym' \
     --namespace $AB_NAMESPACE \
-    --limit '73' \
-    --offset '25' \
-    --sortBy 'updatedAt' \
-    --tags '["oCN4SkYa", "zDEjlfKq", "HAjkGnYn"]' \
+    --limit '79' \
+    --offset '61' \
+    --sortBy 'createdAt:asc' \
+    --tags '["OlaXTHhr", "or3KPMhP", "e55kd77Y"]' \
     > test.out 2>&1
 eval_tap $? 31 'PublicGetScheduledGoals' test.out
 
@@ -399,11 +400,11 @@ eval_tap $? 31 'PublicGetScheduledGoals' test.out
 $CLI_EXE \
     --sn challenge \
     --op PublicListSchedulesByGoal \
-    --challengeCode 'QgL3zfrH' \
-    --code 'aLxz6lp1' \
+    --challengeCode '5BjMyjmE' \
+    --code 'X1b1ZJPY' \
     --namespace $AB_NAMESPACE \
-    --limit '89' \
-    --offset '3' \
+    --limit '25' \
+    --offset '94' \
     > test.out 2>&1
 eval_tap $? 32 'PublicListSchedulesByGoal' test.out
 
@@ -411,21 +412,21 @@ eval_tap $? 32 'PublicListSchedulesByGoal' test.out
 $CLI_EXE \
     --sn challenge \
     --op PublicListSchedules \
-    --challengeCode '7fFKQFac' \
+    --challengeCode 'HE9mgkh7' \
     --namespace $AB_NAMESPACE \
-    --dateTime '1999-01-13T00:00:00Z' \
-    --limit '51' \
-    --offset '22' \
+    --dateTime '1994-11-25T00:00:00Z' \
+    --limit '31' \
+    --offset '1' \
     > test.out 2>&1
 eval_tap $? 33 'PublicListSchedules' test.out
 
 #- 34 PublicClaimUserRewardsByGoalCode
 # body param: body
-echo '{"goalCode": "Pm0TwJwK"}' > $TEMP_JSON_INPUT
+echo '{"goalCode": "ZTbewnxL"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn challenge \
     --op PublicClaimUserRewardsByGoalCode \
-    --challengeCode 'ufJdeNOJ' \
+    --challengeCode 'uzHdGgwF' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -436,8 +437,8 @@ $CLI_EXE \
     --sn challenge \
     --op EvaluateMyProgress \
     --namespace $AB_NAMESPACE \
-    --challengeCode '["dR13YI6j", "KV1gj7Q4", "HE7oy2Z6"]' \
-    --includeOneTimeEvent 'jqKyqhV8' \
+    --challengeCode '["pNiyi23Y", "7fASfsxw", "inI2UP2r"]' \
+    --includeOneTimeEvent 'OU6IoD61' \
     > test.out 2>&1
 eval_tap $? 35 'EvaluateMyProgress' test.out
 
@@ -445,13 +446,13 @@ eval_tap $? 35 'EvaluateMyProgress' test.out
 $CLI_EXE \
     --sn challenge \
     --op PublicGetUserProgression \
-    --challengeCode 'srgsIG1Y' \
+    --challengeCode 'ji3Ya1Nu' \
     --namespace $AB_NAMESPACE \
-    --dateTime '1998-10-15T00:00:00Z' \
-    --goalCode 'vU7LkOWI' \
-    --limit '17' \
-    --offset '92' \
-    --tags '["jixA3cMw", "8doprHiA", "rtdcDNlo"]' \
+    --dateTime '1994-03-29T00:00:00Z' \
+    --goalCode 'Y097YCPw' \
+    --limit '66' \
+    --offset '11' \
+    --tags '["LC3K6jkj", "Y3ehBHbx", "4EQcsHZY"]' \
     > test.out 2>&1
 eval_tap $? 36 'PublicGetUserProgression' test.out
 
@@ -459,13 +460,13 @@ eval_tap $? 36 'PublicGetUserProgression' test.out
 $CLI_EXE \
     --sn challenge \
     --op PublicGetPastUserProgression \
-    --challengeCode '888OztmU' \
-    --index '31' \
+    --challengeCode 'H0sGhjSK' \
+    --index '14' \
     --namespace $AB_NAMESPACE \
-    --goalCode 'TK3sBn3H' \
-    --limit '53' \
-    --offset '47' \
-    --tags '["r9ipBk6F", "HAcoxBot", "lGH6mcrf"]' \
+    --goalCode '2R3EjGnW' \
+    --limit '41' \
+    --offset '33' \
+    --tags '["4adar02p", "JQuAk9lu", "RHUrrO2b"]' \
     > test.out 2>&1
 eval_tap $? 37 'PublicGetPastUserProgression' test.out
 
@@ -474,18 +475,18 @@ $CLI_EXE \
     --sn challenge \
     --op PublicGetUserRewards \
     --namespace $AB_NAMESPACE \
-    --challengeCode 'eGTywDYV' \
-    --goalProgressionId 'CZMfazsm' \
-    --limit '22' \
-    --offset '76' \
-    --sortBy 'updatedAt:asc' \
-    --status 'UNCLAIMED' \
+    --challengeCode '3G3opT85' \
+    --goalProgressionId 'zLrL8CSO' \
+    --limit '100' \
+    --offset '37' \
+    --sortBy 'updatedAt:desc' \
+    --status 'CLAIMED' \
     > test.out 2>&1
 eval_tap $? 38 'PublicGetUserRewards' test.out
 
 #- 39 PublicClaimUserRewards
 # body param: body
-echo '{"rewardIDs": ["RNbbf8Hm", "LD4jmYtR", "te3oQtqi"]}' > $TEMP_JSON_INPUT
+echo '{"rewardIDs": ["f44OcKWM", "7o0bKj4V", "UikQ2cDg"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn challenge \
     --op PublicClaimUserRewards \

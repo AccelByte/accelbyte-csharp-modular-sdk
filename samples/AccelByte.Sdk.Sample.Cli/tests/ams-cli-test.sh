@@ -75,7 +75,7 @@ eval_tap $? 4 'AdminAccountGet' test.out
 
 #- 5 AdminAccountCreate
 # body param: body
-echo '{"name": "qemvD2MJ"}' > $TEMP_JSON_INPUT
+echo '{"name": "FvuyCn9i"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ams \
     --op AdminAccountCreate \
@@ -94,7 +94,7 @@ eval_tap $? 6 'AdminAccountLinkTokenGet' test.out
 
 #- 7 AdminAccountLink
 # body param: body
-echo '{"token": "OJXzidw0"}' > $TEMP_JSON_INPUT
+echo '{"token": "ZXIsfxgD"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ams \
     --op AdminAccountLink \
@@ -108,20 +108,20 @@ $CLI_EXE \
     --sn ams \
     --op ArtifactGet \
     --namespace $AB_NAMESPACE \
-    --artifactType '7Yh9kMQS' \
-    --count '421' \
-    --endDate 'oC7M04dx' \
-    --fleetID 'F9g0cg8r' \
-    --imageID '6B1PijZr' \
-    --maxSize '0' \
-    --minSize '72' \
-    --offset '20' \
-    --region 'KFilEyVE' \
-    --serverId 'riW5ue6c' \
-    --sortBy 'HEsfCMBG' \
-    --sortDirection 'asc' \
-    --startDate 'eeznFHeD' \
-    --status 'XE8gGXYd' \
+    --artifactType 'MIGIGNJh' \
+    --count '109' \
+    --endDate '30nsaMj4' \
+    --fleetID 'IBIQprMt' \
+    --imageID 'kq26hFbj' \
+    --maxSize '57' \
+    --minSize '52' \
+    --offset '9' \
+    --region 'B7eAxyHx' \
+    --serverId 'vyUuhFFB' \
+    --sortBy 'y7ACUqEb' \
+    --sortDirection 'desc' \
+    --startDate 'mBlZ2enE' \
+    --status 'XKSNqL9L' \
     > test.out 2>&1
 eval_tap $? 8 'ArtifactGet' test.out
 
@@ -130,9 +130,9 @@ $CLI_EXE \
     --sn ams \
     --op ArtifactBulkDelete \
     --namespace $AB_NAMESPACE \
-    --artifactType 'OuRhIBK4' \
-    --fleetId 'DWT01ujQ' \
-    --uploadedBefore '1998-08-02' \
+    --artifactType 'qjB28wGd' \
+    --fleetId 'IiZT6gBT' \
+    --uploadedBefore '1982-11-06' \
     > test.out 2>&1
 eval_tap $? 9 'ArtifactBulkDelete' test.out
 
@@ -148,7 +148,7 @@ eval_tap $? 10 'ArtifactUsageGet' test.out
 $CLI_EXE \
     --sn ams \
     --op ArtifactDelete \
-    --artifactID '8nbYXGtX' \
+    --artifactID '5gMa7XSF' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 11 'ArtifactDelete' test.out
@@ -157,7 +157,7 @@ eval_tap $? 11 'ArtifactDelete' test.out
 $CLI_EXE \
     --sn ams \
     --op ArtifactGetURL \
-    --artifactID '2uHgIcBN' \
+    --artifactID 'fbQfhEUu' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 12 'ArtifactGetURL' test.out
@@ -167,18 +167,18 @@ $CLI_EXE \
     --sn ams \
     --op DevelopmentServerConfigurationList \
     --namespace $AB_NAMESPACE \
-    --count '453' \
-    --imageId 'iKvmHTDH' \
-    --name 'woY6qg5s' \
-    --offset '96' \
-    --sortBy 'created_at' \
-    --sortDirection 'asc' \
+    --count '74' \
+    --imageId 'FRX320IC' \
+    --name 'l0NUF9oX' \
+    --offset '12' \
+    --sortBy 'name' \
+    --sortDirection 'desc' \
     > test.out 2>&1
 eval_tap $? 13 'DevelopmentServerConfigurationList' test.out
 
 #- 14 DevelopmentServerConfigurationCreate
 # body param: body
-echo '{"commandLineArguments": "zdWUWwbR", "expiresAt": "1974-01-14T00:00:00Z", "imageId": "gT6Y6H2l", "name": "oemE1JUv"}' > $TEMP_JSON_INPUT
+echo '{"commandLineArguments": "UUGNWi9W", "expiresAt": "1975-08-15T00:00:00Z", "imageId": "SKnb1ivJ", "name": "cQogNk2g"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ams \
     --op DevelopmentServerConfigurationCreate \
@@ -191,7 +191,7 @@ eval_tap $? 14 'DevelopmentServerConfigurationCreate' test.out
 $CLI_EXE \
     --sn ams \
     --op DevelopmentServerConfigurationGet \
-    --developmentServerConfigID 'aNNX9T5B' \
+    --developmentServerConfigID '0jh5NAPh' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 15 'DevelopmentServerConfigurationGet' test.out
@@ -200,18 +200,18 @@ eval_tap $? 15 'DevelopmentServerConfigurationGet' test.out
 $CLI_EXE \
     --sn ams \
     --op DevelopmentServerConfigurationDelete \
-    --developmentServerConfigID 'mq8ZtiVT' \
+    --developmentServerConfigID 'UpW0USuJ' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 16 'DevelopmentServerConfigurationDelete' test.out
 
 #- 17 DevelopmentServerConfigurationPatch
 # body param: body
-echo '{"commandLineArguments": "U0JRCowy", "expiresAt": "1987-08-17T00:00:00Z"}' > $TEMP_JSON_INPUT
+echo '{"commandLineArguments": "6EM1Fcaa", "expiresAt": "1995-04-28T00:00:00Z"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ams \
     --op DevelopmentServerConfigurationPatch \
-    --developmentServerConfigID 'BoVrTfAN' \
+    --developmentServerConfigID 'QNHHFy9S' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -223,18 +223,18 @@ $CLI_EXE \
     --op FleetList \
     --namespace $AB_NAMESPACE \
     --active 'true' \
-    --count '5' \
-    --name '7QgGqraI' \
-    --offset '44' \
-    --region 'xkMo8n4e' \
-    --sortBy 'active' \
-    --sortDirection 'desc' \
+    --count '54' \
+    --name 'fAq50lFR' \
+    --offset '11' \
+    --region 'AulrFEya' \
+    --sortBy 'name' \
+    --sortDirection 'asc' \
     > test.out 2>&1
 eval_tap $? 18 'FleetList' test.out
 
 #- 19 FleetCreate
 # body param: body
-echo '{"active": false, "claimKeys": ["fchMy7ti", "5CuYza4F", "4P8TaytD"], "dsHostConfiguration": {"instanceId": "JGtkuM8A", "serversPerVm": 64}, "fallbackFleet": "pt4Xu6V9", "hibernateAfterPeriod": "QBkV1tGa", "imageDeploymentProfile": {"commandLine": "cr7wDmCD", "imageId": "v3TcvoLD", "portConfigurations": [{"name": "LgpC350h", "protocol": "hpHfufUM"}, {"name": "D3PbDp0b", "protocol": "4wtpbz0n"}, {"name": "TPpGl4fB", "protocol": "Ez6vuTad"}], "timeout": {"claim": 75, "creation": 76, "drain": 40, "session": 53, "unresponsive": 22}}, "name": "XLWSW3WL", "onDemand": true, "regions": [{"bufferSize": 99, "dynamicBuffer": true, "maxServerCount": 9, "minServerCount": 53, "region": "gLbWc0Bs"}, {"bufferSize": 35, "dynamicBuffer": true, "maxServerCount": 41, "minServerCount": 27, "region": "G1tfYh0x"}, {"bufferSize": 40, "dynamicBuffer": false, "maxServerCount": 94, "minServerCount": 71, "region": "qPY7WzPl"}], "samplingRules": {"coredumps": {"crashed": {"collect": true, "percentage": 81}}, "logs": {"crashed": {"collect": false, "percentage": 1}, "success": {"collect": false, "percentage": 100}, "unclaimed": {"collect": true, "percentage": 23}}}}' > $TEMP_JSON_INPUT
+echo '{"active": true, "claimKeys": ["8zfdIuPz", "iJNW4DGA", "0RIg7O9Q"], "dsHostConfiguration": {"instanceId": "zLrY841h", "serversPerVm": 13}, "fallbackFleet": "83vK5DfY", "hibernateAfterPeriod": "2JnQIeoA", "imageDeploymentProfile": {"commandLine": "9IsjV1Lu", "imageId": "d31HKVPq", "portConfigurations": [{"name": "FaBXHcIv", "protocol": "PWNsVHgH"}, {"name": "rLs3BTDp", "protocol": "w3GUaYeW"}, {"name": "V1vT0edC", "protocol": "17K9xTMS"}], "timeout": {"claim": 36, "creation": 54, "drain": 96, "session": 61, "unresponsive": 70}}, "name": "6laJqW3R", "onDemand": true, "regions": [{"bufferSize": 94, "dynamicBuffer": true, "maxServerCount": 25, "minServerCount": 16, "region": "jvN1L2Mb"}, {"bufferSize": 65, "dynamicBuffer": true, "maxServerCount": 25, "minServerCount": 47, "region": "tsHs2bpg"}, {"bufferSize": 18, "dynamicBuffer": false, "maxServerCount": 7, "minServerCount": 49, "region": "0olobhTz"}], "samplingRules": {"coredumps": {"crashed": {"collect": false, "percentage": 24}}, "logs": {"crashed": {"collect": false, "percentage": 90}, "success": {"collect": false, "percentage": 98}, "unclaimed": {"collect": false, "percentage": 69}}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ams \
     --op FleetCreate \
@@ -245,7 +245,7 @@ eval_tap $? 19 'FleetCreate' test.out
 
 #- 20 BulkFleetDelete
 # body param: body
-echo '{"fleetIds": ["8Gf8Z88x", "h0uJ7f7D", "sRpyBURo"]}' > $TEMP_JSON_INPUT
+echo '{"fleetIds": ["LkHvwMwo", "9HDA62pJ", "2Jm3fpvH"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ams \
     --op BulkFleetDelete \
@@ -258,18 +258,18 @@ eval_tap $? 20 'BulkFleetDelete' test.out
 $CLI_EXE \
     --sn ams \
     --op FleetGet \
-    --fleetID 'RL87eSEo' \
+    --fleetID '9PZxRKFj' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 21 'FleetGet' test.out
 
 #- 22 FleetUpdate
 # body param: body
-echo '{"active": true, "claimKeys": ["ZTVQ45gD", "UI42Ces7", "oJFmmXNL"], "dsHostConfiguration": {"instanceId": "lByDKmQl", "serversPerVm": 100}, "fallbackFleet": "uYASP3m7", "hibernateAfterPeriod": "CzVtIdA2", "imageDeploymentProfile": {"commandLine": "Qwi9iIEX", "imageId": "IRN1RxCC", "portConfigurations": [{"name": "lndL4Pd9", "protocol": "RTOJxRZx"}, {"name": "UNfeLVMy", "protocol": "IVDdaHng"}, {"name": "CtrRWeFQ", "protocol": "We8mCeGe"}], "timeout": {"claim": 41, "creation": 57, "drain": 83, "session": 32, "unresponsive": 84}}, "name": "oDs3KfyL", "onDemand": true, "regions": [{"bufferSize": 35, "dynamicBuffer": true, "maxServerCount": 24, "minServerCount": 45, "region": "0Ni2XiHF"}, {"bufferSize": 46, "dynamicBuffer": true, "maxServerCount": 62, "minServerCount": 87, "region": "Xs7L0fII"}, {"bufferSize": 95, "dynamicBuffer": true, "maxServerCount": 18, "minServerCount": 74, "region": "oF5j6qqW"}], "samplingRules": {"coredumps": {"crashed": {"collect": false, "percentage": 48}}, "logs": {"crashed": {"collect": true, "percentage": 77}, "success": {"collect": true, "percentage": 72}, "unclaimed": {"collect": false, "percentage": 87}}}}' > $TEMP_JSON_INPUT
+echo '{"active": true, "claimKeys": ["lnKLJJlz", "DrWbQX0R", "bZvKP3i2"], "dsHostConfiguration": {"instanceId": "XJmeOehm", "serversPerVm": 56}, "fallbackFleet": "PRybUP77", "hibernateAfterPeriod": "nh0vRiqQ", "imageDeploymentProfile": {"commandLine": "qspH3tmm", "imageId": "dYkLCPAq", "portConfigurations": [{"name": "vCvu0tN4", "protocol": "mIbCR8le"}, {"name": "eLsNWyFe", "protocol": "RBFKvher"}, {"name": "KzN0T7DF", "protocol": "Z3H35ZTx"}], "timeout": {"claim": 34, "creation": 99, "drain": 6, "session": 12, "unresponsive": 1}}, "name": "tGiWh8fJ", "onDemand": true, "regions": [{"bufferSize": 57, "dynamicBuffer": true, "maxServerCount": 21, "minServerCount": 55, "region": "pNT7Wjkc"}, {"bufferSize": 92, "dynamicBuffer": false, "maxServerCount": 82, "minServerCount": 50, "region": "wDR5TeMC"}, {"bufferSize": 83, "dynamicBuffer": true, "maxServerCount": 55, "minServerCount": 93, "region": "VDZz2R9o"}], "samplingRules": {"coredumps": {"crashed": {"collect": false, "percentage": 82}}, "logs": {"crashed": {"collect": true, "percentage": 18}, "success": {"collect": true, "percentage": 48}, "unclaimed": {"collect": false, "percentage": 56}}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ams \
     --op FleetUpdate \
-    --fleetID 'ZqJuJNql' \
+    --fleetID 'R4GRKMdt' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -279,7 +279,7 @@ eval_tap $? 22 'FleetUpdate' test.out
 $CLI_EXE \
     --sn ams \
     --op FleetDelete \
-    --fleetID 'umqiaF2Z' \
+    --fleetID '0KmG1yea' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 23 'FleetDelete' test.out
@@ -288,18 +288,18 @@ eval_tap $? 23 'FleetDelete' test.out
 $CLI_EXE \
     --sn ams \
     --op FleetArtifactSamplingRulesGet \
-    --fleetID 'HA6sOhGc' \
+    --fleetID 'hgDPpKkC' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 24 'FleetArtifactSamplingRulesGet' test.out
 
 #- 25 FleetArtifactSamplingRulesSet
 # body param: body
-echo '{"coredumps": {"crashed": {"collect": false, "percentage": 80}}, "logs": {"crashed": {"collect": false, "percentage": 48}, "success": {"collect": true, "percentage": 51}, "unclaimed": {"collect": false, "percentage": 5}}}' > $TEMP_JSON_INPUT
+echo '{"coredumps": {"crashed": {"collect": false, "percentage": 14}}, "logs": {"crashed": {"collect": false, "percentage": 21}, "success": {"collect": false, "percentage": 12}, "unclaimed": {"collect": false, "percentage": 78}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ams \
     --op FleetArtifactSamplingRulesSet \
-    --fleetID '14AqHWq2' \
+    --fleetID 'slNJMDBj' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -309,15 +309,15 @@ eval_tap $? 25 'FleetArtifactSamplingRulesSet' test.out
 $CLI_EXE \
     --sn ams \
     --op FleetServers \
-    --fleetID 'oMHAmWRR' \
+    --fleetID 'XRrWGF7s' \
     --namespace $AB_NAMESPACE \
-    --count '19' \
-    --offset '43' \
-    --region '691vp3rA' \
-    --serverId 'PVx1FpSK' \
-    --sortBy 'lDnICo5r' \
+    --count '10' \
+    --offset '47' \
+    --region 'l9FmnhKu' \
+    --serverId 'ubkS9xZO' \
+    --sortBy 'MHwbAxaP' \
     --sortDirection 'asc' \
-    --status 'ready' \
+    --status 'creating' \
     > test.out 2>&1
 eval_tap $? 26 'FleetServers' test.out
 
@@ -325,15 +325,15 @@ eval_tap $? 26 'FleetServers' test.out
 $CLI_EXE \
     --sn ams \
     --op FleetServerHistory \
-    --fleetID 'lt4SkB1P' \
+    --fleetID 'rI3s9I7g' \
     --namespace $AB_NAMESPACE \
-    --count '100' \
-    --offset '17' \
-    --reason 'y3EUShBe' \
-    --region 'qaPPdM7w' \
-    --serverId 'e0uwL7Xm' \
-    --sortDirection 'ZJsKZf11' \
-    --status 'v4Jw2pIP' \
+    --count '92' \
+    --offset '91' \
+    --reason 'EHZIIzkq' \
+    --region '3fcBU3xc' \
+    --serverId 'DhZp1rE4' \
+    --sortDirection 'wRSNrAV0' \
+    --status 'fJ1Nqs7V' \
     > test.out 2>&1
 eval_tap $? 27 'FleetServerHistory' test.out
 
@@ -342,16 +342,16 @@ $CLI_EXE \
     --sn ams \
     --op ImageList \
     --namespace $AB_NAMESPACE \
-    --count '96' \
-    --inUse 'vFF85KRz' \
-    --isProtected 'false' \
-    --name 'uNKnyn8q' \
-    --offset '19' \
-    --sortBy 'XwAZypql' \
-    --sortDirection 'Psf5F0XB' \
-    --status 'oHnbxdYt' \
-    --tag 'K6ce3myP' \
-    --targetArchitecture '94260i9H' \
+    --count '4' \
+    --inUse 'zqeHjbWi' \
+    --isProtected 'true' \
+    --name '2G8wby5I' \
+    --offset '90' \
+    --sortBy 'Et3MzVzM' \
+    --sortDirection 'Ke5t3qNR' \
+    --status 'Dx7TSJOz' \
+    --tag 'b96dzByb' \
+    --targetArchitecture 'Zrk6X8q3' \
     > test.out 2>&1
 eval_tap $? 28 'ImageList' test.out
 
@@ -367,7 +367,7 @@ eval_tap $? 29 'ImagesStorage' test.out
 $CLI_EXE \
     --sn ams \
     --op ImageGet \
-    --imageID 'cCAP927V' \
+    --imageID 'k1pUUAX3' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 30 'ImageGet' test.out
@@ -376,18 +376,18 @@ eval_tap $? 30 'ImageGet' test.out
 $CLI_EXE \
     --sn ams \
     --op ImageMarkForDeletion \
-    --imageID 'ZqW9ZpG8' \
+    --imageID 'KuyZfEP4' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 31 'ImageMarkForDeletion' test.out
 
 #- 32 ImagePatch
 # body param: body
-echo '{"addedTags": ["wY0xaBXo", "ERFTtiu8", "sG1X8jlr"], "isProtected": false, "name": "Z85myQOX", "removedTags": ["Ngl2vqSg", "70evDpxe", "MFVnqRse"]}' > $TEMP_JSON_INPUT
+echo '{"addedTags": ["y6OXNXDO", "lr3SQm3d", "Z9aW6Sqr"], "isProtected": true, "name": "zppsEPUv", "removedTags": ["H8Anlaag", "P2Kfeodr", "xX5txoPj"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ams \
     --op ImagePatch \
-    --imageID '26CMbgNf' \
+    --imageID 'CPQ4wHlW' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -397,7 +397,7 @@ eval_tap $? 32 'ImagePatch' test.out
 $CLI_EXE \
     --sn ams \
     --op ImageUnmarkForDeletion \
-    --imageID 'jfesEBvH' \
+    --imageID 'ejg6V0i3' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 33 'ImageUnmarkForDeletion' test.out
@@ -407,18 +407,18 @@ $CLI_EXE \
     --sn ams \
     --op QoSRegionsGet \
     --namespace $AB_NAMESPACE \
-    --status 'f7gYxmYH' \
+    --status 'baX21xJ2' \
     > test.out 2>&1
 eval_tap $? 34 'QoSRegionsGet' test.out
 
 #- 35 QoSRegionsUpdate
 # body param: body
-echo '{"status": "9w2sh0so"}' > $TEMP_JSON_INPUT
+echo '{"status": "REdmfIKc"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ams \
     --op QoSRegionsUpdate \
     --namespace $AB_NAMESPACE \
-    --region 'ZCEeXIVo' \
+    --region 'u6qomnxp' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 35 'QoSRegionsUpdate' test.out
@@ -436,7 +436,7 @@ $CLI_EXE \
     --sn ams \
     --op FleetServerInfo \
     --namespace $AB_NAMESPACE \
-    --serverID 'RUEWGWsO' \
+    --serverID 'XVOrV06q' \
     > test.out 2>&1
 eval_tap $? 37 'FleetServerInfo' test.out
 
@@ -445,7 +445,7 @@ $CLI_EXE \
     --sn ams \
     --op FleetServerConnectionInfo \
     --namespace $AB_NAMESPACE \
-    --serverID '5PQ2SKa9' \
+    --serverID '0WrisVW0' \
     > test.out 2>&1
 eval_tap $? 38 'FleetServerConnectionInfo' test.out
 
@@ -454,7 +454,7 @@ $CLI_EXE \
     --sn ams \
     --op ServerHistory \
     --namespace $AB_NAMESPACE \
-    --serverID 'jZNBJ0f9' \
+    --serverID 'cIRmNeA6' \
     > test.out 2>&1
 eval_tap $? 39 'ServerHistory' test.out
 
@@ -476,11 +476,11 @@ eval_tap $? 41 'AccountGet' test.out
 
 #- 42 FleetClaimByID
 # body param: body
-echo '{"region": "2acvWnbS", "sessionId": "UDez7WNF"}' > $TEMP_JSON_INPUT
+echo '{"region": "1vYdQYcV", "sessionId": "v9TgeAA8"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ams \
     --op FleetClaimByID \
-    --fleetID 'k3Z393cd' \
+    --fleetID 'wQuIMHIT' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -491,13 +491,13 @@ $CLI_EXE \
     --sn ams \
     --op LocalWatchdogConnect \
     --namespace $AB_NAMESPACE \
-    --watchdogID 'QRpHCpwi' \
+    --watchdogID 'g6vUNOVS' \
     > test.out 2>&1
 eval_tap $? 43 'LocalWatchdogConnect' test.out
 
 #- 44 FleetClaimByKeys
 # body param: body
-echo '{"claimKeys": ["NDXdCbE2", "L0kGryhx", "vGEtezI4"], "regions": ["u3V06PMO", "nwaJQ3FC", "NnotXeTY"], "sessionId": "ggUeCvBi"}' > $TEMP_JSON_INPUT
+echo '{"claimKeys": ["OGSZoEz1", "2ltMwxUq", "TaMI64ND"], "regions": ["xzjbcztt", "ZtIgFRuN", "mvDt2hCS"], "sessionId": "LPDuqV7I"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn ams \
     --op FleetClaimByKeys \
@@ -511,7 +511,7 @@ $CLI_EXE \
     --sn ams \
     --op WatchdogConnect \
     --namespace $AB_NAMESPACE \
-    --watchdogID 'wv7uZr6O' \
+    --watchdogID 'k6SDqQoa' \
     > test.out 2>&1
 eval_tap $? 45 'WatchdogConnect' test.out
 

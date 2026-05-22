@@ -63,26 +63,26 @@ $CLI_EXE \
     --sn gametelemetry \
     --op GetEventsGameTelemetryV1AdminNamespacesNamespaceEventsGet \
     --namespace $AB_NAMESPACE \
-    --deviceType 'QfAD9y20' \
-    --endTime 'M9wAhtn4' \
-    --eventId 'MWliNfgx' \
-    --eventName 'PuMgD3E1' \
-    --eventPayload '7ALkxpTs' \
-    --flightId '4ngXYbS9' \
-    --limit '99' \
-    --offset '78' \
-    --startTime 'wbo4KuvG' \
-    --userId '9hiStzle' \
+    --deviceType 'ZRv4FjYT' \
+    --endTime 'WMm2GxFO' \
+    --eventId '7QcJfkMw' \
+    --eventName 'DkJC77oI' \
+    --eventPayload 'vTEXdZ0t' \
+    --flightId 'qHMWlISJ' \
+    --limit '54' \
+    --offset '12' \
+    --startTime 'dnjUzyyo' \
+    --userId 'J0WMDPEw' \
     > test.out 2>&1
 eval_tap $? 3 'GetEventsGameTelemetryV1AdminNamespacesNamespaceEventsGet' test.out
 
 #- 4 ProtectedSaveEventsGameTelemetryV1ProtectedEventsPost
 # body param: body
-echo '[{"ClientTimestamp": "1996-02-02T00:00:00Z", "DeviceType": "6Z3gnJB2", "EventId": "rQIQZx1o", "EventName": "RZUK5CXh", "EventNamespace": "9ynHQLoG", "EventTimestamp": "1973-10-09T00:00:00Z", "Payload": {"GpsHWG64": {}, "ET42Nv9G": {}, "m6p6noPN": {}}}, {"ClientTimestamp": "1984-08-11T00:00:00Z", "DeviceType": "RHYE1Ma0", "EventId": "NrQQGvf6", "EventName": "JPUHl08I", "EventNamespace": "vhwdRLgr", "EventTimestamp": "1986-03-08T00:00:00Z", "Payload": {"Q1vwNBcz": {}, "80XbisJA": {}, "BBOtZC2F": {}}}, {"ClientTimestamp": "1998-05-31T00:00:00Z", "DeviceType": "23fY8ux9", "EventId": "pKI9jDcp", "EventName": "E6ALj0Cd", "EventNamespace": "ndDV0txP", "EventTimestamp": "1976-07-06T00:00:00Z", "Payload": {"lYNJTNvm": {}, "fOfLneFz": {}, "KNiihACM": {}}}]' > $TEMP_JSON_INPUT
+echo '[{"ClientTimestamp": "1981-09-05T00:00:00Z", "DeviceType": "hueMzu7p", "EventId": "UPXdAyym", "EventName": "HrtV45SF", "EventNamespace": "qxTLNheO", "EventTimestamp": "1985-07-22T00:00:00Z", "Payload": {"bdWSWDWt": {}, "J0OGHKC7": {}, "esIZFRlC": {}}}, {"ClientTimestamp": "1972-10-08T00:00:00Z", "DeviceType": "iCjxrt1d", "EventId": "SLdU0Ll4", "EventName": "2mG0Al7u", "EventNamespace": "3IhYX2JO", "EventTimestamp": "1999-09-10T00:00:00Z", "Payload": {"JzTRmh1W": {}, "sIG9EcKK": {}, "RP4qFT3D": {}}}, {"ClientTimestamp": "1990-04-25T00:00:00Z", "DeviceType": "0Zwbx2Bk", "EventId": "oxqWhSid", "EventName": "Qbr0VydW", "EventNamespace": "A9bWv66s", "EventTimestamp": "1992-10-31T00:00:00Z", "Payload": {"iqzJQ5gY": {}, "Exfu88sY": {}, "fnRWSueV": {}}}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn gametelemetry \
     --op ProtectedSaveEventsGameTelemetryV1ProtectedEventsPost \
-    --access_token 'W3hhtNfL' \
+    --access_token 'vFdodIfq' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 4 'ProtectedSaveEventsGameTelemetryV1ProtectedEventsPost' test.out
@@ -91,8 +91,8 @@ eval_tap $? 4 'ProtectedSaveEventsGameTelemetryV1ProtectedEventsPost' test.out
 $CLI_EXE \
     --sn gametelemetry \
     --op ProtectedGetPlaytimeGameTelemetryV1ProtectedSteamIdsSteamIdPlaytimeGet \
-    --steamId 'sRDCryJe' \
-    --access_token 'fGV6cjVy' \
+    --steamId '7619R3Yv' \
+    --access_token 'o1grQENf' \
     > test.out 2>&1
 eval_tap $? 5 'ProtectedGetPlaytimeGameTelemetryV1ProtectedSteamIdsSteamIdPlaytimeGet' test.out
 
@@ -100,9 +100,9 @@ eval_tap $? 5 'ProtectedGetPlaytimeGameTelemetryV1ProtectedSteamIdsSteamIdPlayti
 $CLI_EXE \
     --sn gametelemetry \
     --op ProtectedUpdatePlaytimeGameTelemetryV1ProtectedSteamIdsSteamIdPlaytimePlaytimePut \
-    --playtime 'mFFgrOqM' \
-    --steamId 'Q7jMg6ME' \
-    --access_token 'o0FEXrxG' \
+    --playtime '9U4aoQ9f' \
+    --steamId 'fPHyYA2z' \
+    --access_token 'AAt4FuAS' \
     > test.out 2>&1
 eval_tap $? 6 'ProtectedUpdatePlaytimeGameTelemetryV1ProtectedSteamIdsSteamIdPlaytimePlaytimePut' test.out
 

@@ -287,6 +287,28 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
                     return opBuilder;
             }
         }
+        public PublicGetGameSessionPassword.PublicGetGameSessionPasswordBuilder PublicGetGameSessionPasswordOp
+        {
+            get
+            {
+                var opBuilder = new Operation.PublicGetGameSessionPassword.PublicGetGameSessionPasswordBuilder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
+        public PublicUpdateGameSessionPassword.PublicUpdateGameSessionPasswordBuilder PublicUpdateGameSessionPasswordOp
+        {
+            get
+            {
+                var opBuilder = new Operation.PublicUpdateGameSessionPassword.PublicUpdateGameSessionPasswordBuilder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
         public PublicGameSessionReject.PublicGameSessionRejectBuilder PublicGameSessionRejectOp
         {
             get
@@ -876,6 +898,38 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
                     response.Payload);
         }
         public async Task<PublicKickGameSessionMember.Response> PublicKickGameSessionMemberAsync(PublicKickGameSessionMember input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public PublicGetGameSessionPassword.Response PublicGetGameSessionPassword(PublicGetGameSessionPassword input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<PublicGetGameSessionPassword.Response> PublicGetGameSessionPasswordAsync(PublicGetGameSessionPassword input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public PublicUpdateGameSessionPassword.Response PublicUpdateGameSessionPassword(PublicUpdateGameSessionPassword input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<PublicUpdateGameSessionPassword.Response> PublicUpdateGameSessionPasswordAsync(PublicUpdateGameSessionPassword input)
         {
             var response = await _sdk.RunRequestAsync(input);
             return input.ParseResponse(

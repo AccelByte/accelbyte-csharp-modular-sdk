@@ -53,141 +53,58 @@ fi
 
 #- 2 ChangePreferenceConsent
 # body param: body
-echo '[{"isAccepted": false, "isNeedToSendEventMarketing": false, "localizedPolicyVersionId": "TDjzblSa", "policyId": "ts5Ta3Pe", "policyVersionId": "J0PsVDVk"}, {"isAccepted": false, "isNeedToSendEventMarketing": false, "localizedPolicyVersionId": "DLiJbcOj", "policyId": "DYAu93Ud", "policyVersionId": "2fY0cMQH"}, {"isAccepted": false, "isNeedToSendEventMarketing": true, "localizedPolicyVersionId": "WnSrz39u", "policyId": "Qey9yLgE", "policyVersionId": "ilQ4VeT2"}]' > $TEMP_JSON_INPUT
+echo '[{"isAccepted": false, "isNeedToSendEventMarketing": false, "localizedPolicyVersionId": "AAQFJK8D", "policyId": "LRo3YKJW", "policyVersionId": "0H9dAbrQ"}, {"isAccepted": true, "isNeedToSendEventMarketing": true, "localizedPolicyVersionId": "EOCUwpCA", "policyId": "h9CyYmJt", "policyVersionId": "jDP2Ytd2"}, {"isAccepted": false, "isNeedToSendEventMarketing": false, "localizedPolicyVersionId": "K7YwmWPL", "policyId": "j3lnDJTb", "policyVersionId": "fce6hmJb"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn legal \
     --op ChangePreferenceConsent \
     --namespace $AB_NAMESPACE \
-    --userId 'gfpI8I4w' \
+    --userId 'cP2CdV2b' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 2 'ChangePreferenceConsent' test.out
 
 #- 3 OldRetrieveAcceptedAgreements
-$CLI_EXE \
-    --sn legal \
-    --op OldRetrieveAcceptedAgreements \
-    --userId 'uNzPzktl' \
-    > test.out 2>&1
-eval_tap $? 3 'OldRetrieveAcceptedAgreements' test.out
+eval_tap 0 3 'OldRetrieveAcceptedAgreements # SKIP deprecated' test.out
 
 #- 4 OldRetrieveAllUsersByPolicyVersion
-$CLI_EXE \
-    --sn legal \
-    --op OldRetrieveAllUsersByPolicyVersion \
-    --keyword 'Gq3IDiQD' \
-    --limit '31' \
-    --offset '79' \
-    --policyVersionId 'zP37oJhV' \
-    > test.out 2>&1
-eval_tap $? 4 'OldRetrieveAllUsersByPolicyVersion' test.out
+eval_tap 0 4 'OldRetrieveAllUsersByPolicyVersion # SKIP deprecated' test.out
 
 #- 5 RetrieveAllLegalPolicies
-$CLI_EXE \
-    --sn legal \
-    --op RetrieveAllLegalPolicies \
-    --visibleOnly 'true' \
-    > test.out 2>&1
-eval_tap $? 5 'RetrieveAllLegalPolicies' test.out
+eval_tap 0 5 'RetrieveAllLegalPolicies # SKIP deprecated' test.out
 
 #- 6 OldCreatePolicy
-# body param: body
-echo '{"affectedClientIds": ["IGtkLm6j", "rdXNhE9I", "9tcMrmkZ"], "affectedCountries": ["3egACfBa", "DQRMvdkW", "WoQUZSA9"], "basePolicyName": "sjJnZXrR", "countryGroupName": "hkjVpVvA", "countryType": "COUNTRY", "description": "ROYlvBIb", "isHidden": false, "isHiddenPublic": true, "namespace": "SbvGbwNO", "tags": ["fAbHr9hH", "6tpc9Gmv", "xdkggBpZ"], "typeId": "wbHTOSXq"}' > $TEMP_JSON_INPUT
-$CLI_EXE \
-    --sn legal \
-    --op OldCreatePolicy \
-    --reqfile $TEMP_JSON_INPUT \
-    > test.out 2>&1
-eval_tap $? 6 'OldCreatePolicy' test.out
+eval_tap 0 6 'OldCreatePolicy # SKIP deprecated' test.out
 
 #- 7 OldRetrieveSinglePolicy
-$CLI_EXE \
-    --sn legal \
-    --op OldRetrieveSinglePolicy \
-    --basePolicyId '8dnO4hsf' \
-    > test.out 2>&1
-eval_tap $? 7 'OldRetrieveSinglePolicy' test.out
+eval_tap 0 7 'OldRetrieveSinglePolicy # SKIP deprecated' test.out
 
 #- 8 OldPartialUpdatePolicy
-# body param: body
-echo '{"affectedClientIds": ["BHoc2SqE", "Y3gNyAu2", "2JzZYQI9"], "affectedCountries": ["TyEguBUV", "zu48VTSo", "gj7F0j5R"], "basePolicyName": "OEbsNOOJ", "countryGroupName": "Ix7WUE3A", "countryType": "COUNTRY", "description": "i776D1Ug", "isHidden": true, "isHiddenPublic": false, "namespace": "3z65R140", "tags": ["hRg7au0S", "tZySbL79", "jDMN8s5Y"]}' > $TEMP_JSON_INPUT
-$CLI_EXE \
-    --sn legal \
-    --op OldPartialUpdatePolicy \
-    --basePolicyId 'mTZCVhp5' \
-    --reqfile $TEMP_JSON_INPUT \
-    > test.out 2>&1
-eval_tap $? 8 'OldPartialUpdatePolicy' test.out
+eval_tap 0 8 'OldPartialUpdatePolicy # SKIP deprecated' test.out
 
 #- 9 OldRetrievePolicyCountry
-$CLI_EXE \
-    --sn legal \
-    --op OldRetrievePolicyCountry \
-    --basePolicyId 'ywpENS9D' \
-    --countryCode 'JbzaeNH3' \
-    > test.out 2>&1
-eval_tap $? 9 'OldRetrievePolicyCountry' test.out
+eval_tap 0 9 'OldRetrievePolicyCountry # SKIP deprecated' test.out
 
 #- 10 OldRetrieveLocalizedPolicyVersions
-$CLI_EXE \
-    --sn legal \
-    --op OldRetrieveLocalizedPolicyVersions \
-    --policyVersionId 'ohj96oL4' \
-    > test.out 2>&1
-eval_tap $? 10 'OldRetrieveLocalizedPolicyVersions' test.out
+eval_tap 0 10 'OldRetrieveLocalizedPolicyVersions # SKIP deprecated' test.out
 
 #- 11 OldCreateLocalizedPolicyVersion
-# body param: body
-echo '{"contentType": "szDJ2Wjm", "description": "fXI0SgAl", "localeCode": "zgUpGNOM"}' > $TEMP_JSON_INPUT
-$CLI_EXE \
-    --sn legal \
-    --op OldCreateLocalizedPolicyVersion \
-    --policyVersionId 'bKP7sWOk' \
-    --reqfile $TEMP_JSON_INPUT \
-    > test.out 2>&1
-eval_tap $? 11 'OldCreateLocalizedPolicyVersion' test.out
+eval_tap 0 11 'OldCreateLocalizedPolicyVersion # SKIP deprecated' test.out
 
 #- 12 OldRetrieveSingleLocalizedPolicyVersion
-$CLI_EXE \
-    --sn legal \
-    --op OldRetrieveSingleLocalizedPolicyVersion \
-    --localizedPolicyVersionId 'jM3CAU3l' \
-    > test.out 2>&1
-eval_tap $? 12 'OldRetrieveSingleLocalizedPolicyVersion' test.out
+eval_tap 0 12 'OldRetrieveSingleLocalizedPolicyVersion # SKIP deprecated' test.out
 
 #- 13 OldUpdateLocalizedPolicyVersion
-# body param: body
-echo '{"attachmentChecksum": "4BNfi9Ra", "attachmentLocation": "OtGY1wfY", "attachmentVersionIdentifier": "ond1t4ca", "contentType": "9nQ21tyi", "description": "QqwB99g7"}' > $TEMP_JSON_INPUT
-$CLI_EXE \
-    --sn legal \
-    --op OldUpdateLocalizedPolicyVersion \
-    --localizedPolicyVersionId 'uB97ykLz' \
-    --reqfile $TEMP_JSON_INPUT \
-    > test.out 2>&1
-eval_tap $? 13 'OldUpdateLocalizedPolicyVersion' test.out
+eval_tap 0 13 'OldUpdateLocalizedPolicyVersion # SKIP deprecated' test.out
 
 #- 14 OldRequestPresignedURL
-# body param: body
-echo '{"contentMD5": "KbLzOECj", "contentType": "e0weJCyX"}' > $TEMP_JSON_INPUT
-$CLI_EXE \
-    --sn legal \
-    --op OldRequestPresignedURL \
-    --localizedPolicyVersionId '3UGv5wtO' \
-    --reqfile $TEMP_JSON_INPUT \
-    > test.out 2>&1
-eval_tap $? 14 'OldRequestPresignedURL' test.out
+eval_tap 0 14 'OldRequestPresignedURL # SKIP deprecated' test.out
 
 #- 15 OldSetDefaultLocalizedPolicy
-$CLI_EXE \
-    --sn legal \
-    --op OldSetDefaultLocalizedPolicy \
-    --localizedPolicyVersionId 'EAQQ40Of' \
-    > test.out 2>&1
-eval_tap $? 15 'OldSetDefaultLocalizedPolicy' test.out
+eval_tap 0 15 'OldSetDefaultLocalizedPolicy # SKIP deprecated' test.out
 
 #- 16 RetrieveAcceptedAgreementsForMultiUsers
 # body param: body
-echo '{"currentPublishedOnly": false, "userIds": ["NEt6r9en", "ZkEqjZAn", "XXnqzCvI"]}' > $TEMP_JSON_INPUT
+echo '{"currentPublishedOnly": true, "userIds": ["RZKyr3UX", "bDcxgSLG", "KJaMYPwQ"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn legal \
     --op RetrieveAcceptedAgreementsForMultiUsers \
@@ -201,8 +118,8 @@ $CLI_EXE \
     --sn legal \
     --op RetrieveAcceptedAgreements \
     --namespace $AB_NAMESPACE \
-    --userId 'YuPHoFum' \
-    --excludeOtherNamespacesPolicies 'true' \
+    --userId 'jT3kSIOn' \
+    --excludeOtherNamespacesPolicies 'false' \
     > test.out 2>&1
 eval_tap $? 17 'RetrieveAcceptedAgreements' test.out
 
@@ -211,11 +128,11 @@ $CLI_EXE \
     --sn legal \
     --op RetrieveAllUsersByPolicyVersion \
     --namespace $AB_NAMESPACE \
-    --convertGameUserId 'false' \
-    --keyword 'gZM0UFFP' \
-    --limit '90' \
-    --offset '2' \
-    --policyVersionId 'KIOGE5nV' \
+    --convertGameUserId 'true' \
+    --keyword '42AZLZUY' \
+    --limit '29' \
+    --offset '56' \
+    --policyVersionId 'qjLOViIv' \
     > test.out 2>&1
 eval_tap $? 18 'RetrieveAllUsersByPolicyVersion' test.out
 
@@ -224,7 +141,7 @@ $CLI_EXE \
     --sn legal \
     --op DownloadExportedAgreementsInCSV \
     --namespace $AB_NAMESPACE \
-    --exportId 'HOTobOaB' \
+    --exportId 'jvXVVPj8' \
     > test.out 2>&1
 eval_tap $? 19 'DownloadExportedAgreementsInCSV' test.out
 
@@ -233,9 +150,9 @@ $CLI_EXE \
     --sn legal \
     --op InitiateExportAgreementsToCSV \
     --namespace $AB_NAMESPACE \
-    --end '3Tl4raoy' \
-    --policyVersionId 'JT1j0e6U' \
-    --start 'LyDGqDND' \
+    --end 'kijzK5lX' \
+    --policyVersionId 'mKDqFYAM' \
+    --start 'QCWBQaDq' \
     > test.out 2>&1
 eval_tap $? 20 'InitiateExportAgreementsToCSV' test.out
 
@@ -244,15 +161,15 @@ $CLI_EXE \
     --sn legal \
     --op RetrieveAllLegalPoliciesByNamespace \
     --namespace $AB_NAMESPACE \
-    --limit '73' \
-    --offset '8' \
+    --limit '15' \
+    --offset '38' \
     --visibleOnly 'false' \
     > test.out 2>&1
 eval_tap $? 21 'RetrieveAllLegalPoliciesByNamespace' test.out
 
 #- 22 CreatePolicy
 # body param: body
-echo '{"affectedClientIds": ["nXwEmhB6", "XYLaW4Dc", "6SnXyWGA"], "affectedCountries": ["0VLt1dxq", "K6RLG06d", "WnJqZ7Uc"], "basePolicyName": "Ss70RgRr", "countryGroupName": "joUnOmhI", "countryType": "COUNTRY", "description": "utD7Yhjs", "isHidden": true, "isHiddenPublic": true, "tags": ["1do5YHyS", "5cxCHblb", "mLchxCPm"], "typeId": "FA2ICHCu"}' > $TEMP_JSON_INPUT
+echo '{"affectedClientIds": ["CycO0gHM", "HpkaGxYZ", "F2I6qPIl"], "affectedCountries": ["ROFkUItp", "wwCORnlw", "ZNyk95Wq"], "basePolicyName": "RM3EVV5m", "countryGroupName": "1z73Q9uk", "countryType": "COUNTRY_GROUP", "description": "B4lEJZGB", "isHidden": true, "isHiddenPublic": true, "tags": ["QTb3jjcK", "6ul6nS89", "L8NyRPBR"], "typeId": "hAGv3Cmv"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn legal \
     --op CreatePolicy \
@@ -265,7 +182,7 @@ eval_tap $? 22 'CreatePolicy' test.out
 $CLI_EXE \
     --sn legal \
     --op RetrieveSinglePolicy \
-    --basePolicyId 'U13650XR' \
+    --basePolicyId 'dprWDmbE' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 23 'RetrieveSinglePolicy' test.out
@@ -274,18 +191,18 @@ eval_tap $? 23 'RetrieveSinglePolicy' test.out
 $CLI_EXE \
     --sn legal \
     --op DeleteBasePolicy \
-    --basePolicyId 'j3ujpOM0' \
+    --basePolicyId 'vg8g3mWF' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 24 'DeleteBasePolicy' test.out
 
 #- 25 PartialUpdatePolicy
 # body param: body
-echo '{"affectedClientIds": ["hYaiyobc", "Xgh3vH03", "psdKSMzM"], "affectedCountries": ["0DBXCaYL", "S6OO7bXd", "R7NvTtkN"], "basePolicyName": "cvrGbffK", "countryGroupName": "YBwendj5", "countryType": "COUNTRY_GROUP", "description": "QlmK8Z0w", "isHidden": true, "isHiddenPublic": true, "tags": ["55AVVuEn", "52SIDDOc", "f6l9ya1X"]}' > $TEMP_JSON_INPUT
+echo '{"affectedClientIds": ["vEJiyiT1", "hcYpyDps", "OeblU3ob"], "affectedCountries": ["ayhPvZKX", "PThVebec", "D5Wx8EuK"], "basePolicyName": "gcUx4Syy", "countryGroupName": "Qz4DII8M", "countryType": "COUNTRY", "description": "taR64k3n", "isHidden": true, "isHiddenPublic": true, "tags": ["rZIX0Bmi", "M82pBrxg", "quTG3QwG"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn legal \
     --op PartialUpdatePolicy \
-    --basePolicyId 'NWsZx7Pe' \
+    --basePolicyId 'N1FbwDr0' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -295,8 +212,8 @@ eval_tap $? 25 'PartialUpdatePolicy' test.out
 $CLI_EXE \
     --sn legal \
     --op RetrievePolicyCountry \
-    --basePolicyId 'iLdWP4V4' \
-    --countryCode 'GiVbgIj4' \
+    --basePolicyId 'W0vWkfwU' \
+    --countryCode 'p4KRKl9e' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 26 'RetrievePolicyCountry' test.out
@@ -305,18 +222,18 @@ eval_tap $? 26 'RetrievePolicyCountry' test.out
 $CLI_EXE \
     --sn legal \
     --op RetrieveAllPoliciesFromBasePolicy \
-    --basePolicyId 'w7waGkFH' \
+    --basePolicyId 'arOEV5c2' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 27 'RetrieveAllPoliciesFromBasePolicy' test.out
 
 #- 28 CreatePolicyUnderBasePolicy
 # body param: body
-echo '{"countries": ["mJvBhpAG", "omufWS2a", "MHQ8ctOV"], "countryCode": "UzFhc9mU", "countryGroupName": "7YBtvIv2", "countryType": "COUNTRY", "description": "uLT1oy89", "isDefaultSelection": false, "isMandatory": false, "policyName": "lHh7cE4t", "shouldNotifyOnUpdate": true}' > $TEMP_JSON_INPUT
+echo '{"countries": ["KZ70NCZE", "0n5nbn42", "qEopEpJk"], "countryCode": "DK5OAR4M", "countryGroupName": "XoX9YVP2", "countryType": "COUNTRY_GROUP", "description": "p6vzsIEU", "isDefaultSelection": true, "isMandatory": true, "policyName": "SwA8Is9I", "shouldNotifyOnUpdate": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn legal \
     --op CreatePolicyUnderBasePolicy \
-    --basePolicyId 'Pvx155iL' \
+    --basePolicyId 'Zc4Awylm' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -326,7 +243,7 @@ eval_tap $? 28 'CreatePolicyUnderBasePolicy' test.out
 $CLI_EXE \
     --sn legal \
     --op DeleteLocalizedPolicy \
-    --localizedPolicyVersionId 'y8gjEKGb' \
+    --localizedPolicyVersionId 'SCk6UNbR' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 29 'DeleteLocalizedPolicy' test.out
@@ -336,18 +253,18 @@ $CLI_EXE \
     --sn legal \
     --op RetrieveLocalizedPolicyVersions \
     --namespace $AB_NAMESPACE \
-    --policyVersionId 'YS466S8y' \
+    --policyVersionId 'cBCu5SLU' \
     > test.out 2>&1
 eval_tap $? 30 'RetrieveLocalizedPolicyVersions' test.out
 
 #- 31 CreateLocalizedPolicyVersion
 # body param: body
-echo '{"contentType": "v7eiTOMv", "description": "hLkkvSjo", "localeCode": "O2VU1mn3"}' > $TEMP_JSON_INPUT
+echo '{"contentType": "vL2dD7UM", "description": "5LqY8WmX", "localeCode": "dncwTz87"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn legal \
     --op CreateLocalizedPolicyVersion \
     --namespace $AB_NAMESPACE \
-    --policyVersionId 'LJb7e15O' \
+    --policyVersionId 'ijelcj1P' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 31 'CreateLocalizedPolicyVersion' test.out
@@ -356,18 +273,18 @@ eval_tap $? 31 'CreateLocalizedPolicyVersion' test.out
 $CLI_EXE \
     --sn legal \
     --op RetrieveSingleLocalizedPolicyVersion \
-    --localizedPolicyVersionId 'uujLjZ1v' \
+    --localizedPolicyVersionId 'bxuBHKPH' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 32 'RetrieveSingleLocalizedPolicyVersion' test.out
 
 #- 33 UpdateLocalizedPolicyVersion
 # body param: body
-echo '{"attachmentChecksum": "Dsw3dIJm", "attachmentLocation": "naViCKez", "attachmentVersionIdentifier": "bMgEgvXE", "contentType": "5CHCkDsp", "description": "joahEaGl"}' > $TEMP_JSON_INPUT
+echo '{"attachmentChecksum": "Bg0kbpLt", "attachmentLocation": "IefnVWpv", "attachmentVersionIdentifier": "Xzb4YUbf", "contentType": "CZNfLXph", "description": "qvoST9UU"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn legal \
     --op UpdateLocalizedPolicyVersion \
-    --localizedPolicyVersionId 'CEKWETl4' \
+    --localizedPolicyVersionId '0eNSsoa9' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -375,11 +292,11 @@ eval_tap $? 33 'UpdateLocalizedPolicyVersion' test.out
 
 #- 34 RequestPresignedURL
 # body param: body
-echo '{"contentMD5": "PTbHS4BN", "contentType": "mhxD9xG5"}' > $TEMP_JSON_INPUT
+echo '{"contentMD5": "d8z4b6gZ", "contentType": "t4OHtZvz"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn legal \
     --op RequestPresignedURL \
-    --localizedPolicyVersionId 'W5TYSSBw' \
+    --localizedPolicyVersionId '53DKoFD6' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -389,7 +306,7 @@ eval_tap $? 34 'RequestPresignedURL' test.out
 $CLI_EXE \
     --sn legal \
     --op SetDefaultLocalizedPolicy \
-    --localizedPolicyVersionId 'lktaiSr9' \
+    --localizedPolicyVersionId 'sjRFfU8E' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 35 'SetDefaultLocalizedPolicy' test.out
@@ -399,18 +316,18 @@ $CLI_EXE \
     --sn legal \
     --op DeletePolicyVersion \
     --namespace $AB_NAMESPACE \
-    --policyVersionId 'Plg4ftu0' \
+    --policyVersionId 'jklyKOpG' \
     > test.out 2>&1
 eval_tap $? 36 'DeletePolicyVersion' test.out
 
 #- 37 UpdatePolicyVersion
 # body param: body
-echo '{"description": "LX99LsWq", "displayVersion": "demGxuBt", "isCommitted": false}' > $TEMP_JSON_INPUT
+echo '{"description": "peJuvpwt", "displayVersion": "MuMZcoy8", "isCommitted": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn legal \
     --op UpdatePolicyVersion \
     --namespace $AB_NAMESPACE \
-    --policyVersionId 'LtivWtGR' \
+    --policyVersionId 'mAnPGlCJ' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 37 'UpdatePolicyVersion' test.out
@@ -420,7 +337,7 @@ $CLI_EXE \
     --sn legal \
     --op PublishPolicyVersion \
     --namespace $AB_NAMESPACE \
-    --policyVersionId 'cGM0bPh3' \
+    --policyVersionId 'Q3UuHNeG' \
     --shouldNotify 'true' \
     > test.out 2>&1
 eval_tap $? 38 'PublishPolicyVersion' test.out
@@ -430,7 +347,7 @@ $CLI_EXE \
     --sn legal \
     --op UnpublishPolicyVersion \
     --namespace $AB_NAMESPACE \
-    --policyVersionId 'Zht20zNj' \
+    --policyVersionId 'ObezzjEf' \
     > test.out 2>&1
 eval_tap $? 39 'UnpublishPolicyVersion' test.out
 
@@ -439,18 +356,18 @@ $CLI_EXE \
     --sn legal \
     --op DeletePolicy \
     --namespace $AB_NAMESPACE \
-    --policyId '3KVJtFBq' \
+    --policyId 'F67YH3e2' \
     > test.out 2>&1
 eval_tap $? 40 'DeletePolicy' test.out
 
 #- 41 UpdatePolicy
 # body param: body
-echo '{"countries": ["269iV5og", "lBxgkocu", "ZxoqYYco"], "countryGroupName": "eSJj7uQt", "description": "wYKEM32i", "isDefaultOpted": true, "isMandatory": true, "policyName": "gdjVkBpA", "readableId": "v5FUxgmZ", "shouldNotifyOnUpdate": false}' > $TEMP_JSON_INPUT
+echo '{"countries": ["OWhuyiS4", "loBujZnY", "wCSMQfoO"], "countryGroupName": "JIMHGCrb", "description": "B5xyVA9N", "isDefaultOpted": true, "isMandatory": false, "policyName": "Bka0GHFw", "readableId": "Xd3q7ZuP", "shouldNotifyOnUpdate": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn legal \
     --op UpdatePolicy \
     --namespace $AB_NAMESPACE \
-    --policyId '04MJrJAS' \
+    --policyId '7zmJkGyw' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 41 'UpdatePolicy' test.out
@@ -460,7 +377,7 @@ $CLI_EXE \
     --sn legal \
     --op SetDefaultPolicy \
     --namespace $AB_NAMESPACE \
-    --policyId '5KiTlLhZ' \
+    --policyId 'k6K6nZnu' \
     > test.out 2>&1
 eval_tap $? 42 'SetDefaultPolicy' test.out
 
@@ -469,19 +386,19 @@ $CLI_EXE \
     --sn legal \
     --op RetrieveSinglePolicyVersion \
     --namespace $AB_NAMESPACE \
-    --policyId 'XDgWBX1e' \
-    --versionId 'SFqa8TPS' \
+    --policyId 'CLMeuj7V' \
+    --versionId 'lyNUulYG' \
     > test.out 2>&1
 eval_tap $? 43 'RetrieveSinglePolicyVersion' test.out
 
 #- 44 CreatePolicyVersion
 # body param: body
-echo '{"description": "OLULRSMY", "displayVersion": "NI9L31ag", "isCommitted": true}' > $TEMP_JSON_INPUT
+echo '{"description": "UFl4XzYk", "displayVersion": "poGDLbbN", "isCommitted": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn legal \
     --op CreatePolicyVersion \
     --namespace $AB_NAMESPACE \
-    --policyId 'ZadzcLNk' \
+    --policyId 'fJx3WD0R' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 44 'CreatePolicyVersion' test.out
@@ -491,22 +408,22 @@ $CLI_EXE \
     --sn legal \
     --op RetrieveAllPolicyTypes \
     --namespace $AB_NAMESPACE \
-    --offset '22' \
-    --limit '53' \
+    --offset '26' \
+    --limit '56' \
     > test.out 2>&1
 eval_tap $? 45 'RetrieveAllPolicyTypes' test.out
 
 #- 46 IndirectBulkAcceptVersionedPolicy
 # body param: body
-echo '[{"isAccepted": true, "isNeedToSendEventMarketing": false, "localizedPolicyVersionId": "QOwHi2D0", "policyId": "St7dlbtL", "policyVersionId": "S7J7jbDY"}, {"isAccepted": false, "isNeedToSendEventMarketing": false, "localizedPolicyVersionId": "U3G70jHC", "policyId": "tt4g4cfy", "policyVersionId": "aX0OLZ1P"}, {"isAccepted": false, "isNeedToSendEventMarketing": true, "localizedPolicyVersionId": "qi6rYkMD", "policyId": "s3OlUgHQ", "policyVersionId": "eyh1Q5cD"}]' > $TEMP_JSON_INPUT
+echo '[{"isAccepted": true, "isNeedToSendEventMarketing": false, "localizedPolicyVersionId": "gRyiNo5w", "policyId": "MKCRQ9Hf", "policyVersionId": "lqgHHSi0"}, {"isAccepted": false, "isNeedToSendEventMarketing": true, "localizedPolicyVersionId": "ibs5xb8d", "policyId": "96z3s3Dk", "policyVersionId": "cadjgHmS"}, {"isAccepted": false, "isNeedToSendEventMarketing": false, "localizedPolicyVersionId": "AeyF5s6f", "policyId": "d9Ptv4W5", "policyVersionId": "H7YWCx6B"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn legal \
     --op IndirectBulkAcceptVersionedPolicy \
     --namespace $AB_NAMESPACE \
-    --userId 'v7hUl2Sj' \
-    --publisherUserId 'AHudXk8b' \
-    --clientId 'yi9Peiig' \
-    --countryCode '5GYKSVm1' \
+    --userId 'vt4tWTbN' \
+    --publisherUserId 'ib1t748F' \
+    --clientId 'ZRnT96Ul' \
+    --countryCode '4AchMzxk' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 46 'IndirectBulkAcceptVersionedPolicy' test.out
@@ -516,96 +433,39 @@ $CLI_EXE \
     --sn legal \
     --op AdminRetrieveEligibilities \
     --namespace $AB_NAMESPACE \
-    --userId 'uCnQkpfA' \
-    --publisherUserId 'vozy9ogU' \
-    --clientId '9H9LpALv' \
-    --countryCode 'Les3ypiK' \
+    --userId 'RCnasqnf' \
+    --publisherUserId 'atQxkVB6' \
+    --clientId '8NRNcxFn' \
+    --countryCode 'zoAWPjbn' \
     > test.out 2>&1
 eval_tap $? 47 'AdminRetrieveEligibilities' test.out
 
 #- 48 RetrievePolicies
-$CLI_EXE \
-    --sn legal \
-    --op RetrievePolicies \
-    --countryCode 'JvWvCmnk' \
-    > test.out 2>&1
-eval_tap $? 48 'RetrievePolicies' test.out
+eval_tap 0 48 'RetrievePolicies # SKIP deprecated' test.out
 
 #- 49 OldUpdatePolicyVersion
-# body param: body
-echo '{"description": "kskSTqWV", "displayVersion": "aP4PzX0p", "isCommitted": true}' > $TEMP_JSON_INPUT
-$CLI_EXE \
-    --sn legal \
-    --op OldUpdatePolicyVersion \
-    --policyVersionId '7Su93BSB' \
-    --reqfile $TEMP_JSON_INPUT \
-    > test.out 2>&1
-eval_tap $? 49 'OldUpdatePolicyVersion' test.out
+eval_tap 0 49 'OldUpdatePolicyVersion # SKIP deprecated' test.out
 
 #- 50 OldPublishPolicyVersion
-$CLI_EXE \
-    --sn legal \
-    --op OldPublishPolicyVersion \
-    --policyVersionId 'XGq8cOUN' \
-    --shouldNotify 'false' \
-    > test.out 2>&1
-eval_tap $? 50 'OldPublishPolicyVersion' test.out
+eval_tap 0 50 'OldPublishPolicyVersion # SKIP deprecated' test.out
 
 #- 51 OldUpdatePolicy
-# body param: body
-echo '{"countries": ["B8aAKqWl", "OFXhVkEu", "JgtfZNNM"], "countryGroupName": "wOzhRNlx", "description": "bgrv2j4P", "isDefaultOpted": false, "isMandatory": true, "policyName": "L43ThZWL", "readableId": "izHTWpiJ", "shouldNotifyOnUpdate": true}' > $TEMP_JSON_INPUT
-$CLI_EXE \
-    --sn legal \
-    --op OldUpdatePolicy \
-    --policyId 'VjuM6lQs' \
-    --reqfile $TEMP_JSON_INPUT \
-    > test.out 2>&1
-eval_tap $? 51 'OldUpdatePolicy' test.out
+eval_tap 0 51 'OldUpdatePolicy # SKIP deprecated' test.out
 
 #- 52 OldSetDefaultPolicy
-$CLI_EXE \
-    --sn legal \
-    --op OldSetDefaultPolicy \
-    --policyId 'xdh8g4nU' \
-    > test.out 2>&1
-eval_tap $? 52 'OldSetDefaultPolicy' test.out
+eval_tap 0 52 'OldSetDefaultPolicy # SKIP deprecated' test.out
 
 #- 53 OldRetrieveSinglePolicyVersion
-$CLI_EXE \
-    --sn legal \
-    --op OldRetrieveSinglePolicyVersion \
-    --policyId 'TGMShvdY' \
-    --versionId 'l8jzkXpY' \
-    > test.out 2>&1
-eval_tap $? 53 'OldRetrieveSinglePolicyVersion' test.out
+eval_tap 0 53 'OldRetrieveSinglePolicyVersion # SKIP deprecated' test.out
 
 #- 54 OldCreatePolicyVersion
-# body param: body
-echo '{"description": "nELuIL5N", "displayVersion": "3zQMJNOT", "isCommitted": false}' > $TEMP_JSON_INPUT
-$CLI_EXE \
-    --sn legal \
-    --op OldCreatePolicyVersion \
-    --policyId 'iihkATks' \
-    --reqfile $TEMP_JSON_INPUT \
-    > test.out 2>&1
-eval_tap $? 54 'OldCreatePolicyVersion' test.out
+eval_tap 0 54 'OldCreatePolicyVersion # SKIP deprecated' test.out
 
 #- 55 OldRetrieveAllPolicyTypes
-$CLI_EXE \
-    --sn legal \
-    --op OldRetrieveAllPolicyTypes \
-    --offset '20' \
-    --limit '53' \
-    > test.out 2>&1
-eval_tap $? 55 'OldRetrieveAllPolicyTypes' test.out
+eval_tap 0 55 'OldRetrieveAllPolicyTypes # SKIP deprecated' test.out
 
 #- 56 GetUserInfoStatus
-$CLI_EXE \
-    --sn legal \
-    --op GetUserInfoStatus \
-    --namespaces 'k5Q91fHx' \
-    > test.out 2>&1
-eval_tap $? 56 'GetUserInfoStatus' test.out
+eval_tap 0 56 'GetUserInfoStatus # SKIP deprecated' test.out
 
 #- 57 SyncUserInfo
 eval_tap 0 57 'SyncUserInfo # SKIP deprecated' test.out
@@ -617,13 +477,13 @@ eval_tap 0 58 'InvalidateUserInfoCache # SKIP deprecated' test.out
 $CLI_EXE \
     --sn legal \
     --op AnonymizeUserAgreement \
-    --userId 'UqOs0Duh' \
+    --userId 'Hh8eLCDv' \
     > test.out 2>&1
 eval_tap $? 59 'AnonymizeUserAgreement' test.out
 
 #- 60 PublicChangePreferenceConsent
 # body param: body
-echo '[{"isAccepted": true, "isNeedToSendEventMarketing": false, "localizedPolicyVersionId": "MltmSPti", "policyId": "AlaHlyIb", "policyVersionId": "t4iqLT2W"}, {"isAccepted": false, "isNeedToSendEventMarketing": true, "localizedPolicyVersionId": "PJw7drQ4", "policyId": "Sp3HhhDW", "policyVersionId": "lccamUPh"}, {"isAccepted": false, "isNeedToSendEventMarketing": true, "localizedPolicyVersionId": "iRYkcFxM", "policyId": "xuzgXDZ6", "policyVersionId": "pF3oPqtc"}]' > $TEMP_JSON_INPUT
+echo '[{"isAccepted": true, "isNeedToSendEventMarketing": true, "localizedPolicyVersionId": "fcq2WSYf", "policyId": "17WeEveC", "policyVersionId": "J9jUUlCH"}, {"isAccepted": true, "isNeedToSendEventMarketing": true, "localizedPolicyVersionId": "3YgVOqJl", "policyId": "SWsVOxu0", "policyVersionId": "vChxNQ7B"}, {"isAccepted": false, "isNeedToSendEventMarketing": true, "localizedPolicyVersionId": "wQgEQ4PM", "policyId": "lhAAoiPN", "policyVersionId": "ujYtbwLY"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn legal \
     --op PublicChangePreferenceConsent \
@@ -635,7 +495,7 @@ eval_tap $? 60 'PublicChangePreferenceConsent' test.out
 $CLI_EXE \
     --sn legal \
     --op AcceptVersionedPolicy \
-    --localizedPolicyVersionId 'uh8NBtYF' \
+    --localizedPolicyVersionId 'fZezOK55' \
     > test.out 2>&1
 eval_tap $? 61 'AcceptVersionedPolicy' test.out
 
@@ -648,7 +508,7 @@ eval_tap $? 62 'RetrieveAgreementsPublic' test.out
 
 #- 63 BulkAcceptVersionedPolicy
 # body param: body
-echo '[{"isAccepted": false, "isNeedToSendEventMarketing": false, "localizedPolicyVersionId": "YBTznaXH", "policyId": "7sWC2hnY", "policyVersionId": "K3UiUsXq"}, {"isAccepted": false, "isNeedToSendEventMarketing": true, "localizedPolicyVersionId": "NnypPhc9", "policyId": "r8auNrmM", "policyVersionId": "sz8Tsa2g"}, {"isAccepted": false, "isNeedToSendEventMarketing": true, "localizedPolicyVersionId": "NfNWUCf0", "policyId": "jKvYoUlZ", "policyVersionId": "rEh2qcnX"}]' > $TEMP_JSON_INPUT
+echo '[{"isAccepted": false, "isNeedToSendEventMarketing": false, "localizedPolicyVersionId": "D9CNwo0v", "policyId": "DPRpgLgG", "policyVersionId": "4uzaiCba"}, {"isAccepted": true, "isNeedToSendEventMarketing": true, "localizedPolicyVersionId": "XOBeJLh2", "policyId": "Nw4DOMik", "policyVersionId": "AfAC07HK"}, {"isAccepted": true, "isNeedToSendEventMarketing": true, "localizedPolicyVersionId": "gtSQWMqH", "policyId": "vhGqHg3A", "policyVersionId": "EjaENG2h"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn legal \
     --op BulkAcceptVersionedPolicy \
@@ -674,10 +534,10 @@ eval_tap $? 66 'RetrieveEligibilitiesPublic' test.out
 $CLI_EXE \
     --sn legal \
     --op RetrieveEligibilitiesPublicIndirect \
-    --clientId 'PKL75fPO' \
-    --countryCode '0HYDy5Rc' \
+    --clientId 'rzIcWsZ9' \
+    --countryCode 'uIOPk9JO' \
     --namespace $AB_NAMESPACE \
-    --userId 'hnSDBaNg' \
+    --userId 'wncEzOG7' \
     > test.out 2>&1
 eval_tap $? 67 'RetrieveEligibilitiesPublicIndirect' test.out
 
@@ -685,7 +545,7 @@ eval_tap $? 67 'RetrieveEligibilitiesPublicIndirect' test.out
 $CLI_EXE \
     --sn legal \
     --op OldPublicRetrieveSingleLocalizedPolicyVersion \
-    --localizedPolicyVersionId 'cNh5jvU9' \
+    --localizedPolicyVersionId 'jLuEOAY4' \
     > test.out 2>&1
 eval_tap $? 68 'OldPublicRetrieveSingleLocalizedPolicyVersion' test.out
 
@@ -693,7 +553,7 @@ eval_tap $? 68 'OldPublicRetrieveSingleLocalizedPolicyVersion' test.out
 $CLI_EXE \
     --sn legal \
     --op PublicRetrieveSingleLocalizedPolicyVersion \
-    --localizedPolicyVersionId '64JDqrTm' \
+    --localizedPolicyVersionId 'CjOKqRM2' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 69 'PublicRetrieveSingleLocalizedPolicyVersion' test.out
@@ -709,11 +569,11 @@ eval_tap $? 70 'RetrieveCountryListWithPolicies' test.out
 $CLI_EXE \
     --sn legal \
     --op RetrieveLatestPolicies \
-    --countryCode 'uyEkQ8cz' \
+    --countryCode 'mvIV2fZf' \
     --defaultOnEmpty 'true' \
-    --policyType 'MARKETING_PREFERENCE_TYPE' \
-    --tags 'vNqDfkVc' \
-    --visibleOnly 'true' \
+    --policyType 'LEGAL_DOCUMENT_TYPE' \
+    --tags 'jDutiRy6' \
+    --visibleOnly 'false' \
     > test.out 2>&1
 eval_tap $? 71 'RetrieveLatestPolicies' test.out
 
@@ -723,10 +583,10 @@ $CLI_EXE \
     --op RetrieveLatestPoliciesPublic \
     --namespace $AB_NAMESPACE \
     --alwaysIncludeDefault 'false' \
-    --defaultOnEmpty 'true' \
+    --defaultOnEmpty 'false' \
     --policyType 'LEGAL_DOCUMENT_TYPE' \
-    --tags '4u5vqsA6' \
-    --visibleOnly 'false' \
+    --tags 'G0WqxOj0' \
+    --visibleOnly 'true' \
     > test.out 2>&1
 eval_tap $? 72 'RetrieveLatestPoliciesPublic' test.out
 
@@ -734,13 +594,13 @@ eval_tap $? 72 'RetrieveLatestPoliciesPublic' test.out
 $CLI_EXE \
     --sn legal \
     --op OldRetrieveLatestPoliciesByNamespaceAndCountryPublic \
-    --countryCode 'pM4VeE5p' \
+    --countryCode 'lcZFDj5n' \
     --namespace $AB_NAMESPACE \
     --alwaysIncludeDefault 'false' \
-    --defaultOnEmpty 'false' \
+    --defaultOnEmpty 'true' \
     --policyType 'LEGAL_DOCUMENT_TYPE' \
-    --tags 'S6Ql4htH' \
-    --visibleOnly 'false' \
+    --tags 'fJPDhDVc' \
+    --visibleOnly 'true' \
     > test.out 2>&1
 eval_tap $? 73 'OldRetrieveLatestPoliciesByNamespaceAndCountryPublic' test.out
 
@@ -755,9 +615,9 @@ eval_tap $? 74 'CheckReadiness' test.out
 $CLI_EXE \
     --sn legal \
     --op RetrieveLatestPoliciesByNamespaceAndCountryPublic \
-    --countryCode 'r2Kf5Fck' \
+    --countryCode '3vdinOjL' \
     --namespace $AB_NAMESPACE \
-    --clientId 'qbykyn1j' \
+    --clientId 'ndD2ENPD' \
     > test.out 2>&1
 eval_tap $? 75 'RetrieveLatestPoliciesByNamespaceAndCountryPublic' test.out
 

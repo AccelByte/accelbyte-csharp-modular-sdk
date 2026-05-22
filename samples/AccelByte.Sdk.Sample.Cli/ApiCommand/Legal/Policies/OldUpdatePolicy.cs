@@ -42,6 +42,7 @@ namespace AccelByte.Sdk.Sample.Cli.ApiCommand.Legal
         {
             AccelByte.Sdk.Api.Legal.Wrapper.Policies wrapper = new AccelByte.Sdk.Api.Legal.Wrapper.Policies(_SDK);
 
+#pragma warning disable ab_deprecated_operation
             var opBuilder = AccelByte.Sdk.Api.Legal.Operation.OldUpdatePolicy.Builder;
 
 
@@ -54,7 +55,9 @@ namespace AccelByte.Sdk.Sample.Cli.ApiCommand.Legal
                 PolicyId
             );
 
+#pragma warning restore ab_deprecated_operation
 
+#pragma warning disable ab_deprecated_operation_wrapper
             var response = wrapper.OldUpdatePolicy(operation);
             if (response.IsSuccess)
                 return CommandResult.Success("");
@@ -62,6 +65,7 @@ namespace AccelByte.Sdk.Sample.Cli.ApiCommand.Legal
                 return CommandResult.Fail(response.Error.Code, response.Error.Message);
             else
                 return CommandResult.Fail("-", "Valid error message unavailable");
+#pragma warning restore ab_deprecated_operation_wrapper
         }
     }
 }

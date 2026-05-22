@@ -23,8 +23,11 @@ namespace AccelByte.Sdk.Api.Iam.Operation
     /// <summary>
     /// AdminAddUserRoleV3
     ///
-    /// action code: 10109
+    /// **Deprecated.** Only assigns roles in the legacy roles entity.
+    /// 
+    /// **Substitute endpoint:** /iam/v4/admin/namespaces/{namespace}/users/{userId}/roles [POST]
     /// </summary>
+    [Obsolete(DiagnosticId = "ab_deprecated_operation")]
     public class AdminAddUserRoleV3 : AccelByte.Sdk.Core.Operation
     {
         #region Builder Part
@@ -76,6 +79,7 @@ namespace AccelByte.Sdk.Api.Iam.Operation
                 return op;
             }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             protected AdminAddUserRoleV3.Response InternalExecute(
                 string namespace_,
                 string roleId,
@@ -126,6 +130,7 @@ namespace AccelByte.Sdk.Api.Iam.Operation
 
             public AdminAddUserRoleV3Builder(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public AdminAddUserRoleV3.Response Execute(
                 string namespace_,
                 string roleId,

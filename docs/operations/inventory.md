@@ -9,7 +9,7 @@
 ### Admin Chaining Operations Wrapper:  [AdminChainingOperations](../../apis/AccelByte.Sdk.Api.Inventory/Wrapper/AdminChainingOperations.cs)
 | Endpoint | Method | ID | Class | Example |
 |---|---|---|---|---|
-| `/inventory/v1/admin/namespaces/{namespace}/chainingOperations` | POST | AdminCreateChainingOperations | [AdminCreateChainingOperations](../../apis/AccelByte.Sdk.Api.Inventory/Operation/AdminChainingOperations/AdminCreateChainingOperations.cs) | [AdminCreateChainingOperations](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Inventory/AdminChainingOperations/AdminCreateChainingOperations.cs) |
+| [DEPRECATED] `/inventory/v1/admin/namespaces/{namespace}/chainingOperations` | POST | AdminCreateChainingOperations | [AdminCreateChainingOperations](../../apis/AccelByte.Sdk.Api.Inventory/Operation/AdminChainingOperations/AdminCreateChainingOperations.cs) | [AdminCreateChainingOperations](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Inventory/AdminChainingOperations/AdminCreateChainingOperations.cs) |
 
 ### Admin Integration Configurations Wrapper:  [AdminIntegrationConfigurations](../../apis/AccelByte.Sdk.Api.Inventory/Wrapper/AdminIntegrationConfigurations.cs)
 | Endpoint | Method | ID | Class | Example |

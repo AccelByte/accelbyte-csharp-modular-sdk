@@ -27,12 +27,14 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
 
         #region Compat Operation Builders
 
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class AdminGetInputValidationsBuilderCompat : AdminGetInputValidations.AdminGetInputValidationsAbstractBuilder<AdminGetInputValidationsBuilderCompat>
         {
             internal AdminGetInputValidationsBuilderCompat() : base() { }
 
             internal AdminGetInputValidationsBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public AccelByte.Sdk.Api.Iam.Model.ModelInputValidationsResponse? Execute(
             )
             {
@@ -51,12 +53,14 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
             }
         }
 
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class AdminUpdateInputValidationsBuilderCompat : AdminUpdateInputValidations.AdminUpdateInputValidationsAbstractBuilder<AdminUpdateInputValidationsBuilderCompat>
         {
             internal AdminUpdateInputValidationsBuilderCompat() : base() { }
 
             internal AdminUpdateInputValidationsBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public void Execute(
                 List<ModelInputValidationUpdatePayload> body
             )
@@ -77,12 +81,14 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
             }
         }
 
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class AdminResetInputValidationsBuilderCompat : AdminResetInputValidations.AdminResetInputValidationsAbstractBuilder<AdminResetInputValidationsBuilderCompat>
         {
             internal AdminResetInputValidationsBuilderCompat() : base() { }
 
             internal AdminResetInputValidationsBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public void Execute(
                 string field
             )
@@ -103,12 +109,102 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
             }
         }
 
+        public class AdminGetNamespaceScopedInputValidationsBuilderCompat : AdminGetNamespaceScopedInputValidations.AdminGetNamespaceScopedInputValidationsAbstractBuilder<AdminGetNamespaceScopedInputValidationsBuilderCompat>
+        {
+            internal AdminGetNamespaceScopedInputValidationsBuilderCompat() : base() { }
+
+            internal AdminGetNamespaceScopedInputValidationsBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public AccelByte.Sdk.Api.Iam.Model.ModelInputValidationsResponse? Execute(
+                string namespace_
+            )
+            {
+                var response = InternalExecute(
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<AccelByte.Sdk.Api.Iam.Model.ModelInputValidationsResponse?> ExecuteAsync(
+                string namespace_
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
+
+        public class AdminUpdateNamespaceScopedInputValidationsBuilderCompat : AdminUpdateNamespaceScopedInputValidations.AdminUpdateNamespaceScopedInputValidationsAbstractBuilder<AdminUpdateNamespaceScopedInputValidationsBuilderCompat>
+        {
+            internal AdminUpdateNamespaceScopedInputValidationsBuilderCompat() : base() { }
+
+            internal AdminUpdateNamespaceScopedInputValidationsBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public void Execute(
+                List<ModelInputValidationUpdatePayload> body,
+                string namespace_
+            )
+            {
+                var response = InternalExecute(
+                    body,
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+            }
+            public async Task ExecuteAsync(
+                List<ModelInputValidationUpdatePayload> body,
+                string namespace_
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    body,
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+            }
+        }
+
+        public class AdminResetNamespaceScopedInputValidationsBuilderCompat : AdminResetNamespaceScopedInputValidations.AdminResetNamespaceScopedInputValidationsAbstractBuilder<AdminResetNamespaceScopedInputValidationsBuilderCompat>
+        {
+            internal AdminResetNamespaceScopedInputValidationsBuilderCompat() : base() { }
+
+            internal AdminResetNamespaceScopedInputValidationsBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public void Execute(
+                string field,
+                string namespace_
+            )
+            {
+                var response = InternalExecute(
+                    field,
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+            }
+            public async Task ExecuteAsync(
+                string field,
+                string namespace_
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    field,
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+            }
+        }
+
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class PublicGetInputValidationsBuilderCompat : PublicGetInputValidations.PublicGetInputValidationsAbstractBuilder<PublicGetInputValidationsBuilderCompat>
         {
             internal PublicGetInputValidationsBuilderCompat() : base() { }
 
             internal PublicGetInputValidationsBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public AccelByte.Sdk.Api.Iam.Model.ModelInputValidationsPublicResponse? Execute(
             )
             {
@@ -127,12 +223,14 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
             }
         }
 
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class PublicGetInputValidationByFieldBuilderCompat : PublicGetInputValidationByField.PublicGetInputValidationByFieldAbstractBuilder<PublicGetInputValidationByFieldBuilderCompat>
         {
             internal PublicGetInputValidationByFieldBuilderCompat() : base() { }
 
             internal PublicGetInputValidationByFieldBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public AccelByte.Sdk.Api.Iam.Model.ModelInputValidationConfigVersion? Execute(
                 string field
             )
@@ -154,9 +252,70 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                 return response.Data;
             }
         }
+
+        public class PublicGetNamespaceScopedInputValidationsBuilderCompat : PublicGetNamespaceScopedInputValidations.PublicGetNamespaceScopedInputValidationsAbstractBuilder<PublicGetNamespaceScopedInputValidationsBuilderCompat>
+        {
+            internal PublicGetNamespaceScopedInputValidationsBuilderCompat() : base() { }
+
+            internal PublicGetNamespaceScopedInputValidationsBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public AccelByte.Sdk.Api.Iam.Model.ModelInputValidationsPublicResponse? Execute(
+                string namespace_
+            )
+            {
+                var response = InternalExecute(
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<AccelByte.Sdk.Api.Iam.Model.ModelInputValidationsPublicResponse?> ExecuteAsync(
+                string namespace_
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
+
+        public class PublicGetNamespaceScopedInputValidationByFieldBuilderCompat : PublicGetNamespaceScopedInputValidationByField.PublicGetNamespaceScopedInputValidationByFieldAbstractBuilder<PublicGetNamespaceScopedInputValidationByFieldBuilderCompat>
+        {
+            internal PublicGetNamespaceScopedInputValidationByFieldBuilderCompat() : base() { }
+
+            internal PublicGetNamespaceScopedInputValidationByFieldBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public AccelByte.Sdk.Api.Iam.Model.ModelInputValidationConfigVersion? Execute(
+                string field,
+                string namespace_
+            )
+            {
+                var response = InternalExecute(
+                    field,
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<AccelByte.Sdk.Api.Iam.Model.ModelInputValidationConfigVersion?> ExecuteAsync(
+                string field,
+                string namespace_
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    field,
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
         #endregion
 
         #region Operation Builders
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminGetInputValidationsBuilderCompat AdminGetInputValidationsOp
         {
             get
@@ -165,6 +324,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                 return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminUpdateInputValidationsBuilderCompat AdminUpdateInputValidationsOp
         {
             get
@@ -173,6 +333,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                 return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public AdminResetInputValidationsBuilderCompat AdminResetInputValidationsOp
         {
             get
@@ -181,6 +342,31 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                 return opBuilder;
             }
         }
+        public AdminGetNamespaceScopedInputValidationsBuilderCompat AdminGetNamespaceScopedInputValidationsOp
+        {
+            get
+            {
+                var opBuilder = new AdminGetNamespaceScopedInputValidationsBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public AdminUpdateNamespaceScopedInputValidationsBuilderCompat AdminUpdateNamespaceScopedInputValidationsOp
+        {
+            get
+            {
+                var opBuilder = new AdminUpdateNamespaceScopedInputValidationsBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public AdminResetNamespaceScopedInputValidationsBuilderCompat AdminResetNamespaceScopedInputValidationsOp
+        {
+            get
+            {
+                var opBuilder = new AdminResetNamespaceScopedInputValidationsBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public PublicGetInputValidationsBuilderCompat PublicGetInputValidationsOp
         {
             get
@@ -189,11 +375,28 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                 return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public PublicGetInputValidationByFieldBuilderCompat PublicGetInputValidationByFieldOp
         {
             get
             {
                 var opBuilder = new PublicGetInputValidationByFieldBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public PublicGetNamespaceScopedInputValidationsBuilderCompat PublicGetNamespaceScopedInputValidationsOp
+        {
+            get
+            {
+                var opBuilder = new PublicGetNamespaceScopedInputValidationsBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public PublicGetNamespaceScopedInputValidationByFieldBuilderCompat PublicGetNamespaceScopedInputValidationByFieldOp
+        {
+            get
+            {
+                var opBuilder = new PublicGetNamespaceScopedInputValidationByFieldBuilderCompat(_sdk);
                 return opBuilder;
             }
         }

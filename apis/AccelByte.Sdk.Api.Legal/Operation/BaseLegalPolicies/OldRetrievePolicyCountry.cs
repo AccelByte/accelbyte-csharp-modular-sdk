@@ -25,6 +25,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
     ///
     /// Retrieve a Base Legal Policy based on a Particular Country.
     /// </summary>
+    [Obsolete(DiagnosticId = "ab_deprecated_operation")]
     public class OldRetrievePolicyCountry : AccelByte.Sdk.Core.Operation
     {
         #region Builder Part
@@ -74,6 +75,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
                 return op;
             }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             protected OldRetrievePolicyCountry.Response InternalExecute(
                 string basePolicyId,
                 string countryCode
@@ -120,6 +122,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
 
             public OldRetrievePolicyCountryBuilder(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public OldRetrievePolicyCountry.Response Execute(
                 string basePolicyId,
                 string countryCode

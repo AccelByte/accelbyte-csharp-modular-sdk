@@ -271,7 +271,7 @@ namespace AccelByte.Sdk.Api.Platform.Wrapper
 
             internal PublicGetQRCodeBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
-            public AccelByte.Sdk.Api.Platform.Model.BinarySchema? Execute(
+            public byte[]? Execute(
                 string namespace_,
                 string code
             )
@@ -283,7 +283,7 @@ namespace AccelByte.Sdk.Api.Platform.Wrapper
                 response.ThrowHttpExceptionIfError();
                 return response.Data;
             }
-            public async Task<AccelByte.Sdk.Api.Platform.Model.BinarySchema?> ExecuteAsync(
+            public async Task<byte[]?> ExecuteAsync(
                 string namespace_,
                 string code
             )

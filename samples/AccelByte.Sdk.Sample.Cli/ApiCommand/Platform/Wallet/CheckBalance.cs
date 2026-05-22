@@ -64,7 +64,12 @@ namespace AccelByte.Sdk.Sample.Cli.ApiCommand.Platform
 
             var response = wrapper.CheckBalance(operation);
             if (response.IsSuccess)
-                return CommandResult.Success("");
+            {
+                if (response.Data != null)
+                    return CommandResult.Success(SdkHelper.SerializeToJson(response.Data));
+                else
+                    return CommandResult.Fail("-", "response data is null.");
+            }
             else if (!response.Error.IsAvailable)
                 return CommandResult.Fail(response.Error.Code, response.Error.Message);
             else

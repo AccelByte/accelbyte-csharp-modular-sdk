@@ -189,7 +189,7 @@ namespace AccelByte.Sdk.Api.Platform.Operation
         #endregion
 
         #region Response Part        
-        public class Response : ApiResponse
+        public class Response : ApiResponse<Model.CheckBalanceResponse>
         {
 
             public ErrorEntity? Error400 { get; set; } = null;
@@ -237,9 +237,14 @@ namespace AccelByte.Sdk.Api.Platform.Operation
                 ContentType = contentType
             };
 
-            int statusCode = (int)code;
-            if (statusCode >= 200 && statusCode < 300)
+            if (code == (HttpStatusCode)204)
             {
+                response.IsSuccess = true;
+            }
+            else if ((code == (HttpStatusCode)201) || (code == (HttpStatusCode)202) || (code == (HttpStatusCode)200))
+            {
+                response.Payload = payload.ReadToString();
+                response.Data = JsonSerializer.Deserialize<Model.CheckBalanceResponse>(response.Payload, ResponseJsonOptions);
                 response.IsSuccess = true;
             }
             else if (code == (HttpStatusCode)400)

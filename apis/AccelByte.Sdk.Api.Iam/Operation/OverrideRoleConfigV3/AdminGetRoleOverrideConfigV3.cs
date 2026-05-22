@@ -166,8 +166,6 @@ namespace AccelByte.Sdk.Api.Iam.Operation
         public class Response : ApiResponse<Model.ModelRoleOverrideResponse>
         {
 
-            public RestErrorResponse? Error400 { get; set; } = null;
-
             public RestErrorResponse? Error401 { get; set; } = null;
 
             public RestErrorResponse? Error403 { get; set; } = null;
@@ -222,12 +220,6 @@ namespace AccelByte.Sdk.Api.Iam.Operation
                 response.Payload = payload.ReadToString();
                 response.Data = JsonSerializer.Deserialize<Model.ModelRoleOverrideResponse>(response.Payload, ResponseJsonOptions);
                 response.IsSuccess = true;
-            }
-            else if (code == (HttpStatusCode)400)
-            {
-                response.Payload = payload.ReadToString();
-                response.Error400 = JsonSerializer.Deserialize<RestErrorResponse>(response.Payload, ResponseJsonOptions);
-                response.Error = response.Error400!.TranslateToApiError();
             }
             else if (code == (HttpStatusCode)401)
             {

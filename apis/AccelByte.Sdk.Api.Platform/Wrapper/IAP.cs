@@ -540,6 +540,17 @@ namespace AccelByte.Sdk.Api.Platform.Wrapper
                     return opBuilder;
             }
         }
+        public AdminSyncTwitchDropsEntitlement.AdminSyncTwitchDropsEntitlementBuilder AdminSyncTwitchDropsEntitlementOp
+        {
+            get
+            {
+                var opBuilder = new Operation.AdminSyncTwitchDropsEntitlement.AdminSyncTwitchDropsEntitlementBuilder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
         public GetAppleConfigVersion.GetAppleConfigVersionBuilder GetAppleConfigVersionOp
         {
             get
@@ -1447,6 +1458,22 @@ namespace AccelByte.Sdk.Api.Platform.Wrapper
                     response.Payload);
         }
         public async Task<AdminSyncSteamIAPByTransaction.Response> AdminSyncSteamIAPByTransactionAsync(AdminSyncSteamIAPByTransaction input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public AdminSyncTwitchDropsEntitlement.Response AdminSyncTwitchDropsEntitlement(AdminSyncTwitchDropsEntitlement input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<AdminSyncTwitchDropsEntitlement.Response> AdminSyncTwitchDropsEntitlementAsync(AdminSyncTwitchDropsEntitlement input)
         {
             var response = await _sdk.RunRequestAsync(input);
             return input.ParseResponse(

@@ -56,11 +56,11 @@ $CLI_EXE \
     --sn gdpr \
     --op AdminGetListDeletionDataRequest \
     --namespace $AB_NAMESPACE \
-    --after 'JyWeFVtE' \
-    --before 'uDIdwBcM' \
-    --limit '91' \
-    --offset '50' \
-    --requestDate 'Dx6GH3mF' \
+    --after 'KmH8Zz12' \
+    --before 'vHm522sa' \
+    --limit '47' \
+    --offset '54' \
+    --requestDate '6Nbbbq7D' \
     > test.out 2>&1
 eval_tap $? 2 'AdminGetListDeletionDataRequest' test.out
 
@@ -74,7 +74,7 @@ eval_tap $? 3 'GetAdminEmailConfiguration' test.out
 
 #- 4 UpdateAdminEmailConfiguration
 # body param: body
-echo '["6XsIJA97", "rrXifI10", "9EhPxOK7"]' > $TEMP_JSON_INPUT
+echo '["Qp37IY8M", "WIoHk4vk", "WYxS1PhD"]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn gdpr \
     --op UpdateAdminEmailConfiguration \
@@ -85,7 +85,7 @@ eval_tap $? 4 'UpdateAdminEmailConfiguration' test.out
 
 #- 5 SaveAdminEmailConfiguration
 # body param: body
-echo '["ryRLWLzd", "MXUYTjLT", "FDYKq6vz"]' > $TEMP_JSON_INPUT
+echo '["HJPp4oEU", "iVoE3ugI", "sigieauN"]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn gdpr \
     --op SaveAdminEmailConfiguration \
@@ -99,7 +99,7 @@ $CLI_EXE \
     --sn gdpr \
     --op DeleteAdminEmailConfiguration \
     --namespace $AB_NAMESPACE \
-    --emails '["lwsjwqqd", "gmNWVDX6", "SfogUtO2"]' \
+    --emails '["k8eg1wDh", "t1rJLHOS", "ktQlfVqe"]' \
     > test.out 2>&1
 eval_tap $? 6 'DeleteAdminEmailConfiguration' test.out
 
@@ -113,7 +113,7 @@ eval_tap $? 7 'AdminGetPlatformAccountClosureClients' test.out
 
 #- 8 AdminValidateXboxBPCertFile
 # body param: body
-echo '{"bpCert": "pbcHCO7d", "password": "0Ius8ueZ"}' > $TEMP_JSON_INPUT
+echo '{"bpCert": "9dCSqHPt", "password": "FFsMnuYc"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn gdpr \
     --op AdminValidateXboxBPCertFile \
@@ -127,18 +127,18 @@ $CLI_EXE \
     --sn gdpr \
     --op AdminGetPlatformAccountClosureClient \
     --namespace $AB_NAMESPACE \
-    --platform 'FAglQKwU' \
+    --platform 'EYVCvMB2' \
     > test.out 2>&1
 eval_tap $? 9 'AdminGetPlatformAccountClosureClient' test.out
 
 #- 10 AdminUpdatePlatformAccountClosureClient
 # body param: body
-echo '{"bpCert": "HPo5Wtrq", "bpCertFileName": "AHWNQqn7", "clientId": "g299JnxQ", "password": "4XVcYnOe", "publisherKey": "ZATt56UQ", "sandboxId": "BpVk3nVN", "secret": "6jifn53K"}' > $TEMP_JSON_INPUT
+echo '{"bpCert": "6EVGaUVS", "bpCertFileName": "FLwjVJKd", "clientId": "nLAmt6mr", "password": "h7fthU5v", "publisherKey": "Z3Nfnvlu", "sandboxId": "cNasa3V7", "secret": "6MwYUi3V"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn gdpr \
     --op AdminUpdatePlatformAccountClosureClient \
     --namespace $AB_NAMESPACE \
-    --platform '7GIwmB8I' \
+    --platform 'zTNmz8vO' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 10 'AdminUpdatePlatformAccountClosureClient' test.out
@@ -148,18 +148,18 @@ $CLI_EXE \
     --sn gdpr \
     --op AdminDeletePlatformAccountClosureClient \
     --namespace $AB_NAMESPACE \
-    --platform 'JE78Lqak' \
+    --platform 'I6i4nxUr' \
     > test.out 2>&1
 eval_tap $? 11 'AdminDeletePlatformAccountClosureClient' test.out
 
 #- 12 AdminMockPlatformAccountClosureData
 # body param: body
-echo '{"platformUserId": "tYs6SKcB", "sandbox": "BWF9z7Zu", "startImmediately": true}' > $TEMP_JSON_INPUT
+echo '{"platformUserId": "Pli0wg6Q", "sandbox": "C6gU5hXw", "startImmediately": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn gdpr \
     --op AdminMockPlatformAccountClosureData \
     --namespace $AB_NAMESPACE \
-    --platform '2yoj6gCr' \
+    --platform 'm974R10r' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 12 'AdminMockPlatformAccountClosureData' test.out
@@ -169,9 +169,9 @@ $CLI_EXE \
     --sn gdpr \
     --op AdminGetListPersonalDataRequest \
     --namespace $AB_NAMESPACE \
-    --limit '86' \
-    --offset '0' \
-    --requestDate '46s7vJhD' \
+    --limit '16' \
+    --offset '22' \
+    --requestDate 'jQIkBDQB' \
     > test.out 2>&1
 eval_tap $? 13 'AdminGetListPersonalDataRequest' test.out
 
@@ -185,7 +185,7 @@ eval_tap $? 14 'AdminGetServicesConfiguration' test.out
 
 #- 15 AdminUpdateServicesConfiguration
 # body param: body
-echo '{"services": [{"extendConfig": {"appName": "8fg1cojj", "namespace": "ZvddFZV6"}, "id": "xkXoqg7D", "package": "om3Q3ubY", "serviceConfig": {"protocol": "GRPC", "skipAck": true, "url": "q8svs77P"}, "type": "EXTEND"}, {"extendConfig": {"appName": "WGRfwj29", "namespace": "4MFmUFFH"}, "id": "9miMos2Y", "package": "l2ceigF5", "serviceConfig": {"protocol": "EVENT", "skipAck": false, "url": "SJBm7H9u"}, "type": "SERVICE"}, {"extendConfig": {"appName": "FO2aszV2", "namespace": "uBKsfs2M"}, "id": "N68LGlWF", "package": "ZyETrSqt", "serviceConfig": {"protocol": "EVENT", "skipAck": false, "url": "apP1edYA"}, "type": "EXTEND"}]}' > $TEMP_JSON_INPUT
+echo '{"services": [{"extendConfig": {"appName": "IQwUBeVo", "namespace": "nuKXIgpT"}, "id": "LKgrLDon", "package": "R0f8FrDt", "serviceConfig": {"protocol": "EVENT", "skipAck": true, "url": "FuozgiTs"}, "type": "EXTEND"}, {"extendConfig": {"appName": "BhauHSeW", "namespace": "5xkURWTv"}, "id": "R3crna1k", "package": "PdMdEqhf", "serviceConfig": {"protocol": "GRPC", "skipAck": false, "url": "VoqpYZej"}, "type": "SERVICE"}, {"extendConfig": {"appName": "1409uCuB", "namespace": "1Ft4YzB9"}, "id": "1lDxRTwY", "package": "eejrgZKs", "serviceConfig": {"protocol": "GRPC", "skipAck": false, "url": "KXzYXttu"}, "type": "SERVICE"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn gdpr \
     --op AdminUpdateServicesConfiguration \
@@ -212,7 +212,7 @@ eval_tap $? 17 'AdminGetPlatformAccountClosureServicesConfiguration' test.out
 
 #- 18 AdminUpdatePlatformAccountClosureServicesConfiguration
 # body param: body
-echo '{"services": [{"extendConfig": {"appName": "Gk0IEzYP", "namespace": "APltgoeN"}, "id": "SYwofHVL", "package": "CpQcbh1x", "serviceConfig": {"protocol": "EVENT", "skipAck": false, "url": "pXeXJLHa"}, "type": "EXTEND"}, {"extendConfig": {"appName": "7EniLrmo", "namespace": "HhAP5fzQ"}, "id": "UqpUBzk3", "package": "kPAtuzaO", "serviceConfig": {"protocol": "GRPC", "skipAck": true, "url": "n8OuYtDQ"}, "type": "SERVICE"}, {"extendConfig": {"appName": "5CnTGdtc", "namespace": "khVAR2D0"}, "id": "hg4czPuI", "package": "ss2H7OMF", "serviceConfig": {"protocol": "EVENT", "skipAck": false, "url": "rajpycRS"}, "type": "EXTEND"}]}' > $TEMP_JSON_INPUT
+echo '{"services": [{"extendConfig": {"appName": "cs1UP0Mc", "namespace": "KL7TqKLD"}, "id": "koNS1P6Y", "package": "pqJRVx7k", "serviceConfig": {"protocol": "GRPC", "skipAck": true, "url": "Lp4UkuRH"}, "type": "EXTEND"}, {"extendConfig": {"appName": "CH0Ck9yg", "namespace": "OV3wwflO"}, "id": "QStY66C4", "package": "LQIbOpfM", "serviceConfig": {"protocol": "GRPC", "skipAck": false, "url": "G8N2Wkqs"}, "type": "SERVICE"}, {"extendConfig": {"appName": "x9jejklK", "namespace": "FyiIcldv"}, "id": "gjZOQM7Y", "package": "w9fhQ1n1", "serviceConfig": {"protocol": "EVENT", "skipAck": false, "url": "jK2J0p01"}, "type": "EXTEND"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn gdpr \
     --op AdminUpdatePlatformAccountClosureServicesConfiguration \
@@ -234,10 +234,10 @@ $CLI_EXE \
     --sn gdpr \
     --op AdminGetUserPlatformAccountClosureHistories \
     --namespace $AB_NAMESPACE \
-    --limit '12' \
-    --offset '72' \
-    --platform 'bpnWwdnR' \
-    --userId 'pmKsAbLl' \
+    --limit '64' \
+    --offset '35' \
+    --platform '24kMGswc' \
+    --userId 'VCLcscPE' \
     > test.out 2>&1
 eval_tap $? 20 'AdminGetUserPlatformAccountClosureHistories' test.out
 
@@ -246,7 +246,7 @@ $CLI_EXE \
     --sn gdpr \
     --op AdminGetUserAccountDeletionRequest \
     --namespace $AB_NAMESPACE \
-    --userId 'A5nAKrNW' \
+    --userId 'pDpwbTnO' \
     > test.out 2>&1
 eval_tap $? 21 'AdminGetUserAccountDeletionRequest' test.out
 
@@ -255,7 +255,7 @@ $CLI_EXE \
     --sn gdpr \
     --op AdminSubmitUserAccountDeletionRequest \
     --namespace $AB_NAMESPACE \
-    --userId 'fZI8lqKN' \
+    --userId 'qq7EBxas' \
     > test.out 2>&1
 eval_tap $? 22 'AdminSubmitUserAccountDeletionRequest' test.out
 
@@ -264,7 +264,7 @@ $CLI_EXE \
     --sn gdpr \
     --op AdminCancelUserAccountDeletionRequest \
     --namespace $AB_NAMESPACE \
-    --userId 'r8WlWM9E' \
+    --userId 'Zp0mv6S5' \
     > test.out 2>&1
 eval_tap $? 23 'AdminCancelUserAccountDeletionRequest' test.out
 
@@ -273,9 +273,9 @@ $CLI_EXE \
     --sn gdpr \
     --op AdminGetUserPersonalDataRequests \
     --namespace $AB_NAMESPACE \
-    --userId 'rVfpZDgE' \
-    --limit '86' \
-    --offset '53' \
+    --userId 'ZFCjwT9E' \
+    --limit '49' \
+    --offset '66' \
     > test.out 2>&1
 eval_tap $? 24 'AdminGetUserPersonalDataRequests' test.out
 
@@ -284,8 +284,8 @@ $CLI_EXE \
     --sn gdpr \
     --op AdminRequestDataRetrieval \
     --namespace $AB_NAMESPACE \
-    --userId 'EQgetEis' \
-    --password '6VsYg2Sz' \
+    --userId '7OKD7JXL' \
+    --password 'YU5ddvW5' \
     > test.out 2>&1
 eval_tap $? 25 'AdminRequestDataRetrieval' test.out
 
@@ -294,8 +294,8 @@ $CLI_EXE \
     --sn gdpr \
     --op AdminCancelUserPersonalDataRequest \
     --namespace $AB_NAMESPACE \
-    --requestDate 'syTCXbgX' \
-    --userId '9rKkNgur' \
+    --requestDate 'Z5TCXgXj' \
+    --userId 'hKFwbuPr' \
     > test.out 2>&1
 eval_tap $? 26 'AdminCancelUserPersonalDataRequest' test.out
 
@@ -304,9 +304,9 @@ $CLI_EXE \
     --sn gdpr \
     --op AdminGeneratePersonalDataURL \
     --namespace $AB_NAMESPACE \
-    --requestDate '9T7thsHh' \
-    --userId 'NZdIfdpA' \
-    --password 'pCuNoLme' \
+    --requestDate 'sVZwqo0U' \
+    --userId '0SFx94mh' \
+    --password 'bYHexC76' \
     > test.out 2>&1
 eval_tap $? 27 'AdminGeneratePersonalDataURL' test.out
 
@@ -315,9 +315,9 @@ $CLI_EXE \
     --sn gdpr \
     --op PublicSubmitUserAccountDeletionRequest \
     --namespace $AB_NAMESPACE \
-    --userId 'f3sCD84H' \
-    --languageTag 'VXVSaOnq' \
-    --password 'gDQDab7B' \
+    --userId 'jPQ0KIJz' \
+    --languageTag '2WvC2yRU' \
+    --password 'oeCyacOE' \
     > test.out 2>&1
 eval_tap $? 28 'PublicSubmitUserAccountDeletionRequest' test.out
 
@@ -326,7 +326,7 @@ $CLI_EXE \
     --sn gdpr \
     --op PublicCancelUserAccountDeletionRequest \
     --namespace $AB_NAMESPACE \
-    --userId 'x2SfFsh0' \
+    --userId 'l7venJRv' \
     > test.out 2>&1
 eval_tap $? 29 'PublicCancelUserAccountDeletionRequest' test.out
 
@@ -335,7 +335,7 @@ $CLI_EXE \
     --sn gdpr \
     --op PublicGetUserAccountDeletionStatus \
     --namespace $AB_NAMESPACE \
-    --userId 'havasMUt' \
+    --userId 'xSVAFDaz' \
     > test.out 2>&1
 eval_tap $? 30 'PublicGetUserAccountDeletionStatus' test.out
 
@@ -344,9 +344,9 @@ $CLI_EXE \
     --sn gdpr \
     --op PublicGetUserPersonalDataRequests \
     --namespace $AB_NAMESPACE \
-    --userId 'xYsTlkGG' \
-    --limit '78' \
-    --offset '80' \
+    --userId 'gpdks2WS' \
+    --limit '42' \
+    --offset '45' \
     > test.out 2>&1
 eval_tap $? 31 'PublicGetUserPersonalDataRequests' test.out
 
@@ -355,9 +355,9 @@ $CLI_EXE \
     --sn gdpr \
     --op PublicRequestDataRetrieval \
     --namespace $AB_NAMESPACE \
-    --userId 'tERHMydh' \
-    --languageTag 'KUHCZyR7' \
-    --password 'P6zgAiSE' \
+    --userId 'kgWTF1d9' \
+    --languageTag '64RSe2ME' \
+    --password 'EBQ9j41k' \
     > test.out 2>&1
 eval_tap $? 32 'PublicRequestDataRetrieval' test.out
 
@@ -366,8 +366,8 @@ $CLI_EXE \
     --sn gdpr \
     --op PublicCancelUserPersonalDataRequest \
     --namespace $AB_NAMESPACE \
-    --requestDate '9BXEIJWf' \
-    --userId '7oyth9N6' \
+    --requestDate '5QKh73XL' \
+    --userId 'NmCTp2XL' \
     > test.out 2>&1
 eval_tap $? 33 'PublicCancelUserPersonalDataRequest' test.out
 
@@ -376,9 +376,9 @@ $CLI_EXE \
     --sn gdpr \
     --op PublicGeneratePersonalDataURL \
     --namespace $AB_NAMESPACE \
-    --requestDate 'elDnTw65' \
-    --userId 'hcQWUd6x' \
-    --password 'CnmAOlax' \
+    --requestDate 'jfvwZhrR' \
+    --userId 'HxB2TUxH' \
+    --password '8jKZZT6v' \
     > test.out 2>&1
 eval_tap $? 34 'PublicGeneratePersonalDataURL' test.out
 
@@ -386,8 +386,8 @@ eval_tap $? 34 'PublicGeneratePersonalDataURL' test.out
 $CLI_EXE \
     --sn gdpr \
     --op PublicSubmitMyAccountDeletionRequest \
-    --platformId '3GrGNuxr' \
-    --platformToken 'b2JotPsm' \
+    --platformId 'rgizsoR5' \
+    --platformToken '5EqFgFmT' \
     > test.out 2>&1
 eval_tap $? 35 'PublicSubmitMyAccountDeletionRequest' test.out
 
@@ -410,8 +410,8 @@ $CLI_EXE \
     --sn gdpr \
     --op S2SGetListFinishedAccountDeletionRequest \
     --namespace $AB_NAMESPACE \
-    --end 'NB2uSP9i' \
-    --start 'CYcVGXhq' \
+    --end 'JRwQfm8H' \
+    --start 'kgRKf7I5' \
     > test.out 2>&1
 eval_tap $? 38 'S2SGetListFinishedAccountDeletionRequest' test.out
 
@@ -420,8 +420,8 @@ $CLI_EXE \
     --sn gdpr \
     --op S2SGetListFinishedPersonalDataRequest \
     --namespace $AB_NAMESPACE \
-    --end '6nshqacO' \
-    --start 'Sx8GUctU' \
+    --end '2fAHL4Ok' \
+    --start 'LIEiFh4q' \
     > test.out 2>&1
 eval_tap $? 39 'S2SGetListFinishedPersonalDataRequest' test.out
 
@@ -430,7 +430,7 @@ $CLI_EXE \
     --sn gdpr \
     --op S2SGetDataRequestByRequestID \
     --namespace $AB_NAMESPACE \
-    --requestId 'l1LvReT5' \
+    --requestId '4oMXkFXc' \
     > test.out 2>&1
 eval_tap $? 40 'S2SGetDataRequestByRequestID' test.out
 
@@ -439,7 +439,7 @@ $CLI_EXE \
     --sn gdpr \
     --op S2SSubmitUserAccountDeletionRequest \
     --namespace $AB_NAMESPACE \
-    --userId 'wS2FIauw' \
+    --userId 'sUPA1pEf' \
     > test.out 2>&1
 eval_tap $? 41 'S2SSubmitUserAccountDeletionRequest' test.out
 
@@ -448,7 +448,7 @@ $CLI_EXE \
     --sn gdpr \
     --op S2SRequestDataRetrieval \
     --namespace $AB_NAMESPACE \
-    --userId 'iWcXpeg2' \
+    --userId 'ITWYjvzl' \
     > test.out 2>&1
 eval_tap $? 42 'S2SRequestDataRetrieval' test.out
 
@@ -457,8 +457,8 @@ $CLI_EXE \
     --sn gdpr \
     --op S2SGeneratePersonalDataURL \
     --namespace $AB_NAMESPACE \
-    --requestDate '6xZ87D26' \
-    --userId 'QlnrnJW0' \
+    --requestDate 'J6iCQhZo' \
+    --userId 'rtq4dc77' \
     > test.out 2>&1
 eval_tap $? 43 'S2SGeneratePersonalDataURL' test.out
 

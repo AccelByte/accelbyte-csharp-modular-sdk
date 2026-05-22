@@ -24,6 +24,7 @@ namespace AccelByte.Sdk.Api.Inventory.Operation
     /// AdminCreateChainingOperations
     ///
     /// 
+    /// ## The endpoint is going to be deprecated
     /// Create chaining Operations.
     /// This process will run sequentially
     /// 1. remove item process
@@ -40,6 +41,7 @@ namespace AccelByte.Sdk.Api.Inventory.Operation
     /// 
     /// Permission: ADMIN:NAMESPACE:{namespace}:USER:{userId}:INVENTORY:ITEM [CREATE]
     /// </summary>
+    [Obsolete(DiagnosticId = "ab_deprecated_operation")]
     public class AdminCreateChainingOperations : AccelByte.Sdk.Core.Operation
     {
         #region Builder Part
@@ -89,6 +91,7 @@ namespace AccelByte.Sdk.Api.Inventory.Operation
                 return op;
             }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             protected AdminCreateChainingOperations.Response InternalExecute(
                 ApimodelsChainingOperationReq body,
                 string namespace_
@@ -135,6 +138,7 @@ namespace AccelByte.Sdk.Api.Inventory.Operation
 
             public AdminCreateChainingOperationsBuilder(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public AdminCreateChainingOperations.Response Execute(
                 ApimodelsChainingOperationReq body,
                 string namespace_

@@ -27,6 +27,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
     /// The query parameter namespaces can be a list of namespace separated by comma.
     /// If query parameter namespaces is empty, user info cache status for all available namespaces will be returned.
     /// </summary>
+    [Obsolete(DiagnosticId = "ab_deprecated_operation")]
     public class GetUserInfoStatus : AccelByte.Sdk.Core.Operation
     {
         #region Builder Part
@@ -82,6 +83,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
                 return op;
             }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             protected GetUserInfoStatus.Response InternalExecute(
             )
             {
@@ -120,6 +122,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
 
             public GetUserInfoStatusBuilder(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public GetUserInfoStatus.Response Execute(
             )
             {

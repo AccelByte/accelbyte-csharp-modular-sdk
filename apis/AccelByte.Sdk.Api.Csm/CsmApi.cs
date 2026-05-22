@@ -17,6 +17,17 @@ namespace AccelByte.Sdk.Api.Csm
 
         private string _CustomBasePath = "";
 
+        public Wrapper.AppUI AppUI
+        {
+            get
+            {
+                if (_AppUI == null)
+                    _AppUI = new Wrapper.AppUI(_Sdk, _CustomBasePath);
+                return _AppUI;
+            }
+        }
+        private Wrapper.AppUI? _AppUI = null;
+
         public Wrapper.App App
         {
             get
@@ -60,6 +71,17 @@ namespace AccelByte.Sdk.Api.Csm
             }
         }
         private Wrapper.Configuration? _Configuration = null;
+
+        public Wrapper.ExtendFiles ExtendFiles
+        {
+            get
+            {
+                if (_ExtendFiles == null)
+                    _ExtendFiles = new Wrapper.ExtendFiles(_Sdk, _CustomBasePath);
+                return _ExtendFiles;
+            }
+        }
+        private Wrapper.ExtendFiles? _ExtendFiles = null;
 
         public Wrapper.Messages Messages
         {
@@ -116,6 +138,17 @@ namespace AccelByte.Sdk.Api.Csm
         }
         private Wrapper.ImageV2? _ImageV2 = null;
 
+        public Wrapper.ManagedResourcesKeyValue ManagedResourcesKeyValue
+        {
+            get
+            {
+                if (_ManagedResourcesKeyValue == null)
+                    _ManagedResourcesKeyValue = new Wrapper.ManagedResourcesKeyValue(_Sdk, _CustomBasePath);
+                return _ManagedResourcesKeyValue;
+            }
+        }
+        private Wrapper.ManagedResourcesKeyValue? _ManagedResourcesKeyValue = null;
+
         public Wrapper.ManagedResources ManagedResources
         {
             get
@@ -137,6 +170,17 @@ namespace AccelByte.Sdk.Api.Csm
             }
         }
         private Wrapper.ConfigurationV2? _ConfigurationV2 = null;
+
+        public Wrapper.ManagedResourcesSQL ManagedResourcesSQL
+        {
+            get
+            {
+                if (_ManagedResourcesSQL == null)
+                    _ManagedResourcesSQL = new Wrapper.ManagedResourcesSQL(_Sdk, _CustomBasePath);
+                return _ManagedResourcesSQL;
+            }
+        }
+        private Wrapper.ManagedResourcesSQL? _ManagedResourcesSQL = null;
 
         public Wrapper.NotificationSubscription NotificationSubscription
         {

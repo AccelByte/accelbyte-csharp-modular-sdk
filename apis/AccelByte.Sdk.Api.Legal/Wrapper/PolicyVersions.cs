@@ -34,6 +34,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
         }
 
         #region Operation Builders
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldUpdatePolicyVersion.OldUpdatePolicyVersionBuilder OldUpdatePolicyVersionOp
         {
             get
@@ -45,6 +46,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldPublishPolicyVersion.OldPublishPolicyVersionBuilder OldPublishPolicyVersionOp
         {
             get
@@ -56,6 +58,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldRetrieveSinglePolicyVersion.OldRetrieveSinglePolicyVersionBuilder OldRetrieveSinglePolicyVersionOp
         {
             get
@@ -67,6 +70,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldCreatePolicyVersion.OldCreatePolicyVersionBuilder OldCreatePolicyVersionOp
         {
             get
@@ -80,6 +84,8 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
         }
         #endregion
 
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldUpdatePolicyVersion.Response OldUpdatePolicyVersion(OldUpdatePolicyVersion input)
         {
             var response = _sdk.RunRequest(input);
@@ -96,6 +102,9 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldPublishPolicyVersion.Response OldPublishPolicyVersion(OldPublishPolicyVersion input)
         {
             var response = _sdk.RunRequest(input);
@@ -112,6 +121,9 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldRetrieveSinglePolicyVersion.Response OldRetrieveSinglePolicyVersion(OldRetrieveSinglePolicyVersion input)
         {
             var response = _sdk.RunRequest(input);
@@ -128,6 +140,9 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public OldCreatePolicyVersion.Response OldCreatePolicyVersion(OldCreatePolicyVersion input)
         {
             var response = _sdk.RunRequest(input);
@@ -144,5 +159,6 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
     }
 }

@@ -351,6 +351,34 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
             }
         }
 
+        public class GetThirdPartyLoginPlatformDefaultsV3BuilderCompat : GetThirdPartyLoginPlatformDefaultsV3.GetThirdPartyLoginPlatformDefaultsV3AbstractBuilder<GetThirdPartyLoginPlatformDefaultsV3BuilderCompat>
+        {
+            internal GetThirdPartyLoginPlatformDefaultsV3BuilderCompat() : base() { }
+
+            internal GetThirdPartyLoginPlatformDefaultsV3BuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public AccelByte.Sdk.Api.Iam.Model.ModelPlatformDefaultsResponse? Execute(
+                string platformId
+            )
+            {
+                var response = InternalExecute(
+                    platformId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<AccelByte.Sdk.Api.Iam.Model.ModelPlatformDefaultsResponse?> ExecuteAsync(
+                string platformId
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    platformId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
+
         public class RetrieveAllActiveThirdPartyLoginPlatformCredentialPublicV3BuilderCompat : RetrieveAllActiveThirdPartyLoginPlatformCredentialPublicV3.RetrieveAllActiveThirdPartyLoginPlatformCredentialPublicV3AbstractBuilder<RetrieveAllActiveThirdPartyLoginPlatformCredentialPublicV3BuilderCompat>
         {
             internal RetrieveAllActiveThirdPartyLoginPlatformCredentialPublicV3BuilderCompat() : base() { }
@@ -490,6 +518,14 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
             get
             {
                 var opBuilder = new AdminCheckThirdPartyLoginPlatformAvailabilityV3BuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public GetThirdPartyLoginPlatformDefaultsV3BuilderCompat GetThirdPartyLoginPlatformDefaultsV3Op
+        {
+            get
+            {
+                var opBuilder = new GetThirdPartyLoginPlatformDefaultsV3BuilderCompat(_sdk);
                 return opBuilder;
             }
         }

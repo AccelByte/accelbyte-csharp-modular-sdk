@@ -61,11 +61,13 @@ namespace AccelByte.Sdk.Api.Session.Operation
 
 
             public PublicPartyJoin Build(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string partyId
             )
             {
                 PublicPartyJoin op = new PublicPartyJoin(this,
+                    body,
                     namespace_,
                     partyId
                 );
@@ -75,11 +77,13 @@ namespace AccelByte.Sdk.Api.Session.Operation
             }
 
             protected PublicPartyJoin.Response InternalExecute(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string partyId
             )
             {
                 PublicPartyJoin op = Build(
+                    body,
                     namespace_,
                     partyId
                 );
@@ -94,11 +98,13 @@ namespace AccelByte.Sdk.Api.Session.Operation
                     response.Payload);
             }
             protected async Task<PublicPartyJoin.Response> InternalExecuteAsync(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string partyId
             )
             {
                 PublicPartyJoin op = Build(
+                    body,
                     namespace_,
                     partyId
                 );
@@ -114,11 +120,13 @@ namespace AccelByte.Sdk.Api.Session.Operation
             }
 
             protected PublicPartyJoin.Response<T1, T2> InternalExecute<T1, T2>(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string partyId
             )
             {
                 PublicPartyJoin op = Build(
+                    body,
                     namespace_,
                     partyId
                 );
@@ -133,11 +141,13 @@ namespace AccelByte.Sdk.Api.Session.Operation
                     response.Payload);
             }
             protected async Task<PublicPartyJoin.Response<T1, T2>> InternalExecuteAsync<T1, T2>(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string partyId
             )
             {
                 PublicPartyJoin op = Build(
+                    body,
                     namespace_,
                     partyId
                 );
@@ -160,42 +170,50 @@ namespace AccelByte.Sdk.Api.Session.Operation
             public PublicPartyJoinBuilder(IAccelByteSdk sdk) : base(sdk) { }
 
             public PublicPartyJoin.Response Execute(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string partyId
             )
             {
                 return InternalExecute(
+                    body,
                     namespace_,
                     partyId
                 );
             }
             public async Task<PublicPartyJoin.Response> ExecuteAsync(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string partyId
             )
             {
                 return await InternalExecuteAsync(
+                    body,
                     namespace_,
                     partyId
                 );
             }
 
             public PublicPartyJoin.Response<T1, T2> Execute<T1, T2>(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string partyId
             )
             {
                 return InternalExecute<T1, T2>(
+                    body,
                     namespace_,
                     partyId
                 );
             }
             public async Task<PublicPartyJoin.Response<T1, T2>> ExecuteAsync<T1, T2>(
+                ApimodelsJoinSessionRequest body,
                 string namespace_,
                 string partyId
             )
             {
                 return await InternalExecuteAsync<T1, T2>(
+                    body,
                     namespace_,
                     partyId
                 );
@@ -204,6 +222,7 @@ namespace AccelByte.Sdk.Api.Session.Operation
 
 
         public PublicPartyJoin(IPublicPartyJoinBuilder builder,
+            ApimodelsJoinSessionRequest body,
             string namespace_,
             string partyId
         )
@@ -215,6 +234,7 @@ namespace AccelByte.Sdk.Api.Session.Operation
 
 
 
+            BodyParams = body;
 
 
             Securities.Add(AccelByte.Sdk.Core.Operation.SECURITY_BEARER);
@@ -258,7 +278,8 @@ namespace AccelByte.Sdk.Api.Session.Operation
 
         public PublicPartyJoin(
             string namespace_,
-            string partyId
+            string partyId,
+            Model.ApimodelsJoinSessionRequest body
         )
         {
             PathParams["namespace"] = namespace_;
@@ -268,6 +289,7 @@ namespace AccelByte.Sdk.Api.Session.Operation
 
 
 
+            BodyParams = body;
 
 
             Securities.Add(AccelByte.Sdk.Core.Operation.SECURITY_BEARER);
@@ -277,7 +299,7 @@ namespace AccelByte.Sdk.Api.Session.Operation
 
         public override HttpMethod Method => HttpMethod.Post;
 
-        public override List<string> Consumes => new() { };
+        public override List<string> Consumes => new() { "application/json" };
 
         public override List<string> Produces => new() { "application/json" };
 

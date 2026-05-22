@@ -164,7 +164,7 @@ namespace AccelByte.Sdk.Api.Platform.Operation
         #endregion
 
         #region Response Part        
-        public class Response : ApiResponse<Model.BinarySchema>
+        public class Response : ApiResponse<byte[]>
         {
 
 
@@ -209,11 +209,23 @@ namespace AccelByte.Sdk.Api.Platform.Operation
             {
                 response.IsSuccess = true;
             }
-            else if ((code == (HttpStatusCode)201) || (code == (HttpStatusCode)202) || (code == (HttpStatusCode)200))
+            else if (code == (HttpStatusCode)201)
             {
-                response.Payload = payload.ReadToString();
-                response.Data = JsonSerializer.Deserialize<Model.BinarySchema>(response.Payload, ResponseJsonOptions);
-                response.IsSuccess = true;
+                using (MemoryStream ms = new MemoryStream())
+                {
+                    payload.CopyTo(ms);
+                    response.Data = ms.ToArray();
+                    response.IsSuccess = true;
+                }
+            }
+            else if (code == (HttpStatusCode)200)
+            {
+                using (MemoryStream ms = new MemoryStream())
+                {
+                    payload.CopyTo(ms);
+                    response.Data = ms.ToArray();
+                    response.IsSuccess = true;
+                }
             }
 
             return response;

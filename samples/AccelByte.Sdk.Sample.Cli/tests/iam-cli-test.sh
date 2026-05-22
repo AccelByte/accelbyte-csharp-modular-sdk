@@ -38,7 +38,7 @@ TEMP_JSON_INPUT="input_json.json"
 TEMP_FILE_UPLOAD="file_upload.bin"
 
 echo "TAP version 13"
-echo "1..435"
+echo "1..444"
 
 #- 1 Login
 $CLI_EXE --op login --lt user --user user --pass user > test.out 2>&1
@@ -51,3598 +51,3623 @@ fi
 
 # echo "foo" > "$CLI_TOKEN_FILE"
 
-#- 2 GetBansType
-eval_tap 0 2 'GetBansType # SKIP deprecated' test.out
+#- 2 GetAuthorizationServerMetadataWithNamespace
+$CLI_EXE \
+    --sn iam \
+    --op GetAuthorizationServerMetadataWithNamespace \
+    --namespace $AB_NAMESPACE \
+    > test.out 2>&1
+eval_tap $? 2 'GetAuthorizationServerMetadataWithNamespace' test.out
 
-#- 3 GetListBanReason
-eval_tap 0 3 'GetListBanReason # SKIP deprecated' test.out
+#- 3 GetBansType
+eval_tap 0 3 'GetBansType # SKIP deprecated' test.out
 
-#- 4 GetClients
-eval_tap 0 4 'GetClients # SKIP deprecated' test.out
+#- 4 GetListBanReason
+eval_tap 0 4 'GetListBanReason # SKIP deprecated' test.out
 
-#- 5 CreateClient
-eval_tap 0 5 'CreateClient # SKIP deprecated' test.out
+#- 5 GetClients
+eval_tap 0 5 'GetClients # SKIP deprecated' test.out
 
-#- 6 GetClient
-eval_tap 0 6 'GetClient # SKIP deprecated' test.out
+#- 6 CreateClient
+eval_tap 0 6 'CreateClient # SKIP deprecated' test.out
 
-#- 7 UpdateClient
-eval_tap 0 7 'UpdateClient # SKIP deprecated' test.out
+#- 7 GetClient
+eval_tap 0 7 'GetClient # SKIP deprecated' test.out
 
-#- 8 DeleteClient
-eval_tap 0 8 'DeleteClient # SKIP deprecated' test.out
+#- 8 UpdateClient
+eval_tap 0 8 'UpdateClient # SKIP deprecated' test.out
 
-#- 9 UpdateClientPermission
-eval_tap 0 9 'UpdateClientPermission # SKIP deprecated' test.out
+#- 9 DeleteClient
+eval_tap 0 9 'DeleteClient # SKIP deprecated' test.out
 
-#- 10 AddClientPermission
-eval_tap 0 10 'AddClientPermission # SKIP deprecated' test.out
+#- 10 UpdateClientPermission
+eval_tap 0 10 'UpdateClientPermission # SKIP deprecated' test.out
 
-#- 11 DeleteClientPermission
-eval_tap 0 11 'DeleteClientPermission # SKIP deprecated' test.out
+#- 11 AddClientPermission
+eval_tap 0 11 'AddClientPermission # SKIP deprecated' test.out
 
-#- 12 UpdateClientSecret
-eval_tap 0 12 'UpdateClientSecret # SKIP deprecated' test.out
+#- 12 DeleteClientPermission
+eval_tap 0 12 'DeleteClientPermission # SKIP deprecated' test.out
 
-#- 13 GetClientsbyNamespace
-eval_tap 0 13 'GetClientsbyNamespace # SKIP deprecated' test.out
+#- 13 UpdateClientSecret
+eval_tap 0 13 'UpdateClientSecret # SKIP deprecated' test.out
 
-#- 14 CreateClientByNamespace
-eval_tap 0 14 'CreateClientByNamespace # SKIP deprecated' test.out
+#- 14 GetClientsbyNamespace
+eval_tap 0 14 'GetClientsbyNamespace # SKIP deprecated' test.out
 
-#- 15 DeleteClientByNamespace
-eval_tap 0 15 'DeleteClientByNamespace # SKIP deprecated' test.out
+#- 15 CreateClientByNamespace
+eval_tap 0 15 'CreateClientByNamespace # SKIP deprecated' test.out
 
-#- 16 CreateUser
-eval_tap 0 16 'CreateUser # SKIP deprecated' test.out
+#- 16 DeleteClientByNamespace
+eval_tap 0 16 'DeleteClientByNamespace # SKIP deprecated' test.out
 
-#- 17 GetAdminUsersByRoleID
-eval_tap 0 17 'GetAdminUsersByRoleID # SKIP deprecated' test.out
+#- 17 CreateUser
+eval_tap 0 17 'CreateUser # SKIP deprecated' test.out
 
-#- 18 GetUserByLoginID
-eval_tap 0 18 'GetUserByLoginID # SKIP deprecated' test.out
+#- 18 GetAdminUsersByRoleID
+eval_tap 0 18 'GetAdminUsersByRoleID # SKIP deprecated' test.out
 
-#- 19 GetUserByPlatformUserID
-eval_tap 0 19 'GetUserByPlatformUserID # SKIP deprecated' test.out
+#- 19 GetUserByLoginID
+eval_tap 0 19 'GetUserByLoginID # SKIP deprecated' test.out
 
-#- 20 ForgotPassword
-eval_tap 0 20 'ForgotPassword # SKIP deprecated' test.out
+#- 20 GetUserByPlatformUserID
+eval_tap 0 20 'GetUserByPlatformUserID # SKIP deprecated' test.out
 
-#- 21 GetUsersByLoginIds
-eval_tap 0 21 'GetUsersByLoginIds # SKIP deprecated' test.out
+#- 21 ForgotPassword
+eval_tap 0 21 'ForgotPassword # SKIP deprecated' test.out
 
-#- 22 ResetPassword
-eval_tap 0 22 'ResetPassword # SKIP deprecated' test.out
+#- 22 GetUsersByLoginIds
+eval_tap 0 22 'GetUsersByLoginIds # SKIP deprecated' test.out
 
-#- 23 SearchUser
-eval_tap 0 23 'SearchUser # SKIP deprecated' test.out
+#- 23 ResetPassword
+eval_tap 0 23 'ResetPassword # SKIP deprecated' test.out
 
-#- 24 GetUserByUserID
-eval_tap 0 24 'GetUserByUserID # SKIP deprecated' test.out
+#- 24 SearchUser
+eval_tap 0 24 'SearchUser # SKIP deprecated' test.out
 
-#- 25 UpdateUser
-eval_tap 0 25 'UpdateUser # SKIP deprecated' test.out
+#- 25 GetUserByUserID
+eval_tap 0 25 'GetUserByUserID # SKIP deprecated' test.out
 
-#- 26 DeleteUser
-eval_tap 0 26 'DeleteUser # SKIP deprecated' test.out
+#- 26 UpdateUser
+eval_tap 0 26 'UpdateUser # SKIP deprecated' test.out
 
-#- 27 BanUser
-eval_tap 0 27 'BanUser # SKIP deprecated' test.out
+#- 27 DeleteUser
+eval_tap 0 27 'DeleteUser # SKIP deprecated' test.out
 
-#- 28 GetUserBanHistory
-eval_tap 0 28 'GetUserBanHistory # SKIP deprecated' test.out
+#- 28 BanUser
+eval_tap 0 28 'BanUser # SKIP deprecated' test.out
 
-#- 29 DisableUserBan
-eval_tap 0 29 'DisableUserBan # SKIP deprecated' test.out
+#- 29 GetUserBanHistory
+eval_tap 0 29 'GetUserBanHistory # SKIP deprecated' test.out
 
-#- 30 EnableUserBan
-eval_tap 0 30 'EnableUserBan # SKIP deprecated' test.out
+#- 30 DisableUserBan
+eval_tap 0 30 'DisableUserBan # SKIP deprecated' test.out
 
-#- 31 ListCrossNamespaceAccountLink
-eval_tap 0 31 'ListCrossNamespaceAccountLink # SKIP deprecated' test.out
+#- 31 EnableUserBan
+eval_tap 0 31 'EnableUserBan # SKIP deprecated' test.out
 
-#- 32 DisableUser
-eval_tap 0 32 'DisableUser # SKIP deprecated' test.out
+#- 32 ListCrossNamespaceAccountLink
+eval_tap 0 32 'ListCrossNamespaceAccountLink # SKIP deprecated' test.out
 
-#- 33 EnableUser
-eval_tap 0 33 'EnableUser # SKIP deprecated' test.out
+#- 33 DisableUser
+eval_tap 0 33 'DisableUser # SKIP deprecated' test.out
 
-#- 34 GetUserInformation
-eval_tap 0 34 'GetUserInformation # SKIP deprecated' test.out
+#- 34 EnableUser
+eval_tap 0 34 'EnableUser # SKIP deprecated' test.out
 
-#- 35 DeleteUserInformation
-eval_tap 0 35 'DeleteUserInformation # SKIP deprecated' test.out
+#- 35 GetUserInformation
+eval_tap 0 35 'GetUserInformation # SKIP deprecated' test.out
 
-#- 36 GetUserLoginHistories
-eval_tap 0 36 'GetUserLoginHistories # SKIP deprecated' test.out
+#- 36 DeleteUserInformation
+eval_tap 0 36 'DeleteUserInformation # SKIP deprecated' test.out
 
-#- 37 UpdatePassword
-eval_tap 0 37 'UpdatePassword # SKIP deprecated' test.out
+#- 37 GetUserLoginHistories
+eval_tap 0 37 'GetUserLoginHistories # SKIP deprecated' test.out
 
-#- 38 SaveUserPermission
-eval_tap 0 38 'SaveUserPermission # SKIP deprecated' test.out
+#- 38 UpdatePassword
+eval_tap 0 38 'UpdatePassword # SKIP deprecated' test.out
 
-#- 39 AddUserPermission
-eval_tap 0 39 'AddUserPermission # SKIP deprecated' test.out
+#- 39 SaveUserPermission
+eval_tap 0 39 'SaveUserPermission # SKIP deprecated' test.out
 
-#- 40 DeleteUserPermission
-eval_tap 0 40 'DeleteUserPermission # SKIP deprecated' test.out
+#- 40 AddUserPermission
+eval_tap 0 40 'AddUserPermission # SKIP deprecated' test.out
 
-#- 41 GetUserPlatformAccounts
-eval_tap 0 41 'GetUserPlatformAccounts # SKIP deprecated' test.out
+#- 41 DeleteUserPermission
+eval_tap 0 41 'DeleteUserPermission # SKIP deprecated' test.out
 
-#- 42 GetUserMapping
-eval_tap 0 42 'GetUserMapping # SKIP deprecated' test.out
+#- 42 GetUserPlatformAccounts
+eval_tap 0 42 'GetUserPlatformAccounts # SKIP deprecated' test.out
 
-#- 43 GetUserJusticePlatformAccount
-eval_tap 0 43 'GetUserJusticePlatformAccount # SKIP deprecated' test.out
+#- 43 GetUserMapping
+eval_tap 0 43 'GetUserMapping # SKIP deprecated' test.out
 
-#- 44 PlatformLink
-eval_tap 0 44 'PlatformLink # SKIP deprecated' test.out
+#- 44 GetUserJusticePlatformAccount
+eval_tap 0 44 'GetUserJusticePlatformAccount # SKIP deprecated' test.out
 
-#- 45 PlatformUnlink
-eval_tap 0 45 'PlatformUnlink # SKIP deprecated' test.out
+#- 45 PlatformLink
+eval_tap 0 45 'PlatformLink # SKIP deprecated' test.out
 
-#- 46 GetPublisherUser
-eval_tap 0 46 'GetPublisherUser # SKIP deprecated' test.out
+#- 46 PlatformUnlink
+eval_tap 0 46 'PlatformUnlink # SKIP deprecated' test.out
 
-#- 47 SaveUserRoles
-eval_tap 0 47 'SaveUserRoles # SKIP deprecated' test.out
+#- 47 GetPublisherUser
+eval_tap 0 47 'GetPublisherUser # SKIP deprecated' test.out
 
-#- 48 AddUserRole
-eval_tap 0 48 'AddUserRole # SKIP deprecated' test.out
+#- 48 SaveUserRoles
+eval_tap 0 48 'SaveUserRoles # SKIP deprecated' test.out
 
-#- 49 DeleteUserRole
-eval_tap 0 49 'DeleteUserRole # SKIP deprecated' test.out
+#- 49 AddUserRole
+eval_tap 0 49 'AddUserRole # SKIP deprecated' test.out
 
-#- 50 UpgradeHeadlessAccount
-eval_tap 0 50 'UpgradeHeadlessAccount # SKIP deprecated' test.out
+#- 50 DeleteUserRole
+eval_tap 0 50 'DeleteUserRole # SKIP deprecated' test.out
 
-#- 51 UpgradeHeadlessAccountWithVerificationCode
-eval_tap 0 51 'UpgradeHeadlessAccountWithVerificationCode # SKIP deprecated' test.out
+#- 51 UpgradeHeadlessAccount
+eval_tap 0 51 'UpgradeHeadlessAccount # SKIP deprecated' test.out
 
-#- 52 UserVerification
-eval_tap 0 52 'UserVerification # SKIP deprecated' test.out
+#- 52 UpgradeHeadlessAccountWithVerificationCode
+eval_tap 0 52 'UpgradeHeadlessAccountWithVerificationCode # SKIP deprecated' test.out
 
-#- 53 SendVerificationCode
-eval_tap 0 53 'SendVerificationCode # SKIP deprecated' test.out
+#- 53 UserVerification
+eval_tap 0 53 'UserVerification # SKIP deprecated' test.out
 
-#- 54 Authorization
-eval_tap 0 54 'Authorization # SKIP deprecated' test.out
+#- 54 SendVerificationCode
+eval_tap 0 54 'SendVerificationCode # SKIP deprecated' test.out
 
-#- 55 GetJWKS
-eval_tap 0 55 'GetJWKS # SKIP deprecated' test.out
+#- 55 Authorization
+eval_tap 0 55 'Authorization # SKIP deprecated' test.out
 
-#- 56 PlatformTokenRequestHandler
-eval_tap 0 56 'PlatformTokenRequestHandler # SKIP deprecated' test.out
+#- 56 GetJWKS
+eval_tap 0 56 'GetJWKS # SKIP deprecated' test.out
 
-#- 57 RevokeUser
-eval_tap 0 57 'RevokeUser # SKIP deprecated' test.out
+#- 57 PlatformTokenRequestHandler
+eval_tap 0 57 'PlatformTokenRequestHandler # SKIP deprecated' test.out
 
-#- 58 GetRevocationList
-eval_tap 0 58 'GetRevocationList # SKIP deprecated' test.out
+#- 58 RevokeUser
+eval_tap 0 58 'RevokeUser # SKIP deprecated' test.out
 
-#- 59 RevokeToken
-eval_tap 0 59 'RevokeToken # SKIP deprecated' test.out
+#- 59 GetRevocationList
+eval_tap 0 59 'GetRevocationList # SKIP deprecated' test.out
 
-#- 60 RevokeAUser
-eval_tap 0 60 'RevokeAUser # SKIP deprecated' test.out
+#- 60 RevokeToken
+eval_tap 0 60 'RevokeToken # SKIP deprecated' test.out
 
-#- 61 TokenGrant
-eval_tap 0 61 'TokenGrant # SKIP deprecated' test.out
+#- 61 RevokeAUser
+eval_tap 0 61 'RevokeAUser # SKIP deprecated' test.out
 
-#- 62 VerifyToken
-eval_tap 0 62 'VerifyToken # SKIP deprecated' test.out
+#- 62 TokenGrant
+eval_tap 0 62 'TokenGrant # SKIP deprecated' test.out
 
-#- 63 GetRoles
-eval_tap 0 63 'GetRoles # SKIP deprecated' test.out
+#- 63 VerifyToken
+eval_tap 0 63 'VerifyToken # SKIP deprecated' test.out
 
-#- 64 CreateRole
-eval_tap 0 64 'CreateRole # SKIP deprecated' test.out
+#- 64 GetRoles
+eval_tap 0 64 'GetRoles # SKIP deprecated' test.out
 
-#- 65 GetRole
-eval_tap 0 65 'GetRole # SKIP deprecated' test.out
+#- 65 CreateRole
+eval_tap 0 65 'CreateRole # SKIP deprecated' test.out
 
-#- 66 UpdateRole
-eval_tap 0 66 'UpdateRole # SKIP deprecated' test.out
+#- 66 GetRole
+eval_tap 0 66 'GetRole # SKIP deprecated' test.out
 
-#- 67 DeleteRole
-eval_tap 0 67 'DeleteRole # SKIP deprecated' test.out
+#- 67 UpdateRole
+eval_tap 0 67 'UpdateRole # SKIP deprecated' test.out
 
-#- 68 GetRoleAdminStatus
-eval_tap 0 68 'GetRoleAdminStatus # SKIP deprecated' test.out
+#- 68 DeleteRole
+eval_tap 0 68 'DeleteRole # SKIP deprecated' test.out
 
-#- 69 SetRoleAsAdmin
-eval_tap 0 69 'SetRoleAsAdmin # SKIP deprecated' test.out
+#- 69 GetRoleAdminStatus
+eval_tap 0 69 'GetRoleAdminStatus # SKIP deprecated' test.out
 
-#- 70 RemoveRoleAdmin
-eval_tap 0 70 'RemoveRoleAdmin # SKIP deprecated' test.out
+#- 70 SetRoleAsAdmin
+eval_tap 0 70 'SetRoleAsAdmin # SKIP deprecated' test.out
 
-#- 71 GetRoleManagers
-eval_tap 0 71 'GetRoleManagers # SKIP deprecated' test.out
+#- 71 RemoveRoleAdmin
+eval_tap 0 71 'RemoveRoleAdmin # SKIP deprecated' test.out
 
-#- 72 AddRoleManagers
-eval_tap 0 72 'AddRoleManagers # SKIP deprecated' test.out
+#- 72 GetRoleManagers
+eval_tap 0 72 'GetRoleManagers # SKIP deprecated' test.out
 
-#- 73 RemoveRoleManagers
-eval_tap 0 73 'RemoveRoleManagers # SKIP deprecated' test.out
+#- 73 AddRoleManagers
+eval_tap 0 73 'AddRoleManagers # SKIP deprecated' test.out
 
-#- 74 GetRoleMembers
-eval_tap 0 74 'GetRoleMembers # SKIP deprecated' test.out
+#- 74 RemoveRoleManagers
+eval_tap 0 74 'RemoveRoleManagers # SKIP deprecated' test.out
 
-#- 75 AddRoleMembers
-eval_tap 0 75 'AddRoleMembers # SKIP deprecated' test.out
+#- 75 GetRoleMembers
+eval_tap 0 75 'GetRoleMembers # SKIP deprecated' test.out
 
-#- 76 RemoveRoleMembers
-eval_tap 0 76 'RemoveRoleMembers # SKIP deprecated' test.out
+#- 76 AddRoleMembers
+eval_tap 0 76 'AddRoleMembers # SKIP deprecated' test.out
 
-#- 77 UpdateRolePermissions
-eval_tap 0 77 'UpdateRolePermissions # SKIP deprecated' test.out
+#- 77 RemoveRoleMembers
+eval_tap 0 77 'RemoveRoleMembers # SKIP deprecated' test.out
 
-#- 78 AddRolePermission
-eval_tap 0 78 'AddRolePermission # SKIP deprecated' test.out
+#- 78 UpdateRolePermissions
+eval_tap 0 78 'UpdateRolePermissions # SKIP deprecated' test.out
 
-#- 79 DeleteRolePermission
-eval_tap 0 79 'DeleteRolePermission # SKIP deprecated' test.out
+#- 79 AddRolePermission
+eval_tap 0 79 'AddRolePermission # SKIP deprecated' test.out
 
-#- 80 AdminGetAgeRestrictionStatusV2
-eval_tap 0 80 'AdminGetAgeRestrictionStatusV2 # SKIP deprecated' test.out
+#- 80 DeleteRolePermission
+eval_tap 0 80 'DeleteRolePermission # SKIP deprecated' test.out
 
-#- 81 AdminUpdateAgeRestrictionConfigV2
-eval_tap 0 81 'AdminUpdateAgeRestrictionConfigV2 # SKIP deprecated' test.out
+#- 81 AdminGetAgeRestrictionStatusV2
+eval_tap 0 81 'AdminGetAgeRestrictionStatusV2 # SKIP deprecated' test.out
 
-#- 82 GetListCountryAgeRestriction
-eval_tap 0 82 'GetListCountryAgeRestriction # SKIP deprecated' test.out
+#- 82 AdminUpdateAgeRestrictionConfigV2
+eval_tap 0 82 'AdminUpdateAgeRestrictionConfigV2 # SKIP deprecated' test.out
 
-#- 83 UpdateCountryAgeRestriction
-eval_tap 0 83 'UpdateCountryAgeRestriction # SKIP deprecated' test.out
+#- 83 GetListCountryAgeRestriction
+eval_tap 0 83 'GetListCountryAgeRestriction # SKIP deprecated' test.out
 
-#- 84 AdminSearchUsersV2
-eval_tap 0 84 'AdminSearchUsersV2 # SKIP deprecated' test.out
+#- 84 UpdateCountryAgeRestriction
+eval_tap 0 84 'UpdateCountryAgeRestriction # SKIP deprecated' test.out
 
-#- 85 AdminGetUserByUserIdV2
-eval_tap 0 85 'AdminGetUserByUserIdV2 # SKIP deprecated' test.out
+#- 85 AdminSearchUsersV2
+eval_tap 0 85 'AdminSearchUsersV2 # SKIP deprecated' test.out
 
-#- 86 AdminUpdateUserV2
-eval_tap 0 86 'AdminUpdateUserV2 # SKIP deprecated' test.out
+#- 86 AdminGetUserByUserIdV2
+eval_tap 0 86 'AdminGetUserByUserIdV2 # SKIP deprecated' test.out
 
-#- 87 AdminBanUserV2
-eval_tap 0 87 'AdminBanUserV2 # SKIP deprecated' test.out
+#- 87 AdminUpdateUserV2
+eval_tap 0 87 'AdminUpdateUserV2 # SKIP deprecated' test.out
 
-#- 88 AdminGetUserBanV2
-eval_tap 0 88 'AdminGetUserBanV2 # SKIP deprecated' test.out
+#- 88 AdminBanUserV2
+eval_tap 0 88 'AdminBanUserV2 # SKIP deprecated' test.out
 
-#- 89 AdminDisableUserV2
-eval_tap 0 89 'AdminDisableUserV2 # SKIP deprecated' test.out
+#- 89 AdminGetUserBanV2
+eval_tap 0 89 'AdminGetUserBanV2 # SKIP deprecated' test.out
 
-#- 90 AdminEnableUserV2
-eval_tap 0 90 'AdminEnableUserV2 # SKIP deprecated' test.out
+#- 90 AdminDisableUserV2
+eval_tap 0 90 'AdminDisableUserV2 # SKIP deprecated' test.out
 
-#- 91 AdminResetPasswordV2
-eval_tap 0 91 'AdminResetPasswordV2 # SKIP deprecated' test.out
+#- 91 AdminEnableUserV2
+eval_tap 0 91 'AdminEnableUserV2 # SKIP deprecated' test.out
 
-#- 92 AdminDeletePlatformLinkV2
-eval_tap 0 92 'AdminDeletePlatformLinkV2 # SKIP deprecated' test.out
+#- 92 AdminResetPasswordV2
+eval_tap 0 92 'AdminResetPasswordV2 # SKIP deprecated' test.out
 
-#- 93 AdminPutUserRolesV2
-eval_tap 0 93 'AdminPutUserRolesV2 # SKIP deprecated' test.out
+#- 93 AdminDeletePlatformLinkV2
+eval_tap 0 93 'AdminDeletePlatformLinkV2 # SKIP deprecated' test.out
 
-#- 94 AdminCreateUserRolesV2
-eval_tap 0 94 'AdminCreateUserRolesV2 # SKIP deprecated' test.out
+#- 94 AdminPutUserRolesV2
+eval_tap 0 94 'AdminPutUserRolesV2 # SKIP deprecated' test.out
 
-#- 95 PublicGetCountryAgeRestriction
-eval_tap 0 95 'PublicGetCountryAgeRestriction # SKIP deprecated' test.out
+#- 95 AdminCreateUserRolesV2
+eval_tap 0 95 'AdminCreateUserRolesV2 # SKIP deprecated' test.out
 
-#- 96 PublicCreateUserV2
-eval_tap 0 96 'PublicCreateUserV2 # SKIP deprecated' test.out
+#- 96 PublicGetCountryAgeRestriction
+eval_tap 0 96 'PublicGetCountryAgeRestriction # SKIP deprecated' test.out
 
-#- 97 PublicForgotPasswordV2
-eval_tap 0 97 'PublicForgotPasswordV2 # SKIP deprecated' test.out
+#- 97 PublicCreateUserV2
+eval_tap 0 97 'PublicCreateUserV2 # SKIP deprecated' test.out
 
-#- 98 PublicResetPasswordV2
-eval_tap 0 98 'PublicResetPasswordV2 # SKIP deprecated' test.out
+#- 98 PublicForgotPasswordV2
+eval_tap 0 98 'PublicForgotPasswordV2 # SKIP deprecated' test.out
 
-#- 99 PublicGetUserByUserIDV2
-eval_tap 0 99 'PublicGetUserByUserIDV2 # SKIP deprecated' test.out
+#- 99 PublicResetPasswordV2
+eval_tap 0 99 'PublicResetPasswordV2 # SKIP deprecated' test.out
 
-#- 100 PublicUpdateUserV2
-eval_tap 0 100 'PublicUpdateUserV2 # SKIP deprecated' test.out
+#- 100 PublicGetUserByUserIDV2
+eval_tap 0 100 'PublicGetUserByUserIDV2 # SKIP deprecated' test.out
 
-#- 101 PublicGetUserBan
-eval_tap 0 101 'PublicGetUserBan # SKIP deprecated' test.out
+#- 101 PublicUpdateUserV2
+eval_tap 0 101 'PublicUpdateUserV2 # SKIP deprecated' test.out
 
-#- 102 PublicUpdatePasswordV2
-eval_tap 0 102 'PublicUpdatePasswordV2 # SKIP deprecated' test.out
+#- 102 PublicGetUserBan
+eval_tap 0 102 'PublicGetUserBan # SKIP deprecated' test.out
 
-#- 103 GetListJusticePlatformAccounts
-eval_tap 0 103 'GetListJusticePlatformAccounts # SKIP deprecated' test.out
+#- 103 PublicUpdatePasswordV2
+eval_tap 0 103 'PublicUpdatePasswordV2 # SKIP deprecated' test.out
 
-#- 104 PublicPlatformLinkV2
-eval_tap 0 104 'PublicPlatformLinkV2 # SKIP deprecated' test.out
+#- 104 GetListJusticePlatformAccounts
+eval_tap 0 104 'GetListJusticePlatformAccounts # SKIP deprecated' test.out
 
-#- 105 PublicDeletePlatformLinkV2
-eval_tap 0 105 'PublicDeletePlatformLinkV2 # SKIP deprecated' test.out
+#- 105 PublicPlatformLinkV2
+eval_tap 0 105 'PublicPlatformLinkV2 # SKIP deprecated' test.out
 
-#- 106 AdminGetBansTypeV3
+#- 106 PublicDeletePlatformLinkV2
+eval_tap 0 106 'PublicDeletePlatformLinkV2 # SKIP deprecated' test.out
+
+#- 107 AdminGetBansTypeV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetBansTypeV3 \
     > test.out 2>&1
-eval_tap $? 106 'AdminGetBansTypeV3' test.out
+eval_tap $? 107 'AdminGetBansTypeV3' test.out
 
-#- 107 AdminGetListBanReasonV3
+#- 108 AdminGetListBanReasonV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetListBanReasonV3 \
     > test.out 2>&1
-eval_tap $? 107 'AdminGetListBanReasonV3' test.out
+eval_tap $? 108 'AdminGetListBanReasonV3' test.out
 
-#- 108 AdminListClientAvailablePermissions
+#- 109 AdminListClientAvailablePermissions
 $CLI_EXE \
     --sn iam \
     --op AdminListClientAvailablePermissions \
     --excludePermissions 'true' \
     > test.out 2>&1
-eval_tap $? 108 'AdminListClientAvailablePermissions' test.out
+eval_tap $? 109 'AdminListClientAvailablePermissions' test.out
 
-#- 109 AdminUpdateAvailablePermissionsByModule
+#- 110 AdminUpdateAvailablePermissionsByModule
 # body param: body
-echo '{"modules": [{"docLink": "tjqIB2Dy", "groups": [{"group": "gSkcIGnJ", "groupId": "Tr62l9Kl", "permissions": [{"allowedActions": [4, 7, 98], "resource": "NOosKtKU"}, {"allowedActions": [69, 66, 73], "resource": "RMy7fDo0"}, {"allowedActions": [74, 81, 57], "resource": "e16kMoGa"}]}, {"group": "1TMDEYdM", "groupId": "GYitZje3", "permissions": [{"allowedActions": [97, 69, 35], "resource": "3YAyinrd"}, {"allowedActions": [17, 72, 71], "resource": "baIJxXUO"}, {"allowedActions": [69, 84, 27], "resource": "bnCgBvu4"}]}, {"group": "zGipAyD1", "groupId": "shVgOUfw", "permissions": [{"allowedActions": [26, 29, 75], "resource": "kljtnoUX"}, {"allowedActions": [72, 51, 86], "resource": "hhM3Nb06"}, {"allowedActions": [92, 67, 39], "resource": "xHCqdtQg"}]}], "module": "kseMmubY", "moduleId": "xA8RNJ7j"}, {"docLink": "TNTgz2US", "groups": [{"group": "R3hN6NHj", "groupId": "qEYj8wnX", "permissions": [{"allowedActions": [24, 28, 56], "resource": "akev7CJ5"}, {"allowedActions": [95, 74, 28], "resource": "uLyPRtK8"}, {"allowedActions": [79, 25, 8], "resource": "5YgcsZs6"}]}, {"group": "W1dZXVi0", "groupId": "SPnuWKMt", "permissions": [{"allowedActions": [19, 81, 6], "resource": "9GuGWdeW"}, {"allowedActions": [71, 71, 42], "resource": "8ymCCkai"}, {"allowedActions": [19, 6, 9], "resource": "3mSeSyU9"}]}, {"group": "wpj23pXM", "groupId": "dSptuuaH", "permissions": [{"allowedActions": [12, 24, 4], "resource": "d1e4g8Gm"}, {"allowedActions": [0, 1, 20], "resource": "iRO2Q3pp"}, {"allowedActions": [19, 78, 50], "resource": "SOeEksYt"}]}], "module": "iNqfDP0U", "moduleId": "SBzXjfQl"}, {"docLink": "pVFBgYdQ", "groups": [{"group": "3NgEHZrH", "groupId": "4txwy7rm", "permissions": [{"allowedActions": [46, 88, 1], "resource": "eNsA9Gjp"}, {"allowedActions": [87, 35, 57], "resource": "NPvSVhqe"}, {"allowedActions": [41, 15, 91], "resource": "5jRQrXVR"}]}, {"group": "cAaTUKJ4", "groupId": "Zdc6zl5o", "permissions": [{"allowedActions": [78, 12, 58], "resource": "IJYu9IJo"}, {"allowedActions": [27, 61, 7], "resource": "53glPT2p"}, {"allowedActions": [85, 81, 84], "resource": "ZDI6emz6"}]}, {"group": "PETzaTjC", "groupId": "iPGkndJp", "permissions": [{"allowedActions": [89, 99, 6], "resource": "Y46JwMO5"}, {"allowedActions": [10, 43, 23], "resource": "VATs1oQM"}, {"allowedActions": [82, 32, 38], "resource": "F7DsCWPv"}]}], "module": "xkCT78Lo", "moduleId": "akVDdFRd"}]}' > $TEMP_JSON_INPUT
+echo '{"modules": [{"docLink": "D3JxB5fb", "groups": [{"group": "HxUHzflD", "groupId": "GeajFA1o", "package": "AltfI9H7", "permissions": [{"allowedActions": [27, 43, 30], "resource": "bhwYRerR"}, {"allowedActions": [63, 17, 100], "resource": "Y5rEJmaK"}, {"allowedActions": [43, 34, 10], "resource": "bWO0w3ga"}]}, {"group": "KjvWRxxx", "groupId": "i1sDBVyn", "package": "RcnHL1Eg", "permissions": [{"allowedActions": [98, 97, 30], "resource": "9jrAGDLq"}, {"allowedActions": [27, 15, 87], "resource": "pGFkLdSw"}, {"allowedActions": [61, 52, 43], "resource": "JX6pMUod"}]}, {"group": "ezsoRz7j", "groupId": "T580SNmT", "package": "nkNoDwMh", "permissions": [{"allowedActions": [84, 22, 85], "resource": "PcQNKMdA"}, {"allowedActions": [51, 37, 16], "resource": "BiajPoWX"}, {"allowedActions": [28, 72, 95], "resource": "Ppb4LSvZ"}]}], "module": "XuMRhnw2", "moduleId": "lgX18VXG", "package": "KeCyAXTW"}, {"docLink": "oUdJtCkS", "groups": [{"group": "1eZ6eXRo", "groupId": "2ByP6hVw", "package": "vcLg67UU", "permissions": [{"allowedActions": [0, 13, 28], "resource": "qx8R7EYx"}, {"allowedActions": [86, 80, 59], "resource": "Bmxx8tif"}, {"allowedActions": [59, 74, 45], "resource": "pY4hVlwD"}]}, {"group": "sKyoT7JN", "groupId": "xA9V7eCW", "package": "YjbpiijA", "permissions": [{"allowedActions": [72, 26, 55], "resource": "4oKihyZ1"}, {"allowedActions": [23, 76, 44], "resource": "If76SU8Z"}, {"allowedActions": [96, 84, 2], "resource": "JaPDWuHY"}]}, {"group": "ku2uv12u", "groupId": "lVRPFZS8", "package": "suLR62hf", "permissions": [{"allowedActions": [19, 49, 22], "resource": "LsGGNxY3"}, {"allowedActions": [98, 65, 15], "resource": "KtR5Sxyy"}, {"allowedActions": [80, 8, 40], "resource": "nfImaxKB"}]}], "module": "EqOOaCq9", "moduleId": "HqjUPoxK", "package": "VYvxWFFp"}, {"docLink": "de3XdWmf", "groups": [{"group": "m2BY09m1", "groupId": "q7o1fkqh", "package": "lkXNnPaS", "permissions": [{"allowedActions": [3, 63, 26], "resource": "eg1kwHn1"}, {"allowedActions": [63, 93, 62], "resource": "rCMRl3Rb"}, {"allowedActions": [66, 17, 34], "resource": "AKFCdrJX"}]}, {"group": "ykAuXVCv", "groupId": "g8xoMkpD", "package": "131GGndi", "permissions": [{"allowedActions": [32, 77, 52], "resource": "uqJDCtUC"}, {"allowedActions": [60, 25, 98], "resource": "nN5SwHBj"}, {"allowedActions": [95, 21, 46], "resource": "Yzpy5pXy"}]}, {"group": "2mkAQt48", "groupId": "oUMHS8Ql", "package": "Y7wwXtrl", "permissions": [{"allowedActions": [64, 95, 83], "resource": "TPF4ynYB"}, {"allowedActions": [73, 74, 40], "resource": "JDkWfUnU"}, {"allowedActions": [62, 44, 3], "resource": "O47cqxss"}]}], "module": "5oNAdCMW", "moduleId": "ms3xUxmD", "package": "Z1diaMjo"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateAvailablePermissionsByModule \
     --forceDelete 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 109 'AdminUpdateAvailablePermissionsByModule' test.out
+eval_tap $? 110 'AdminUpdateAvailablePermissionsByModule' test.out
 
-#- 110 AdminDeleteConfigPermissionsByGroup
+#- 111 AdminDeleteConfigPermissionsByGroup
 # body param: body
-echo '{"groupId": "j8QpupJU", "moduleId": "sfSlQDUu"}' > $TEMP_JSON_INPUT
+echo '{"groupId": "aM5dFTQU", "moduleId": "xN0C4oK1"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminDeleteConfigPermissionsByGroup \
-    --forceDelete 'false' \
+    --forceDelete 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 110 'AdminDeleteConfigPermissionsByGroup' test.out
+eval_tap $? 111 'AdminDeleteConfigPermissionsByGroup' test.out
 
-#- 111 AdminListClientTemplates
+#- 112 AdminUpdateModulePackage
+# body param: body
+echo '{"data": [{"moduleId": "Sj9163HK", "package": "owzCtDVY"}, {"moduleId": "j5aLtq2H", "package": "1k1QMk0T"}, {"moduleId": "0i8bvrZ0", "package": "uKFUWymx"}]}' > $TEMP_JSON_INPUT
+$CLI_EXE \
+    --sn iam \
+    --op AdminUpdateModulePackage \
+    --reqfile $TEMP_JSON_INPUT \
+    > test.out 2>&1
+eval_tap $? 112 'AdminUpdateModulePackage' test.out
+
+#- 113 AdminListClientTemplates
 $CLI_EXE \
     --sn iam \
     --op AdminListClientTemplates \
     > test.out 2>&1
-eval_tap $? 111 'AdminListClientTemplates' test.out
+eval_tap $? 113 'AdminListClientTemplates' test.out
 
-#- 112 AdminGetInputValidations
-$CLI_EXE \
-    --sn iam \
-    --op AdminGetInputValidations \
-    > test.out 2>&1
-eval_tap $? 112 'AdminGetInputValidations' test.out
+#- 114 AdminGetInputValidations
+eval_tap 0 114 'AdminGetInputValidations # SKIP deprecated' test.out
 
-#- 113 AdminUpdateInputValidations
-# body param: body
-echo '[{"field": "U4tjvlri", "validation": {"allowAllSpecialCharacters": true, "allowDigit": true, "allowLetter": false, "allowSpace": true, "allowUnicode": true, "avatarConfig": {"allowedPrefixes": ["L27rEggn", "rmM9K5Xg", "ETG1h8Fb"], "preferRegex": false, "regex": "tjLvH687"}, "blockedWord": ["yHvNWLur", "V7buCZHX", "lV1PKArg"], "description": [{"language": "KX5o3DjR", "message": ["WsA6jQ3f", "tD34kw9Y", "CwtPy9k8"]}, {"language": "QjdSpfM2", "message": ["xyYIdq9N", "cYH326Bb", "RfRFvaRy"]}, {"language": "ykClDIrx", "message": ["573AuLw6", "CQMUJ6pO", "qbQjHh0Z"]}], "isCustomRegex": false, "letterCase": "43YnjaWL", "maxLength": 48, "maxRepeatingAlphaNum": 89, "maxRepeatingSpecialCharacter": 5, "minCharType": 34, "minLength": 82, "profanityFilter": "1twzbp8T", "regex": "DkchKv1x", "specialCharacterLocation": "Hf0u1UNG", "specialCharacters": ["gH6f1QVJ", "D3utqCYF", "YXXmeXhg"]}}, {"field": "Icb1TH6C", "validation": {"allowAllSpecialCharacters": false, "allowDigit": true, "allowLetter": false, "allowSpace": false, "allowUnicode": false, "avatarConfig": {"allowedPrefixes": ["yFoYgOFX", "yHIAumO9", "iOzg2Zp5"], "preferRegex": true, "regex": "XEPiIbeZ"}, "blockedWord": ["YpTULyqU", "c0eAN67B", "kVEjxPRx"], "description": [{"language": "FRhTyONP", "message": ["lR5YL9PL", "y3wqYOeL", "Iozgloal"]}, {"language": "ptpy7r2V", "message": ["JaEe4ROG", "9oUu56RT", "e5buZWZJ"]}, {"language": "vGViCU5j", "message": ["cVzdUR5o", "F5RvC7pT", "v0VAJJ9l"]}], "isCustomRegex": false, "letterCase": "y6XZGXzt", "maxLength": 18, "maxRepeatingAlphaNum": 83, "maxRepeatingSpecialCharacter": 33, "minCharType": 28, "minLength": 88, "profanityFilter": "iofs875s", "regex": "uYH7jVCP", "specialCharacterLocation": "MBXcqbZ4", "specialCharacters": ["Zt1BCT0S", "VJALSsov", "ZBCKrl25"]}}, {"field": "nSuZWAjT", "validation": {"allowAllSpecialCharacters": true, "allowDigit": false, "allowLetter": true, "allowSpace": false, "allowUnicode": false, "avatarConfig": {"allowedPrefixes": ["rLDMCbuw", "CSBj6aUE", "Pkqt2th7"], "preferRegex": false, "regex": "jZO04ggn"}, "blockedWord": ["k3pPOtJt", "MeHZfVSY", "uxQii3Bf"], "description": [{"language": "fHFGbd9k", "message": ["oIykyGZt", "DbEoeb6c", "gdXryQ4D"]}, {"language": "OeImfzXO", "message": ["kPOMG7tn", "xTtSCHwt", "1hZtRY5N"]}, {"language": "Zg4rYM2e", "message": ["VzL1Hnvj", "iUlQoXgZ", "qXUQ7Ouh"]}], "isCustomRegex": true, "letterCase": "byYjHmYu", "maxLength": 87, "maxRepeatingAlphaNum": 58, "maxRepeatingSpecialCharacter": 40, "minCharType": 74, "minLength": 100, "profanityFilter": "87iHOFfP", "regex": "7gEbnqsc", "specialCharacterLocation": "j98CCe9Z", "specialCharacters": ["NtHROQ1A", "dg1kh9gR", "tu84UxU2"]}}]' > $TEMP_JSON_INPUT
-$CLI_EXE \
-    --sn iam \
-    --op AdminUpdateInputValidations \
-    --reqfile $TEMP_JSON_INPUT \
-    > test.out 2>&1
-eval_tap $? 113 'AdminUpdateInputValidations' test.out
+#- 115 AdminUpdateInputValidations
+eval_tap 0 115 'AdminUpdateInputValidations # SKIP deprecated' test.out
 
-#- 114 AdminResetInputValidations
-$CLI_EXE \
-    --sn iam \
-    --op AdminResetInputValidations \
-    --field 'BbZFQPhg' \
-    > test.out 2>&1
-eval_tap $? 114 'AdminResetInputValidations' test.out
+#- 116 AdminResetInputValidations
+eval_tap 0 116 'AdminResetInputValidations # SKIP deprecated' test.out
 
-#- 115 ListAdminsV3
+#- 117 ListAdminsV3
 $CLI_EXE \
     --sn iam \
     --op ListAdminsV3 \
     --namespace $AB_NAMESPACE \
-    --after 'XMSQ9WeY' \
-    --before 'BtHnuH7O' \
-    --endDate 'Gq32Foar' \
-    --limit '96' \
-    --query 'jR1jvws0' \
-    --roleId 'rjsYg88V' \
-    --startDate 'WHNF5KQU' \
+    --after 'RNujRLbA' \
+    --before 'gaUUw5lc' \
+    --endDate 'qTCgPZzF' \
+    --limit '88' \
+    --query 'LNXnuK70' \
+    --roleId 'nesB7dEg' \
+    --startDate '86aBvOzr' \
     > test.out 2>&1
-eval_tap $? 115 'ListAdminsV3' test.out
+eval_tap $? 117 'ListAdminsV3' test.out
 
-#- 116 AdminGetAgeRestrictionStatusV3
+#- 118 AdminGetAgeRestrictionStatusV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetAgeRestrictionStatusV3 \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 116 'AdminGetAgeRestrictionStatusV3' test.out
+eval_tap $? 118 'AdminGetAgeRestrictionStatusV3' test.out
 
-#- 117 AdminUpdateAgeRestrictionConfigV3
+#- 119 AdminUpdateAgeRestrictionConfigV3
 # body param: body
-echo '{"ageRestriction": 24, "enable": false}' > $TEMP_JSON_INPUT
+echo '{"ageRestriction": 98, "enable": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateAgeRestrictionConfigV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 117 'AdminUpdateAgeRestrictionConfigV3' test.out
+eval_tap $? 119 'AdminUpdateAgeRestrictionConfigV3' test.out
 
-#- 118 AdminGetListCountryAgeRestrictionV3
+#- 120 AdminGetListCountryAgeRestrictionV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetListCountryAgeRestrictionV3 \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 118 'AdminGetListCountryAgeRestrictionV3' test.out
+eval_tap $? 120 'AdminGetListCountryAgeRestrictionV3' test.out
 
-#- 119 AdminUpdateCountryAgeRestrictionV3
+#- 121 AdminUpdateCountryAgeRestrictionV3
 # body param: body
-echo '{"ageRestriction": 17}' > $TEMP_JSON_INPUT
+echo '{"ageRestriction": 77}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateCountryAgeRestrictionV3 \
-    --countryCode 'JI9ZTZlY' \
+    --countryCode 'ur9rIO8u' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 119 'AdminUpdateCountryAgeRestrictionV3' test.out
+eval_tap $? 121 'AdminUpdateCountryAgeRestrictionV3' test.out
 
-#- 120 AdminGetBannedUsersV3
+#- 122 AdminGetBannedUsersV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetBannedUsersV3 \
     --namespace $AB_NAMESPACE \
-    --activeOnly 'false' \
-    --banType 'Sk792m4O' \
-    --limit '85' \
-    --offset '77' \
+    --activeOnly 'true' \
+    --banType 'GlWPF4vx' \
+    --limit '36' \
+    --offset '88' \
     > test.out 2>&1
-eval_tap $? 120 'AdminGetBannedUsersV3' test.out
+eval_tap $? 122 'AdminGetBannedUsersV3' test.out
 
-#- 121 AdminBanUserBulkV3
+#- 123 AdminBanUserBulkV3
 # body param: body
-echo '{"ban": "11Q1Ldp0", "comment": "onRVGPES", "endDate": "QXmcyzvf", "reason": "LFQVIEBs", "skipNotif": true, "userIds": ["7Ep6lNOa", "Z4pwq7j6", "lKIf0Ing"]}' > $TEMP_JSON_INPUT
+echo '{"ban": "v2oKA9zC", "comment": "C6xQFuF0", "endDate": "KBOUonsL", "reason": "eEVGzQeP", "skipNotif": false, "userIds": ["8RxCRKWq", "BjOLUmeG", "uDcbZQBq"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminBanUserBulkV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 121 'AdminBanUserBulkV3' test.out
+eval_tap $? 123 'AdminBanUserBulkV3' test.out
 
-#- 122 AdminUnbanUserBulkV3
+#- 124 AdminUnbanUserBulkV3
 # body param: body
-echo '{"bans": [{"banId": "USsBuq9p", "userId": "rSa8YCKv"}, {"banId": "FebeyLua", "userId": "0HVQr6Ya"}, {"banId": "L220rIVd", "userId": "D9pxMECI"}]}' > $TEMP_JSON_INPUT
+echo '{"bans": [{"banId": "11c67p0m", "userId": "IFzaAUJd"}, {"banId": "NtXMFmyy", "userId": "QPvpgVhp"}, {"banId": "BGQCWIfB", "userId": "U9gKRYXz"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUnbanUserBulkV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 122 'AdminUnbanUserBulkV3' test.out
+eval_tap $? 124 'AdminUnbanUserBulkV3' test.out
 
-#- 123 AdminGetBansTypeWithNamespaceV3
+#- 125 AdminGetBansTypeWithNamespaceV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetBansTypeWithNamespaceV3 \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 123 'AdminGetBansTypeWithNamespaceV3' test.out
+eval_tap $? 125 'AdminGetBansTypeWithNamespaceV3' test.out
 
-#- 124 AdminGetClientsByNamespaceV3
+#- 126 AdminGetClientsByNamespaceV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetClientsByNamespaceV3 \
     --namespace $AB_NAMESPACE \
-    --clientId 'OthaOqzg' \
-    --clientName '1INpEMIF' \
-    --clientType 'OQhC6wFB' \
-    --limit '86' \
-    --offset '99' \
-    --skipLoginQueue 'false' \
+    --clientId 'nJJTb3x5' \
+    --clientName 'CeW1Ij75' \
+    --clientType 'noFukEXA' \
+    --limit '40' \
+    --offset '82' \
+    --skipLoginQueue 'true' \
     > test.out 2>&1
-eval_tap $? 124 'AdminGetClientsByNamespaceV3' test.out
+eval_tap $? 126 'AdminGetClientsByNamespaceV3' test.out
 
-#- 125 AdminBulkUpdateClientsV3
+#- 127 AdminBulkUpdateClientsV3
 # body param: body
-echo '{"clientIds": ["6CxGBpom", "wWgF0txl", "DohH1XyI"], "clientUpdateRequest": {"audiences": ["JQcE6THd", "OFBGcAWy", "VeFn1S66"], "baseUri": "t8tpKVUd", "clientName": "1mwZlzwR", "clientPermissions": [{"action": 91, "resource": "YJDzpjvg", "schedAction": 11, "schedCron": "AJanUOVO", "schedRange": ["s1OIlnxV", "iHRnLeNq", "E3mUtMqG"]}, {"action": 85, "resource": "lpBekHX6", "schedAction": 63, "schedCron": "c71FjIiB", "schedRange": ["DKR0BvxL", "UIq98Waj", "KeX9LKbo"]}, {"action": 70, "resource": "z95BijRh", "schedAction": 73, "schedCron": "czCmYnI1", "schedRange": ["i9pcyrUy", "wAoHErng", "7NkDZZyM"]}], "clientPlatform": "xJyqRKdz", "deletable": true, "description": "rAOsVDPg", "modulePermissions": [{"moduleId": "EZW5Bx11", "selectedGroups": [{"groupId": "su43bgDm", "selectedActions": [95, 39, 71]}, {"groupId": "YRfxpCQl", "selectedActions": [66, 96, 42]}, {"groupId": "BOraVwPf", "selectedActions": [63, 51, 3]}]}, {"moduleId": "zrKiU3xx", "selectedGroups": [{"groupId": "Af3NEAj9", "selectedActions": [17, 15, 13]}, {"groupId": "5CkIcSW9", "selectedActions": [47, 86, 68]}, {"groupId": "d252uQmL", "selectedActions": [5, 16, 36]}]}, {"moduleId": "FDQ1n83L", "selectedGroups": [{"groupId": "9COSTF7m", "selectedActions": [5, 24, 12]}, {"groupId": "d8YcZi7T", "selectedActions": [9, 91, 90]}, {"groupId": "IbGYfq67", "selectedActions": [6, 77, 61]}]}], "namespace": "bV4L1fTB", "oauthAccessTokenExpiration": 92, "oauthAccessTokenExpirationTimeUnit": "42Aoz6qh", "oauthRefreshTokenExpiration": 8, "oauthRefreshTokenExpirationTimeUnit": "yVvQ7xOs", "redirectUri": "Z797HFtP", "scopes": ["g8wFr7ah", "YUO1PbVb", "oPPjHqdt"], "skipLoginQueue": true, "twoFactorEnabled": true}}' > $TEMP_JSON_INPUT
+echo '{"clientIds": ["e58M9i6Y", "gxeNou0c", "0zHUHThe"], "clientUpdateRequest": {"audiences": ["jozeW8lJ", "Zz7Y7odi", "Onk2SApl"], "baseUri": "7ztrrxO6", "clientName": "hBRjPj1u", "clientPermissions": [{"action": 62, "resource": "O2wbHM6B", "schedAction": 71, "schedCron": "zL6dFLS9", "schedRange": ["jlNJ8q1P", "SeTwBQIM", "ctBE6pGD"]}, {"action": 17, "resource": "OHBFQAdI", "schedAction": 18, "schedCron": "QjbxSBHY", "schedRange": ["U628HmUq", "ZqvXBF3M", "QkwdxrsJ"]}, {"action": 51, "resource": "qvaojvL0", "schedAction": 61, "schedCron": "hRWqJsEc", "schedRange": ["4Bmeedkm", "T3UeYval", "b2GZ1ZkW"]}], "clientPlatform": "oYUUY6ri", "deletable": false, "description": "ixOwB99x", "modulePermissions": [{"moduleId": "gMiQLbk5", "selectedGroups": [{"groupId": "rdqzJCPu", "selectedActions": [63, 95, 41]}, {"groupId": "Z1DST3vi", "selectedActions": [38, 21, 83]}, {"groupId": "hCReMuP2", "selectedActions": [31, 22, 39]}]}, {"moduleId": "GfLxaFS3", "selectedGroups": [{"groupId": "juJU7INf", "selectedActions": [69, 74, 13]}, {"groupId": "StTFoG5f", "selectedActions": [25, 11, 91]}, {"groupId": "yRiC2G0D", "selectedActions": [28, 45, 85]}]}, {"moduleId": "oSF9mRAM", "selectedGroups": [{"groupId": "mNFsSKjN", "selectedActions": [54, 7, 36]}, {"groupId": "Al0AU6WO", "selectedActions": [5, 49, 31]}, {"groupId": "j2Xw96im", "selectedActions": [95, 88, 41]}]}], "namespace": "cCQHxBQ9", "oauthAccessTokenExpiration": 57, "oauthAccessTokenExpirationTimeUnit": "sq255rwh", "oauthRefreshTokenExpiration": 47, "oauthRefreshTokenExpirationTimeUnit": "569wlqDX", "redirectUri": "Hk2z0fg4", "scopes": ["fXGhbJia", "6TITa0My", "HfjOvsFa"], "skipLoginQueue": true, "twoFactorEnabled": true}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminBulkUpdateClientsV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 125 'AdminBulkUpdateClientsV3' test.out
+eval_tap $? 127 'AdminBulkUpdateClientsV3' test.out
 
-#- 126 AdminCreateClientV3
+#- 128 AdminCreateClientV3
 # body param: body
-echo '{"audiences": ["u6TnkVlu", "qHNIUeOe", "KnLC8PjZ"], "baseUri": "4M2hPTwn", "clientId": "Nz6nytsN", "clientName": "katzbIKX", "clientPermissions": [{"action": 78, "resource": "SccNoZlZ", "schedAction": 82, "schedCron": "NZVXVvfi", "schedRange": ["vcah3BVr", "RQXlhT1v", "StBXRCdE"]}, {"action": 19, "resource": "WacJTdPq", "schedAction": 17, "schedCron": "kaHWBjNw", "schedRange": ["Cwlwadqc", "Sk3fRFMr", "57VIDYLX"]}, {"action": 65, "resource": "pr5umWQt", "schedAction": 62, "schedCron": "wQL4tqWv", "schedRange": ["VL0sLV4b", "GBKSBzTz", "CEa9S1ll"]}], "clientPlatform": "4IxhwhKF", "deletable": true, "description": "lEN9wMjv", "modulePermissions": [{"moduleId": "ddJbxMT7", "selectedGroups": [{"groupId": "5YytoYbH", "selectedActions": [23, 14, 11]}, {"groupId": "juwxw1NO", "selectedActions": [34, 80, 75]}, {"groupId": "K9ZfutL1", "selectedActions": [36, 55, 97]}]}, {"moduleId": "NifZGr9S", "selectedGroups": [{"groupId": "vK5EjFOp", "selectedActions": [44, 70, 38]}, {"groupId": "INfRXVZF", "selectedActions": [69, 98, 48]}, {"groupId": "oxsaj9xe", "selectedActions": [0, 26, 18]}]}, {"moduleId": "8J9vHiox", "selectedGroups": [{"groupId": "shLSayBF", "selectedActions": [39, 100, 31]}, {"groupId": "825Z61mb", "selectedActions": [64, 70, 15]}, {"groupId": "iE9zulxz", "selectedActions": [51, 76, 75]}]}], "namespace": "sGIFqRbd", "oauthAccessTokenExpiration": 21, "oauthAccessTokenExpirationTimeUnit": "0dAQNNA0", "oauthClientType": "hINbWJnF", "oauthRefreshTokenExpiration": 41, "oauthRefreshTokenExpirationTimeUnit": "S3cfd1vm", "parentNamespace": "cixwbchy", "redirectUri": "LIB2BHEt", "scopes": ["FkLof6sh", "DKw4GLKT", "RKsAfp2M"], "secret": "wphjEJNr", "skipLoginQueue": false, "twoFactorEnabled": true}' > $TEMP_JSON_INPUT
+echo '{"audiences": ["qx7TqP6c", "r8tdGCaq", "i4F78oDu"], "baseUri": "xPdcEeXS", "clientId": "n8PKL4o3", "clientName": "kGtgrtYO", "clientPermissions": [{"action": 4, "resource": "yOSYkz4t", "schedAction": 34, "schedCron": "5S7X4Nsu", "schedRange": ["WTW3qFuk", "l9zCS9X4", "u7miBPmt"]}, {"action": 30, "resource": "thNZpMfi", "schedAction": 12, "schedCron": "yAhC6PTo", "schedRange": ["VuEKCclI", "QEGxa0ZC", "TI9Ghs8j"]}, {"action": 13, "resource": "8fwtpW72", "schedAction": 98, "schedCron": "GgH5oXvL", "schedRange": ["uPQWE94r", "OiE43Kkh", "IPfVnhLV"]}], "clientPlatform": "UxfMR8yO", "deletable": false, "description": "GwGnpvjC", "modulePermissions": [{"moduleId": "5nvJkaW4", "selectedGroups": [{"groupId": "il4dmO5J", "selectedActions": [33, 83, 33]}, {"groupId": "qjt4fbXS", "selectedActions": [14, 37, 62]}, {"groupId": "Pf5Qziw8", "selectedActions": [42, 45, 62]}]}, {"moduleId": "nFfcIhKN", "selectedGroups": [{"groupId": "MgQMFSbH", "selectedActions": [91, 16, 94]}, {"groupId": "jujAOZga", "selectedActions": [47, 28, 55]}, {"groupId": "AuaA6fag", "selectedActions": [69, 92, 99]}]}, {"moduleId": "HeiHwfFJ", "selectedGroups": [{"groupId": "AqRLaFd3", "selectedActions": [63, 57, 78]}, {"groupId": "hlCUFMHN", "selectedActions": [83, 89, 46]}, {"groupId": "vYl29WgW", "selectedActions": [46, 80, 2]}]}], "namespace": "sqrTCPee", "oauthAccessTokenExpiration": 15, "oauthAccessTokenExpirationTimeUnit": "SHfiklaY", "oauthClientType": "ati4zXXW", "oauthRefreshTokenExpiration": 77, "oauthRefreshTokenExpirationTimeUnit": "xT4IuA8D", "redirectUri": "ftU4Pa3u", "scopes": ["HDa4KOsR", "v5tPbecH", "QT6YRMUK"], "secret": "B3NQLStU", "skipLoginQueue": true, "twoFactorEnabled": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminCreateClientV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 126 'AdminCreateClientV3' test.out
+eval_tap $? 128 'AdminCreateClientV3' test.out
 
-#- 127 AdminGetClientsbyNamespacebyIDV3
+#- 129 AdminGetClientsbyNamespacebyIDV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetClientsbyNamespacebyIDV3 \
-    --clientId 'dq7gbMxf' \
+    --clientId 'kYG3bkj3' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 127 'AdminGetClientsbyNamespacebyIDV3' test.out
+eval_tap $? 129 'AdminGetClientsbyNamespacebyIDV3' test.out
 
-#- 128 AdminDeleteClientV3
+#- 130 AdminDeleteClientV3
 $CLI_EXE \
     --sn iam \
     --op AdminDeleteClientV3 \
-    --clientId 'CswaWMkX' \
+    --clientId '9uISkZXA' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 128 'AdminDeleteClientV3' test.out
+eval_tap $? 130 'AdminDeleteClientV3' test.out
 
-#- 129 AdminUpdateClientV3
+#- 131 AdminUpdateClientV3
 # body param: body
-echo '{"audiences": ["1ujsrdcR", "u7bXiyM6", "SRgceIUX"], "baseUri": "wSF4KJlG", "clientName": "5WHycRSF", "clientPermissions": [{"action": 49, "resource": "0RnhYZmw", "schedAction": 35, "schedCron": "RLFWunlC", "schedRange": ["7EktJ4Gu", "09QMVwiF", "LKhCNvZz"]}, {"action": 56, "resource": "QtNY6vbv", "schedAction": 36, "schedCron": "oYnt64gc", "schedRange": ["k3lgtskN", "gxzXuxGw", "HiaW2pHF"]}, {"action": 31, "resource": "LVDejCrd", "schedAction": 66, "schedCron": "6WHsBzNw", "schedRange": ["zXlpIQz6", "e3JF2cOB", "wV92lLXS"]}], "clientPlatform": "AxPwCPUQ", "deletable": true, "description": "lt6cSgo5", "modulePermissions": [{"moduleId": "ykAo8Tcz", "selectedGroups": [{"groupId": "TVannyMb", "selectedActions": [54, 16, 20]}, {"groupId": "Wv4twOXL", "selectedActions": [62, 0, 21]}, {"groupId": "zSyHzfh3", "selectedActions": [0, 66, 93]}]}, {"moduleId": "2dofIRXR", "selectedGroups": [{"groupId": "KiZG3UTt", "selectedActions": [11, 93, 25]}, {"groupId": "15WN5SUg", "selectedActions": [93, 9, 66]}, {"groupId": "IQPXo4MI", "selectedActions": [25, 17, 36]}]}, {"moduleId": "x6a489Bq", "selectedGroups": [{"groupId": "dfcKekVG", "selectedActions": [7, 75, 13]}, {"groupId": "9q2F2VXz", "selectedActions": [73, 71, 21]}, {"groupId": "bsDJ27xU", "selectedActions": [17, 8, 29]}]}], "namespace": "OhmGGCH7", "oauthAccessTokenExpiration": 19, "oauthAccessTokenExpirationTimeUnit": "0hMQd6N7", "oauthRefreshTokenExpiration": 73, "oauthRefreshTokenExpirationTimeUnit": "uL1ChvkH", "redirectUri": "dOMcfAQ5", "scopes": ["38asW78W", "10wavcpr", "AcHCRY2e"], "skipLoginQueue": false, "twoFactorEnabled": true}' > $TEMP_JSON_INPUT
+echo '{"audiences": ["eeUBKXcE", "tDHypRvm", "MnjUx0vw"], "baseUri": "laRuuAoW", "clientName": "ISrWbwwe", "clientPermissions": [{"action": 83, "resource": "MRMfH9uB", "schedAction": 99, "schedCron": "1c1UT9aJ", "schedRange": ["8TLyTSuQ", "o1nzBvVc", "BUusScTA"]}, {"action": 19, "resource": "yZdavNMj", "schedAction": 90, "schedCron": "0EYPyOyI", "schedRange": ["wQLH4SQl", "fUCB7xYb", "zhnKhtVc"]}, {"action": 25, "resource": "CAg6rQOA", "schedAction": 36, "schedCron": "9zAz2q5m", "schedRange": ["0LeIoTWC", "kys8rlfi", "EFqfRNJN"]}], "clientPlatform": "96C1Sm0F", "deletable": false, "description": "gasCqMjz", "modulePermissions": [{"moduleId": "gXQ0Tyzp", "selectedGroups": [{"groupId": "lIuEvMyT", "selectedActions": [68, 93, 3]}, {"groupId": "dwcRZ4ta", "selectedActions": [32, 99, 31]}, {"groupId": "ESSV1vaC", "selectedActions": [13, 78, 55]}]}, {"moduleId": "3bBEgyWk", "selectedGroups": [{"groupId": "fzhktOQu", "selectedActions": [12, 35, 41]}, {"groupId": "7XGFP2SF", "selectedActions": [56, 28, 8]}, {"groupId": "uHyEQpBW", "selectedActions": [2, 45, 70]}]}, {"moduleId": "t04G4gJm", "selectedGroups": [{"groupId": "pT5JB8In", "selectedActions": [47, 53, 2]}, {"groupId": "0NjHZXcE", "selectedActions": [7, 10, 95]}, {"groupId": "hsie1ale", "selectedActions": [21, 31, 68]}]}], "namespace": "7xUqgLTC", "oauthAccessTokenExpiration": 16, "oauthAccessTokenExpirationTimeUnit": "lwEkNYLP", "oauthRefreshTokenExpiration": 2, "oauthRefreshTokenExpirationTimeUnit": "dnTRPGou", "redirectUri": "96o83Eef", "scopes": ["BU9Ne9KB", "jFAwtFdw", "O1YkH7DW"], "skipLoginQueue": true, "twoFactorEnabled": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateClientV3 \
-    --clientId 'YOAoFt6V' \
+    --clientId 'IWuwNKnS' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 129 'AdminUpdateClientV3' test.out
+eval_tap $? 131 'AdminUpdateClientV3' test.out
 
-#- 130 AdminUpdateClientPermissionV3
+#- 132 AdminUpdateClientPermissionV3
 # body param: body
-echo '{"permissions": [{"action": 67, "resource": "0jCgxPq1"}, {"action": 62, "resource": "F7hLy6AH"}, {"action": 58, "resource": "9A0D0uuh"}]}' > $TEMP_JSON_INPUT
+echo '{"permissions": [{"action": 79, "resource": "n4Le4VQV"}, {"action": 85, "resource": "FwE0J3xR"}, {"action": 72, "resource": "jRrZJz9n"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateClientPermissionV3 \
-    --clientId 'ASlN5JJu' \
+    --clientId 'DHu2e0BE' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 130 'AdminUpdateClientPermissionV3' test.out
+eval_tap $? 132 'AdminUpdateClientPermissionV3' test.out
 
-#- 131 AdminAddClientPermissionsV3
+#- 133 AdminAddClientPermissionsV3
 # body param: body
-echo '{"permissions": [{"action": 83, "resource": "6gtdRCsU"}, {"action": 15, "resource": "bui3WDbo"}, {"action": 48, "resource": "ZZcQkmN9"}]}' > $TEMP_JSON_INPUT
+echo '{"permissions": [{"action": 68, "resource": "oV97gcWn"}, {"action": 92, "resource": "g2bqNTwe"}, {"action": 12, "resource": "rlFVTEWH"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminAddClientPermissionsV3 \
-    --clientId 'TyCko8re' \
+    --clientId 'DcSPaEFu' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 131 'AdminAddClientPermissionsV3' test.out
+eval_tap $? 133 'AdminAddClientPermissionsV3' test.out
 
-#- 132 AdminDeleteClientPermissionV3
+#- 134 AdminDeleteClientPermissionV3
 $CLI_EXE \
     --sn iam \
     --op AdminDeleteClientPermissionV3 \
-    --action '94' \
-    --clientId 'UW0SUKQr' \
+    --action '18' \
+    --clientId 'EE6icbTf' \
     --namespace $AB_NAMESPACE \
-    --resource '3V7n9UGA' \
+    --resource 'JVH0OKth' \
     > test.out 2>&1
-eval_tap $? 132 'AdminDeleteClientPermissionV3' test.out
+eval_tap $? 134 'AdminDeleteClientPermissionV3' test.out
 
-#- 133 AdminGetConfigValueV3
+#- 135 AdminGetConfigValueV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetConfigValueV3 \
-    --configKey '9jSkWRtU' \
+    --configKey 'hM7kxzvr' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 133 'AdminGetConfigValueV3' test.out
+eval_tap $? 135 'AdminGetConfigValueV3' test.out
 
-#- 134 AdminGetCountryListV3
+#- 136 AdminGetCountryListV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetCountryListV3 \
     --namespace $AB_NAMESPACE \
     --filterBlacklist 'false' \
     > test.out 2>&1
-eval_tap $? 134 'AdminGetCountryListV3' test.out
+eval_tap $? 136 'AdminGetCountryListV3' test.out
 
-#- 135 AdminGetCountryBlacklistV3
+#- 137 AdminGetCountryBlacklistV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetCountryBlacklistV3 \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 135 'AdminGetCountryBlacklistV3' test.out
+eval_tap $? 137 'AdminGetCountryBlacklistV3' test.out
 
-#- 136 AdminAddCountryBlacklistV3
+#- 138 AdminAddCountryBlacklistV3
 # body param: body
-echo '{"blacklist": ["KwVotDuz", "95ELwrmh", "eQTBiODR"]}' > $TEMP_JSON_INPUT
+echo '{"blacklist": ["Dcay2HLa", "hwTgCANH", "foCeRowp"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminAddCountryBlacklistV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 136 'AdminAddCountryBlacklistV3' test.out
+eval_tap $? 138 'AdminAddCountryBlacklistV3' test.out
 
-#- 137 AdminGetLoginAllowlistV3
+#- 139 AdminGetNamespaceScopedInputValidations
+$CLI_EXE \
+    --sn iam \
+    --op AdminGetNamespaceScopedInputValidations \
+    --namespace $AB_NAMESPACE \
+    > test.out 2>&1
+eval_tap $? 139 'AdminGetNamespaceScopedInputValidations' test.out
+
+#- 140 AdminUpdateNamespaceScopedInputValidations
+# body param: body
+echo '[{"field": "0CBUKZps", "validation": {"allowAllSpecialCharacters": true, "allowDigit": true, "allowLetter": true, "allowSpace": true, "allowUnicode": true, "avatarConfig": {"allowedPrefixes": ["fZaS3q4t", "Xn5HekCv", "HhmxOQGm"], "preferRegex": true, "regex": "bNt5qExG"}, "blockedWord": ["Qktsxgvt", "bBhbJeaa", "vw0ZoEMV"], "description": [{"language": "tdIeGzwB", "message": ["8bXTfaX6", "k3EbL7uD", "ZFaggPLA"]}, {"language": "Z9m3Vewl", "message": ["7prr7snE", "YiSO1ePV", "bohkLJNJ"]}, {"language": "8U2Ku2W6", "message": ["gEJpHjZS", "yA5YGWTW", "wqagMuJV"]}], "isCustomRegex": false, "letterCase": "nelqF5Eo", "maxLength": 53, "maxRepeatingAlphaNum": 18, "maxRepeatingSpecialCharacter": 63, "minCharType": 84, "minLength": 16, "profanityFilter": "M1lH0rXW", "regex": "wrqEXsB7", "specialCharacterLocation": "JyvG5lV2", "specialCharacters": ["7gu4hJxR", "s3J7Jga2", "XoNVfLjK"]}}, {"field": "z2XRCizQ", "validation": {"allowAllSpecialCharacters": true, "allowDigit": false, "allowLetter": true, "allowSpace": false, "allowUnicode": true, "avatarConfig": {"allowedPrefixes": ["U0XsvZrY", "BlbXAQeV", "xwhIvkTa"], "preferRegex": false, "regex": "0bBGgXHm"}, "blockedWord": ["Zm66Ff9p", "7y7YbxXo", "6IbLsHcW"], "description": [{"language": "Hh0BNnoE", "message": ["hkodhRCO", "7QRVlL3t", "6yvghfYw"]}, {"language": "kUuoNTaF", "message": ["wmkShqZB", "BChMtxuK", "Kd09mzvI"]}, {"language": "Wp8w5R3L", "message": ["uFUwOSq8", "xCLWbBWB", "QUNXfWwz"]}], "isCustomRegex": true, "letterCase": "HWh4bdDW", "maxLength": 35, "maxRepeatingAlphaNum": 36, "maxRepeatingSpecialCharacter": 8, "minCharType": 88, "minLength": 68, "profanityFilter": "dwLAh78s", "regex": "4cfUI5Qp", "specialCharacterLocation": "MP4crdQx", "specialCharacters": ["Lfx4zf7e", "kqIFIEsP", "hm5G8HfL"]}}, {"field": "8ZoaCj2L", "validation": {"allowAllSpecialCharacters": false, "allowDigit": false, "allowLetter": false, "allowSpace": true, "allowUnicode": false, "avatarConfig": {"allowedPrefixes": ["ckjfsS41", "bn5Hjy3F", "DRe0jpaS"], "preferRegex": false, "regex": "NFuv9f0z"}, "blockedWord": ["y9UF6wjc", "6KItL6QH", "IVM3SWmS"], "description": [{"language": "M7US8oAC", "message": ["tjEKCBvO", "YNUtnF7Z", "tiukCvQx"]}, {"language": "AMm81heu", "message": ["vNIC66sg", "QxDaqNvT", "lFvh3oZO"]}, {"language": "TWyWSfS6", "message": ["Jpg0ChiV", "JZ9bqoyj", "GahVfWuM"]}], "isCustomRegex": true, "letterCase": "YpBdNlys", "maxLength": 20, "maxRepeatingAlphaNum": 76, "maxRepeatingSpecialCharacter": 80, "minCharType": 8, "minLength": 14, "profanityFilter": "X6f881Rv", "regex": "TFcHARDf", "specialCharacterLocation": "uhOD4kgS", "specialCharacters": ["M9KJjkt9", "sZdbjRdz", "KiJVmDjQ"]}}]' > $TEMP_JSON_INPUT
+$CLI_EXE \
+    --sn iam \
+    --op AdminUpdateNamespaceScopedInputValidations \
+    --namespace $AB_NAMESPACE \
+    --reqfile $TEMP_JSON_INPUT \
+    > test.out 2>&1
+eval_tap $? 140 'AdminUpdateNamespaceScopedInputValidations' test.out
+
+#- 141 AdminResetNamespaceScopedInputValidations
+$CLI_EXE \
+    --sn iam \
+    --op AdminResetNamespaceScopedInputValidations \
+    --field 'j9X8HXsV' \
+    --namespace $AB_NAMESPACE \
+    > test.out 2>&1
+eval_tap $? 141 'AdminResetNamespaceScopedInputValidations' test.out
+
+#- 142 AdminGetLoginAllowlistV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetLoginAllowlistV3 \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 137 'AdminGetLoginAllowlistV3' test.out
+eval_tap $? 142 'AdminGetLoginAllowlistV3' test.out
 
-#- 138 AdminUpdateLoginAllowlistV3
+#- 143 AdminUpdateLoginAllowlistV3
 # body param: body
-echo '{"active": true, "roleIds": ["4lqz7M3Y", "q6cxgPKb", "pFnMIAgG"]}' > $TEMP_JSON_INPUT
+echo '{"active": false, "roleIds": ["EGX70X4e", "lPXFcjUz", "SSAchwgJ"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateLoginAllowlistV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 138 'AdminUpdateLoginAllowlistV3' test.out
+eval_tap $? 143 'AdminUpdateLoginAllowlistV3' test.out
 
-#- 139 RetrieveAllThirdPartyLoginPlatformCredentialV3
+#- 144 RetrieveAllThirdPartyLoginPlatformCredentialV3
 $CLI_EXE \
     --sn iam \
     --op RetrieveAllThirdPartyLoginPlatformCredentialV3 \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 139 'RetrieveAllThirdPartyLoginPlatformCredentialV3' test.out
+eval_tap $? 144 'RetrieveAllThirdPartyLoginPlatformCredentialV3' test.out
 
-#- 140 RetrieveAllActiveThirdPartyLoginPlatformCredentialV3
+#- 145 RetrieveAllActiveThirdPartyLoginPlatformCredentialV3
 $CLI_EXE \
     --sn iam \
     --op RetrieveAllActiveThirdPartyLoginPlatformCredentialV3 \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 140 'RetrieveAllActiveThirdPartyLoginPlatformCredentialV3' test.out
+eval_tap $? 145 'RetrieveAllActiveThirdPartyLoginPlatformCredentialV3' test.out
 
-#- 141 RetrieveAllSSOLoginPlatformCredentialV3
+#- 146 RetrieveAllSSOLoginPlatformCredentialV3
 $CLI_EXE \
     --sn iam \
     --op RetrieveAllSSOLoginPlatformCredentialV3 \
     --namespace $AB_NAMESPACE \
-    --limit '1' \
-    --offset '86' \
+    --limit '98' \
+    --offset '6' \
     > test.out 2>&1
-eval_tap $? 141 'RetrieveAllSSOLoginPlatformCredentialV3' test.out
+eval_tap $? 146 'RetrieveAllSSOLoginPlatformCredentialV3' test.out
 
-#- 142 RetrieveThirdPartyLoginPlatformCredentialV3
+#- 147 RetrieveThirdPartyLoginPlatformCredentialV3
 $CLI_EXE \
     --sn iam \
     --op RetrieveThirdPartyLoginPlatformCredentialV3 \
     --namespace $AB_NAMESPACE \
-    --platformId 'SVP8WkFX' \
+    --platformId 'EAaT3uWc' \
     > test.out 2>&1
-eval_tap $? 142 'RetrieveThirdPartyLoginPlatformCredentialV3' test.out
+eval_tap $? 147 'RetrieveThirdPartyLoginPlatformCredentialV3' test.out
 
-#- 143 AddThirdPartyLoginPlatformCredentialV3
+#- 148 AddThirdPartyLoginPlatformCredentialV3
 # body param: body
-echo '{"ACSURL": "SHfHH0CK", "AWSCognitoRegion": "dfHtET7Y", "AWSCognitoUserPool": "8XwS6hyl", "AllowedClients": ["yBMhrEAQ", "daf8Eyye", "MGefUwes"], "AppId": "5TiJEOss", "AuthorizationEndpoint": "2b7b7Sps", "ClientId": "oygnnbT7", "EmptyStrFieldList": ["Dpq1tPs3", "Hwnfm13q", "c3Kwi4P1"], "EnableServerLicenseValidation": true, "Environment": "K3hvjdcF", "FederationMetadataURL": "cHDSAAAb", "GenericOauthFlow": false, "IncludePUID": true, "IsActive": false, "Issuer": "nRfX1M61", "JWKSEndpoint": "E83vV1c2", "KeyID": "zmVkKKeW", "LogoURL": "xJ8vRknX", "NetflixCertificates": {"encryptedPrivateKey": "a6TDoERj", "encryptedPrivateKeyName": "tVmwROvM", "publicCertificate": "pMQWEfwG", "publicCertificateName": "B3Hc2Fpd", "rootCertificate": "RlnKK1T3", "rootCertificateName": "O415I2ZV"}, "OrganizationId": "DzdMbwQt", "PlatformName": "RBKQ6kEF", "PrivateKey": "2uDpjLuV", "RedirectUri": "2lzlwTU9", "RegisteredDomains": [{"affectedClientIDs": ["rfCCcjav", "xuQLZKGp", "i9eJKAri"], "domain": "uBEW2jLS", "namespaces": ["81rNNJd3", "fApzH6ki", "aoATdD4i"], "roleId": "6BcGcJjF", "ssoCfg": {"googleKey": {"tqOHGNbj": {}, "uNKiuvpD": {}, "H2uheEj3": {}}, "groupConfigs": [{"assignNamespaces": ["Az7JyGZK", "2kJzP6Qk", "xdUWIIae"], "group": "Qmuw66vG", "roleId": "GN2tSvEI"}, {"assignNamespaces": ["9kJc2e8O", "7eyA5NZu", "HNXxGkZR"], "group": "NgHbZ6qP", "roleId": "zgDtEvR8"}, {"assignNamespaces": ["2myqjF6T", "jRxoGbXC", "mP7RZuuK"], "group": "bqxpjuiD", "roleId": "iqs1BlY2"}]}}, {"affectedClientIDs": ["05iiaeGe", "IDIZwqpK", "pt2NzrGf"], "domain": "LEugneIG", "namespaces": ["e6ZNylPb", "mBBRyScR", "v6fy2c2H"], "roleId": "XwvYofS5", "ssoCfg": {"googleKey": {"UgR49xzY": {}, "EEuwWIpa": {}, "olfNkx1G": {}}, "groupConfigs": [{"assignNamespaces": ["2sUZj09e", "fYhImbWU", "QGSGybLp"], "group": "gASO1Gld", "roleId": "ZKLwT1hT"}, {"assignNamespaces": ["uC1qMkb3", "eUQQUa4Z", "CgsrS3sw"], "group": "4V81TpD6", "roleId": "gWodHqrE"}, {"assignNamespaces": ["XZgifAM6", "b8h0yyqE", "9TtctDqf"], "group": "Y8jABwsZ", "roleId": "FQ86PioN"}]}}, {"affectedClientIDs": ["0F8XPKWF", "2cBvNEb7", "WEfr2q4H"], "domain": "7sJWpg0O", "namespaces": ["JtoWXJRT", "jyyXGby5", "IAkk01cI"], "roleId": "qs3jeZCh", "ssoCfg": {"googleKey": {"dJYWNVf9": {}, "TPzi4AB1": {}, "eUDDGQEj": {}}, "groupConfigs": [{"assignNamespaces": ["eyrcZObn", "2FgEHwDu", "2kgNikfI"], "group": "kGTjewBa", "roleId": "rnxNRxnf"}, {"assignNamespaces": ["mcWJcT1t", "114eulkp", "VZ1aAgtN"], "group": "A4skF9To", "roleId": "aI1qC15v"}, {"assignNamespaces": ["QYibh9aN", "oxhhlDAa", "mAJsgaSR"], "group": "35XObXT9", "roleId": "0CKi7g4f"}]}}], "RelyingParty": "n5XwKxRM", "SandboxId": "u4chpufJ", "Secret": "npcZxkST", "TeamID": "oCkCOZns", "TokenAuthenticationType": "TPfgFmSE", "TokenClaimsMapping": {"Hdr93oxT": "63ROJWt9", "yGOhQQnE": "kiy9NqGD", "hzB43MlX": "HiqLepcM"}, "TokenEndpoint": "1pdteduy", "UserInfoEndpoint": "hXwQC0HP", "UserInfoHTTPMethod": "u3QzBlfz", "googleAdminConsoleKey": "e1UqXsKB", "scopes": ["GAbwiRlf", "pvwcBi6g", "XMTxTmBV"]}' > $TEMP_JSON_INPUT
+echo '{"ACSURL": "gc3GoCIE", "AWSCognitoRegion": "3gcZh3RA", "AWSCognitoUserPool": "kgi1no4X", "AllowedClients": ["Q3CH9jMi", "V08gfYJO", "kqf8CSqK"], "AppId": "sQzWGDbc", "AuthorizationEndpoint": "OufqX1Ol", "ClientId": "tkg8UdRE", "EmptyStrFieldList": ["jhyAJ9f1", "NewWc9Cv", "3kBWyF8s"], "EnableServerLicenseValidation": false, "Environment": "pqDvDf9g", "FederationMetadataURL": "kFcKObgI", "GenericOauthFlow": true, "IncludePUID": true, "IsActive": false, "Issuer": "k3RkrJBS", "JWKSEndpoint": "1Qn7YD5p", "KeyID": "Pb1Nj4Vz", "LogoURL": "DKGe3JK2", "NetflixCertificates": {"encryptedPrivateKey": "VhRA0YCT", "encryptedPrivateKeyName": "NGotQmla", "publicCertificate": "4OX1ofkV", "publicCertificateName": "sP43zMKE", "rootCertificate": "9mScUMzq", "rootCertificateName": "7eSUdtHK"}, "OrganizationId": "yLXYdWLU", "PlatformName": "FhbbqLFc", "PrivateKey": "17gEUx6D", "RedirectUri": "a8QLzOoq", "RegisteredDomains": [{"affectedClientIDs": ["DTY4dkET", "gY1jwHW5", "GWIzGdWR"], "domain": "1SXIdS21", "namespaces": ["MvQA8Cbk", "VWNqiEqR", "H0ecoi3m"], "roleId": "JW9bQwcq", "ssoCfg": {"googleKey": {"1asb9xhA": {}, "RbcnQouA": {}, "jMetsxBf": {}}, "groupConfigs": [{"assignNamespaces": ["d5UoEwIf", "OhR2xGjm", "76fNJIH9"], "group": "OKTd7K6Q", "roleId": "i9T2ZDCS"}, {"assignNamespaces": ["eBCkTA09", "U6ZGjYNN", "6XVk27MY"], "group": "W3xGtuE3", "roleId": "FOoGUbDr"}, {"assignNamespaces": ["rM18Uo5x", "0YeOa6sR", "N4uDMo27"], "group": "BbagT6U1", "roleId": "uHsm4P5a"}]}}, {"affectedClientIDs": ["6eoNSZnx", "baF6Av0q", "QOFG5Psi"], "domain": "00uTiyP3", "namespaces": ["0v4rhXzs", "dILll1xc", "FFqXKnRa"], "roleId": "MpiaKAOU", "ssoCfg": {"googleKey": {"BYMYlEr5": {}, "oA0www2I": {}, "vAxxewte": {}}, "groupConfigs": [{"assignNamespaces": ["buKHwTB5", "GIMx9W57", "JsDGj2Sn"], "group": "uKCLbTDO", "roleId": "vvukdm7N"}, {"assignNamespaces": ["EAxEySkc", "CMAvTRCe", "burf5WNJ"], "group": "ZjZYe1tC", "roleId": "fHLowAtN"}, {"assignNamespaces": ["5TyMVMjy", "8AI9BCPo", "8mHeHAFO"], "group": "5INTxDUM", "roleId": "xzuzEO3t"}]}}, {"affectedClientIDs": ["6D96q7gw", "VY5zmagd", "jD9rVps0"], "domain": "feFXg6gc", "namespaces": ["F3UmEpFY", "Rz8sA8sA", "Vv144k1t"], "roleId": "n9EKkZl3", "ssoCfg": {"googleKey": {"x6817Vfy": {}, "1pjBvhtj": {}, "SOkkJZy4": {}}, "groupConfigs": [{"assignNamespaces": ["B6b9x8vE", "TFZy3ptK", "53tUu89a"], "group": "4o5XO8eH", "roleId": "4Uv20k9O"}, {"assignNamespaces": ["dflQgfoJ", "rBf1ZU7c", "KQnR3oQf"], "group": "fcF7thhE", "roleId": "k1uu4yap"}, {"assignNamespaces": ["oKYqjE8Q", "AkG3WL0k", "k8PXXl6N"], "group": "cpH44U7d", "roleId": "1fUtiSt1"}]}}], "RelyingParty": "p6Ju0caU", "SandboxId": "Y2m8LAgr", "Secret": "nDYW3jVW", "TeamID": "algCgaKN", "TokenAuthenticationType": "YzdVUjhU", "TokenClaimsMapping": {"ml73ckpm": "Capecfp9", "7ldlRz16": "KCZA5AVn", "wv2dcOe1": "KEEb6Owe"}, "TokenEndpoint": "nRuLyVG9", "UserInfoEndpoint": "SVGVz9OJ", "UserInfoHTTPMethod": "xKvFteLo", "googleAdminConsoleKey": "IaVUvFeE", "scopes": ["c72bbupo", "uOVxo3U7", "uYyaHr5h"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AddThirdPartyLoginPlatformCredentialV3 \
     --namespace $AB_NAMESPACE \
-    --platformId 'ELPnVuCw' \
+    --platformId 'A5Dgj8wG' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 143 'AddThirdPartyLoginPlatformCredentialV3' test.out
+eval_tap $? 148 'AddThirdPartyLoginPlatformCredentialV3' test.out
 
-#- 144 DeleteThirdPartyLoginPlatformCredentialV3
+#- 149 DeleteThirdPartyLoginPlatformCredentialV3
 $CLI_EXE \
     --sn iam \
     --op DeleteThirdPartyLoginPlatformCredentialV3 \
     --namespace $AB_NAMESPACE \
-    --platformId 'IFFxvGuj' \
+    --platformId 'ffXLChT4' \
     > test.out 2>&1
-eval_tap $? 144 'DeleteThirdPartyLoginPlatformCredentialV3' test.out
+eval_tap $? 149 'DeleteThirdPartyLoginPlatformCredentialV3' test.out
 
-#- 145 UpdateThirdPartyLoginPlatformCredentialV3
+#- 150 UpdateThirdPartyLoginPlatformCredentialV3
 # body param: body
-echo '{"ACSURL": "xljEQBAU", "AWSCognitoRegion": "lkwtSmyz", "AWSCognitoUserPool": "3LfmT5xu", "AllowedClients": ["QGSgkjnx", "S7rI2diw", "Cvsc4Cus"], "AppId": "XNMjsVKp", "AuthorizationEndpoint": "dkVZao6x", "ClientId": "Eic2FKVD", "EmptyStrFieldList": ["IcnUnKHr", "1CqCadCj", "ExPdk9T8"], "EnableServerLicenseValidation": true, "Environment": "QuhNQPwx", "FederationMetadataURL": "G7L0TZj6", "GenericOauthFlow": false, "IncludePUID": false, "IsActive": true, "Issuer": "vB36vP5T", "JWKSEndpoint": "l9YLtCpl", "KeyID": "yKnV6ff0", "LogoURL": "8bYahJac", "NetflixCertificates": {"encryptedPrivateKey": "x3i45StR", "encryptedPrivateKeyName": "dBWxNGiI", "publicCertificate": "6vYCEP6N", "publicCertificateName": "2dNkMXH3", "rootCertificate": "N8Icyugw", "rootCertificateName": "SKFKXbe0"}, "OrganizationId": "dvDyEgmo", "PlatformName": "xVWmNQ9i", "PrivateKey": "DSMJn4rv", "RedirectUri": "AYxdoRIe", "RegisteredDomains": [{"affectedClientIDs": ["CmDqWeRS", "XiUzRnvQ", "3HB0fqXu"], "domain": "3U5UMGKB", "namespaces": ["kC6Af3LI", "oHECLjMX", "IkzwRoAp"], "roleId": "Wq9Hrdbr", "ssoCfg": {"googleKey": {"W2Sp1kIq": {}, "VdxB3ayt": {}, "cgLEh5Jk": {}}, "groupConfigs": [{"assignNamespaces": ["EZeefMuH", "m7h8HEPN", "sQ7D7BaU"], "group": "lvm8cO7S", "roleId": "VqsQ5qSl"}, {"assignNamespaces": ["WwUNNrqn", "buXCAc3S", "T5li0Nn0"], "group": "WmQct4Ka", "roleId": "LONVNfCa"}, {"assignNamespaces": ["sYOrWhR2", "AkP8WO0b", "rCO0y479"], "group": "aftjjNfB", "roleId": "GhzyIKSj"}]}}, {"affectedClientIDs": ["lp6AJB6e", "jSgVcBA5", "Hnaqoqje"], "domain": "RWdPX0Yd", "namespaces": ["cr7Eu1VC", "zB2TNQkj", "IHtUISDe"], "roleId": "XGrDDD4n", "ssoCfg": {"googleKey": {"ay61AZpY": {}, "JtO076Zp": {}, "GQA7WAIV": {}}, "groupConfigs": [{"assignNamespaces": ["RVWAbiHJ", "iI04P6D4", "LvgrPIIw"], "group": "d5jw8KCE", "roleId": "aheSMWRy"}, {"assignNamespaces": ["duyw1MtR", "VmdgqfrZ", "PkC8W15s"], "group": "uuP91bRr", "roleId": "8ojHZPZB"}, {"assignNamespaces": ["k0ysiPCi", "nju8xy6o", "wRVn4Dey"], "group": "Tn2qWkPG", "roleId": "XWtex25w"}]}}, {"affectedClientIDs": ["pQisdto4", "FUmL2mdG", "WbYhKaXL"], "domain": "ztWuo4XZ", "namespaces": ["JEeZ1mK3", "oqIJDtzX", "fO9YcKIX"], "roleId": "g5UBJrF0", "ssoCfg": {"googleKey": {"r5IQxA8w": {}, "vxBNvl8c": {}, "kO6FniVS": {}}, "groupConfigs": [{"assignNamespaces": ["KjvKALWY", "cS4hhwSj", "DHRTHONZ"], "group": "Xox0d8sH", "roleId": "jBv4npEg"}, {"assignNamespaces": ["ZkBEDb20", "9pBb8Mgf", "8EyKDBB6"], "group": "173enLGV", "roleId": "v4FmGbzY"}, {"assignNamespaces": ["rA78JfZ3", "h8G7WjVL", "2ghIGZI1"], "group": "nqOVUmB6", "roleId": "BcmPcOK9"}]}}], "RelyingParty": "iR4EMJXx", "SandboxId": "WWFCJlCY", "Secret": "AaoEzqyK", "TeamID": "RP5QFWv8", "TokenAuthenticationType": "Sy4X4g1M", "TokenClaimsMapping": {"8Gsn4l4j": "QHxAyVCB", "IMjJJgqx": "uDimsmdy", "qKGTlV0a": "936fxgUr"}, "TokenEndpoint": "l6HCpqTR", "UserInfoEndpoint": "tX3gbWiz", "UserInfoHTTPMethod": "Aejhd3E7", "googleAdminConsoleKey": "wWBf6JaH", "scopes": ["EctZ8A4V", "ql4BJjij", "C2RGAP7P"]}' > $TEMP_JSON_INPUT
+echo '{"ACSURL": "fyeWTIHX", "AWSCognitoRegion": "yXIRfdsJ", "AWSCognitoUserPool": "M5cjgaiM", "AllowedClients": ["4p7nPbH0", "O3PV4s37", "0E3mFfnQ"], "AppId": "lru0siN8", "AuthorizationEndpoint": "8sOwqy9D", "ClientId": "TWVBLhLf", "EmptyStrFieldList": ["SIz3IGVe", "Se2Retc7", "tEj17lmh"], "EnableServerLicenseValidation": true, "Environment": "n3uQBXkz", "FederationMetadataURL": "66qweG0g", "GenericOauthFlow": true, "IncludePUID": false, "IsActive": false, "Issuer": "jk9QUjQW", "JWKSEndpoint": "LHHW2eCV", "KeyID": "Oyca7juI", "LogoURL": "VFB8IzBI", "NetflixCertificates": {"encryptedPrivateKey": "53JwnDOn", "encryptedPrivateKeyName": "sm6sWbqM", "publicCertificate": "YQxhzI8j", "publicCertificateName": "KZLFJ6lK", "rootCertificate": "MZUe3sgf", "rootCertificateName": "KyfDlnFw"}, "OrganizationId": "tXX7wTvS", "PlatformName": "YzaZkGrJ", "PrivateKey": "Qa8GSqLd", "RedirectUri": "izqgwe2K", "RegisteredDomains": [{"affectedClientIDs": ["Uwwslu0S", "ktNbFZim", "OlOBMY1s"], "domain": "WI6CIXjk", "namespaces": ["wyQ4EHzT", "MmcskMTe", "DcZmLmya"], "roleId": "IliUrrWN", "ssoCfg": {"googleKey": {"P8vhchVw": {}, "qbFQrcBu": {}, "1uAYGoc2": {}}, "groupConfigs": [{"assignNamespaces": ["8pqrijGt", "wstrjLMB", "d9VdTcZP"], "group": "qqVU15QX", "roleId": "zB1dexOD"}, {"assignNamespaces": ["An9POxAG", "GTgHoUVf", "1eQ6TQOg"], "group": "RK3m71LQ", "roleId": "xYg25noX"}, {"assignNamespaces": ["1p3XrDms", "dDW9Q6nC", "kEOzUgIY"], "group": "WMmEK8he", "roleId": "cvYIh5oE"}]}}, {"affectedClientIDs": ["maKoDmEA", "lHnDm3Un", "ewkTzOAS"], "domain": "uTUo5VDU", "namespaces": ["TsPo0ZJT", "ItmEkVTz", "4mZkQJNq"], "roleId": "vQRKBMQa", "ssoCfg": {"googleKey": {"0AsQGWjg": {}, "8OVn0rwj": {}, "nPb76tir": {}}, "groupConfigs": [{"assignNamespaces": ["c3keAPpM", "KBqrtsR4", "vgAkeIgC"], "group": "E50KLe0K", "roleId": "HYG4B1qv"}, {"assignNamespaces": ["uhSfOEGp", "y03aUnF6", "sEfhkJKR"], "group": "ZK9zd8Br", "roleId": "UKQIuMXT"}, {"assignNamespaces": ["C6aTBQCR", "ZzkDeinS", "1hPH9sJf"], "group": "Cqk15Sdy", "roleId": "S37kSv8T"}]}}, {"affectedClientIDs": ["1D6Nt8rZ", "UHTUspRJ", "1MZXHxva"], "domain": "bMKwAJZ9", "namespaces": ["bH19G8mS", "lkLCL17w", "bbt0EXry"], "roleId": "4kCdiwsn", "ssoCfg": {"googleKey": {"pqgmfxIV": {}, "5mKHebRd": {}, "wXBaSuQf": {}}, "groupConfigs": [{"assignNamespaces": ["WLzxNvA4", "auBAF2Sh", "EZnt5jPA"], "group": "TXkeI4mR", "roleId": "OqX4nmqx"}, {"assignNamespaces": ["F2MNkVFF", "fs4RFXew", "5C2gTeTl"], "group": "BH2gtDVo", "roleId": "fluuBI3l"}, {"assignNamespaces": ["gT2vaeDG", "dyhyyCfT", "cxwtgC3e"], "group": "YmDT8jHJ", "roleId": "Ot1m35aO"}]}}], "RelyingParty": "YNDTtYSv", "SandboxId": "MlM1YisX", "Secret": "TNWplIPO", "TeamID": "I8VMwQll", "TokenAuthenticationType": "1KeM0Xdf", "TokenClaimsMapping": {"Wqu5lvTI": "Ks2xngbm", "74yspU9H": "7DooEs6c", "tJRpmC6Y": "aPJms2g7"}, "TokenEndpoint": "mM5B1Hai", "UserInfoEndpoint": "49XlGw2S", "UserInfoHTTPMethod": "onx0f7ZC", "googleAdminConsoleKey": "jofYmPhs", "scopes": ["gds0nBi0", "nObF7syM", "uKqLqXMM"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op UpdateThirdPartyLoginPlatformCredentialV3 \
     --namespace $AB_NAMESPACE \
-    --platformId '0UetRPaM' \
+    --platformId 'JM3RxqgK' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 145 'UpdateThirdPartyLoginPlatformCredentialV3' test.out
+eval_tap $? 150 'UpdateThirdPartyLoginPlatformCredentialV3' test.out
 
-#- 146 UpdateThirdPartyLoginPlatformDomainV3
+#- 151 UpdateThirdPartyLoginPlatformDomainV3
 # body param: body
-echo '{"affectedClientIDs": ["OHuJMDEg", "zWAuqAK8", "D5ZwppcB"], "assignedNamespaces": ["TkgEQD5m", "1W3V7HwL", "ZbMQYudk"], "domain": "zqpCx5Df", "roleId": "lZCxKfH2", "ssoCfg": {"googleKey": {"WgG4vDzV": {}, "k1YHgJs0": {}, "rCOAO06t": {}}, "groupConfigs": [{"assignNamespaces": ["SdgkR54V", "xJC2Lo1A", "BrPH4eaz"], "group": "3sVzdvZL", "roleId": "KK7erokM"}, {"assignNamespaces": ["167L1TLk", "D3KO6i28", "vnDhC1XJ"], "group": "r8Hu7tUh", "roleId": "BUtLYley"}, {"assignNamespaces": ["1DZ0kDua", "InFsH9HU", "35xm24i8"], "group": "SghvvtBc", "roleId": "TFBx7fh2"}]}}' > $TEMP_JSON_INPUT
+echo '{"affectedClientIDs": ["rRJFsvMA", "HrybZQII", "APIv8FVj"], "assignedNamespaces": ["rmAYkZvp", "hY8NaZaf", "9SrzKuQD"], "domain": "K3ZZLd14", "roleId": "ct4nvEvt", "ssoCfg": {"googleKey": {"dXPc1vFc": {}, "ekk7vgIn": {}, "Q4wKNHRs": {}}, "groupConfigs": [{"assignNamespaces": ["xoOHERKT", "V5hKBNNj", "XQJw2a87"], "group": "nU70s8Ox", "roleId": "PI6az449"}, {"assignNamespaces": ["sr5Ht76L", "5FCl8NDh", "jmpEEzVb"], "group": "eUKzGcTe", "roleId": "nnUy6Mz8"}, {"assignNamespaces": ["x7rJ81ZG", "dNEdX38p", "15rr4HVe"], "group": "PO2j0yBt", "roleId": "1FsQi1S1"}]}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op UpdateThirdPartyLoginPlatformDomainV3 \
     --namespace $AB_NAMESPACE \
-    --platformId 'zTs3LZZQ' \
+    --platformId 'BMbc6j6G' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 146 'UpdateThirdPartyLoginPlatformDomainV3' test.out
+eval_tap $? 151 'UpdateThirdPartyLoginPlatformDomainV3' test.out
 
-#- 147 DeleteThirdPartyLoginPlatformDomainV3
+#- 152 DeleteThirdPartyLoginPlatformDomainV3
 # body param: body
-echo '{"domain": "EJv0hMmW", "ssoGroups": ["MNTBtTve", "Nw7SvePE", "s8pezNAW"]}' > $TEMP_JSON_INPUT
+echo '{"domain": "nDBvfpwR", "ssoGroups": ["bdR6nmAQ", "jJFlzoQu", "vcT7tCtd"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op DeleteThirdPartyLoginPlatformDomainV3 \
     --namespace $AB_NAMESPACE \
-    --platformId '1aC8zTSj' \
+    --platformId 'EFrsrXSe' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 147 'DeleteThirdPartyLoginPlatformDomainV3' test.out
+eval_tap $? 152 'DeleteThirdPartyLoginPlatformDomainV3' test.out
 
-#- 148 PartialUpdateThirdPartyLoginPlatformDomainV3
+#- 153 PartialUpdateThirdPartyLoginPlatformDomainV3
 # body param: body
-echo '{"affectedClientIDs": ["KjutpAuW", "eSv1OI1a", "uFCTkhrI"], "assignedNamespaces": ["qTp2MA4K", "vB0oxwP4", "Ty9UkZRq"], "domain": "OcRBrI2V", "roleId": "UE2X6NEB", "ssoCfg": {"googleKey": {"qCNnikh5": {}, "WDMrhU9M": {}, "u5tbyGCq": {}}, "groupConfigs": [{"assignNamespaces": ["KtkIgEMG", "D9NaUjwl", "nqkhVdDA"], "group": "iYmnA0TA", "roleId": "iG4w0vTC"}, {"assignNamespaces": ["9Nkgi8M2", "vZ9j0lIJ", "1gqHdUc6"], "group": "7mEDYFjK", "roleId": "t1YFntvV"}, {"assignNamespaces": ["0M78JBZ9", "YkPRmTon", "OeVr6dnW"], "group": "WZ0kfFq3", "roleId": "goqEf8Gt"}]}}' > $TEMP_JSON_INPUT
+echo '{"affectedClientIDs": ["gvK0h3w0", "pR2lWP8f", "Cf6ZYVEs"], "assignedNamespaces": ["1CczANZq", "ZBqhWqPV", "sk2dNU34"], "domain": "hUDeayyr", "roleId": "H4R1POy4", "ssoCfg": {"googleKey": {"nR5Ottm3": {}, "w0C1930B": {}, "FrUHk6Mx": {}}, "groupConfigs": [{"assignNamespaces": ["LWKBl8E5", "5zuj3eNv", "50RuXzh3"], "group": "4Eivgwva", "roleId": "Bfhv3J2P"}, {"assignNamespaces": ["hwGfIpP8", "0Ovp3fWt", "kqfJD25N"], "group": "g4oaWIij", "roleId": "XSeltOCX"}, {"assignNamespaces": ["JjaoIV24", "HZ8jgOpL", "bj4PE9YD"], "group": "SJFSSc5f", "roleId": "g1MVSGG1"}]}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PartialUpdateThirdPartyLoginPlatformDomainV3 \
     --namespace $AB_NAMESPACE \
-    --platformId 'KfKVMOd9' \
+    --platformId 'A02i09hu' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 148 'PartialUpdateThirdPartyLoginPlatformDomainV3' test.out
+eval_tap $? 153 'PartialUpdateThirdPartyLoginPlatformDomainV3' test.out
 
-#- 149 RetrieveSSOLoginPlatformCredential
+#- 154 RetrieveSSOLoginPlatformCredential
 $CLI_EXE \
     --sn iam \
     --op RetrieveSSOLoginPlatformCredential \
     --namespace $AB_NAMESPACE \
-    --platformId 'wH5eqBKd' \
+    --platformId 'jiTFbqGf' \
     > test.out 2>&1
-eval_tap $? 149 'RetrieveSSOLoginPlatformCredential' test.out
+eval_tap $? 154 'RetrieveSSOLoginPlatformCredential' test.out
 
-#- 150 AddSSOLoginPlatformCredential
+#- 155 AddSSOLoginPlatformCredential
 # body param: body
-echo '{"acsUrl": "zcIInCKn", "apiKey": "SN7LQZTy", "appId": "mWpwuTGd", "federationMetadataUrl": "qUmo6Lyl", "isActive": false, "redirectUri": "wtQTlCB4", "secret": "apq8NHzh", "ssoUrl": "Gqw5lf74"}' > $TEMP_JSON_INPUT
+echo '{"acsUrl": "hQWZUZ0g", "apiKey": "nFBGHVW4", "appId": "jjB8tvKK", "federationMetadataUrl": "hFS15BDg", "isActive": true, "redirectUri": "AQylWS9z", "secret": "iP7PtLxL", "ssoUrl": "RSvELJfP"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AddSSOLoginPlatformCredential \
     --namespace $AB_NAMESPACE \
-    --platformId 'ARrOqCo1' \
+    --platformId 'mrlCK3IJ' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 150 'AddSSOLoginPlatformCredential' test.out
+eval_tap $? 155 'AddSSOLoginPlatformCredential' test.out
 
-#- 151 DeleteSSOLoginPlatformCredentialV3
+#- 156 DeleteSSOLoginPlatformCredentialV3
 $CLI_EXE \
     --sn iam \
     --op DeleteSSOLoginPlatformCredentialV3 \
     --namespace $AB_NAMESPACE \
-    --platformId 'J62ir8xj' \
+    --platformId 'ZET6veoF' \
     > test.out 2>&1
-eval_tap $? 151 'DeleteSSOLoginPlatformCredentialV3' test.out
+eval_tap $? 156 'DeleteSSOLoginPlatformCredentialV3' test.out
 
-#- 152 UpdateSSOPlatformCredential
+#- 157 UpdateSSOPlatformCredential
 # body param: body
-echo '{"acsUrl": "5Xkin6iS", "apiKey": "YmC9TXF5", "appId": "mtO5nhp8", "federationMetadataUrl": "60lPZnrO", "isActive": true, "redirectUri": "LFaLHmiw", "secret": "BcKBoD47", "ssoUrl": "tpknVqoh"}' > $TEMP_JSON_INPUT
+echo '{"acsUrl": "iDSLUt7X", "apiKey": "Yob0RS9z", "appId": "DCuJSyzG", "federationMetadataUrl": "EXFXC7XJ", "isActive": false, "redirectUri": "8QVXd8ez", "secret": "ZWViDRrg", "ssoUrl": "fbX2tXMT"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op UpdateSSOPlatformCredential \
     --namespace $AB_NAMESPACE \
-    --platformId 'g0IKQlbI' \
+    --platformId 'Py0YXl1O' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 152 'UpdateSSOPlatformCredential' test.out
+eval_tap $? 157 'UpdateSSOPlatformCredential' test.out
 
-#- 153 AdminListUserIDByPlatformUserIDsV3
+#- 158 AdminListUserIDByPlatformUserIDsV3
 # body param: body
-echo '{"platformUserIds": ["bxYqTZH2", "VFvAcB6E", "sbK6uUgS"]}' > $TEMP_JSON_INPUT
+echo '{"platformUserIds": ["CjrU6kBV", "rOAfwJhC", "dDIADWLU"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminListUserIDByPlatformUserIDsV3 \
     --namespace $AB_NAMESPACE \
-    --platformId 'PRI564AA' \
+    --platformId 'lp7PrkSd' \
     --rawPID 'true' \
-    --rawPUID 'false' \
+    --rawPUID 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 153 'AdminListUserIDByPlatformUserIDsV3' test.out
+eval_tap $? 158 'AdminListUserIDByPlatformUserIDsV3' test.out
 
-#- 154 AdminGetUserByPlatformUserIDV3
+#- 159 AdminGetUserByPlatformUserIDV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetUserByPlatformUserIDV3 \
     --namespace $AB_NAMESPACE \
-    --platformId 'k0h1sGga' \
-    --platformUserId 'fsUbpF85' \
-    --pidType 'XJ4gswKf' \
+    --platformId 'ecV47fwR' \
+    --platformUserId 'P0KneJ9L' \
+    --pidType 'ZMzKcNKM' \
     > test.out 2>&1
-eval_tap $? 154 'AdminGetUserByPlatformUserIDV3' test.out
+eval_tap $? 159 'AdminGetUserByPlatformUserIDV3' test.out
 
-#- 155 AdminGetProfileUpdateStrategyV3
+#- 160 AdminGetProfileUpdateStrategyV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetProfileUpdateStrategyV3 \
     --namespace $AB_NAMESPACE \
     --field 'username' \
     > test.out 2>&1
-eval_tap $? 155 'AdminGetProfileUpdateStrategyV3' test.out
+eval_tap $? 160 'AdminGetProfileUpdateStrategyV3' test.out
 
-#- 156 AdminUpdateProfileUpdateStrategyV3
+#- 161 AdminUpdateProfileUpdateStrategyV3
 # body param: body
-echo '{"config": {"minimumAllowedInterval": 15}, "type": "fIh1BHFC"}' > $TEMP_JSON_INPUT
+echo '{"config": {"minimumAllowedInterval": 45}, "type": "XGiVL9S1"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateProfileUpdateStrategyV3 \
     --namespace $AB_NAMESPACE \
-    --field 'username' \
+    --field 'dob' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 156 'AdminUpdateProfileUpdateStrategyV3' test.out
+eval_tap $? 161 'AdminUpdateProfileUpdateStrategyV3' test.out
 
-#- 157 AdminGetRoleOverrideConfigV3
+#- 162 AdminGetRoleOverrideConfigV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetRoleOverrideConfigV3 \
     --namespace $AB_NAMESPACE \
-    --identity 'USER' \
+    --identity 'GAME_ADMIN' \
     > test.out 2>&1
-eval_tap $? 157 'AdminGetRoleOverrideConfigV3' test.out
+eval_tap $? 162 'AdminGetRoleOverrideConfigV3' test.out
 
-#- 158 AdminUpdateRoleOverrideConfigV3
+#- 163 AdminUpdateRoleOverrideConfigV3
 # body param: body
-echo '{"additions": [{"actions": [36, 4, 89], "resource": "1YobIPTY"}, {"actions": [59, 96, 26], "resource": "GJBo2Vvg"}, {"actions": [30, 14, 50], "resource": "WiaUyZ7p"}], "exclusions": [{"actions": [3, 35, 59], "resource": "7dUK6hOV"}, {"actions": [89, 100, 80], "resource": "NTbHeVW8"}, {"actions": [27, 58, 67], "resource": "te5Rhb65"}], "overrides": [{"actions": [35, 95, 6], "resource": "d5A29HUH"}, {"actions": [84, 8, 26], "resource": "SXCglKgZ"}, {"actions": [66, 71, 36], "resource": "pbgLNnsE"}], "replacements": [{"replacement": {"actions": [68, 8, 66], "resource": "fYV1UhyN"}, "target": "tAcWcCqv"}, {"replacement": {"actions": [72, 3, 6], "resource": "83ZYgwia"}, "target": "xSYtVPi1"}, {"replacement": {"actions": [57, 13, 91], "resource": "naNykKwW"}, "target": "e4jATDlk"}]}' > $TEMP_JSON_INPUT
+echo '{"additions": [{"actions": [90, 17, 13], "resource": "dkPlWH0O"}, {"actions": [56, 85, 22], "resource": "yp95mkin"}, {"actions": [30, 18, 69], "resource": "9tZSCAlL"}], "exclusions": [{"actions": [17, 69, 77], "resource": "iT94Kwn7"}, {"actions": [61, 98, 21], "resource": "pJbgVXfv"}, {"actions": [30, 82, 11], "resource": "dZ1jpdiB"}], "overrides": [{"actions": [5, 55, 64], "resource": "wqpJ6YxL"}, {"actions": [70, 50, 81], "resource": "ZdVTgsOf"}, {"actions": [81, 82, 4], "resource": "IapIeNTe"}], "replacements": [{"replacement": {"actions": [39, 98, 65], "resource": "H603DpW5"}, "target": "9Nvsr3Ag"}, {"replacement": {"actions": [88, 10, 67], "resource": "KReZHjwc"}, "target": "ww17fsPj"}, {"replacement": {"actions": [33, 64, 83], "resource": "XK9pRQtq"}, "target": "dsS4fEop"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateRoleOverrideConfigV3 \
     --namespace $AB_NAMESPACE \
-    --identity 'GAME_ADMIN' \
+    --identity 'VIEW_ONLY' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 158 'AdminUpdateRoleOverrideConfigV3' test.out
+eval_tap $? 163 'AdminUpdateRoleOverrideConfigV3' test.out
 
-#- 159 AdminGetRoleSourceV3
+#- 164 AdminGetRoleSourceV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetRoleSourceV3 \
     --namespace $AB_NAMESPACE \
-    --identity 'GAME_ADMIN' \
+    --identity 'USER' \
     > test.out 2>&1
-eval_tap $? 159 'AdminGetRoleSourceV3' test.out
+eval_tap $? 164 'AdminGetRoleSourceV3' test.out
 
-#- 160 AdminChangeRoleOverrideConfigStatusV3
+#- 165 AdminChangeRoleOverrideConfigStatusV3
 # body param: body
 echo '{"active": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminChangeRoleOverrideConfigStatusV3 \
     --namespace $AB_NAMESPACE \
-    --identity 'VIEW_ONLY' \
+    --identity 'USER' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 160 'AdminChangeRoleOverrideConfigStatusV3' test.out
+eval_tap $? 165 'AdminChangeRoleOverrideConfigStatusV3' test.out
 
-#- 161 AdminGetRoleNamespacePermissionV3
+#- 166 AdminGetRoleNamespacePermissionV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetRoleNamespacePermissionV3 \
     --namespace $AB_NAMESPACE \
-    --roleId 'J4Alyjmi' \
+    --roleId 'd4tVa6pB' \
     > test.out 2>&1
-eval_tap $? 161 'AdminGetRoleNamespacePermissionV3' test.out
+eval_tap $? 166 'AdminGetRoleNamespacePermissionV3' test.out
 
-#- 162 GetAdminUsersByRoleIdV3
+#- 167 GetAdminUsersByRoleIdV3
 $CLI_EXE \
     --sn iam \
     --op GetAdminUsersByRoleIdV3 \
     --namespace $AB_NAMESPACE \
-    --roleId 'jANeciP8' \
-    --after '70' \
-    --before '41' \
-    --limit '78' \
+    --roleId 'OEfrUZsB' \
+    --after '84' \
+    --before '81' \
+    --limit '36' \
     > test.out 2>&1
-eval_tap $? 162 'GetAdminUsersByRoleIdV3' test.out
+eval_tap $? 167 'GetAdminUsersByRoleIdV3' test.out
 
-#- 163 AdminQueryTagV3
+#- 168 AdminQueryTagV3
 $CLI_EXE \
     --sn iam \
     --op AdminQueryTagV3 \
     --namespace $AB_NAMESPACE \
-    --limit '59' \
-    --offset '96' \
-    --tagName 'Bll9VHgB' \
+    --limit '86' \
+    --offset '97' \
+    --tagName 'G3cD71lF' \
     > test.out 2>&1
-eval_tap $? 163 'AdminQueryTagV3' test.out
+eval_tap $? 168 'AdminQueryTagV3' test.out
 
-#- 164 AdminCreateTagV3
+#- 169 AdminCreateTagV3
 # body param: body
-echo '{"tagName": "VNcgaB4K"}' > $TEMP_JSON_INPUT
+echo '{"tagName": "dM8kA5Eo"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminCreateTagV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 164 'AdminCreateTagV3' test.out
+eval_tap $? 169 'AdminCreateTagV3' test.out
 
-#- 165 AdminUpdateTagV3
+#- 170 AdminUpdateTagV3
 # body param: body
-echo '{"tagName": "Gc9MsEIm"}' > $TEMP_JSON_INPUT
+echo '{"tagName": "UYK5xojZ"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateTagV3 \
     --namespace $AB_NAMESPACE \
-    --tagId 'C8BkgrLk' \
+    --tagId 'P9Z3uvBu' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 165 'AdminUpdateTagV3' test.out
+eval_tap $? 170 'AdminUpdateTagV3' test.out
 
-#- 166 AdminDeleteTagV3
+#- 171 AdminDeleteTagV3
 $CLI_EXE \
     --sn iam \
     --op AdminDeleteTagV3 \
     --namespace $AB_NAMESPACE \
-    --tagId 'UvcL0x1a' \
+    --tagId 'PPkOnDog' \
     > test.out 2>&1
-eval_tap $? 166 'AdminDeleteTagV3' test.out
+eval_tap $? 171 'AdminDeleteTagV3' test.out
 
-#- 167 AdminGetUserByEmailAddressV3
+#- 172 AdminGetUserByEmailAddressV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetUserByEmailAddressV3 \
     --namespace $AB_NAMESPACE \
-    --emailAddress 'X5TpZmUK' \
+    --emailAddress 'RMTO1VbW' \
     > test.out 2>&1
-eval_tap $? 167 'AdminGetUserByEmailAddressV3' test.out
+eval_tap $? 172 'AdminGetUserByEmailAddressV3' test.out
 
-#- 168 AdminBulkUpdateUsersV3
+#- 173 AdminBulkUpdateUsersV3
 # body param: body
-echo '{"updateRequest": {"skipLoginQueue": false}, "userIds": ["UtWcPkXs", "0aDjjBnj", "1TLPsB7O"]}' > $TEMP_JSON_INPUT
+echo '{"updateRequest": {"skipLoginQueue": true}, "userIds": ["iGGepMZn", "TU7dbmZn", "pZs7ItMT"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminBulkUpdateUsersV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 168 'AdminBulkUpdateUsersV3' test.out
+eval_tap $? 173 'AdminBulkUpdateUsersV3' test.out
 
-#- 169 AdminGetBulkUserBanV3
+#- 174 AdminGetBulkUserBanV3
 # body param: body
-echo '{"bulkUserId": ["zAJ6V4JI", "zpkKj847", "tBaBvPXv"]}' > $TEMP_JSON_INPUT
+echo '{"bulkUserId": ["0hIKtZyL", "JYcAlEwl", "DIuHuHEW"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminGetBulkUserBanV3 \
     --namespace $AB_NAMESPACE \
     --activeOnly 'false' \
-    --banType 'QDuoLoCp' \
+    --banType '2tbzQutr' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 169 'AdminGetBulkUserBanV3' test.out
+eval_tap $? 174 'AdminGetBulkUserBanV3' test.out
 
-#- 170 AdminListUserIDByUserIDsV3
+#- 175 AdminListUserIDByUserIDsV3
 # body param: body
-echo '{"findByPublisherNamespace": false, "userIds": ["IWSD24jY", "svzF484u", "I1Ow0fvi"]}' > $TEMP_JSON_INPUT
+echo '{"findByPublisherNamespace": true, "userIds": ["LN1IGLCk", "eSmoRXLj", "msQ1UhMs"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminListUserIDByUserIDsV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 170 'AdminListUserIDByUserIDsV3' test.out
+eval_tap $? 175 'AdminListUserIDByUserIDsV3' test.out
 
-#- 171 AdminBulkGetUsersPlatform
+#- 176 AdminBulkGetUsersPlatform
 # body param: body
-echo '{"userIds": ["gjuRNf7g", "kJacwxpT", "aGOMvYwF"]}' > $TEMP_JSON_INPUT
+echo '{"userIds": ["RRfRs452", "R0Yw2gKx", "G99UB0Bk"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminBulkGetUsersPlatform \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 171 'AdminBulkGetUsersPlatform' test.out
+eval_tap $? 176 'AdminBulkGetUsersPlatform' test.out
 
-#- 172 AdminCursorGetUserV3
+#- 177 AdminCursorGetUserV3
 # body param: body
-echo '{"cursor": {"cursorTime": "bCBBj5S3", "userId": "q3rnIvAX"}, "fields": ["ryvHqeuV", "VLRBZhXF", "4bUa7OsI"], "limit": 7}' > $TEMP_JSON_INPUT
+echo '{"cursor": {"cursorTime": "V5Kmn35d", "userId": "HviYPXnB"}, "fields": ["WjEc9poF", "YPpu67yc", "iwcWzQKi"], "limit": 76}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminCursorGetUserV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 172 'AdminCursorGetUserV3' test.out
+eval_tap $? 177 'AdminCursorGetUserV3' test.out
 
-#- 173 AdminInviteUserV3
+#- 178 AdminInviteUserV3
 # body param: body
-echo '{"emailAddresses": ["wvRKE0fr", "QS4gKhRo", "Eka1OCbY"], "isAdmin": true, "languageTag": "59piS7nV", "namespace": "3ADa9HHD", "roles": ["NLngAns4", "vw0Pc34Z", "rnjaGRLS"]}' > $TEMP_JSON_INPUT
+echo '{"emailAddresses": ["ZXn4KFpt", "G7ol0iUD", "F2tjuCzx"], "isAdmin": true, "languageTag": "CrJFN7n3", "namespace": "742RGSY2", "roles": ["L3GyJOXa", "US2zVFVy", "YCoxKwwU"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminInviteUserV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 173 'AdminInviteUserV3' test.out
+eval_tap $? 178 'AdminInviteUserV3' test.out
 
-#- 174 AdminQueryThirdPlatformLinkHistoryV3
+#- 179 AdminQueryThirdPlatformLinkHistoryV3
 $CLI_EXE \
     --sn iam \
     --op AdminQueryThirdPlatformLinkHistoryV3 \
     --namespace $AB_NAMESPACE \
-    --limit '81' \
-    --offset '57' \
-    --platformUserId 'pASB7Hk3' \
-    --platformId 'Wfef07Sp' \
+    --limit '59' \
+    --offset '7' \
+    --platformUserId 'YWzXFD60' \
+    --platformId '683uLV6T' \
     > test.out 2>&1
-eval_tap $? 174 'AdminQueryThirdPlatformLinkHistoryV3' test.out
+eval_tap $? 179 'AdminQueryThirdPlatformLinkHistoryV3' test.out
 
-#- 175 AdminListUsersV3
+#- 180 AdminListUsersV3
 $CLI_EXE \
     --sn iam \
     --op AdminListUsersV3 \
     --namespace $AB_NAMESPACE \
-    --limit '2' \
-    --offset '90' \
+    --limit '69' \
+    --offset '28' \
     > test.out 2>&1
-eval_tap $? 175 'AdminListUsersV3' test.out
+eval_tap $? 180 'AdminListUsersV3' test.out
 
-#- 176 AdminSearchUserV3
+#- 181 AdminSearchUserV3
 $CLI_EXE \
     --sn iam \
     --op AdminSearchUserV3 \
     --namespace $AB_NAMESPACE \
-    --by 'zlDZydiX' \
-    --endDate '8z2cC93C' \
+    --by 'kaJKsy7w' \
+    --endDate 'YSGHzPmT' \
     --includeTotal 'false' \
-    --limit '85' \
-    --offset '33' \
-    --platformBy 'KHTRG47Y' \
-    --platformId 'VziEFmzz' \
-    --query 'NDnq29ws' \
-    --roleIds 'knp7gd2o' \
-    --selectedFields 'kJgwMmMb' \
+    --limit '43' \
+    --offset '91' \
+    --platformBy 'QfOY5OUA' \
+    --platformId 'pSBMj3q7' \
+    --query 'ANbMrRro' \
+    --roleIds 'QkiMrP4m' \
+    --selectedFields 'ORtfIWdw' \
     --skipLoginQueue 'false' \
-    --startDate 'sVa7vcS1' \
-    --tagIds 'CvTqPIcf' \
-    --testAccount 'false' \
+    --startDate 'NxP1s727' \
+    --tagIds '248xwCdb' \
+    --testAccount 'true' \
     > test.out 2>&1
-eval_tap $? 176 'AdminSearchUserV3' test.out
+eval_tap $? 181 'AdminSearchUserV3' test.out
 
-#- 177 AdminGetBulkUserByEmailAddressV3
+#- 182 AdminGetBulkUserByEmailAddressV3
 # body param: body
-echo '{"listEmailAddressRequest": ["4qgB7cz7", "j4eXfBbB", "Je7M9iz6"]}' > $TEMP_JSON_INPUT
+echo '{"listEmailAddressRequest": ["cNqlPNSg", "TyzY1iF3", "peBrhSeO"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminGetBulkUserByEmailAddressV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 177 'AdminGetBulkUserByEmailAddressV3' test.out
+eval_tap $? 182 'AdminGetBulkUserByEmailAddressV3' test.out
 
-#- 178 AdminGetUserByUserIdV3
+#- 183 AdminGetUserByUserIdV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetUserByUserIdV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'wVeBgpSg' \
+    --userId 'rOsc7eWr' \
     > test.out 2>&1
-eval_tap $? 178 'AdminGetUserByUserIdV3' test.out
+eval_tap $? 183 'AdminGetUserByUserIdV3' test.out
 
-#- 179 AdminUpdateUserV3
+#- 184 AdminUpdateUserV3
 # body param: body
-echo '{"avatarUrl": "N5rPCdyl", "country": "uPQLbQeW", "dateOfBirth": "q22DGNyk", "displayName": "kD0VqHQh", "languageTag": "dD8mA8tH", "skipLoginQueue": true, "tags": ["1sFMFA1D", "YPDLFx0I", "uDhzbTxZ"], "uniqueDisplayName": "X2UUXFz1", "userName": "5BolSxeF"}' > $TEMP_JSON_INPUT
+echo '{"avatarUrl": "ixvQHrZm", "country": "NYWdxG56", "dateOfBirth": "SSYxtRmZ", "displayName": "roIzNrS5", "languageTag": "SE6rV9eT", "skipLoginQueue": false, "tags": ["mAUwV1pe", "ScdCbQwY", "j4bOE9n8"], "uniqueDisplayName": "Vcs3CYIE", "userName": "sQusI2Fs"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateUserV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'GFhMYlb8' \
+    --userId 'P7smsowc' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 179 'AdminUpdateUserV3' test.out
+eval_tap $? 184 'AdminUpdateUserV3' test.out
 
-#- 180 AdminGetUserBanV3
+#- 185 AdminGetUserBanV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetUserBanV3 \
     --namespace $AB_NAMESPACE \
-    --userId '11dJjQVx' \
+    --userId '6ZObi2BB' \
     --activeOnly 'false' \
-    --after 'KueaET5s' \
-    --before 'kNltEsPD' \
-    --limit '39' \
+    --after 'ooJxq8l7' \
+    --before 'PinBCuaB' \
+    --limit '9' \
     > test.out 2>&1
-eval_tap $? 180 'AdminGetUserBanV3' test.out
+eval_tap $? 185 'AdminGetUserBanV3' test.out
 
-#- 181 AdminBanUserV3
+#- 186 AdminBanUserV3
 # body param: body
-echo '{"ban": "lWDOfxJP", "comment": "57Q50WfD", "endDate": "GSkINhBK", "reason": "AXcfgfNn", "skipNotif": false}' > $TEMP_JSON_INPUT
+echo '{"ban": "gp6537Js", "comment": "5wS0Rpo6", "endDate": "3sxlD6pr", "reason": "Z2dMMSvo", "skipNotif": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminBanUserV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'E667rU5G' \
+    --userId '5vV27BJm' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 181 'AdminBanUserV3' test.out
+eval_tap $? 186 'AdminBanUserV3' test.out
 
-#- 182 AdminGetUserBanSummaryV3
+#- 187 AdminGetUserBanSummaryV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetUserBanSummaryV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'n5uizhqt' \
+    --userId 'YE5iQ6O0' \
     > test.out 2>&1
-eval_tap $? 182 'AdminGetUserBanSummaryV3' test.out
+eval_tap $? 187 'AdminGetUserBanSummaryV3' test.out
 
-#- 183 AdminUpdateUserBanV3
+#- 188 AdminUpdateUserBanV3
 # body param: body
-echo '{"enabled": false, "skipNotif": false}' > $TEMP_JSON_INPUT
+echo '{"enabled": true, "skipNotif": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateUserBanV3 \
-    --banId 'GhaQC8y5' \
+    --banId 'Z761XTwo' \
     --namespace $AB_NAMESPACE \
-    --userId 'Gmi9iC9y' \
+    --userId 'wxRDRp7K' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 183 'AdminUpdateUserBanV3' test.out
+eval_tap $? 188 'AdminUpdateUserBanV3' test.out
 
-#- 184 AdminSendVerificationCodeV3
+#- 189 AdminSendVerificationCodeV3
 # body param: body
-echo '{"context": "qTNimjXW", "emailAddress": "0IBExRtp", "languageTag": "HR19d472", "upgradeToken": "VpZ4trbA"}' > $TEMP_JSON_INPUT
+echo '{"context": "FhC3j481", "emailAddress": "LAfpfQN0", "languageTag": "Vbg8jRAl", "upgradeToken": "yM125d6B"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminSendVerificationCodeV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'CHNcUb2w' \
+    --userId 'iaB32xPE' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 184 'AdminSendVerificationCodeV3' test.out
+eval_tap $? 189 'AdminSendVerificationCodeV3' test.out
 
-#- 185 AdminVerifyAccountV3
+#- 190 AdminVerifyAccountV3
 # body param: body
-echo '{"Code": "rqijf4dy", "ContactType": "xjvKEik5", "LanguageTag": "hSu9rNB4", "validateOnly": true}' > $TEMP_JSON_INPUT
+echo '{"Code": "Lnye3m3k", "ContactType": "rA3xmdT1", "LanguageTag": "QB1AFfvv", "validateOnly": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminVerifyAccountV3 \
     --namespace $AB_NAMESPACE \
-    --userId '7MtHMVva' \
+    --userId 'J8O15ro2' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 185 'AdminVerifyAccountV3' test.out
+eval_tap $? 190 'AdminVerifyAccountV3' test.out
 
-#- 186 GetUserVerificationCode
+#- 191 GetUserVerificationCode
 $CLI_EXE \
     --sn iam \
     --op GetUserVerificationCode \
     --namespace $AB_NAMESPACE \
-    --userId 'rcmXsr8q' \
+    --userId 'Ymw4H2N1' \
     > test.out 2>&1
-eval_tap $? 186 'GetUserVerificationCode' test.out
+eval_tap $? 191 'GetUserVerificationCode' test.out
 
-#- 187 AdminGetUserDeletionStatusV3
+#- 192 AdminGetUserDeletionStatusV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetUserDeletionStatusV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'Snqwvp71' \
+    --userId 'fD4Hc5mX' \
     > test.out 2>&1
-eval_tap $? 187 'AdminGetUserDeletionStatusV3' test.out
+eval_tap $? 192 'AdminGetUserDeletionStatusV3' test.out
 
-#- 188 AdminUpdateUserDeletionStatusV3
+#- 193 AdminUpdateUserDeletionStatusV3
 # body param: body
-echo '{"deletionDate": 71, "enabled": false}' > $TEMP_JSON_INPUT
+echo '{"deletionDate": 59, "enabled": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateUserDeletionStatusV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'PTg9kHvE' \
+    --userId 'U7CrJel1' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 188 'AdminUpdateUserDeletionStatusV3' test.out
+eval_tap $? 193 'AdminUpdateUserDeletionStatusV3' test.out
 
-#- 189 AdminListUserAllPlatformAccountsDistinctV3
+#- 194 AdminListUserAllPlatformAccountsDistinctV3
 $CLI_EXE \
     --sn iam \
     --op AdminListUserAllPlatformAccountsDistinctV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'ff9Wn3Fe' \
+    --userId 'CPQVyMtD' \
     > test.out 2>&1
-eval_tap $? 189 'AdminListUserAllPlatformAccountsDistinctV3' test.out
+eval_tap $? 194 'AdminListUserAllPlatformAccountsDistinctV3' test.out
 
-#- 190 AdminUpgradeHeadlessAccountV3
+#- 195 AdminUpgradeHeadlessAccountV3
 # body param: body
-echo '{"code": "HToJ33Il", "country": "5po1qnVM", "dateOfBirth": "7B6FvWte", "displayName": "iTc2XndC", "emailAddress": "9jNi7J5S", "password": "gisdvxd3", "uniqueDisplayName": "2ujiuir6", "validateOnly": true}' > $TEMP_JSON_INPUT
+echo '{"code": "nxK3YMZa", "country": "GGQgXjaT", "dateOfBirth": "6K8sNF7q", "displayName": "hr7koDqp", "emailAddress": "99rTBaKa", "password": "RBorpTUo", "uniqueDisplayName": "nVv8D4zY", "validateOnly": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpgradeHeadlessAccountV3 \
     --namespace $AB_NAMESPACE \
-    --userId '8yyzuSG2' \
+    --userId 'Y8NthbD4' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 190 'AdminUpgradeHeadlessAccountV3' test.out
+eval_tap $? 195 'AdminUpgradeHeadlessAccountV3' test.out
 
-#- 191 AdminDeleteUserInformationV3
+#- 196 AdminDeleteUserInformationV3
 $CLI_EXE \
     --sn iam \
     --op AdminDeleteUserInformationV3 \
     --namespace $AB_NAMESPACE \
-    --userId '2hKFSyH1' \
+    --userId '8I1kTXII' \
     > test.out 2>&1
-eval_tap $? 191 'AdminDeleteUserInformationV3' test.out
+eval_tap $? 196 'AdminDeleteUserInformationV3' test.out
 
-#- 192 AdminGetUserLoginHistoriesV3
+#- 197 AdminGetUserLoginHistoriesV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetUserLoginHistoriesV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'pPmgw0d8' \
-    --after '0.26105396840306816' \
-    --before '0.35906990626455215' \
-    --limit '24' \
+    --userId 'QMXXG2qF' \
+    --after '0.05131686211903064' \
+    --before '0.7679832545385414' \
+    --limit '87' \
     > test.out 2>&1
-eval_tap $? 192 'AdminGetUserLoginHistoriesV3' test.out
+eval_tap $? 197 'AdminGetUserLoginHistoriesV3' test.out
 
-#- 193 AdminResetPasswordV3
+#- 198 AdminResetPasswordV3
 # body param: body
-echo '{"languageTag": "MAR9Yt5n", "mfaToken": "mxjpO4X0", "newPassword": "p5hAq49v", "oldPassword": "WQNW2gZy"}' > $TEMP_JSON_INPUT
+echo '{"languageTag": "8pmJbUzU", "mfaToken": "Eg5NOHAG", "newPassword": "3ujuJyqU", "oldPassword": "CaTzDijz"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminResetPasswordV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'AMHaoPwo' \
+    --userId 'NoMkGHYr' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 193 'AdminResetPasswordV3' test.out
+eval_tap $? 198 'AdminResetPasswordV3' test.out
 
-#- 194 AdminUpdateUserPermissionV3
+#- 199 AdminUpdateUserPermissionV3
 # body param: body
-echo '{"Permissions": [{"Action": 6, "Resource": "uJObzqMt", "SchedAction": 15, "SchedCron": "5Woulrud", "SchedRange": ["I4E1FJtr", "r9WUgFKB", "ftahfpdy"]}, {"Action": 40, "Resource": "etEuMNxs", "SchedAction": 31, "SchedCron": "Zbf3g8jZ", "SchedRange": ["D1nk73jd", "EYpR1eMU", "fhN1QcHZ"]}, {"Action": 7, "Resource": "oP5MLUqC", "SchedAction": 90, "SchedCron": "tn2opO4P", "SchedRange": ["uZeLWhsm", "QsisE6GS", "02IBPj3t"]}]}' > $TEMP_JSON_INPUT
+echo '{"Permissions": [{"Action": 50, "Resource": "IlDchK9b", "SchedAction": 26, "SchedCron": "iJYc2n4t", "SchedRange": ["zZBUptgx", "TVsrMo9t", "wZL4UWtN"]}, {"Action": 76, "Resource": "MmVIFhY4", "SchedAction": 96, "SchedCron": "DK28Sd1Y", "SchedRange": ["Nhy4ghgm", "uDDRJ61n", "VgzGM4CG"]}, {"Action": 44, "Resource": "O0KBj1Ss", "SchedAction": 87, "SchedCron": "Eoi0Oeqq", "SchedRange": ["imgfFeLz", "RlRSAmBE", "lhYf6NEA"]}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateUserPermissionV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'y9MCRwIV' \
+    --userId 'f4gggaVr' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 194 'AdminUpdateUserPermissionV3' test.out
+eval_tap $? 199 'AdminUpdateUserPermissionV3' test.out
 
-#- 195 AdminAddUserPermissionsV3
+#- 200 AdminAddUserPermissionsV3
 # body param: body
-echo '{"Permissions": [{"Action": 19, "Resource": "1DJoEXTb", "SchedAction": 97, "SchedCron": "hbzDKt6L", "SchedRange": ["ydiepjKy", "5OCucAZU", "QbBi7DND"]}, {"Action": 62, "Resource": "X9VkRFaR", "SchedAction": 32, "SchedCron": "LcSg3h1H", "SchedRange": ["9IxBNRYr", "s6p8Esb9", "J3bL1jCu"]}, {"Action": 26, "Resource": "TKw8ELzX", "SchedAction": 100, "SchedCron": "241Z28OY", "SchedRange": ["CFMajRw9", "S9BgzGiy", "zVrxa4WT"]}]}' > $TEMP_JSON_INPUT
+echo '{"Permissions": [{"Action": 1, "Resource": "7Qnwyuec", "SchedAction": 26, "SchedCron": "ezjDaWoD", "SchedRange": ["znDvAtwg", "gBb4q7Ry", "sRiuGSd4"]}, {"Action": 58, "Resource": "j2EAX5gl", "SchedAction": 60, "SchedCron": "TO42v06G", "SchedRange": ["07CH3XtH", "bmq1Z4rz", "rt9TlJGB"]}, {"Action": 32, "Resource": "S9RaTF39", "SchedAction": 0, "SchedCron": "dCKvd0e9", "SchedRange": ["AJbUtbrM", "DIvwPKHF", "vYKuVf9w"]}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminAddUserPermissionsV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'MdX786Rv' \
+    --userId 'lmPucVLK' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 195 'AdminAddUserPermissionsV3' test.out
+eval_tap $? 200 'AdminAddUserPermissionsV3' test.out
 
-#- 196 AdminDeleteUserPermissionBulkV3
+#- 201 AdminDeleteUserPermissionBulkV3
 # body param: body
-echo '[{"Action": 91, "Resource": "M88FripC"}, {"Action": 57, "Resource": "IOoQJMzf"}, {"Action": 81, "Resource": "7LAQkbKT"}]' > $TEMP_JSON_INPUT
+echo '[{"Action": 29, "Resource": "iV71qMOp"}, {"Action": 0, "Resource": "GBuYjLgQ"}, {"Action": 49, "Resource": "J3pxsjQs"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminDeleteUserPermissionBulkV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'npVcjjtj' \
+    --userId 'OvqyfOkP' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 196 'AdminDeleteUserPermissionBulkV3' test.out
+eval_tap $? 201 'AdminDeleteUserPermissionBulkV3' test.out
 
-#- 197 AdminDeleteUserPermissionV3
+#- 202 AdminDeleteUserPermissionV3
 $CLI_EXE \
     --sn iam \
     --op AdminDeleteUserPermissionV3 \
-    --action '34' \
+    --action '10' \
     --namespace $AB_NAMESPACE \
-    --resource 'daG3rFGx' \
-    --userId 'F8el7iS7' \
+    --resource '4AEjB535' \
+    --userId 'POpBG0o4' \
     > test.out 2>&1
-eval_tap $? 197 'AdminDeleteUserPermissionV3' test.out
+eval_tap $? 202 'AdminDeleteUserPermissionV3' test.out
 
-#- 198 AdminGetUserPlatformAccountsV3
+#- 203 AdminGetUserPlatformAccountsV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetUserPlatformAccountsV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'CNEhQMxa' \
-    --after 'zDhVR3Eo' \
-    --before 'KZCiDDDs' \
-    --limit '64' \
-    --platformId 's8fE4emI' \
-    --targetNamespace 'WWB1jd8p' \
+    --userId 'KRtL9gJe' \
+    --after 'EHHLbVoe' \
+    --before 'KN46CR1h' \
+    --limit '77' \
+    --platformId '2v2Vorui' \
+    --targetNamespace 'K9ocPUTd' \
     > test.out 2>&1
-eval_tap $? 198 'AdminGetUserPlatformAccountsV3' test.out
+eval_tap $? 203 'AdminGetUserPlatformAccountsV3' test.out
 
-#- 199 AdminListAllDistinctPlatformAccountsV3
+#- 204 AdminListAllDistinctPlatformAccountsV3
 $CLI_EXE \
     --sn iam \
     --op AdminListAllDistinctPlatformAccountsV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'NNi9GtRP' \
-    --status 'ePHg9ohG' \
+    --userId 'j3fRYjj8' \
+    --status 'TWVDbkvC' \
     > test.out 2>&1
-eval_tap $? 199 'AdminListAllDistinctPlatformAccountsV3' test.out
+eval_tap $? 204 'AdminListAllDistinctPlatformAccountsV3' test.out
 
-#- 200 AdminGetListJusticePlatformAccounts
+#- 205 AdminGetListJusticePlatformAccounts
 $CLI_EXE \
     --sn iam \
     --op AdminGetListJusticePlatformAccounts \
     --namespace $AB_NAMESPACE \
-    --userId 'nJgKYXho' \
+    --userId '18h4UbIP' \
     > test.out 2>&1
-eval_tap $? 200 'AdminGetListJusticePlatformAccounts' test.out
+eval_tap $? 205 'AdminGetListJusticePlatformAccounts' test.out
 
-#- 201 AdminGetUserMapping
+#- 206 AdminGetUserMapping
 $CLI_EXE \
     --sn iam \
     --op AdminGetUserMapping \
     --namespace $AB_NAMESPACE \
-    --targetNamespace 'lMDEAboP' \
-    --userId 'uYYHeHfd' \
-    --createIfNotFound 'true' \
+    --targetNamespace 'wm5LULgj' \
+    --userId '1evxItZy' \
+    --createIfNotFound 'false' \
     > test.out 2>&1
-eval_tap $? 201 'AdminGetUserMapping' test.out
+eval_tap $? 206 'AdminGetUserMapping' test.out
 
-#- 202 AdminCreateJusticeUser
+#- 207 AdminCreateJusticeUser
 $CLI_EXE \
     --sn iam \
     --op AdminCreateJusticeUser \
     --namespace $AB_NAMESPACE \
-    --targetNamespace '8dAQeNjc' \
-    --userId 'DfnH64DI' \
+    --targetNamespace 'C6RSlr36' \
+    --userId 'rrV2HXa5' \
     > test.out 2>&1
-eval_tap $? 202 'AdminCreateJusticeUser' test.out
+eval_tap $? 207 'AdminCreateJusticeUser' test.out
 
-#- 203 AdminLinkPlatformAccount
+#- 208 AdminLinkPlatformAccount
 # body param: body
-echo '{"platformId": "ozikVjGx", "platformUserId": "nMaj1EZJ"}' > $TEMP_JSON_INPUT
+echo '{"platformId": "iCgLcbrI", "platformUserId": "T2x30O6d"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminLinkPlatformAccount \
     --namespace $AB_NAMESPACE \
-    --userId 'ZEE4s4H4' \
+    --userId '3elvHdJ1' \
     --skipConflict 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 203 'AdminLinkPlatformAccount' test.out
+eval_tap $? 208 'AdminLinkPlatformAccount' test.out
 
-#- 204 AdminGetUserLinkHistoriesV3
+#- 209 AdminGetUserLinkHistoriesV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetUserLinkHistoriesV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'DpM0C2Vr' \
-    --platformId 'f13fqTzI' \
+    --userId '4CcwTDGx' \
+    --platformId '5ioR9fwH' \
     > test.out 2>&1
-eval_tap $? 204 'AdminGetUserLinkHistoriesV3' test.out
+eval_tap $? 209 'AdminGetUserLinkHistoriesV3' test.out
 
-#- 205 AdminPlatformUnlinkV3
-eval_tap 0 205 'AdminPlatformUnlinkV3 # SKIP deprecated' test.out
+#- 210 AdminPlatformUnlinkV3
+eval_tap 0 210 'AdminPlatformUnlinkV3 # SKIP deprecated' test.out
 
-#- 206 AdminPlatformUnlinkAllV3
+#- 211 AdminPlatformUnlinkAllV3
 $CLI_EXE \
     --sn iam \
     --op AdminPlatformUnlinkAllV3 \
     --namespace $AB_NAMESPACE \
-    --platformId '8DrvELuL' \
-    --userId '4M0FLLJ8' \
+    --platformId 'fMysyld9' \
+    --userId '8d3kgrov' \
     > test.out 2>&1
-eval_tap $? 206 'AdminPlatformUnlinkAllV3' test.out
+eval_tap $? 211 'AdminPlatformUnlinkAllV3' test.out
 
-#- 207 AdminPlatformLinkV3
+#- 212 AdminPlatformLinkV3
 $CLI_EXE \
     --sn iam \
     --op AdminPlatformLinkV3 \
     --namespace $AB_NAMESPACE \
-    --platformId 'MkNmLpGH' \
-    --userId 'e3WP20nf' \
-    --ticket 'HLdTkNbW' \
+    --platformId 'ItIIfn8W' \
+    --userId 'PSGEqHV2' \
+    --ticket '5wN53Q9f' \
     > test.out 2>&1
-eval_tap $? 207 'AdminPlatformLinkV3' test.out
+eval_tap $? 212 'AdminPlatformLinkV3' test.out
 
-#- 208 AdminDeleteUserLinkingHistoryByPlatformIDV3
-eval_tap 0 208 'AdminDeleteUserLinkingHistoryByPlatformIDV3 # SKIP deprecated' test.out
+#- 213 AdminDeleteUserLinkingHistoryByPlatformIDV3
+eval_tap 0 213 'AdminDeleteUserLinkingHistoryByPlatformIDV3 # SKIP deprecated' test.out
 
-#- 209 AdminDeleteUserLinkingRestrictionByPlatformIDV3
+#- 214 AdminDeleteUserLinkingRestrictionByPlatformIDV3
 $CLI_EXE \
     --sn iam \
     --op AdminDeleteUserLinkingRestrictionByPlatformIDV3 \
     --namespace $AB_NAMESPACE \
-    --platformId '5SLntKaP' \
-    --userId 'YI74oyjM' \
+    --platformId 'gqf5OcNY' \
+    --userId 'GnK2ujjC' \
     > test.out 2>&1
-eval_tap $? 209 'AdminDeleteUserLinkingRestrictionByPlatformIDV3' test.out
+eval_tap $? 214 'AdminDeleteUserLinkingRestrictionByPlatformIDV3' test.out
 
-#- 210 AdminGetThirdPartyPlatformTokenLinkStatusV3
+#- 215 AdminGetThirdPartyPlatformTokenLinkStatusV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetThirdPartyPlatformTokenLinkStatusV3 \
     --namespace $AB_NAMESPACE \
-    --platformId 'd8CGn8oV' \
-    --userId 'SE6hzowF' \
-    --platformToken 'beWcxazb' \
+    --platformId 'xHVcTbpg' \
+    --userId '3rx8fgKL' \
+    --platformToken 'Qe1BIWLz' \
     > test.out 2>&1
-eval_tap $? 210 'AdminGetThirdPartyPlatformTokenLinkStatusV3' test.out
+eval_tap $? 215 'AdminGetThirdPartyPlatformTokenLinkStatusV3' test.out
 
-#- 211 AdminGetUserSinglePlatformAccount
+#- 216 AdminGetUserSinglePlatformAccount
 $CLI_EXE \
     --sn iam \
     --op AdminGetUserSinglePlatformAccount \
     --namespace $AB_NAMESPACE \
-    --platformId 'ooXFeygt' \
-    --userId 'dUtvFtvb' \
-    --crossNamespace 'false' \
+    --platformId '001Kq4MA' \
+    --userId 'pyHkX9WT' \
+    --crossNamespace 'true' \
     > test.out 2>&1
-eval_tap $? 211 'AdminGetUserSinglePlatformAccount' test.out
+eval_tap $? 216 'AdminGetUserSinglePlatformAccount' test.out
 
-#- 212 AdminDeleteUserRolesV3
-# body param: body
-echo '["gOfuSaQM", "weSv1Wla", "h4zNM3Qf"]' > $TEMP_JSON_INPUT
-$CLI_EXE \
-    --sn iam \
-    --op AdminDeleteUserRolesV3 \
-    --namespace $AB_NAMESPACE \
-    --userId 'KkZVAv8S' \
-    --reqfile $TEMP_JSON_INPUT \
-    > test.out 2>&1
-eval_tap $? 212 'AdminDeleteUserRolesV3' test.out
+#- 217 AdminDeleteUserRolesV3
+eval_tap 0 217 'AdminDeleteUserRolesV3 # SKIP deprecated' test.out
 
-#- 213 AdminSaveUserRoleV3
+#- 218 AdminSaveUserRoleV3
 # body param: body
-echo '[{"namespace": "WX1iuH1W", "roleId": "BatNhls6"}, {"namespace": "vBRcjPHs", "roleId": "PkwnyOhM"}, {"namespace": "XgRoZByb", "roleId": "QEe2NU5f"}]' > $TEMP_JSON_INPUT
+echo '[{"namespace": "rA34D1Bg", "roleId": "XRhReWfS"}, {"namespace": "il7VXBaT", "roleId": "SySmLHYF"}, {"namespace": "aqDe6NiD", "roleId": "q0UDBkkK"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminSaveUserRoleV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'C3iuZpYw' \
+    --userId 'NDiv5KFW' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 213 'AdminSaveUserRoleV3' test.out
+eval_tap $? 218 'AdminSaveUserRoleV3' test.out
 
-#- 214 AdminAddUserRoleV3
-$CLI_EXE \
-    --sn iam \
-    --op AdminAddUserRoleV3 \
-    --namespace $AB_NAMESPACE \
-    --roleId 'g1D1wnez' \
-    --userId 'P3GnK0F5' \
-    > test.out 2>&1
-eval_tap $? 214 'AdminAddUserRoleV3' test.out
+#- 219 AdminAddUserRoleV3
+eval_tap 0 219 'AdminAddUserRoleV3 # SKIP deprecated' test.out
 
-#- 215 AdminDeleteUserRoleV3
-$CLI_EXE \
-    --sn iam \
-    --op AdminDeleteUserRoleV3 \
-    --namespace $AB_NAMESPACE \
-    --roleId 'N85Kjq0V' \
-    --userId 'X4guaNtI' \
-    > test.out 2>&1
-eval_tap $? 215 'AdminDeleteUserRoleV3' test.out
+#- 220 AdminDeleteUserRoleV3
+eval_tap 0 220 'AdminDeleteUserRoleV3 # SKIP deprecated' test.out
 
-#- 216 AdminGetUserStateByUserIdV3
+#- 221 AdminGetUserStateByUserIdV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetUserStateByUserIdV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'aLwr4Kpv' \
+    --userId 'DbCv7Woz' \
     > test.out 2>&1
-eval_tap $? 216 'AdminGetUserStateByUserIdV3' test.out
+eval_tap $? 221 'AdminGetUserStateByUserIdV3' test.out
 
-#- 217 AdminUpdateUserStatusV3
+#- 222 AdminUpdateUserStatusV3
 # body param: body
-echo '{"enabled": true, "reason": "3EIaQuNT"}' > $TEMP_JSON_INPUT
+echo '{"enabled": true, "reason": "Y8ffH5uH"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateUserStatusV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'Ee2oJAkY' \
+    --userId 'AUvxbAtI' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 217 'AdminUpdateUserStatusV3' test.out
+eval_tap $? 222 'AdminUpdateUserStatusV3' test.out
 
-#- 218 AdminTrustlyUpdateUserIdentity
+#- 223 AdminTrustlyUpdateUserIdentity
 # body param: body
-echo '{"emailAddress": "lNwKvWti", "password": "JEnKz9jg"}' > $TEMP_JSON_INPUT
+echo '{"emailAddress": "rsAyHdbr", "password": "0SRtn9GA"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminTrustlyUpdateUserIdentity \
     --namespace $AB_NAMESPACE \
-    --userId 'yBS6ox7X' \
+    --userId '8LbX5bqv' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 218 'AdminTrustlyUpdateUserIdentity' test.out
+eval_tap $? 223 'AdminTrustlyUpdateUserIdentity' test.out
 
-#- 219 AdminVerifyUserWithoutVerificationCodeV3
+#- 224 AdminVerifyUserWithoutVerificationCodeV3
 $CLI_EXE \
     --sn iam \
     --op AdminVerifyUserWithoutVerificationCodeV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'JWbOc0ix' \
+    --userId '4ykQmts0' \
     > test.out 2>&1
-eval_tap $? 219 'AdminVerifyUserWithoutVerificationCodeV3' test.out
+eval_tap $? 224 'AdminVerifyUserWithoutVerificationCodeV3' test.out
 
-#- 220 AdminUpdateClientSecretV3
+#- 225 AdminUpdateClientSecretV3
 # body param: body
-echo '{"newSecret": "SsNeyZd7"}' > $TEMP_JSON_INPUT
+echo '{"newSecret": "K5fgyFCn"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateClientSecretV3 \
-    --clientId 'FMztVvAq' \
+    --clientId 'mclKaZPr' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 220 'AdminUpdateClientSecretV3' test.out
+eval_tap $? 225 'AdminUpdateClientSecretV3' test.out
 
-#- 221 AdminCheckThirdPartyLoginPlatformAvailabilityV3
+#- 226 AdminCheckThirdPartyLoginPlatformAvailabilityV3
 $CLI_EXE \
     --sn iam \
     --op AdminCheckThirdPartyLoginPlatformAvailabilityV3 \
-    --platformId '2XHzaWWt' \
+    --platformId 'ZEUy2vdq' \
     > test.out 2>&1
-eval_tap $? 221 'AdminCheckThirdPartyLoginPlatformAvailabilityV3' test.out
+eval_tap $? 226 'AdminCheckThirdPartyLoginPlatformAvailabilityV3' test.out
 
-#- 222 AdminGetRolesV3
+#- 227 GetThirdPartyLoginPlatformDefaultsV3
+$CLI_EXE \
+    --sn iam \
+    --op GetThirdPartyLoginPlatformDefaultsV3 \
+    --platformId 'OSbTHBc6' \
+    > test.out 2>&1
+eval_tap $? 227 'GetThirdPartyLoginPlatformDefaultsV3' test.out
+
+#- 228 AdminGetRolesV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetRolesV3 \
-    --after 'YLRsqoJ4' \
-    --before 'REktjHXr' \
+    --after 'LoXF92nO' \
+    --before 'HJlCGvCv' \
     --isWildcard 'false' \
-    --limit '10' \
+    --limit '22' \
     > test.out 2>&1
-eval_tap $? 222 'AdminGetRolesV3' test.out
+eval_tap $? 228 'AdminGetRolesV3' test.out
 
-#- 223 AdminCreateRoleV3
+#- 229 AdminCreateRoleV3
 # body param: body
-echo '{"adminRole": false, "deletable": true, "isWildcard": true, "managers": [{"displayName": "4o56h6DB", "namespace": "LbMUyhFD", "userId": "IyXvMq3e"}, {"displayName": "s2AkrvR7", "namespace": "DsgYEZQC", "userId": "T9HCyDIu"}, {"displayName": "qMdU7AAJ", "namespace": "vGgZEHmx", "userId": "lkdwUM1B"}], "members": [{"displayName": "iXb3dtbn", "namespace": "bbBvQg8n", "userId": "22eurwjw"}, {"displayName": "H7yPiujO", "namespace": "tF6VHQ5J", "userId": "2cwdVsNi"}, {"displayName": "9ERKQ7uB", "namespace": "A8E7fugt", "userId": "DJQKcoe1"}], "permissions": [{"action": 99, "resource": "CphdqM5z", "schedAction": 14, "schedCron": "myx0QbKL", "schedRange": ["wHKDpxaT", "7jLmRDsx", "sKpkdG43"]}, {"action": 74, "resource": "z2cXjQu7", "schedAction": 20, "schedCron": "hPqH6prw", "schedRange": ["PIwyB9xP", "z8T1pzsE", "UjZ96s3F"]}, {"action": 95, "resource": "WoC2KVvK", "schedAction": 46, "schedCron": "YkhXtVi6", "schedRange": ["m8rPaiKb", "VHtquQCa", "nCNVic9j"]}], "roleName": "unWoex8J"}' > $TEMP_JSON_INPUT
+echo '{"adminRole": true, "deletable": false, "isWildcard": true, "managers": [{"displayName": "kunkPH9A", "namespace": "DaTn3oOf", "userId": "Dt1qWZcW"}, {"displayName": "GdUMGdeX", "namespace": "AqTZvXB8", "userId": "9px4sA2L"}, {"displayName": "YgSVVfz9", "namespace": "XkNSMqOz", "userId": "W8eGAXm1"}], "members": [{"displayName": "nzLLUPNM", "namespace": "HoPbCrbZ", "userId": "6vciMr0E"}, {"displayName": "ddcEtwTY", "namespace": "COszlOM0", "userId": "foPqNXdi"}, {"displayName": "dX8oKMom", "namespace": "WMIRSLXL", "userId": "An0rbyJZ"}], "permissions": [{"action": 31, "resource": "77wUHIj3", "schedAction": 22, "schedCron": "hGcLfsxE", "schedRange": ["bR79JnUz", "7tsOcV6J", "lgXV4vzW"]}, {"action": 70, "resource": "UD0RC5Ig", "schedAction": 28, "schedCron": "D7O8jdZP", "schedRange": ["3cFNKOUr", "EPmUnxs0", "VcnkarGr"]}, {"action": 63, "resource": "EnR3PacA", "schedAction": 64, "schedCron": "EV3lqmWs", "schedRange": ["xfQTvRtn", "DpAIM4R8", "iqSWNFM7"]}], "roleName": "oUqqo12G"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminCreateRoleV3 \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 223 'AdminCreateRoleV3' test.out
+eval_tap $? 229 'AdminCreateRoleV3' test.out
 
-#- 224 AdminGetRoleV3
+#- 230 AdminGetRoleV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetRoleV3 \
-    --roleId 'lDiC6Csm' \
+    --roleId '6nhMGhUP' \
     > test.out 2>&1
-eval_tap $? 224 'AdminGetRoleV3' test.out
+eval_tap $? 230 'AdminGetRoleV3' test.out
 
-#- 225 AdminDeleteRoleV3
+#- 231 AdminDeleteRoleV3
 $CLI_EXE \
     --sn iam \
     --op AdminDeleteRoleV3 \
-    --roleId 'LVuZzfog' \
+    --roleId 'bz381etb' \
     > test.out 2>&1
-eval_tap $? 225 'AdminDeleteRoleV3' test.out
+eval_tap $? 231 'AdminDeleteRoleV3' test.out
 
-#- 226 AdminUpdateRoleV3
+#- 232 AdminUpdateRoleV3
 # body param: body
-echo '{"deletable": false, "isWildcard": true, "roleName": "TxzOIoDD"}' > $TEMP_JSON_INPUT
+echo '{"deletable": false, "isWildcard": false, "roleName": "Y4GBNN0m"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateRoleV3 \
-    --roleId 'Obad8USE' \
+    --roleId 'aDOZnsoB' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 226 'AdminUpdateRoleV3' test.out
+eval_tap $? 232 'AdminUpdateRoleV3' test.out
 
-#- 227 AdminGetRoleAdminStatusV3
+#- 233 AdminGetRoleAdminStatusV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetRoleAdminStatusV3 \
-    --roleId 'ZH8033pj' \
+    --roleId 'ENt4BAmt' \
     > test.out 2>&1
-eval_tap $? 227 'AdminGetRoleAdminStatusV3' test.out
+eval_tap $? 233 'AdminGetRoleAdminStatusV3' test.out
 
-#- 228 AdminUpdateAdminRoleStatusV3
+#- 234 AdminUpdateAdminRoleStatusV3
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateAdminRoleStatusV3 \
-    --roleId '1KpG1G0x' \
+    --roleId 'nsbiX3lO' \
     > test.out 2>&1
-eval_tap $? 228 'AdminUpdateAdminRoleStatusV3' test.out
+eval_tap $? 234 'AdminUpdateAdminRoleStatusV3' test.out
 
-#- 229 AdminRemoveRoleAdminV3
+#- 235 AdminRemoveRoleAdminV3
 $CLI_EXE \
     --sn iam \
     --op AdminRemoveRoleAdminV3 \
-    --roleId 'trMqOXhS' \
+    --roleId 'SRWKKQVp' \
     > test.out 2>&1
-eval_tap $? 229 'AdminRemoveRoleAdminV3' test.out
+eval_tap $? 235 'AdminRemoveRoleAdminV3' test.out
 
-#- 230 AdminGetRoleManagersV3
+#- 236 AdminGetRoleManagersV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetRoleManagersV3 \
-    --roleId 'YZibz8h7' \
-    --after 'r1f9z5vC' \
-    --before 'bjvKXPRE' \
-    --limit '27' \
+    --roleId 'fZGL7TdO' \
+    --after 'eE9dRvgD' \
+    --before '92iFIeHM' \
+    --limit '24' \
     > test.out 2>&1
-eval_tap $? 230 'AdminGetRoleManagersV3' test.out
+eval_tap $? 236 'AdminGetRoleManagersV3' test.out
 
-#- 231 AdminAddRoleManagersV3
+#- 237 AdminAddRoleManagersV3
 # body param: body
-echo '{"managers": [{"displayName": "D35392FL", "namespace": "UkGJQxry", "userId": "s273nJKJ"}, {"displayName": "cKt6S31c", "namespace": "g0kHQWl8", "userId": "Pmn5LrXZ"}, {"displayName": "dPlI2nva", "namespace": "eMNl4Pr9", "userId": "Fm4V3INJ"}]}' > $TEMP_JSON_INPUT
+echo '{"managers": [{"displayName": "UnJXxiGA", "namespace": "BrbWgwd4", "userId": "98v2BtdR"}, {"displayName": "obPuH57D", "namespace": "DAJAXNcd", "userId": "rsoYKZWl"}, {"displayName": "KV69pttZ", "namespace": "vx4lizgi", "userId": "Sg2QakXC"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminAddRoleManagersV3 \
-    --roleId 'D5UN0Dx2' \
+    --roleId 'Lq3o3Jx6' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 231 'AdminAddRoleManagersV3' test.out
+eval_tap $? 237 'AdminAddRoleManagersV3' test.out
 
-#- 232 AdminRemoveRoleManagersV3
+#- 238 AdminRemoveRoleManagersV3
 # body param: body
-echo '{"managers": [{"displayName": "SoQdwRt0", "namespace": "oHCPxaqe", "userId": "AwxSAuKg"}, {"displayName": "t2Atofz7", "namespace": "qR900ujQ", "userId": "6B63Xf8o"}, {"displayName": "gO7RBExL", "namespace": "gImXlJCP", "userId": "u8FkozVq"}]}' > $TEMP_JSON_INPUT
+echo '{"managers": [{"displayName": "BpH8cvwe", "namespace": "kcba0SLi", "userId": "8tTzrKIv"}, {"displayName": "qb8DO3o1", "namespace": "tIMFA6l6", "userId": "Sua1bPHy"}, {"displayName": "qJbkfu3N", "namespace": "Dg5UM5hQ", "userId": "Nf49OrRU"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminRemoveRoleManagersV3 \
-    --roleId 'Kb0ma2w2' \
+    --roleId 'SzcIoIN8' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 232 'AdminRemoveRoleManagersV3' test.out
+eval_tap $? 238 'AdminRemoveRoleManagersV3' test.out
 
-#- 233 AdminGetRoleMembersV3
+#- 239 AdminGetRoleMembersV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetRoleMembersV3 \
-    --roleId 'XOY0JJy1' \
-    --after '9rOlWLf6' \
-    --before 'zCzWVpx3' \
-    --limit '9' \
+    --roleId 'QCamS5mN' \
+    --after '9pr5erMM' \
+    --before 'Yl90XYDA' \
+    --limit '50' \
     > test.out 2>&1
-eval_tap $? 233 'AdminGetRoleMembersV3' test.out
+eval_tap $? 239 'AdminGetRoleMembersV3' test.out
 
-#- 234 AdminAddRoleMembersV3
+#- 240 AdminAddRoleMembersV3
 # body param: body
-echo '{"members": [{"displayName": "TuLSyVoh", "namespace": "ZL46IXhz", "userId": "18bUsm9C"}, {"displayName": "SVLoIneA", "namespace": "GZ9ne7M8", "userId": "WNNYVRJK"}, {"displayName": "Dtn8DzNS", "namespace": "GcFN9kAH", "userId": "Ekum1SRU"}]}' > $TEMP_JSON_INPUT
+echo '{"members": [{"displayName": "iTDUURzR", "namespace": "Rnilu4Ij", "userId": "5NIvrjIG"}, {"displayName": "s9S2XPvY", "namespace": "FVsbvR4m", "userId": "YGlXjGg7"}, {"displayName": "1scnnMC4", "namespace": "WigwXyej", "userId": "ydZMqjBr"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminAddRoleMembersV3 \
-    --roleId 'SF0jAC0F' \
+    --roleId 'a7PVlPIg' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 234 'AdminAddRoleMembersV3' test.out
+eval_tap $? 240 'AdminAddRoleMembersV3' test.out
 
-#- 235 AdminRemoveRoleMembersV3
-eval_tap 0 235 'AdminRemoveRoleMembersV3 # SKIP deprecated' test.out
+#- 241 AdminRemoveRoleMembersV3
+eval_tap 0 241 'AdminRemoveRoleMembersV3 # SKIP deprecated' test.out
 
-#- 236 AdminUpdateRolePermissionsV3
+#- 242 AdminUpdateRolePermissionsV3
 # body param: body
-echo '{"permissions": [{"action": 37, "resource": "aMoyUxac", "schedAction": 15, "schedCron": "iCV0szEc", "schedRange": ["W5scDuzv", "8gy5xxpq", "9iqzgpyg"]}, {"action": 14, "resource": "5Gdo1Otm", "schedAction": 10, "schedCron": "dttBlB8K", "schedRange": ["rOqc8N83", "e7lVOApr", "A9UAxUzM"]}, {"action": 96, "resource": "O2ZFsDmO", "schedAction": 6, "schedCron": "AwOiwinV", "schedRange": ["oAXY3mk3", "7pNKambq", "0xIl80DZ"]}]}' > $TEMP_JSON_INPUT
+echo '{"permissions": [{"action": 51, "resource": "A2yyEyXz", "schedAction": 98, "schedCron": "35uOt41P", "schedRange": ["Jovzbu29", "pKFuM9HK", "lPddSUaa"]}, {"action": 22, "resource": "COsaHNwM", "schedAction": 64, "schedCron": "enafxZ74", "schedRange": ["yS352EnY", "1RF10c5R", "NW5C0kv6"]}, {"action": 1, "resource": "IrrWbskX", "schedAction": 30, "schedCron": "X2OHlUoY", "schedRange": ["00xTq5jY", "vwIHxWci", "4sk2u0NS"]}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateRolePermissionsV3 \
-    --roleId 'EPyH91ai' \
+    --roleId '1lp5A0Kv' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 236 'AdminUpdateRolePermissionsV3' test.out
+eval_tap $? 242 'AdminUpdateRolePermissionsV3' test.out
 
-#- 237 AdminAddRolePermissionsV3
+#- 243 AdminAddRolePermissionsV3
 # body param: body
-echo '{"permissions": [{"action": 77, "resource": "bOMrL3F5", "schedAction": 75, "schedCron": "3CMGIEjz", "schedRange": ["zjtaU7ZF", "KDkxQ3X6", "6E85B1GP"]}, {"action": 78, "resource": "pBzWi2aW", "schedAction": 71, "schedCron": "ZW4n9hiB", "schedRange": ["AMoXe4ZC", "276OGS2v", "3MRmReg2"]}, {"action": 19, "resource": "Vx2x5z7j", "schedAction": 21, "schedCron": "N5QnUPea", "schedRange": ["AjqsHi1i", "OzfiCfNf", "98ZBZcmK"]}]}' > $TEMP_JSON_INPUT
+echo '{"permissions": [{"action": 33, "resource": "vJIeOnzb", "schedAction": 69, "schedCron": "IXSnr5H6", "schedRange": ["l0lZ0Plu", "eqkAqm38", "OXawkqFT"]}, {"action": 18, "resource": "m5lc7IUD", "schedAction": 27, "schedCron": "LNfDvbye", "schedRange": ["T1e76nZI", "z1JJvSMG", "TyzIx8xF"]}, {"action": 12, "resource": "6jLlUuwY", "schedAction": 64, "schedCron": "QmTUBcsV", "schedRange": ["BDH9gSIs", "DG2599nl", "FPBza6y8"]}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminAddRolePermissionsV3 \
-    --roleId 'IjQUZEBv' \
+    --roleId 'mH1MWZK0' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 237 'AdminAddRolePermissionsV3' test.out
+eval_tap $? 243 'AdminAddRolePermissionsV3' test.out
 
-#- 238 AdminDeleteRolePermissionsV3
+#- 244 AdminDeleteRolePermissionsV3
 # body param: body
-echo '["Dmc0VoIi", "XPjIPA7R", "EcCKvIcP"]' > $TEMP_JSON_INPUT
+echo '["fkUEbCBT", "j4tJIrZ1", "7ydiAWna"]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminDeleteRolePermissionsV3 \
-    --roleId 'JNh4g5zd' \
+    --roleId 'u6MtBxnh' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 238 'AdminDeleteRolePermissionsV3' test.out
+eval_tap $? 244 'AdminDeleteRolePermissionsV3' test.out
 
-#- 239 AdminDeleteRolePermissionV3
+#- 245 AdminDeleteRolePermissionV3
 $CLI_EXE \
     --sn iam \
     --op AdminDeleteRolePermissionV3 \
-    --action '50' \
-    --resource 'FNoftDLZ' \
-    --roleId 'Iwc594GG' \
+    --action '58' \
+    --resource '2NqfEHmn' \
+    --roleId 'C3NsDvUU' \
     > test.out 2>&1
-eval_tap $? 239 'AdminDeleteRolePermissionV3' test.out
+eval_tap $? 245 'AdminDeleteRolePermissionV3' test.out
 
-#- 240 AdminGetMyUserV3
+#- 246 AdminGetMyUserV3
 $CLI_EXE \
     --sn iam \
     --op AdminGetMyUserV3 \
     > test.out 2>&1
-eval_tap $? 240 'AdminGetMyUserV3' test.out
+eval_tap $? 246 'AdminGetMyUserV3' test.out
 
-#- 241 UserAuthenticationV3
+#- 247 UserAuthenticationV3
 $CLI_EXE \
     --sn iam \
     --op UserAuthenticationV3 \
-    --client_id 'Up66ywrX' \
-    --extend_exp 'true' \
-    --redirect_uri '6v4FSDuv' \
-    --password 'nOAJiB32' \
-    --request_id 'vEO5Rj0a' \
-    --user_name 'dvzJ7jSH' \
+    --client_id 'Qhbv3xMD' \
+    --extend_exp 'false' \
+    --redirect_uri 'qrKzz5VO' \
+    --password 'YXHcwQQM' \
+    --request_id '4ufDFtZk' \
+    --user_name '1Tful3JG' \
     > test.out 2>&1
-eval_tap $? 241 'UserAuthenticationV3' test.out
+eval_tap $? 247 'UserAuthenticationV3' test.out
 
-#- 242 AuthenticationWithPlatformLinkV3
+#- 248 AuthenticationWithPlatformLinkV3
 $CLI_EXE \
     --sn iam \
     --op AuthenticationWithPlatformLinkV3 \
-    --extend_exp 'false' \
-    --client_id 'naYzdKdl' \
-    --linkingToken 'AO35F1qM' \
-    --password 'QMUlKoTL' \
-    --username '5V50V5KC' \
+    --extend_exp 'true' \
+    --client_id 'aqJaz8w0' \
+    --linkingToken '6wOLGT3Y' \
+    --password 'MOdgXM9Z' \
+    --username 'zGVSxUsq' \
     > test.out 2>&1
-eval_tap $? 242 'AuthenticationWithPlatformLinkV3' test.out
+eval_tap $? 248 'AuthenticationWithPlatformLinkV3' test.out
 
-#- 243 AuthenticateAndLinkForwardV3
+#- 249 AuthenticateAndLinkForwardV3
 $CLI_EXE \
     --sn iam \
     --op AuthenticateAndLinkForwardV3 \
-    --extend_exp 'false' \
-    --client_id 'pTozCSAW' \
-    --linkingToken 'TLjBu71x' \
-    --password 'DqWPfGOJ' \
-    --username 'xYrNc7Hi' \
+    --extend_exp 'true' \
+    --client_id 'fIrnbQ3C' \
+    --linkingToken 'XY8WXffj' \
+    --password 't4SNEWud' \
+    --username 'hxhH60HF' \
     > test.out 2>&1
-eval_tap $? 243 'AuthenticateAndLinkForwardV3' test.out
+eval_tap $? 249 'AuthenticateAndLinkForwardV3' test.out
 
-#- 244 PublicGetSystemConfigV3
+#- 250 PublicGetSystemConfigV3
 $CLI_EXE \
     --sn iam \
     --op PublicGetSystemConfigV3 \
     > test.out 2>&1
-eval_tap $? 244 'PublicGetSystemConfigV3' test.out
+eval_tap $? 250 'PublicGetSystemConfigV3' test.out
 
-#- 245 GenerateTokenByNewHeadlessAccountV3
+#- 251 GenerateTokenByNewHeadlessAccountV3
 $CLI_EXE \
     --sn iam \
     --op GenerateTokenByNewHeadlessAccountV3 \
-    --additionalData 'U8JNwwI7' \
-    --extend_exp 'true' \
-    --linkingToken 'tyOXjsVr' \
+    --additionalData 'McJoxQmz' \
+    --extend_exp 'false' \
+    --linkingToken '4uH2ylJ1' \
     > test.out 2>&1
-eval_tap $? 245 'GenerateTokenByNewHeadlessAccountV3' test.out
+eval_tap $? 251 'GenerateTokenByNewHeadlessAccountV3' test.out
 
-#- 246 RequestOneTimeLinkingCodeV3
+#- 252 RequestOneTimeLinkingCodeV3
 $CLI_EXE \
     --sn iam \
     --op RequestOneTimeLinkingCodeV3 \
-    --redirectUri 'RTCdXDtD' \
-    --state 'BuAmopJC' \
-    --platformId '4SzoKvLb' \
+    --redirectUri 'QvbhMK5G' \
+    --state 'Bs72Q5ZW' \
+    --platformId 'CZup27tT' \
     > test.out 2>&1
-eval_tap $? 246 'RequestOneTimeLinkingCodeV3' test.out
+eval_tap $? 252 'RequestOneTimeLinkingCodeV3' test.out
 
-#- 247 ValidateOneTimeLinkingCodeV3
+#- 253 ValidateOneTimeLinkingCodeV3
 $CLI_EXE \
     --sn iam \
     --op ValidateOneTimeLinkingCodeV3 \
-    --oneTimeLinkCode 'ndVuU5wk' \
+    --oneTimeLinkCode 'lfpWMEc3' \
     > test.out 2>&1
-eval_tap $? 247 'ValidateOneTimeLinkingCodeV3' test.out
+eval_tap $? 253 'ValidateOneTimeLinkingCodeV3' test.out
 
-#- 248 RequestTokenByOneTimeLinkCodeResponseV3
+#- 254 RequestTokenByOneTimeLinkCodeResponseV3
 $CLI_EXE \
     --sn iam \
     --op RequestTokenByOneTimeLinkCodeResponseV3 \
-    --additionalData 'i4qtPsjk' \
-    --isTransient 'true' \
-    --client_id '80UnLMY1' \
-    --oneTimeLinkCode 'BQWSnGx8' \
+    --additionalData 'yQOhGVnO' \
+    --isTransient 'false' \
+    --client_id 'MN3tzDM8' \
+    --oneTimeLinkCode '9ut7yKB8' \
     > test.out 2>&1
-eval_tap $? 248 'RequestTokenByOneTimeLinkCodeResponseV3' test.out
+eval_tap $? 254 'RequestTokenByOneTimeLinkCodeResponseV3' test.out
 
-#- 249 GetCountryLocationV3
+#- 255 GetCountryLocationV3
 $CLI_EXE \
     --sn iam \
     --op GetCountryLocationV3 \
     > test.out 2>&1
-eval_tap $? 249 'GetCountryLocationV3' test.out
+eval_tap $? 255 'GetCountryLocationV3' test.out
 
-#- 250 Logout
+#- 256 Logout
 $CLI_EXE \
     --sn iam \
     --op Logout \
     > test.out 2>&1
-eval_tap $? 250 'Logout' test.out
+eval_tap $? 256 'Logout' test.out
 
-#- 251 RequestTokenExchangeCodeV3
+#- 257 RequestTokenExchangeCodeV3
 $CLI_EXE \
     --sn iam \
     --op RequestTokenExchangeCodeV3 \
     --namespace $AB_NAMESPACE \
-    --codeChallenge 'tUMK8MzF' \
+    --codeChallenge 'OlPNuSMK' \
     --codeChallengeMethod 'plain' \
-    --client_id 'yAsGQeZt' \
+    --client_id 'umpfzfCI' \
     > test.out 2>&1
-eval_tap $? 251 'RequestTokenExchangeCodeV3' test.out
+eval_tap $? 257 'RequestTokenExchangeCodeV3' test.out
 
-#- 252 AdminRetrieveUserThirdPartyPlatformTokenV3
+#- 258 AdminRetrieveUserThirdPartyPlatformTokenV3
 $CLI_EXE \
     --sn iam \
     --op AdminRetrieveUserThirdPartyPlatformTokenV3 \
     --namespace $AB_NAMESPACE \
-    --platformId 'FdTJK9I6' \
-    --userId 'yYBIxu9G' \
-    --platformUserId 'N2HwLaKt' \
+    --platformId 'ZmuPlPdY' \
+    --userId 'Ip0kajH0' \
+    --platformUserId 'FqquBleu' \
     > test.out 2>&1
-eval_tap $? 252 'AdminRetrieveUserThirdPartyPlatformTokenV3' test.out
+eval_tap $? 258 'AdminRetrieveUserThirdPartyPlatformTokenV3' test.out
 
-#- 253 RevokeUserV3
+#- 259 RevokeUserV3
 $CLI_EXE \
     --sn iam \
     --op RevokeUserV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'cwXnFzRv' \
+    --userId 'YqbwTt1P' \
     --includeGameNamespace 'true' \
     > test.out 2>&1
-eval_tap $? 253 'RevokeUserV3' test.out
+eval_tap $? 259 'RevokeUserV3' test.out
 
-#- 254 AuthorizeV3
+#- 260 AuthorizeV3
 $CLI_EXE \
     --sn iam \
     --op AuthorizeV3 \
-    --blockedPlatformId '9oflraje' \
-    --codeChallenge 'TVAp7T3j' \
-    --codeChallengeMethod 'plain' \
-    --createHeadless 'false' \
+    --blockedPlatformId '4coZapSX' \
+    --codeChallenge 'qZn4NB9D' \
+    --codeChallengeMethod 'S256' \
+    --createHeadless 'true' \
     --loginWebBased 'true' \
-    --nonce 'mu9ZBPFF' \
-    --oneTimeLinkCode 'mCZZMKJk' \
-    --redirectUri 'iO86QNOG' \
-    --scope 'iv62eEwl' \
-    --state 'HlkEnRUR' \
-    --targetAuthPage 'i6jcLOpm' \
+    --nonce '6pL4BckP' \
+    --oneTimeLinkCode '9bTppD8f' \
+    --redirectUri '8WQQmh40' \
+    --scope 'hj274Yv6' \
+    --state 'DJOicb8m' \
+    --targetAuthPage 'qYwi4Pch' \
     --useRedirectUriAsLoginUrlWhenLocked 'true' \
-    --clientId 'zK9oKmJi' \
+    --clientId '20lZWMGI' \
     --responseType 'code' \
     > test.out 2>&1
-eval_tap $? 254 'AuthorizeV3' test.out
+eval_tap $? 260 'AuthorizeV3' test.out
 
-#- 255 TokenIntrospectionV3
+#- 261 TokenIntrospectionV3
 $CLI_EXE \
     --sn iam \
     --op TokenIntrospectionV3 \
-    --token '1oUsfveP' \
+    --token 'imVe0v57' \
     > test.out 2>&1
-eval_tap $? 255 'TokenIntrospectionV3' test.out
+eval_tap $? 261 'TokenIntrospectionV3' test.out
 
-#- 256 GetJWKSV3
+#- 262 GetJWKSV3
 $CLI_EXE \
     --sn iam \
     --op GetJWKSV3 \
     > test.out 2>&1
-eval_tap $? 256 'GetJWKSV3' test.out
+eval_tap $? 262 'GetJWKSV3' test.out
 
-#- 257 SendMFAAuthenticationCode
+#- 263 SendMFAAuthenticationCode
 $CLI_EXE \
     --sn iam \
     --op SendMFAAuthenticationCode \
-    --clientId 'Xm4eMMRD' \
-    --factor 'nlgEKQSL' \
-    --mfaToken '2YlARgSh' \
+    --clientId 'VZkkwCxB' \
+    --factor '3jzJFkLC' \
+    --mfaToken 'xB9vfFSP' \
     > test.out 2>&1
-eval_tap $? 257 'SendMFAAuthenticationCode' test.out
+eval_tap $? 263 'SendMFAAuthenticationCode' test.out
 
-#- 258 Change2faMethod
+#- 264 Change2faMethod
 $CLI_EXE \
     --sn iam \
     --op Change2faMethod \
-    --factor '4TzQbPRG' \
-    --mfaToken 'S2yA7hml' \
+    --factor 'OjjufS68' \
+    --mfaToken 'ZlsUDRGi' \
     > test.out 2>&1
-eval_tap $? 258 'Change2faMethod' test.out
+eval_tap $? 264 'Change2faMethod' test.out
 
-#- 259 Verify2faCode
+#- 265 Verify2faCode
 $CLI_EXE \
     --sn iam \
     --op Verify2faCode \
-    --code 'NimkOMVS' \
-    --factor 'TEINNiE7' \
-    --mfaToken 'n9iL4whO' \
-    --rememberDevice 'false' \
+    --code 'zcu19rvK' \
+    --factor 'vuIKw92z' \
+    --mfaToken 'CejhxKRm' \
+    --rememberDevice 'true' \
     > test.out 2>&1
-eval_tap $? 259 'Verify2faCode' test.out
+eval_tap $? 265 'Verify2faCode' test.out
 
-#- 260 Verify2faCodeForward
+#- 266 Verify2faCodeForward
 $CLI_EXE \
     --sn iam \
     --op Verify2faCodeForward \
-    --defaultFactor '23dIXb2O' \
-    --factors '9E7qy10C' \
-    --rememberDevice 'true' \
-    --clientId '3v54nmCF' \
-    --code 'fi1vNxDp' \
-    --factor 'gZhQv0qZ' \
-    --mfaToken 'pQ3UQowE' \
+    --defaultFactor 'dzelSKgs' \
+    --factors 'pxBS39Br' \
+    --rememberDevice 'false' \
+    --clientId 'bZmdtMbJ' \
+    --code 'g2usB6M6' \
+    --factor 'gNCzFWzI' \
+    --mfaToken 'r6VXVNfR' \
     > test.out 2>&1
-eval_tap $? 260 'Verify2faCodeForward' test.out
+eval_tap $? 266 'Verify2faCodeForward' test.out
 
-#- 261 RetrieveUserThirdPartyPlatformTokenV3
+#- 267 OAuthDynamicClientRegisterWithNamespaceV3
+# body param: body
+echo '{"client_name": "vnzoRKSr", "client_uri": "ajZmbmWk", "grant_types": ["T72GlsYr", "Ssk8YP0L", "hH9G9HTq"], "redirect_uris": ["zfjru7O1", "LXrU9EO4", "oGIq7mKr"], "response_types": ["uMGlTdFK", "QrvPsb9R", "CNzxcCxd"], "scopes": ["0f9w9bn3", "3QZ5jNGp", "7wURIFuH"], "token_endpoint_auth_method": "ED5nu6jg"}' > $TEMP_JSON_INPUT
+$CLI_EXE \
+    --sn iam \
+    --op OAuthDynamicClientRegisterWithNamespaceV3 \
+    --namespace $AB_NAMESPACE \
+    --reqfile $TEMP_JSON_INPUT \
+    > test.out 2>&1
+eval_tap $? 267 'OAuthDynamicClientRegisterWithNamespaceV3' test.out
+
+#- 268 RetrieveUserThirdPartyPlatformTokenV3
 $CLI_EXE \
     --sn iam \
     --op RetrieveUserThirdPartyPlatformTokenV3 \
     --namespace $AB_NAMESPACE \
-    --platformId 'JHAvkvvK' \
-    --userId 'l1cddqEU' \
+    --platformId 'NzpvOibE' \
+    --userId 'O0V5TkNp' \
     > test.out 2>&1
-eval_tap $? 261 'RetrieveUserThirdPartyPlatformTokenV3' test.out
+eval_tap $? 268 'RetrieveUserThirdPartyPlatformTokenV3' test.out
 
-#- 262 AuthCodeRequestV3
+#- 269 AuthCodeRequestV3
 $CLI_EXE \
     --sn iam \
     --op AuthCodeRequestV3 \
-    --platformId 'gd0bdlNA' \
-    --clientId '5CB1G1Ou' \
-    --redirectUri 'NIoJJMa2' \
-    --requestId 'Xf6m6NfF' \
+    --platformId '0W4wKW83' \
+    --clientId 'v391g1ro' \
+    --redirectUri 'iTDYarFW' \
+    --requestId 'lVrAHt3j' \
     > test.out 2>&1
-eval_tap $? 262 'AuthCodeRequestV3' test.out
+eval_tap $? 269 'AuthCodeRequestV3' test.out
 
-#- 263 PlatformTokenGrantV3
+#- 270 PlatformTokenGrantV3
 $CLI_EXE \
     --sn iam \
     --op PlatformTokenGrantV3 \
-    --platformId 'fZIhgaxE' \
-    --additionalData 'Id8rRUm9' \
-    --client_id 'aZshwXbw' \
+    --platformId 'tAF8fwir' \
+    --additionalData 'eu6OCZLp' \
+    --client_id 'qgoeGA4U' \
     --createHeadless 'true' \
-    --device_id 'bsPkNqLU' \
-    --macAddress 'tFM4R1eE' \
-    --platform_token 'uARTtxd3' \
-    --serviceLabel '0.7110750077813911' \
-    --skipSetCookie 'false' \
+    --device_id 'nto5DjdM' \
+    --macAddress 'O1FucLy8' \
+    --platform_token 'J1o2lK3t' \
+    --serviceLabel '0.7800351105024101' \
+    --skipSetCookie 'true' \
     > test.out 2>&1
-eval_tap $? 263 'PlatformTokenGrantV3' test.out
+eval_tap $? 270 'PlatformTokenGrantV3' test.out
 
-#- 264 GetRevocationListV3
+#- 271 GetRevocationListV3
 $CLI_EXE \
     --sn iam \
     --op GetRevocationListV3 \
     > test.out 2>&1
-eval_tap $? 264 'GetRevocationListV3' test.out
+eval_tap $? 271 'GetRevocationListV3' test.out
 
-#- 265 TokenRevocationV3
+#- 272 TokenRevocationV3
 $CLI_EXE \
     --sn iam \
     --op TokenRevocationV3 \
-    --token 't1BUQvXl' \
+    --token 'C8Dl6L5K' \
     > test.out 2>&1
-eval_tap $? 265 'TokenRevocationV3' test.out
+eval_tap $? 272 'TokenRevocationV3' test.out
 
-#- 266 SimultaneousLoginV3
+#- 273 SimultaneousLoginV3
 $CLI_EXE \
     --sn iam \
     --op SimultaneousLoginV3 \
-    --simultaneousPlatform '5xi6X7dB' \
-    --simultaneousTicket '14vX4TYH' \
+    --simultaneousPlatform 'MZF2wohL' \
+    --simultaneousTicket 'uv6lJWpW' \
     --nativePlatform 'steam' \
-    --nativePlatformTicket '0HnVUwPT' \
+    --nativePlatformTicket 'eOj3ednk' \
     > test.out 2>&1
-eval_tap $? 266 'SimultaneousLoginV3' test.out
+eval_tap $? 273 'SimultaneousLoginV3' test.out
 
-#- 267 TokenGrantV3
+#- 274 TokenGrantV3
 $CLI_EXE \
     --sn iam \
     --op TokenGrantV3 \
-    --additionalData 'aejuvCZO' \
-    --client_id 'Qhv7QP6Z' \
-    --client_secret 'tV44fFQx' \
-    --code 'k8M4Bfx8' \
-    --code_verifier 'AIW7ovan' \
-    --extendNamespace 'sdojZpYm' \
-    --extend_exp 'false' \
-    --password '2lBs1uPh' \
-    --redirect_uri 'PGq3vMqJ' \
-    --refresh_token 'jf2R8aoL' \
-    --scope 'zkKlgnmE' \
-    --username 'RLjun4gn' \
+    --additionalData '4yZsQrPw' \
+    --client_id 'Qcap6EAj' \
+    --client_secret '8qaZ7xpU' \
+    --code 'Ufpt81RD' \
+    --code_verifier 'jOio7pE2' \
+    --extendNamespace 'hVzf0LuD' \
+    --extend_exp 'true' \
+    --password 'dltgpvBn' \
+    --redirect_uri 'z2o11Y3Y' \
+    --refresh_token 'EClWde2z' \
+    --scope 'RUdRovDV' \
+    --username 'E209S6oy' \
     --grant_type 'password' \
     > test.out 2>&1
-eval_tap $? 267 'TokenGrantV3' test.out
+eval_tap $? 274 'TokenGrantV3' test.out
 
-#- 268 VerifyTokenV3
+#- 275 VerifyTokenV3
 $CLI_EXE \
     --sn iam \
     --op VerifyTokenV3 \
-    --token 'G2hmcEcA' \
+    --token 'syb7eQOs' \
     > test.out 2>&1
-eval_tap $? 268 'VerifyTokenV3' test.out
+eval_tap $? 275 'VerifyTokenV3' test.out
 
-#- 269 PlatformAuthenticationV3
+#- 276 PlatformAuthenticationV3
 $CLI_EXE \
     --sn iam \
     --op PlatformAuthenticationV3 \
-    --platformId 'iZnWh8ZN' \
-    --code 'yywlhxJv' \
-    --error '7MbNr1bt' \
-    --openidAssocHandle '4UPYlSOv' \
-    --openidClaimedId '6yeJ4UDH' \
-    --openidIdentity 'eSNVdRhv' \
-    --openidMode 'IEoy7Sza' \
-    --openidNs 'YDJ7I2OB' \
-    --openidOpEndpoint 'sKnXlYlL' \
-    --openidResponseNonce 'f9wm7z3q' \
-    --openidReturnTo 'hBAbekRP' \
-    --openidSig 'IeM7UUAx' \
-    --openidSigned '8pcPb4W3' \
-    --state 'Qg3waxrr' \
+    --platformId 'iZSdCAaJ' \
+    --code '2BpmSHCT' \
+    --error 'Wphcooii' \
+    --openidAssocHandle 'zC653PD0' \
+    --openidClaimedId 'rUS91VqI' \
+    --openidIdentity 'qOCFg0nf' \
+    --openidMode 'RT3Oclqv' \
+    --openidNs '5EfyySNn' \
+    --openidOpEndpoint 'PK9ChaxO' \
+    --openidResponseNonce 'RmmTcmyA' \
+    --openidReturnTo 'ai9sLklB' \
+    --openidSig '8m2aTi9t' \
+    --openidSigned 'T3WU2YKn' \
+    --state 'bJ7e0mLF' \
     > test.out 2>&1
-eval_tap $? 269 'PlatformAuthenticationV3' test.out
+eval_tap $? 276 'PlatformAuthenticationV3' test.out
 
-#- 270 PlatformTokenRefreshV3
+#- 277 PlatformTokenRefreshV3
 $CLI_EXE \
     --sn iam \
     --op PlatformTokenRefreshV3 \
-    --platformId 'q0EvDPYa' \
-    --platform_token 'TXW3tX6s' \
+    --platformId 'dxfvGQll' \
+    --platform_token 'xlZVrEN8' \
     > test.out 2>&1
-eval_tap $? 270 'PlatformTokenRefreshV3' test.out
+eval_tap $? 277 'PlatformTokenRefreshV3' test.out
 
-#- 271 PublicGetInputValidations
-$CLI_EXE \
-    --sn iam \
-    --op PublicGetInputValidations \
-    --defaultOnEmpty 'true' \
-    --languageCode 'QyAjQBNo' \
-    > test.out 2>&1
-eval_tap $? 271 'PublicGetInputValidations' test.out
+#- 278 PublicGetInputValidations
+eval_tap 0 278 'PublicGetInputValidations # SKIP deprecated' test.out
 
-#- 272 PublicGetInputValidationByField
-$CLI_EXE \
-    --sn iam \
-    --op PublicGetInputValidationByField \
-    --field 'MK6HdI6X' \
-    > test.out 2>&1
-eval_tap $? 272 'PublicGetInputValidationByField' test.out
+#- 279 PublicGetInputValidationByField
+eval_tap 0 279 'PublicGetInputValidationByField # SKIP deprecated' test.out
 
-#- 273 PublicGetCountryAgeRestrictionV3
+#- 280 PublicGetCountryAgeRestrictionV3
 $CLI_EXE \
     --sn iam \
     --op PublicGetCountryAgeRestrictionV3 \
-    --countryCode 'iznuiVPA' \
+    --countryCode '7xaOCGKq' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 273 'PublicGetCountryAgeRestrictionV3' test.out
+eval_tap $? 280 'PublicGetCountryAgeRestrictionV3' test.out
 
-#- 274 PublicGetConfigValueV3
+#- 281 PublicGetConfigValueV3
 $CLI_EXE \
     --sn iam \
     --op PublicGetConfigValueV3 \
-    --configKey 'Kmx1vvVW' \
+    --configKey '58Tt0WJW' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 274 'PublicGetConfigValueV3' test.out
+eval_tap $? 281 'PublicGetConfigValueV3' test.out
 
-#- 275 PublicGetCountryListV3
+#- 282 PublicGetCountryListV3
 $CLI_EXE \
     --sn iam \
     --op PublicGetCountryListV3 \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 275 'PublicGetCountryListV3' test.out
+eval_tap $? 282 'PublicGetCountryListV3' test.out
 
-#- 276 RetrieveAllActiveThirdPartyLoginPlatformCredentialPublicV3
+#- 283 PublicGetNamespaceScopedInputValidations
+$CLI_EXE \
+    --sn iam \
+    --op PublicGetNamespaceScopedInputValidations \
+    --namespace $AB_NAMESPACE \
+    --defaultOnEmpty 'false' \
+    --languageCode '01jrHcRx' \
+    > test.out 2>&1
+eval_tap $? 283 'PublicGetNamespaceScopedInputValidations' test.out
+
+#- 284 PublicGetNamespaceScopedInputValidationByField
+$CLI_EXE \
+    --sn iam \
+    --op PublicGetNamespaceScopedInputValidationByField \
+    --field 'h9xpsJsD' \
+    --namespace $AB_NAMESPACE \
+    > test.out 2>&1
+eval_tap $? 284 'PublicGetNamespaceScopedInputValidationByField' test.out
+
+#- 285 RetrieveAllActiveThirdPartyLoginPlatformCredentialPublicV3
 $CLI_EXE \
     --sn iam \
     --op RetrieveAllActiveThirdPartyLoginPlatformCredentialPublicV3 \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 276 'RetrieveAllActiveThirdPartyLoginPlatformCredentialPublicV3' test.out
+eval_tap $? 285 'RetrieveAllActiveThirdPartyLoginPlatformCredentialPublicV3' test.out
 
-#- 277 RetrieveActiveOIDCClientsPublicV3
+#- 286 RetrieveActiveOIDCClientsPublicV3
 $CLI_EXE \
     --sn iam \
     --op RetrieveActiveOIDCClientsPublicV3 \
     --namespace $AB_NAMESPACE \
-    --clientId 'rxPDCSaS' \
+    --clientId 'FbLqPkcs' \
     > test.out 2>&1
-eval_tap $? 277 'RetrieveActiveOIDCClientsPublicV3' test.out
+eval_tap $? 286 'RetrieveActiveOIDCClientsPublicV3' test.out
 
-#- 278 PublicListUserIDByPlatformUserIDsV3
-eval_tap 0 278 'PublicListUserIDByPlatformUserIDsV3 # SKIP deprecated' test.out
+#- 287 PublicListUserIDByPlatformUserIDsV3
+eval_tap 0 287 'PublicListUserIDByPlatformUserIDsV3 # SKIP deprecated' test.out
 
-#- 279 PublicGetUserByPlatformUserIDV3
-eval_tap 0 279 'PublicGetUserByPlatformUserIDV3 # SKIP deprecated' test.out
+#- 288 PublicGetUserByPlatformUserIDV3
+eval_tap 0 288 'PublicGetUserByPlatformUserIDV3 # SKIP deprecated' test.out
 
-#- 280 PublicGetProfileUpdateStrategyV3
+#- 289 PublicGetProfileUpdateStrategyV3
 $CLI_EXE \
     --sn iam \
     --op PublicGetProfileUpdateStrategyV3 \
     --namespace $AB_NAMESPACE \
     --field 'display_name' \
     > test.out 2>&1
-eval_tap $? 280 'PublicGetProfileUpdateStrategyV3' test.out
+eval_tap $? 289 'PublicGetProfileUpdateStrategyV3' test.out
 
-#- 281 PublicGetAsyncStatus
+#- 290 PublicGetAsyncStatus
 $CLI_EXE \
     --sn iam \
     --op PublicGetAsyncStatus \
     --namespace $AB_NAMESPACE \
-    --requestId 'ukSjljqm' \
+    --requestId 'hxWP69g4' \
     > test.out 2>&1
-eval_tap $? 281 'PublicGetAsyncStatus' test.out
+eval_tap $? 290 'PublicGetAsyncStatus' test.out
 
-#- 282 PublicSearchUserV3
+#- 291 PublicSearchUserV3
 $CLI_EXE \
     --sn iam \
     --op PublicSearchUserV3 \
     --namespace $AB_NAMESPACE \
-    --by '3WPyyWcN' \
-    --limit '15' \
-    --offset '77' \
-    --platformBy 'D5vvRFif' \
-    --platformId '8BSUeS25' \
-    --query 'F6UCpXdb' \
+    --by 'D5sfQPkm' \
+    --limit '12' \
+    --offset '81' \
+    --platformBy 'VjkfAArq' \
+    --platformId 'B3yIWgbv' \
+    --query 'bnzoxtN8' \
     > test.out 2>&1
-eval_tap $? 282 'PublicSearchUserV3' test.out
+eval_tap $? 291 'PublicSearchUserV3' test.out
 
-#- 283 PublicCreateUserV3
+#- 292 PublicCreateUserV3
 # body param: body
-echo '{"PasswordMD5Sum": "h3SllDby", "acceptedPolicies": [{"isAccepted": true, "localizedPolicyVersionId": "2pvCkVQZ", "policyId": "AweiAaig", "policyVersionId": "fZODQRsU"}, {"isAccepted": false, "localizedPolicyVersionId": "l3SlMKJR", "policyId": "EYc6tfsT", "policyVersionId": "inh5R815"}, {"isAccepted": true, "localizedPolicyVersionId": "bSSXi2Bo", "policyId": "KLSKhJsD", "policyVersionId": "4aHEe7zl"}], "authType": "8KoPfnqp", "code": "JUf7qfqV", "country": "g3Zghij0", "dateOfBirth": "SAS4lmZE", "displayName": "F0SEhtzz", "emailAddress": "N6QoO7BB", "password": "GDsycSxT", "reachMinimumAge": true, "uniqueDisplayName": "MYWZ4enj"}' > $TEMP_JSON_INPUT
+echo '{"PasswordMD5Sum": "aTa8rHWh", "acceptedPolicies": [{"isAccepted": false, "localizedPolicyVersionId": "aaypWp6Q", "policyId": "8DkmzEIR", "policyVersionId": "paflh0fz"}, {"isAccepted": true, "localizedPolicyVersionId": "Ue4oP5Z7", "policyId": "nqGUcO26", "policyVersionId": "xOwpiuY4"}, {"isAccepted": true, "localizedPolicyVersionId": "y48kNNIr", "policyId": "Um4B2IIj", "policyVersionId": "6euyihPs"}], "authType": "S2KASzK4", "code": "pLJMrX65", "country": "FDYCBkDe", "dateOfBirth": "DevnG26a", "displayName": "I3bqFu42", "emailAddress": "rbzPft0b", "password": "uxJSrbCn", "reachMinimumAge": true, "uniqueDisplayName": "FeXfUv19"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicCreateUserV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 283 'PublicCreateUserV3' test.out
+eval_tap $? 292 'PublicCreateUserV3' test.out
 
-#- 284 CheckUserAvailability
+#- 293 CheckUserAvailability
 $CLI_EXE \
     --sn iam \
     --op CheckUserAvailability \
     --namespace $AB_NAMESPACE \
-    --field '0H6OyrEF' \
-    --query 'X4d8wFFu' \
+    --field 'DyfC4BsK' \
+    --query 'aFfUSZ1P' \
     > test.out 2>&1
-eval_tap $? 284 'CheckUserAvailability' test.out
+eval_tap $? 293 'CheckUserAvailability' test.out
 
-#- 285 PublicBulkGetUsers
-eval_tap 0 285 'PublicBulkGetUsers # SKIP deprecated' test.out
+#- 294 PublicBulkGetUsers
+eval_tap 0 294 'PublicBulkGetUsers # SKIP deprecated' test.out
 
-#- 286 PublicSendRegistrationCode
+#- 295 PublicSendRegistrationCode
 # body param: body
-echo '{"emailAddress": "Pgo4eNSI", "languageTag": "2uQgwlzk"}' > $TEMP_JSON_INPUT
+echo '{"emailAddress": "mWETBYKl", "languageTag": "T7WvDpiC"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicSendRegistrationCode \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 286 'PublicSendRegistrationCode' test.out
+eval_tap $? 295 'PublicSendRegistrationCode' test.out
 
-#- 287 PublicVerifyRegistrationCode
+#- 296 PublicVerifyRegistrationCode
 # body param: body
-echo '{"code": "RgxjOIi3", "emailAddress": "L2Ny2Yl6"}' > $TEMP_JSON_INPUT
+echo '{"code": "Ndsyk54V", "emailAddress": "uCi23BOM"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicVerifyRegistrationCode \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 287 'PublicVerifyRegistrationCode' test.out
+eval_tap $? 296 'PublicVerifyRegistrationCode' test.out
 
-#- 288 PublicForgotPasswordV3
+#- 297 PublicForgotPasswordV3
 # body param: body
-echo '{"emailAddress": "WYyNNd92", "languageTag": "k8uPztjo"}' > $TEMP_JSON_INPUT
+echo '{"emailAddress": "s2eco4IN", "languageTag": "PkC02NUY"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicForgotPasswordV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 288 'PublicForgotPasswordV3' test.out
+eval_tap $? 297 'PublicForgotPasswordV3' test.out
 
-#- 289 PublicValidateUserInput
+#- 298 PublicValidateUserInput
 # body param: body
-echo '{"displayName": "QQYf7R49", "password": "tymroyyR", "uniqueDisplayName": "Whj0p25a", "username": "pEXRlE37"}' > $TEMP_JSON_INPUT
+echo '{"displayName": "2tnssklE", "password": "6Ki45ygX", "uniqueDisplayName": "0CPXVSJc", "username": "stXNG6J1"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicValidateUserInput \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 289 'PublicValidateUserInput' test.out
+eval_tap $? 298 'PublicValidateUserInput' test.out
 
-#- 290 GetAdminInvitationV3
+#- 299 GetAdminInvitationV3
 $CLI_EXE \
     --sn iam \
     --op GetAdminInvitationV3 \
-    --invitationId '1Mk6pi8S' \
+    --invitationId 'qom5y5iR' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 290 'GetAdminInvitationV3' test.out
+eval_tap $? 299 'GetAdminInvitationV3' test.out
 
-#- 291 CreateUserFromInvitationV3
+#- 300 CreateUserFromInvitationV3
 # body param: body
-echo '{"PasswordMD5Sum": "gEEpdT31", "acceptedPolicies": [{"isAccepted": false, "localizedPolicyVersionId": "deowgwxf", "policyId": "GF3AxHlx", "policyVersionId": "zzN0jfg5"}, {"isAccepted": false, "localizedPolicyVersionId": "tRWsqwgi", "policyId": "67yMC9gs", "policyVersionId": "sTBtCXHX"}, {"isAccepted": true, "localizedPolicyVersionId": "Dvhmv2i1", "policyId": "jQVie6Zr", "policyVersionId": "jm7U0RwK"}], "authType": "Z3wskxrw", "code": "gZKQGowR", "country": "LDrGbv3C", "dateOfBirth": "FuPmq5sT", "displayName": "Egj2qDEb", "emailAddress": "xz0KT1Ae", "password": "pn9R3TRd", "reachMinimumAge": false, "uniqueDisplayName": "1a51eUhS"}' > $TEMP_JSON_INPUT
+echo '{"PasswordMD5Sum": "RiLWrbro", "acceptedPolicies": [{"isAccepted": true, "localizedPolicyVersionId": "45RBvDBf", "policyId": "iXeHTeUX", "policyVersionId": "tWROoz4n"}, {"isAccepted": false, "localizedPolicyVersionId": "Tr5wLzNZ", "policyId": "bfLv30Rj", "policyVersionId": "cq4jZJGZ"}, {"isAccepted": false, "localizedPolicyVersionId": "ioIxh9qv", "policyId": "hhwf9xD8", "policyVersionId": "oT2jBSE3"}], "authType": "MZO1XKd6", "code": "JuDkoDK0", "country": "b7erPjWt", "dateOfBirth": "wRBXZNlt", "displayName": "m7zTdldJ", "emailAddress": "vTTZV1uO", "password": "noaIwWu5", "reachMinimumAge": true, "uniqueDisplayName": "dTQMAv2d"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op CreateUserFromInvitationV3 \
-    --invitationId 'Tg3AgnXg' \
+    --invitationId 'cwBppGiz' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 291 'CreateUserFromInvitationV3' test.out
+eval_tap $? 300 'CreateUserFromInvitationV3' test.out
 
-#- 292 UpdateUserV3
+#- 301 UpdateUserV3
 # body param: body
-echo '{"avatarUrl": "oYGOMUyl", "country": "KXh1OUBZ", "dateOfBirth": "qjyMD8T7", "displayName": "k7mBmwgA", "languageTag": "qrI4jBtX", "uniqueDisplayName": "7VDV54Y9", "userName": "HdXQlOoQ"}' > $TEMP_JSON_INPUT
+echo '{"avatarUrl": "9otpQxlV", "country": "i1ryOkUa", "dateOfBirth": "SClV0IP5", "displayName": "KTSjJVlT", "languageTag": "XErjKgMu", "uniqueDisplayName": "icP79GTV", "userName": "Y1w6ZzmG"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op UpdateUserV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 292 'UpdateUserV3' test.out
+eval_tap $? 301 'UpdateUserV3' test.out
 
-#- 293 PublicPartialUpdateUserV3
+#- 302 PublicPartialUpdateUserV3
 # body param: body
-echo '{"avatarUrl": "grDATbmy", "country": "QURhr4mW", "dateOfBirth": "x5uTfKJB", "displayName": "aV54gqNL", "languageTag": "To2Kgxev", "uniqueDisplayName": "OZoUN3PD", "userName": "2w6MWOYu"}' > $TEMP_JSON_INPUT
+echo '{"avatarUrl": "7YCxBpgN", "country": "8pxuSoiG", "dateOfBirth": "6KCicY8V", "displayName": "htYA45yP", "languageTag": "D4r33UwM", "uniqueDisplayName": "yVzxK53x", "userName": "zBUf9g4f"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicPartialUpdateUserV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 293 'PublicPartialUpdateUserV3' test.out
+eval_tap $? 302 'PublicPartialUpdateUserV3' test.out
 
-#- 294 PublicSendVerificationCodeV3
+#- 303 PublicSendVerificationCodeV3
 # body param: body
-echo '{"context": "CnIuyaOz", "emailAddress": "ChoKwRZ3", "languageTag": "iMeupaKL", "upgradeToken": "gAFgf0GR"}' > $TEMP_JSON_INPUT
+echo '{"context": "lg9CSmBD", "emailAddress": "2CUECXNv", "languageTag": "TiSZL3do", "upgradeToken": "1n5f6hJy"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicSendVerificationCodeV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 294 'PublicSendVerificationCodeV3' test.out
+eval_tap $? 303 'PublicSendVerificationCodeV3' test.out
 
-#- 295 PublicUserVerificationV3
+#- 304 PublicUserVerificationV3
 # body param: body
-echo '{"code": "lRMJTnGV", "contactType": "qpJ3C9Gr", "languageTag": "IwQ5897W", "validateOnly": true}' > $TEMP_JSON_INPUT
+echo '{"code": "L1DGivBp", "contactType": "sYZgBr6r", "languageTag": "WV1HIuts", "validateOnly": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicUserVerificationV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 295 'PublicUserVerificationV3' test.out
+eval_tap $? 304 'PublicUserVerificationV3' test.out
 
-#- 296 PublicUpgradeHeadlessAccountV3
+#- 305 PublicUpgradeHeadlessAccountV3
 # body param: body
-echo '{"code": "6NIOqwQQ", "country": "M0zL52jL", "dateOfBirth": "eqfvYdz1", "displayName": "ec2vWPwQ", "emailAddress": "yDeyUOlz", "password": "AeTQw9rs", "uniqueDisplayName": "jOm0EUYv", "validateOnly": false}' > $TEMP_JSON_INPUT
+echo '{"code": "kzT3koT2", "country": "yCS4xqKB", "dateOfBirth": "WCQEXuvU", "displayName": "ia04QyiI", "emailAddress": "9bHbXNk0", "password": "dQM9HH29", "uniqueDisplayName": "3UOnLe3T", "validateOnly": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicUpgradeHeadlessAccountV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 296 'PublicUpgradeHeadlessAccountV3' test.out
+eval_tap $? 305 'PublicUpgradeHeadlessAccountV3' test.out
 
-#- 297 PublicVerifyHeadlessAccountV3
+#- 306 PublicVerifyHeadlessAccountV3
 # body param: body
-echo '{"emailAddress": "kkALgExB", "password": "Sx29s5fy"}' > $TEMP_JSON_INPUT
+echo '{"emailAddress": "lsIYHY9D", "password": "gUhwAnbf"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicVerifyHeadlessAccountV3 \
     --namespace $AB_NAMESPACE \
-    --needVerificationCode 'false' \
+    --needVerificationCode 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 297 'PublicVerifyHeadlessAccountV3' test.out
+eval_tap $? 306 'PublicVerifyHeadlessAccountV3' test.out
 
-#- 298 PublicUpdatePasswordV3
+#- 307 PublicUpdatePasswordV3
 # body param: body
-echo '{"languageTag": "LhCCf8MI", "mfaToken": "vr4PUGwL", "newPassword": "8MgOhDsG", "oldPassword": "n2BSFDxy"}' > $TEMP_JSON_INPUT
+echo '{"languageTag": "O9u1C9nm", "mfaToken": "9oIzXG4q", "newPassword": "AXcEBJIA", "oldPassword": "vUbk9KLs"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicUpdatePasswordV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 298 'PublicUpdatePasswordV3' test.out
+eval_tap $? 307 'PublicUpdatePasswordV3' test.out
 
-#- 299 PublicCreateJusticeUser
+#- 308 PublicCreateJusticeUser
 $CLI_EXE \
     --sn iam \
     --op PublicCreateJusticeUser \
     --namespace $AB_NAMESPACE \
-    --targetNamespace 'yjR7xinJ' \
+    --targetNamespace 'XM36QlOh' \
     > test.out 2>&1
-eval_tap $? 299 'PublicCreateJusticeUser' test.out
+eval_tap $? 308 'PublicCreateJusticeUser' test.out
 
-#- 300 PublicPlatformLinkV3
+#- 309 PublicPlatformLinkV3
 $CLI_EXE \
     --sn iam \
     --op PublicPlatformLinkV3 \
     --namespace $AB_NAMESPACE \
-    --platformId 'UvUZ736w' \
-    --redirectUri 'aa9nVOdS' \
-    --ticket 'SG6t6cfr' \
+    --platformId 'OpYD0yNx' \
+    --redirectUri 'SW1SQqLY' \
+    --ticket 'SC3yYBkY' \
     > test.out 2>&1
-eval_tap $? 300 'PublicPlatformLinkV3' test.out
+eval_tap $? 309 'PublicPlatformLinkV3' test.out
 
-#- 301 PublicPlatformUnlinkV3
-eval_tap 0 301 'PublicPlatformUnlinkV3 # SKIP deprecated' test.out
+#- 310 PublicPlatformUnlinkV3
+eval_tap 0 310 'PublicPlatformUnlinkV3 # SKIP deprecated' test.out
 
-#- 302 PublicPlatformUnlinkAllV3
+#- 311 PublicPlatformUnlinkAllV3
 $CLI_EXE \
     --sn iam \
     --op PublicPlatformUnlinkAllV3 \
     --namespace $AB_NAMESPACE \
-    --platformId 'ETr7x6Vm' \
+    --platformId 'afxgwHQV' \
     > test.out 2>&1
-eval_tap $? 302 'PublicPlatformUnlinkAllV3' test.out
+eval_tap $? 311 'PublicPlatformUnlinkAllV3' test.out
 
-#- 303 PublicForcePlatformLinkV3
+#- 312 PublicForcePlatformLinkV3
 $CLI_EXE \
     --sn iam \
     --op PublicForcePlatformLinkV3 \
     --namespace $AB_NAMESPACE \
-    --platformId 'iv96wcot' \
-    --ticket 'Wz05egxL' \
+    --platformId 'NPF9COlB' \
+    --ticket 'MWCMkauw' \
     > test.out 2>&1
-eval_tap $? 303 'PublicForcePlatformLinkV3' test.out
+eval_tap $? 312 'PublicForcePlatformLinkV3' test.out
 
-#- 304 PublicWebLinkPlatform
+#- 313 PublicWebLinkPlatform
 $CLI_EXE \
     --sn iam \
     --op PublicWebLinkPlatform \
     --namespace $AB_NAMESPACE \
-    --platformId 'e0v7OmI4' \
-    --clientId '2ZmG0J2K' \
-    --redirectUri 'XIWrweFc' \
+    --platformId 'kyBaPaG7' \
+    --clientId 'dzjo5qcE' \
+    --redirectUri 'lLN0lcCK' \
     > test.out 2>&1
-eval_tap $? 304 'PublicWebLinkPlatform' test.out
+eval_tap $? 313 'PublicWebLinkPlatform' test.out
 
-#- 305 PublicWebLinkPlatformEstablish
+#- 314 PublicWebLinkPlatformEstablish
 $CLI_EXE \
     --sn iam \
     --op PublicWebLinkPlatformEstablish \
     --namespace $AB_NAMESPACE \
-    --platformId 'lh1Y0PQC' \
-    --code 'fBReq0wb' \
-    --state 'yYXDhoFm' \
+    --platformId 'ZFOGPegr' \
+    --code 'cs4SoDjQ' \
+    --state 'MEdxmTM9' \
     > test.out 2>&1
-eval_tap $? 305 'PublicWebLinkPlatformEstablish' test.out
+eval_tap $? 314 'PublicWebLinkPlatformEstablish' test.out
 
-#- 306 PublicProcessWebLinkPlatformV3
+#- 315 PublicProcessWebLinkPlatformV3
 $CLI_EXE \
     --sn iam \
     --op PublicProcessWebLinkPlatformV3 \
     --namespace $AB_NAMESPACE \
-    --platformId 'Usq3jsuk' \
-    --code '9kn5YXzL' \
-    --state '3p7Os7Fa' \
+    --platformId 'MrTyYKYx' \
+    --code 'FotYQNyc' \
+    --state '23psat4r' \
     > test.out 2>&1
-eval_tap $? 306 'PublicProcessWebLinkPlatformV3' test.out
+eval_tap $? 315 'PublicProcessWebLinkPlatformV3' test.out
 
-#- 307 PublicGetUsersPlatformInfosV3
+#- 316 PublicGetUsersPlatformInfosV3
 # body param: body
-echo '{"platformId": "lK0oE1Ad", "userIds": ["jChTogIw", "Rhm5ih8R", "LHZgkcRh"]}' > $TEMP_JSON_INPUT
+echo '{"platformId": "epNjHXgn", "userIds": ["5Oz5fs4V", "On10qb5C", "aKYW1j0C"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicGetUsersPlatformInfosV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 307 'PublicGetUsersPlatformInfosV3' test.out
+eval_tap $? 316 'PublicGetUsersPlatformInfosV3' test.out
 
-#- 308 ResetPasswordV3
+#- 317 ResetPasswordV3
 # body param: body
-echo '{"clientId": "h1zZF7xv", "code": "UDDNjgTn", "emailAddress": "qSt4NzuW", "languageTag": "lMNy493l", "newPassword": "uoVHN3BS"}' > $TEMP_JSON_INPUT
+echo '{"clientId": "FOl2uq6b", "code": "gL0Fm8X5", "emailAddress": "svgxwLuG", "languageTag": "lV4hAM92", "newPassword": "yIKRgvmY"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op ResetPasswordV3 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 308 'ResetPasswordV3' test.out
+eval_tap $? 317 'ResetPasswordV3' test.out
 
-#- 309 PublicGetUserByUserIdV3
-eval_tap 0 309 'PublicGetUserByUserIdV3 # SKIP deprecated' test.out
+#- 318 PublicGetUserByUserIdV3
+eval_tap 0 318 'PublicGetUserByUserIdV3 # SKIP deprecated' test.out
 
-#- 310 PublicGetUserBanHistoryV3
+#- 319 PublicGetUserBanHistoryV3
 $CLI_EXE \
     --sn iam \
     --op PublicGetUserBanHistoryV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'jGM3ZTct' \
+    --userId 'C2LMjvkc' \
     --activeOnly 'false' \
-    --limit '77' \
-    --offset '51' \
+    --limit '86' \
+    --offset '9' \
     > test.out 2>&1
-eval_tap $? 310 'PublicGetUserBanHistoryV3' test.out
+eval_tap $? 319 'PublicGetUserBanHistoryV3' test.out
 
-#- 311 PublicListUserAllPlatformAccountsDistinctV3
+#- 320 PublicListUserAllPlatformAccountsDistinctV3
 $CLI_EXE \
     --sn iam \
     --op PublicListUserAllPlatformAccountsDistinctV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'HDscvcJl' \
+    --userId '5EgAK9GW' \
     > test.out 2>&1
-eval_tap $? 311 'PublicListUserAllPlatformAccountsDistinctV3' test.out
+eval_tap $? 320 'PublicListUserAllPlatformAccountsDistinctV3' test.out
 
-#- 312 PublicGetUserInformationV3
+#- 321 PublicGetUserInformationV3
 $CLI_EXE \
     --sn iam \
     --op PublicGetUserInformationV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'RZTguYpd' \
+    --userId 'r6e3hTU4' \
     > test.out 2>&1
-eval_tap $? 312 'PublicGetUserInformationV3' test.out
+eval_tap $? 321 'PublicGetUserInformationV3' test.out
 
-#- 313 PublicGetUserLoginHistoriesV3
+#- 322 PublicGetUserLoginHistoriesV3
 $CLI_EXE \
     --sn iam \
     --op PublicGetUserLoginHistoriesV3 \
     --namespace $AB_NAMESPACE \
-    --userId '13ejYKcr' \
-    --after '0.07333565833070199' \
-    --before '0.6070248189234677' \
-    --limit '3' \
+    --userId 'kqo4whsP' \
+    --after '0.5861585350742085' \
+    --before '0.2497757326553509' \
+    --limit '6' \
     > test.out 2>&1
-eval_tap $? 313 'PublicGetUserLoginHistoriesV3' test.out
+eval_tap $? 322 'PublicGetUserLoginHistoriesV3' test.out
 
-#- 314 PublicGetUserPlatformAccountsV3
+#- 323 PublicGetUserPlatformAccountsV3
 $CLI_EXE \
     --sn iam \
     --op PublicGetUserPlatformAccountsV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'TLhhQQPT' \
-    --after '0Oqa9cA7' \
-    --before '36BUQpCU' \
-    --limit '39' \
-    --platformId 'Fl6WXkOU' \
+    --userId 'BYLW0FpY' \
+    --after 'dZmDgUId' \
+    --before 'NoNO37gQ' \
+    --limit '18' \
+    --platformId 'xF5Guv5D' \
     > test.out 2>&1
-eval_tap $? 314 'PublicGetUserPlatformAccountsV3' test.out
+eval_tap $? 323 'PublicGetUserPlatformAccountsV3' test.out
 
-#- 315 PublicListJusticePlatformAccountsV3
+#- 324 PublicListJusticePlatformAccountsV3
 $CLI_EXE \
     --sn iam \
     --op PublicListJusticePlatformAccountsV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'ALy0mAyh' \
+    --userId 'HJI6k2OK' \
     > test.out 2>&1
-eval_tap $? 315 'PublicListJusticePlatformAccountsV3' test.out
+eval_tap $? 324 'PublicListJusticePlatformAccountsV3' test.out
 
-#- 316 PublicLinkPlatformAccount
-# body param: body
-echo '{"platformId": "ZZl5yTlr", "platformUserId": "oIM6wnSC"}' > $TEMP_JSON_INPUT
-$CLI_EXE \
-    --sn iam \
-    --op PublicLinkPlatformAccount \
-    --namespace $AB_NAMESPACE \
-    --userId '4EYXE0Gf' \
-    --reqfile $TEMP_JSON_INPUT \
-    > test.out 2>&1
-eval_tap $? 316 'PublicLinkPlatformAccount' test.out
+#- 325 PublicLinkPlatformAccount
+eval_tap 0 325 'PublicLinkPlatformAccount # SKIP deprecated' test.out
 
-#- 317 PublicForceLinkPlatformWithProgression
+#- 326 PublicForceLinkPlatformWithProgression
 # body param: body
-echo '{"chosenNamespaces": ["X8VX1a2Q", "KgVh6H7F", "WUPVUuhi"], "requestId": "sR3dNG2j"}' > $TEMP_JSON_INPUT
+echo '{"chosenNamespaces": ["vnzS01OB", "xDUlNhVf", "4EMn3zWZ"], "requestId": "A9YsfC6r"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicForceLinkPlatformWithProgression \
     --namespace $AB_NAMESPACE \
-    --userId 'rkAC8zTV' \
+    --userId '4sHgurD9' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 317 'PublicForceLinkPlatformWithProgression' test.out
+eval_tap $? 326 'PublicForceLinkPlatformWithProgression' test.out
 
-#- 318 PublicGetPublisherUserV3
+#- 327 PublicGetPublisherUserV3
 $CLI_EXE \
     --sn iam \
     --op PublicGetPublisherUserV3 \
     --namespace $AB_NAMESPACE \
-    --userId 's18UKXYm' \
+    --userId 'b4RSf15T' \
     > test.out 2>&1
-eval_tap $? 318 'PublicGetPublisherUserV3' test.out
+eval_tap $? 327 'PublicGetPublisherUserV3' test.out
 
-#- 319 PublicValidateUserByUserIDAndPasswordV3
+#- 328 PublicValidateUserByUserIDAndPasswordV3
 $CLI_EXE \
     --sn iam \
     --op PublicValidateUserByUserIDAndPasswordV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'klLxxSvj' \
-    --password '3fmalRXe' \
+    --userId 'yGDM8haB' \
+    --password 'm4gIPtgV' \
     > test.out 2>&1
-eval_tap $? 319 'PublicValidateUserByUserIDAndPasswordV3' test.out
+eval_tap $? 328 'PublicValidateUserByUserIDAndPasswordV3' test.out
 
-#- 320 PublicGetRolesV3
+#- 329 PublicGetRolesV3
 $CLI_EXE \
     --sn iam \
     --op PublicGetRolesV3 \
-    --after 'y7uMXWWf' \
-    --before 'cVXkIQFm' \
+    --after 'WLdAblwl' \
+    --before 'retdrYSF' \
     --isWildcard 'false' \
-    --limit '54' \
+    --limit '6' \
     > test.out 2>&1
-eval_tap $? 320 'PublicGetRolesV3' test.out
+eval_tap $? 329 'PublicGetRolesV3' test.out
 
-#- 321 PublicGetRoleV3
+#- 330 PublicGetRoleV3
 $CLI_EXE \
     --sn iam \
     --op PublicGetRoleV3 \
-    --roleId 'Zw6DOZPn' \
+    --roleId '43s4Xkve' \
     > test.out 2>&1
-eval_tap $? 321 'PublicGetRoleV3' test.out
+eval_tap $? 330 'PublicGetRoleV3' test.out
 
-#- 322 PublicForgotPasswordWithoutNamespaceV3
+#- 331 PublicForgotPasswordWithoutNamespaceV3
 # body param: body
-echo '{"clientId": "MkXAGeBV", "emailAddress": "MX33Q90d", "languageTag": "kviPIvz0"}' > $TEMP_JSON_INPUT
+echo '{"clientId": "QUkdiDSJ", "emailAddress": "H2tbPgZQ", "languageTag": "W6bflhEk"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicForgotPasswordWithoutNamespaceV3 \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 322 'PublicForgotPasswordWithoutNamespaceV3' test.out
+eval_tap $? 331 'PublicForgotPasswordWithoutNamespaceV3' test.out
 
-#- 323 PublicGetMyUserV3
+#- 332 PublicGetMyUserV3
 $CLI_EXE \
     --sn iam \
     --op PublicGetMyUserV3 \
     --includeAllPlatforms 'true' \
     > test.out 2>&1
-eval_tap $? 323 'PublicGetMyUserV3' test.out
+eval_tap $? 332 'PublicGetMyUserV3' test.out
 
-#- 324 PublicSendCodeForwardV3
+#- 333 PublicSendCodeForwardV3
 # body param: body
-echo '{"context": "q0jNkceM", "emailAddress": "9lqDp8Nc", "languageTag": "QQCfCCb7", "upgradeToken": "H0yP8EtU"}' > $TEMP_JSON_INPUT
+echo '{"context": "V3mZwrvR", "emailAddress": "QJBrhexY", "languageTag": "8Iwy6Fhw", "upgradeToken": "0BS9yyTh"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicSendCodeForwardV3 \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 324 'PublicSendCodeForwardV3' test.out
+eval_tap $? 333 'PublicSendCodeForwardV3' test.out
 
-#- 325 PublicGetLinkHeadlessAccountToMyAccountConflictV3
+#- 334 PublicGetLinkHeadlessAccountToMyAccountConflictV3
 $CLI_EXE \
     --sn iam \
     --op PublicGetLinkHeadlessAccountToMyAccountConflictV3 \
-    --oneTimeLinkCode 'yIr716RW' \
+    --oneTimeLinkCode 'q0zBJs8p' \
     > test.out 2>&1
-eval_tap $? 325 'PublicGetLinkHeadlessAccountToMyAccountConflictV3' test.out
+eval_tap $? 334 'PublicGetLinkHeadlessAccountToMyAccountConflictV3' test.out
 
-#- 326 LinkHeadlessAccountToMyAccountV3
+#- 335 LinkHeadlessAccountToMyAccountV3
 # body param: body
-echo '{"chosenNamespaces": ["94tJs1TE", "gT6jhgv4", "SQmlybFV"], "oneTimeLinkCode": "i66Lk3I0"}' > $TEMP_JSON_INPUT
+echo '{"chosenNamespaces": ["FF4ugaan", "8m4imxBV", "2jPGtufP"], "oneTimeLinkCode": "7KhXO6q7"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op LinkHeadlessAccountToMyAccountV3 \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 326 'LinkHeadlessAccountToMyAccountV3' test.out
+eval_tap $? 335 'LinkHeadlessAccountToMyAccountV3' test.out
 
-#- 327 PublicGetMyRedirectionAfterLinkV3
+#- 336 PublicGetMyRedirectionAfterLinkV3
 $CLI_EXE \
     --sn iam \
     --op PublicGetMyRedirectionAfterLinkV3 \
-    --oneTimeLinkCode 'VaWH4U5C' \
+    --oneTimeLinkCode 'Pz2hVFkG' \
     > test.out 2>&1
-eval_tap $? 327 'PublicGetMyRedirectionAfterLinkV3' test.out
+eval_tap $? 336 'PublicGetMyRedirectionAfterLinkV3' test.out
 
-#- 328 PublicGetMyProfileAllowUpdateStatusV3
+#- 337 PublicGetMyProfileAllowUpdateStatusV3
 $CLI_EXE \
     --sn iam \
     --op PublicGetMyProfileAllowUpdateStatusV3 \
     > test.out 2>&1
-eval_tap $? 328 'PublicGetMyProfileAllowUpdateStatusV3' test.out
+eval_tap $? 337 'PublicGetMyProfileAllowUpdateStatusV3' test.out
 
-#- 329 PublicSendVerificationLinkV3
+#- 338 PublicSendVerificationLinkV3
 # body param: body
-echo '{"languageTag": "GV9fKOR3"}' > $TEMP_JSON_INPUT
+echo '{"languageTag": "BVIW5esj"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicSendVerificationLinkV3 \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 329 'PublicSendVerificationLinkV3' test.out
+eval_tap $? 338 'PublicSendVerificationLinkV3' test.out
 
-#- 330 PublicGetOpenidUserInfoV3
+#- 339 PublicGetOpenidUserInfoV3
 $CLI_EXE \
     --sn iam \
     --op PublicGetOpenidUserInfoV3 \
     > test.out 2>&1
-eval_tap $? 330 'PublicGetOpenidUserInfoV3' test.out
+eval_tap $? 339 'PublicGetOpenidUserInfoV3' test.out
 
-#- 331 PublicVerifyUserByLinkV3
+#- 340 PublicVerifyUserByLinkV3
 $CLI_EXE \
     --sn iam \
     --op PublicVerifyUserByLinkV3 \
-    --code '0RycIVhY' \
+    --code 'Jtu7YrgY' \
     > test.out 2>&1
-eval_tap $? 331 'PublicVerifyUserByLinkV3' test.out
+eval_tap $? 340 'PublicVerifyUserByLinkV3' test.out
 
-#- 332 PlatformAuthenticateSAMLV3Handler
+#- 341 PlatformAuthenticateSAMLV3Handler
 $CLI_EXE \
     --sn iam \
     --op PlatformAuthenticateSAMLV3Handler \
-    --platformId 'SERpuJn6' \
-    --code 'vp0hSh9L' \
-    --error 'oCYXG1Ej' \
-    --state '41SEcb5M' \
+    --platformId 'ou26AYa2' \
+    --code 'iSbtRwF8' \
+    --error 'dG3IjxKb' \
+    --state 'QgjtXnPp' \
     > test.out 2>&1
-eval_tap $? 332 'PlatformAuthenticateSAMLV3Handler' test.out
+eval_tap $? 341 'PlatformAuthenticateSAMLV3Handler' test.out
 
-#- 333 LoginSSOClient
+#- 342 LoginSSOClient
 $CLI_EXE \
     --sn iam \
     --op LoginSSOClient \
-    --platformId 'a8LFlcnb' \
-    --payload '4fNPcbtc' \
+    --platformId '3Ehzcmst' \
+    --payload 'AHbbX2nb' \
     > test.out 2>&1
-eval_tap $? 333 'LoginSSOClient' test.out
+eval_tap $? 342 'LoginSSOClient' test.out
 
-#- 334 LogoutSSOClient
+#- 343 LogoutSSOClient
 $CLI_EXE \
     --sn iam \
     --op LogoutSSOClient \
-    --platformId 'Jsl1rmWN' \
+    --platformId 'chT8oH1j' \
     > test.out 2>&1
-eval_tap $? 334 'LogoutSSOClient' test.out
+eval_tap $? 343 'LogoutSSOClient' test.out
 
-#- 335 RequestTargetTokenResponseV3
+#- 344 RequestTargetTokenResponseV3
 $CLI_EXE \
     --sn iam \
     --op RequestTargetTokenResponseV3 \
-    --additionalData 'xIT6hzHs' \
-    --code '9LMvBx0f' \
+    --additionalData 'qtw2RZEt' \
+    --code 'mH0AkIxA' \
     > test.out 2>&1
-eval_tap $? 335 'RequestTargetTokenResponseV3' test.out
+eval_tap $? 344 'RequestTargetTokenResponseV3' test.out
 
-#- 336 UpgradeAndAuthenticateForwardV3
+#- 345 UpgradeAndAuthenticateForwardV3
 $CLI_EXE \
     --sn iam \
     --op UpgradeAndAuthenticateForwardV3 \
-    --client_id 'EWOSaShv' \
-    --upgrade_success_token 'ykjZsvL6' \
+    --client_id 'dMPCRZ5d' \
+    --upgrade_success_token 'PlHO2YuP' \
     > test.out 2>&1
-eval_tap $? 336 'UpgradeAndAuthenticateForwardV3' test.out
+eval_tap $? 345 'UpgradeAndAuthenticateForwardV3' test.out
 
-#- 337 AdminListInvitationHistoriesV4
+#- 346 AdminListInvitationHistoriesV4
 $CLI_EXE \
     --sn iam \
     --op AdminListInvitationHistoriesV4 \
-    --limit '5' \
-    --namespace_ 'wN361hlz' \
-    --offset '76' \
+    --limit '54' \
+    --namespace_ 'QaDCySQt' \
+    --offset '62' \
     > test.out 2>&1
-eval_tap $? 337 'AdminListInvitationHistoriesV4' test.out
+eval_tap $? 346 'AdminListInvitationHistoriesV4' test.out
 
-#- 338 AdminGetDevicesByUserV4
+#- 347 AdminGetDevicesByUserV4
 $CLI_EXE \
     --sn iam \
     --op AdminGetDevicesByUserV4 \
     --namespace $AB_NAMESPACE \
-    --userId 'yTUOiEaD' \
+    --userId 'VE5hMD7k' \
     > test.out 2>&1
-eval_tap $? 338 'AdminGetDevicesByUserV4' test.out
+eval_tap $? 347 'AdminGetDevicesByUserV4' test.out
 
-#- 339 AdminGetBannedDevicesV4
+#- 348 AdminGetBannedDevicesV4
 $CLI_EXE \
     --sn iam \
     --op AdminGetBannedDevicesV4 \
     --namespace $AB_NAMESPACE \
-    --deviceType 'hN4thZCG' \
-    --endDate 'VMEutvqM' \
-    --limit '75' \
-    --offset '97' \
-    --startDate 'hbUkC1Jv' \
+    --deviceType 'tkK0xGYH' \
+    --endDate 'ubH181rz' \
+    --limit '93' \
+    --offset '94' \
+    --startDate 'DoqYdenz' \
     > test.out 2>&1
-eval_tap $? 339 'AdminGetBannedDevicesV4' test.out
+eval_tap $? 348 'AdminGetBannedDevicesV4' test.out
 
-#- 340 AdminGetUserDeviceBansV4
+#- 349 AdminGetUserDeviceBansV4
 $CLI_EXE \
     --sn iam \
     --op AdminGetUserDeviceBansV4 \
     --namespace $AB_NAMESPACE \
-    --userId 'YNSTwUgq' \
+    --userId 'dABjebdu' \
     > test.out 2>&1
-eval_tap $? 340 'AdminGetUserDeviceBansV4' test.out
+eval_tap $? 349 'AdminGetUserDeviceBansV4' test.out
 
-#- 341 AdminBanDeviceV4
+#- 350 AdminBanDeviceV4
 # body param: body
-echo '{"comment": "pXuJcdIs", "deviceId": "oxCgnUVb", "deviceType": "Eh5XokU1", "enabled": true, "endDate": "pjOqR1BP", "ext": {"SjHttHxm": {}, "2Y4rpDl1": {}, "nHazk56N": {}}, "reason": "1pG7H3jF"}' > $TEMP_JSON_INPUT
+echo '{"comment": "rkUtaiMY", "deviceId": "yptasWFP", "deviceType": "7qBhmuo2", "enabled": true, "endDate": "puG3Uub2", "ext": {"2QqbIzq3": {}, "erw1VFvQ": {}, "wfxpaCK2": {}}, "reason": "1yLRPKhh"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminBanDeviceV4 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 341 'AdminBanDeviceV4' test.out
+eval_tap $? 350 'AdminBanDeviceV4' test.out
 
-#- 342 AdminGetDeviceBanV4
+#- 351 AdminGetDeviceBanV4
 $CLI_EXE \
     --sn iam \
     --op AdminGetDeviceBanV4 \
-    --banId 'OIZWx1Fs' \
+    --banId 'LXhC1mjv' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 342 'AdminGetDeviceBanV4' test.out
+eval_tap $? 351 'AdminGetDeviceBanV4' test.out
 
-#- 343 AdminUpdateDeviceBanV4
+#- 352 AdminUpdateDeviceBanV4
 # body param: body
-echo '{"enabled": true}' > $TEMP_JSON_INPUT
+echo '{"enabled": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateDeviceBanV4 \
-    --banId 'iry0sor0' \
+    --banId 'DPk2jCRj' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 343 'AdminUpdateDeviceBanV4' test.out
+eval_tap $? 352 'AdminUpdateDeviceBanV4' test.out
 
-#- 344 AdminGenerateReportV4
+#- 353 AdminGenerateReportV4
 $CLI_EXE \
     --sn iam \
     --op AdminGenerateReportV4 \
     --namespace $AB_NAMESPACE \
-    --endDate '4MdZ7OfD' \
-    --startDate 'UYeEtwnp' \
-    --deviceType 'tCPllx3b' \
+    --endDate 'yuetBFuZ' \
+    --startDate 'vun4hQeW' \
+    --deviceType 'id5339hK' \
     > test.out 2>&1
-eval_tap $? 344 'AdminGenerateReportV4' test.out
+eval_tap $? 353 'AdminGenerateReportV4' test.out
 
-#- 345 AdminGetDeviceTypesV4
+#- 354 AdminGetDeviceTypesV4
 $CLI_EXE \
     --sn iam \
     --op AdminGetDeviceTypesV4 \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 345 'AdminGetDeviceTypesV4' test.out
+eval_tap $? 354 'AdminGetDeviceTypesV4' test.out
 
-#- 346 AdminGetDeviceBansV4
+#- 355 AdminGetDeviceBansV4
 $CLI_EXE \
     --sn iam \
     --op AdminGetDeviceBansV4 \
-    --deviceId 'LpXHaYro' \
+    --deviceId 'lqIprKiq' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 346 'AdminGetDeviceBansV4' test.out
+eval_tap $? 355 'AdminGetDeviceBansV4' test.out
 
-#- 347 AdminDecryptDeviceV4
-eval_tap 0 347 'AdminDecryptDeviceV4 # SKIP deprecated' test.out
+#- 356 AdminDecryptDeviceV4
+eval_tap 0 356 'AdminDecryptDeviceV4 # SKIP deprecated' test.out
 
-#- 348 AdminUnbanDeviceV4
+#- 357 AdminUnbanDeviceV4
 $CLI_EXE \
     --sn iam \
     --op AdminUnbanDeviceV4 \
-    --deviceId 'o0EXA17y' \
+    --deviceId 'vipUcZ6P' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 348 'AdminUnbanDeviceV4' test.out
+eval_tap $? 357 'AdminUnbanDeviceV4' test.out
 
-#- 349 AdminGetUsersByDeviceV4
+#- 358 AdminGetUsersByDeviceV4
 $CLI_EXE \
     --sn iam \
     --op AdminGetUsersByDeviceV4 \
-    --deviceId 'JeCH3bxb' \
+    --deviceId 'U8hMfyaq' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 349 'AdminGetUsersByDeviceV4' test.out
+eval_tap $? 358 'AdminGetUsersByDeviceV4' test.out
 
-#- 350 AdminGetNamespaceInvitationHistoryV4
+#- 359 AdminGetNamespaceInvitationHistoryV4
 $CLI_EXE \
     --sn iam \
     --op AdminGetNamespaceInvitationHistoryV4 \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 350 'AdminGetNamespaceInvitationHistoryV4' test.out
+eval_tap $? 359 'AdminGetNamespaceInvitationHistoryV4' test.out
 
-#- 351 AdminGetNamespaceUserInvitationHistoryV4
+#- 360 AdminGetNamespaceUserInvitationHistoryV4
 $CLI_EXE \
     --sn iam \
     --op AdminGetNamespaceUserInvitationHistoryV4 \
     --namespace $AB_NAMESPACE \
-    --limit '53' \
-    --offset '54' \
+    --limit '73' \
+    --offset '68' \
     > test.out 2>&1
-eval_tap $? 351 'AdminGetNamespaceUserInvitationHistoryV4' test.out
+eval_tap $? 360 'AdminGetNamespaceUserInvitationHistoryV4' test.out
 
-#- 352 AdminCreateTestUsersV4
+#- 361 AdminCreateTestUsersV4
 # body param: body
-echo '{"acceptedPolicies": [{"isAccepted": true, "localizedPolicyVersionId": "IUrRKMsF", "policyId": "mXFY3LAZ", "policyVersionId": "LVSwvA38"}, {"isAccepted": false, "localizedPolicyVersionId": "9ZjtHW0h", "policyId": "SqbWLQsS", "policyVersionId": "XwHureCT"}, {"isAccepted": false, "localizedPolicyVersionId": "W3Gp4Xpm", "policyId": "anz814AJ", "policyVersionId": "7BgZQ3Kq"}], "count": 30, "userInfo": {"country": "fUM7CJib"}}' > $TEMP_JSON_INPUT
+echo '{"acceptedPolicies": [{"isAccepted": true, "localizedPolicyVersionId": "EMFDiOh5", "policyId": "4KUt2qS4", "policyVersionId": "HB3J7Gtv"}, {"isAccepted": true, "localizedPolicyVersionId": "1KmBIuTx", "policyId": "wYGBo9Hm", "policyVersionId": "8nZ1jQpd"}, {"isAccepted": true, "localizedPolicyVersionId": "EZwHB67K", "policyId": "KXbxuyuR", "policyVersionId": "b2jHCnvL"}], "count": 21, "userInfo": {"country": "lGgPmGRJ"}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminCreateTestUsersV4 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 352 'AdminCreateTestUsersV4' test.out
+eval_tap $? 361 'AdminCreateTestUsersV4' test.out
 
-#- 353 AdminCreateUserV4
+#- 362 AdminCreateUserV4
 # body param: body
-echo '{"acceptedPolicies": [{"isAccepted": true, "localizedPolicyVersionId": "7IkLiLSa", "policyId": "g1kWaCJj", "policyVersionId": "koFWZ7Oq"}, {"isAccepted": true, "localizedPolicyVersionId": "q8cW0JuQ", "policyId": "uPxg1jMT", "policyVersionId": "B3oyV7FO"}, {"isAccepted": false, "localizedPolicyVersionId": "tm88xZYy", "policyId": "btk1NPvV", "policyVersionId": "DWLKjdQB"}], "authType": "EMAILPASSWD", "code": "k8vmOJuo", "country": "bqiNSyHl", "dateOfBirth": "45hnkzmq", "displayName": "nLR0QobS", "emailAddress": "e54eZMGq", "password": "VVP4qLHB", "passwordMD5Sum": "F2MsaHuP", "reachMinimumAge": false, "uniqueDisplayName": "ZC0tT4ua", "username": "6Y5FSsJJ"}' > $TEMP_JSON_INPUT
+echo '{"acceptedPolicies": [{"isAccepted": true, "localizedPolicyVersionId": "z0uNxxus", "policyId": "iLmyxnwR", "policyVersionId": "LTW6M00z"}, {"isAccepted": false, "localizedPolicyVersionId": "if0TB7rT", "policyId": "tcjafKCE", "policyVersionId": "lS9qwZqS"}, {"isAccepted": true, "localizedPolicyVersionId": "JeIBl0pn", "policyId": "xCwkz7Ec", "policyVersionId": "WAC3ujVJ"}], "authType": "EMAILPASSWD", "code": "X9fqUK8r", "country": "Kpbq3DZb", "dateOfBirth": "jvR7I4vR", "displayName": "iYPSkY0n", "emailAddress": "f5bgbdET", "password": "aQQOyDT7", "passwordMD5Sum": "BSSBw7f6", "reachMinimumAge": true, "uniqueDisplayName": "Afz6GKxo", "username": "c3chrBkL"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminCreateUserV4 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 353 'AdminCreateUserV4' test.out
+eval_tap $? 362 'AdminCreateUserV4' test.out
 
-#- 354 AdminBulkUpdateUserAccountTypeV4
+#- 363 AdminBulkUpdateUserAccountTypeV4
 # body param: body
-echo '{"testAccount": true, "userIds": ["q4h6HEtv", "ECGBPYS3", "Omt5111T"]}' > $TEMP_JSON_INPUT
+echo '{"testAccount": false, "userIds": ["g16yZMJq", "MCCJkku7", "GKMHKgtE"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminBulkUpdateUserAccountTypeV4 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 354 'AdminBulkUpdateUserAccountTypeV4' test.out
+eval_tap $? 363 'AdminBulkUpdateUserAccountTypeV4' test.out
 
-#- 355 AdminBulkCheckValidUserIDV4
+#- 364 AdminBulkCheckValidUserIDV4
 # body param: body
-echo '{"userIds": ["FxBAxuXE", "mtGFJ3Cx", "LV14AMlG"]}' > $TEMP_JSON_INPUT
+echo '{"userIds": ["fXpwL8re", "0WvW0xLv", "E7ca71JO"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminBulkCheckValidUserIDV4 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 355 'AdminBulkCheckValidUserIDV4' test.out
+eval_tap $? 364 'AdminBulkCheckValidUserIDV4' test.out
 
-#- 356 AdminUpdateUserV4
+#- 365 AdminUpdateUserV4
 # body param: body
-echo '{"avatarUrl": "3YNAyRQX", "country": "ZhtJEeRC", "dateOfBirth": "7PXyTcNP", "displayName": "KJX2OoOa", "languageTag": "72NNkqII", "skipLoginQueue": false, "tags": ["aJQlbsdp", "MxmHmpGQ", "skceBSOS"], "uniqueDisplayName": "QSrp24pS", "userName": "8jPBaAdK"}' > $TEMP_JSON_INPUT
+echo '{"avatarUrl": "BW1PpOEP", "country": "IpAl6NhM", "dateOfBirth": "NxjXs6Xj", "displayName": "rqGvHEtD", "languageTag": "PKh7wwah", "skipLoginQueue": false, "tags": ["ZntjAMpt", "4uQ30Bd4", "t1hrGq6p"], "uniqueDisplayName": "epMIJ3Dm", "userName": "XitUku95"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateUserV4 \
     --namespace $AB_NAMESPACE \
-    --userId 'CLh0czdN' \
+    --userId 'wQTajGSH' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 356 'AdminUpdateUserV4' test.out
+eval_tap $? 365 'AdminUpdateUserV4' test.out
 
-#- 357 AdminUpdateUserEmailAddressV4
+#- 366 AdminUpdateUserEmailAddressV4
 # body param: body
-echo '{"code": "JppTb8NT", "emailAddress": "qE5YQZEz"}' > $TEMP_JSON_INPUT
+echo '{"code": "CJfILWqH", "emailAddress": "pWk2lv56"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateUserEmailAddressV4 \
     --namespace $AB_NAMESPACE \
-    --userId '99UrwEIL' \
+    --userId 'LlorDZpY' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 357 'AdminUpdateUserEmailAddressV4' test.out
+eval_tap $? 366 'AdminUpdateUserEmailAddressV4' test.out
 
-#- 358 AdminDisableUserMFAV4
+#- 367 AdminDisableUserMFAV4
 # body param: body
-echo '{"factor": "q9ZmZzaA", "mfaToken": "FCA6RS7C"}' > $TEMP_JSON_INPUT
+echo '{"factor": "a4BW3eoB", "mfaToken": "BqMCRBR1"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminDisableUserMFAV4 \
     --namespace $AB_NAMESPACE \
-    --userId 'O6AmBDAk' \
+    --userId 'zrsBULEm' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 358 'AdminDisableUserMFAV4' test.out
+eval_tap $? 367 'AdminDisableUserMFAV4' test.out
 
-#- 359 AdminGetUserMFAStatusV4
+#- 368 AdminGetUserMFAStatusV4
 $CLI_EXE \
     --sn iam \
     --op AdminGetUserMFAStatusV4 \
     --namespace $AB_NAMESPACE \
-    --userId 'buW0l3yM' \
+    --userId 'FyiKki3t' \
     > test.out 2>&1
-eval_tap $? 359 'AdminGetUserMFAStatusV4' test.out
+eval_tap $? 368 'AdminGetUserMFAStatusV4' test.out
 
-#- 360 AdminListUserRolesV4
+#- 369 AdminListUserRolesV4
 $CLI_EXE \
     --sn iam \
     --op AdminListUserRolesV4 \
     --namespace $AB_NAMESPACE \
-    --userId 'DMD8Wk9p' \
+    --userId 'KI0GG8hI' \
     > test.out 2>&1
-eval_tap $? 360 'AdminListUserRolesV4' test.out
+eval_tap $? 369 'AdminListUserRolesV4' test.out
 
-#- 361 AdminUpdateUserRoleV4
+#- 370 AdminUpdateUserRoleV4
 # body param: body
-echo '{"assignedNamespaces": ["k7h3K0Vb", "Fo74eVRX", "WdOTTDFI"], "roleId": "wB524KYZ"}' > $TEMP_JSON_INPUT
+echo '{"assignedNamespaces": ["nJDpd1hB", "ZEaZG5XN", "J5ucpjhF"], "roleId": "r5yaQuaV"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateUserRoleV4 \
     --namespace $AB_NAMESPACE \
-    --userId 'MgHBTNxW' \
+    --userId 'dXxY9J4U' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 361 'AdminUpdateUserRoleV4' test.out
+eval_tap $? 370 'AdminUpdateUserRoleV4' test.out
 
-#- 362 AdminAddUserRoleV4
+#- 371 AdminAddUserRoleV4
 # body param: body
-echo '{"assignedNamespaces": ["vj4DBFyn", "gdsCF6Q8", "qHyyTiHt"], "roleId": "8d73EbCu"}' > $TEMP_JSON_INPUT
+echo '{"assignedNamespaces": ["NVypdxDP", "LSFYYtmd", "Rhhxe7A9"], "roleId": "VDC8mfdZ"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminAddUserRoleV4 \
     --namespace $AB_NAMESPACE \
-    --userId 'HbEUcxuJ' \
+    --userId '8TvIdVzy' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 362 'AdminAddUserRoleV4' test.out
+eval_tap $? 371 'AdminAddUserRoleV4' test.out
 
-#- 363 AdminRemoveUserRoleV4
+#- 372 AdminRemoveUserRoleV4
 # body param: body
-echo '{"assignedNamespaces": ["W3OYA7u7", "6p2MsvRf", "RwPMnS2p"], "roleId": "LVYU2bIo"}' > $TEMP_JSON_INPUT
+echo '{"assignedNamespaces": ["U656ZFqQ", "2d1Alg19", "j9QtY7Ka"], "roleId": "ZVqvyaax"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminRemoveUserRoleV4 \
     --namespace $AB_NAMESPACE \
-    --userId 'AGthHQw6' \
+    --userId 'pplt7X9T' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 363 'AdminRemoveUserRoleV4' test.out
+eval_tap $? 372 'AdminRemoveUserRoleV4' test.out
 
-#- 364 AdminGetRolesV4
+#- 373 AdminGetRolesV4
 $CLI_EXE \
     --sn iam \
     --op AdminGetRolesV4 \
-    --adminRole 'false' \
-    --isWildcard 'false' \
-    --limit '63' \
-    --offset '3' \
+    --adminRole 'true' \
+    --isWildcard 'true' \
+    --limit '44' \
+    --offset '48' \
     > test.out 2>&1
-eval_tap $? 364 'AdminGetRolesV4' test.out
+eval_tap $? 373 'AdminGetRolesV4' test.out
 
-#- 365 AdminCreateRoleV4
+#- 374 AdminCreateRoleV4
 # body param: body
-echo '{"adminRole": true, "deletable": true, "isWildcard": true, "roleName": "e1BeIomP"}' > $TEMP_JSON_INPUT
+echo '{"adminRole": true, "deletable": true, "isWildcard": false, "roleName": "vFUZ5aIQ"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminCreateRoleV4 \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 365 'AdminCreateRoleV4' test.out
+eval_tap $? 374 'AdminCreateRoleV4' test.out
 
-#- 366 AdminGetRoleV4
+#- 375 AdminGetRoleV4
 $CLI_EXE \
     --sn iam \
     --op AdminGetRoleV4 \
-    --roleId 'DBLJm0bu' \
+    --roleId 'ZJXIlaaC' \
     > test.out 2>&1
-eval_tap $? 366 'AdminGetRoleV4' test.out
+eval_tap $? 375 'AdminGetRoleV4' test.out
 
-#- 367 AdminDeleteRoleV4
+#- 376 AdminDeleteRoleV4
 $CLI_EXE \
     --sn iam \
     --op AdminDeleteRoleV4 \
-    --roleId 'C4U0WoH7' \
+    --roleId 'BZhugXox' \
     > test.out 2>&1
-eval_tap $? 367 'AdminDeleteRoleV4' test.out
+eval_tap $? 376 'AdminDeleteRoleV4' test.out
 
-#- 368 AdminUpdateRoleV4
+#- 377 AdminUpdateRoleV4
 # body param: body
-echo '{"adminRole": true, "deletable": false, "isWildcard": false, "roleName": "BBJZOtCc"}' > $TEMP_JSON_INPUT
+echo '{"adminRole": false, "deletable": true, "isWildcard": true, "roleName": "wk53kJrE"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateRoleV4 \
-    --roleId 'VOTCEAwC' \
+    --roleId 'bYwrXxX3' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 368 'AdminUpdateRoleV4' test.out
+eval_tap $? 377 'AdminUpdateRoleV4' test.out
 
-#- 369 AdminUpdateRolePermissionsV4
+#- 378 AdminUpdateRolePermissionsV4
 # body param: body
-echo '{"permissions": [{"action": 49, "resource": "YExgQOqz", "schedAction": 39, "schedCron": "fEKtdgTH", "schedRange": ["lnHnwdkH", "baFDzBOm", "6WreHU8h"]}, {"action": 24, "resource": "WOsL0Vd0", "schedAction": 80, "schedCron": "4zHFSA44", "schedRange": ["ambdIVOX", "STAEm395", "4ypZl4o1"]}, {"action": 22, "resource": "d5iixb54", "schedAction": 18, "schedCron": "MCCesfLp", "schedRange": ["ZPNRfOnN", "SuzFixvj", "8KwLLmqM"]}]}' > $TEMP_JSON_INPUT
+echo '{"permissions": [{"action": 10, "resource": "HWA5CnmS", "schedAction": 41, "schedCron": "CqxhIN6t", "schedRange": ["FVC1O0Fr", "ri6dNnEz", "ExihERTc"]}, {"action": 91, "resource": "kNhBRxj8", "schedAction": 50, "schedCron": "feHNndgU", "schedRange": ["KL913WXR", "Y0i7LkJz", "HWhUGGhO"]}, {"action": 15, "resource": "lhyVs4tW", "schedAction": 90, "schedCron": "9XSbR9TR", "schedRange": ["ODExTs4q", "Zm6Oa4Dt", "f1FjmTu8"]}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateRolePermissionsV4 \
-    --roleId 'oJdqFlaW' \
+    --roleId 'L0803NUb' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 369 'AdminUpdateRolePermissionsV4' test.out
+eval_tap $? 378 'AdminUpdateRolePermissionsV4' test.out
 
-#- 370 AdminAddRolePermissionsV4
+#- 379 AdminAddRolePermissionsV4
 # body param: body
-echo '{"permissions": [{"action": 36, "resource": "19YJU48h", "schedAction": 8, "schedCron": "NqEcKzaz", "schedRange": ["Dx9pOEy5", "2h4y0SN6", "EDDW0A3y"]}, {"action": 61, "resource": "WUsuO1FZ", "schedAction": 95, "schedCron": "LEkm3wMJ", "schedRange": ["LSAApmms", "pQKszLGb", "GxwvvDYL"]}, {"action": 33, "resource": "8hENTveV", "schedAction": 97, "schedCron": "44D7aNbi", "schedRange": ["Rtjnv5Qw", "PFnIFNNs", "2MuLVHNU"]}]}' > $TEMP_JSON_INPUT
+echo '{"permissions": [{"action": 48, "resource": "8l5eqLQd", "schedAction": 40, "schedCron": "hT8zqri6", "schedRange": ["FVCeS4PL", "ylp1vyaO", "hwEduqBt"]}, {"action": 97, "resource": "mDTg9U55", "schedAction": 19, "schedCron": "KUMS4Opm", "schedRange": ["mRPLoag2", "iWrmEiYc", "rHVmxI3L"]}, {"action": 60, "resource": "T2uyWYLi", "schedAction": 1, "schedCron": "z3ys8FQX", "schedRange": ["0zhFIFmf", "cNdfwRoX", "0Cji80PM"]}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminAddRolePermissionsV4 \
-    --roleId 'KhWbPvoY' \
+    --roleId 'RWhbZ8NV' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 370 'AdminAddRolePermissionsV4' test.out
+eval_tap $? 379 'AdminAddRolePermissionsV4' test.out
 
-#- 371 AdminDeleteRolePermissionsV4
+#- 380 AdminDeleteRolePermissionsV4
 # body param: body
-echo '["m9kyTEGs", "RHmibtEr", "mpZlM4VT"]' > $TEMP_JSON_INPUT
+echo '["V43T6Rny", "bhgk8cwb", "m9NQPJh1"]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminDeleteRolePermissionsV4 \
-    --roleId 'CMZjQorz' \
+    --roleId 'YYDAU45G' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 371 'AdminDeleteRolePermissionsV4' test.out
+eval_tap $? 380 'AdminDeleteRolePermissionsV4' test.out
 
-#- 372 AdminListAssignedUsersV4
+#- 381 AdminListAssignedUsersV4
 $CLI_EXE \
     --sn iam \
     --op AdminListAssignedUsersV4 \
-    --roleId 'eTQYHbP7' \
-    --after 'dQnHt5SQ' \
-    --before '0behS8Hg' \
+    --roleId 'VFWAGRdU' \
+    --after 'xJS2tiNE' \
+    --before 'g0Xs5BCj' \
     --limit '85' \
     > test.out 2>&1
-eval_tap $? 372 'AdminListAssignedUsersV4' test.out
+eval_tap $? 381 'AdminListAssignedUsersV4' test.out
 
-#- 373 AdminAssignUserToRoleV4
+#- 382 AdminAssignUserToRoleV4
 # body param: body
-echo '{"assignedNamespaces": ["DOMOxXI4", "pYBgptxf", "BnP0bIfp"], "namespace": "CcWtxFSl", "userId": "7Hc8HQZh"}' > $TEMP_JSON_INPUT
+echo '{"assignedNamespaces": ["RQSbAL2Q", "QAuxRX3G", "wM3Z3GAI"], "namespace": "yIasaJzZ", "userId": "iaMLdUIf"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminAssignUserToRoleV4 \
-    --roleId '4TdemRx0' \
+    --roleId 'jYUxnc4E' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 373 'AdminAssignUserToRoleV4' test.out
+eval_tap $? 382 'AdminAssignUserToRoleV4' test.out
 
-#- 374 AdminRevokeUserFromRoleV4
+#- 383 AdminRevokeUserFromRoleV4
 # body param: body
-echo '{"namespace": "cQWTg6kp", "userId": "6ofAVYAV"}' > $TEMP_JSON_INPUT
+echo '{"namespace": "PNoF7jr5", "userId": "OTtpeIti"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminRevokeUserFromRoleV4 \
-    --roleId 'RDs3BuCO' \
+    --roleId 'FCWsG0vE' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 374 'AdminRevokeUserFromRoleV4' test.out
+eval_tap $? 383 'AdminRevokeUserFromRoleV4' test.out
 
-#- 375 AdminInviteUserNewV4
+#- 384 AdminInviteUserNewV4
 # body param: body
-echo '{"assignedNamespaces": ["yDjKyaLK", "xlcrNc0O", "jKsUJb0s"], "emailAddresses": ["UMrtGlS2", "fIl1J0yR", "PLjQ2cv7"], "isAdmin": false, "isNewStudio": true, "languageTag": "fDvLLJy9", "namespace": "vcbPwTO9", "roleId": "SCxcguyb"}' > $TEMP_JSON_INPUT
+echo '{"assignedNamespaces": ["wrlIQ2jU", "4dJbmYn7", "BUSdDyQh"], "emailAddresses": ["UghkJQlu", "C8bx3p6s", "izR1tay6"], "isAdmin": false, "isNewStudio": true, "languageTag": "nAV9t4Av", "namespace": "MGA4TVM6", "roleId": "VZInOVNe"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminInviteUserNewV4 \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 375 'AdminInviteUserNewV4' test.out
+eval_tap $? 384 'AdminInviteUserNewV4' test.out
 
-#- 376 AdminUpdateMyUserV4
+#- 385 AdminUpdateMyUserV4
 # body param: body
-echo '{"avatarUrl": "zVg5DdKc", "country": "QIHRLEGG", "dateOfBirth": "EexoTsmC", "displayName": "le1jW3Nu", "languageTag": "58lPicFl", "skipLoginQueue": false, "tags": ["mE8E4sO4", "SqgJPFLl", "KOn0jHAR"], "uniqueDisplayName": "pkQ3yxbq", "userName": "rrMFhJEx"}' > $TEMP_JSON_INPUT
+echo '{"avatarUrl": "IJrISRbV", "country": "QBNJM744", "dateOfBirth": "wItv4DEs", "displayName": "oqEdRLn7", "languageTag": "wCKys1pa", "skipLoginQueue": true, "tags": ["y8a0uAZj", "k8YGAWo2", "HYX9iyCS"], "uniqueDisplayName": "z7HuinOl", "userName": "kXzJCSSU"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminUpdateMyUserV4 \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 376 'AdminUpdateMyUserV4' test.out
+eval_tap $? 385 'AdminUpdateMyUserV4' test.out
 
-#- 377 AdminDisableMyAuthenticatorV4
+#- 386 AdminDisableMyAuthenticatorV4
 # body param: body
-echo '{"factor": "QIYsYQWb", "mfaToken": "BT8BXnrj"}' > $TEMP_JSON_INPUT
+echo '{"factor": "TGpuEUYp", "mfaToken": "HJfUTqWQ"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminDisableMyAuthenticatorV4 \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 377 'AdminDisableMyAuthenticatorV4' test.out
+eval_tap $? 386 'AdminDisableMyAuthenticatorV4' test.out
 
-#- 378 AdminEnableMyAuthenticatorV4
+#- 387 AdminEnableMyAuthenticatorV4
 $CLI_EXE \
     --sn iam \
     --op AdminEnableMyAuthenticatorV4 \
-    --code 'MeypUanF' \
+    --code 'M1cVTpwe' \
     > test.out 2>&1
-eval_tap $? 378 'AdminEnableMyAuthenticatorV4' test.out
+eval_tap $? 387 'AdminEnableMyAuthenticatorV4' test.out
 
-#- 379 AdminGenerateMyAuthenticatorKeyV4
+#- 388 AdminGenerateMyAuthenticatorKeyV4
 $CLI_EXE \
     --sn iam \
     --op AdminGenerateMyAuthenticatorKeyV4 \
     > test.out 2>&1
-eval_tap $? 379 'AdminGenerateMyAuthenticatorKeyV4' test.out
+eval_tap $? 388 'AdminGenerateMyAuthenticatorKeyV4' test.out
 
-#- 380 AdminGetMyBackupCodesV4
-eval_tap 0 380 'AdminGetMyBackupCodesV4 # SKIP deprecated' test.out
+#- 389 AdminGetMyBackupCodesV4
+eval_tap 0 389 'AdminGetMyBackupCodesV4 # SKIP deprecated' test.out
 
-#- 381 AdminGenerateMyBackupCodesV4
-eval_tap 0 381 'AdminGenerateMyBackupCodesV4 # SKIP deprecated' test.out
+#- 390 AdminGenerateMyBackupCodesV4
+eval_tap 0 390 'AdminGenerateMyBackupCodesV4 # SKIP deprecated' test.out
 
-#- 382 AdminDisableMyBackupCodesV4
+#- 391 AdminDisableMyBackupCodesV4
 # body param: body
-echo '{"factor": "ZPqBSoVo", "mfaToken": "ehnuzw17"}' > $TEMP_JSON_INPUT
+echo '{"factor": "vVy2X5zf", "mfaToken": "jxWaGQLu"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminDisableMyBackupCodesV4 \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 382 'AdminDisableMyBackupCodesV4' test.out
+eval_tap $? 391 'AdminDisableMyBackupCodesV4' test.out
 
-#- 383 AdminDownloadMyBackupCodesV4
-eval_tap 0 383 'AdminDownloadMyBackupCodesV4 # SKIP deprecated' test.out
+#- 392 AdminDownloadMyBackupCodesV4
+eval_tap 0 392 'AdminDownloadMyBackupCodesV4 # SKIP deprecated' test.out
 
-#- 384 AdminEnableMyBackupCodesV4
-eval_tap 0 384 'AdminEnableMyBackupCodesV4 # SKIP deprecated' test.out
+#- 393 AdminEnableMyBackupCodesV4
+eval_tap 0 393 'AdminEnableMyBackupCodesV4 # SKIP deprecated' test.out
 
-#- 385 AdminGetBackupCodesV4
+#- 394 AdminGetBackupCodesV4
 $CLI_EXE \
     --sn iam \
     --op AdminGetBackupCodesV4 \
-    --languageTag '7QulTwWR' \
+    --languageTag 'zp2EnCOv' \
     > test.out 2>&1
-eval_tap $? 385 'AdminGetBackupCodesV4' test.out
+eval_tap $? 394 'AdminGetBackupCodesV4' test.out
 
-#- 386 AdminGenerateBackupCodesV4
+#- 395 AdminGenerateBackupCodesV4
 $CLI_EXE \
     --sn iam \
     --op AdminGenerateBackupCodesV4 \
-    --languageTag 'VFZtSYtQ' \
+    --languageTag 'dq5tbNho' \
     > test.out 2>&1
-eval_tap $? 386 'AdminGenerateBackupCodesV4' test.out
+eval_tap $? 395 'AdminGenerateBackupCodesV4' test.out
 
-#- 387 AdminEnableBackupCodesV4
+#- 396 AdminEnableBackupCodesV4
 $CLI_EXE \
     --sn iam \
     --op AdminEnableBackupCodesV4 \
-    --languageTag 'PdxBMpyL' \
+    --languageTag 'cCauz5wv' \
     > test.out 2>&1
-eval_tap $? 387 'AdminEnableBackupCodesV4' test.out
+eval_tap $? 396 'AdminEnableBackupCodesV4' test.out
 
-#- 388 AdminChallengeMyMFAV4
+#- 397 AdminChallengeMyMFAV4
 $CLI_EXE \
     --sn iam \
     --op AdminChallengeMyMFAV4 \
-    --code 'tGxRfskW' \
-    --factor '6HFY43uT' \
+    --code 'Qkj14OgB' \
+    --factor 'WI2h22Qw' \
     > test.out 2>&1
-eval_tap $? 388 'AdminChallengeMyMFAV4' test.out
+eval_tap $? 397 'AdminChallengeMyMFAV4' test.out
 
-#- 389 AdminSendMyMFAEmailCodeV4
+#- 398 AdminSendMyMFAEmailCodeV4
 $CLI_EXE \
     --sn iam \
     --op AdminSendMyMFAEmailCodeV4 \
-    --action 'z2sisk0B' \
-    --languageTag 'yPGxKFdw' \
+    --action 'MXxsTYWi' \
+    --languageTag 'WuPGduWF' \
     > test.out 2>&1
-eval_tap $? 389 'AdminSendMyMFAEmailCodeV4' test.out
+eval_tap $? 398 'AdminSendMyMFAEmailCodeV4' test.out
 
-#- 390 AdminDisableMyEmailV4
+#- 399 AdminDisableMyEmailV4
 # body param: body
-echo '{"factor": "V3YKWsoU", "mfaToken": "WvcxQ6ZU"}' > $TEMP_JSON_INPUT
+echo '{"factor": "rcMkneEZ", "mfaToken": "2oukFer6"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op AdminDisableMyEmailV4 \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 390 'AdminDisableMyEmailV4' test.out
+eval_tap $? 399 'AdminDisableMyEmailV4' test.out
 
-#- 391 AdminEnableMyEmailV4
+#- 400 AdminEnableMyEmailV4
 $CLI_EXE \
     --sn iam \
     --op AdminEnableMyEmailV4 \
-    --code 'lnrPT3Hu' \
+    --code 'QVqEt3xO' \
     > test.out 2>&1
-eval_tap $? 391 'AdminEnableMyEmailV4' test.out
+eval_tap $? 400 'AdminEnableMyEmailV4' test.out
 
-#- 392 AdminGetMyEnabledFactorsV4
+#- 401 AdminGetMyEnabledFactorsV4
 $CLI_EXE \
     --sn iam \
     --op AdminGetMyEnabledFactorsV4 \
     > test.out 2>&1
-eval_tap $? 392 'AdminGetMyEnabledFactorsV4' test.out
+eval_tap $? 401 'AdminGetMyEnabledFactorsV4' test.out
 
-#- 393 AdminMakeFactorMyDefaultV4
+#- 402 AdminMakeFactorMyDefaultV4
 $CLI_EXE \
     --sn iam \
     --op AdminMakeFactorMyDefaultV4 \
-    --factor 'gKLMriiE' \
+    --factor 'hsyUH3Ht' \
     > test.out 2>&1
-eval_tap $? 393 'AdminMakeFactorMyDefaultV4' test.out
+eval_tap $? 402 'AdminMakeFactorMyDefaultV4' test.out
 
-#- 394 AdminGetMyOwnMFAStatusV4
+#- 403 AdminGetMyOwnMFAStatusV4
 $CLI_EXE \
     --sn iam \
     --op AdminGetMyOwnMFAStatusV4 \
     > test.out 2>&1
-eval_tap $? 394 'AdminGetMyOwnMFAStatusV4' test.out
+eval_tap $? 403 'AdminGetMyOwnMFAStatusV4' test.out
 
-#- 395 AdminGetMyMFAStatusV4
-eval_tap 0 395 'AdminGetMyMFAStatusV4 # SKIP deprecated' test.out
+#- 404 AdminGetMyMFAStatusV4
+eval_tap 0 404 'AdminGetMyMFAStatusV4 # SKIP deprecated' test.out
 
-#- 396 AdminInviteUserV4
-eval_tap 0 396 'AdminInviteUserV4 # SKIP deprecated' test.out
+#- 405 AdminInviteUserV4
+eval_tap 0 405 'AdminInviteUserV4 # SKIP deprecated' test.out
 
-#- 397 AuthenticationWithPlatformLinkV4
+#- 406 AuthenticationWithPlatformLinkV4
 $CLI_EXE \
     --sn iam \
     --op AuthenticationWithPlatformLinkV4 \
     --extend_exp 'true' \
-    --client_id 'PMimL2rQ' \
-    --linkingToken 'gFOHxAQS' \
-    --password 'hS0hhYrs' \
-    --username '9cqmHPnE' \
+    --client_id '30b5AUp2' \
+    --linkingToken 'M2hHw998' \
+    --password '2v2naPqN' \
+    --username 'Iy9Ugars' \
     > test.out 2>&1
-eval_tap $? 397 'AuthenticationWithPlatformLinkV4' test.out
+eval_tap $? 406 'AuthenticationWithPlatformLinkV4' test.out
 
-#- 398 GenerateTokenByNewHeadlessAccountV4
+#- 407 GenerateTokenByNewHeadlessAccountV4
 $CLI_EXE \
     --sn iam \
     --op GenerateTokenByNewHeadlessAccountV4 \
-    --additionalData 'jlMrwOZV' \
-    --extend_exp 'true' \
-    --linkingToken 'bNh33aan' \
+    --additionalData 'kyex8uVN' \
+    --extend_exp 'false' \
+    --linkingToken 'Hk9VXiZf' \
     > test.out 2>&1
-eval_tap $? 398 'GenerateTokenByNewHeadlessAccountV4' test.out
+eval_tap $? 407 'GenerateTokenByNewHeadlessAccountV4' test.out
 
-#- 399 Verify2faCodeV4
+#- 408 Verify2faCodeV4
 $CLI_EXE \
     --sn iam \
     --op Verify2faCodeV4 \
-    --code 'O9cL37Fc' \
-    --factor '3w0LzpyB' \
-    --mfaToken 'CbhFmpfS' \
+    --code 'l5YcuaJV' \
+    --factor 'vAQM5DbW' \
+    --mfaToken 'j4oW6Wke' \
     --rememberDevice 'false' \
     > test.out 2>&1
-eval_tap $? 399 'Verify2faCodeV4' test.out
+eval_tap $? 408 'Verify2faCodeV4' test.out
 
-#- 400 PlatformTokenGrantV4
+#- 409 PlatformTokenGrantV4
 $CLI_EXE \
     --sn iam \
     --op PlatformTokenGrantV4 \
-    --platformId 'nJLIsWKG' \
-    --codeChallenge '8v92tl2B' \
-    --codeChallengeMethod 'S256' \
-    --additionalData 'tp5kXTMm' \
-    --client_id 'g92ktm3O' \
+    --platformId 'mtSNYJwJ' \
+    --codeChallenge '31MRgoWv' \
+    --codeChallengeMethod 'plain' \
+    --additionalData 'q8b3qWUa' \
+    --client_id '156pD5gb' \
     --createHeadless 'true' \
-    --device_id '73C48bSc' \
-    --macAddress 'BnlWvESV' \
-    --platform_token 'vUozj9Uf' \
-    --serviceLabel '0.4586810211874327' \
+    --device_id 'M0Nq5c7P' \
+    --macAddress '0CC36aSk' \
+    --platform_token 'SMF9mvkH' \
+    --serviceLabel '0.3603084555248638' \
     --skipSetCookie 'true' \
     > test.out 2>&1
-eval_tap $? 400 'PlatformTokenGrantV4' test.out
+eval_tap $? 409 'PlatformTokenGrantV4' test.out
 
-#- 401 SimultaneousLoginV4
+#- 410 SimultaneousLoginV4
 $CLI_EXE \
     --sn iam \
     --op SimultaneousLoginV4 \
-    --codeChallenge 'TSs02syv' \
-    --codeChallengeMethod 'plain' \
-    --simultaneousPlatform 'ub2hGsDh' \
-    --simultaneousTicket 'OPRXBUJu' \
-    --nativePlatform 'steam' \
-    --nativePlatformTicket 'PuVxTcZQ' \
+    --codeChallenge 'WEI83UQs' \
+    --codeChallengeMethod 'S256' \
+    --simultaneousPlatform 'FChecbc9' \
+    --simultaneousTicket '0MEKpFfB' \
+    --nativePlatform 'epicgames' \
+    --nativePlatformTicket '70tZuAgD' \
     > test.out 2>&1
-eval_tap $? 401 'SimultaneousLoginV4' test.out
+eval_tap $? 410 'SimultaneousLoginV4' test.out
 
-#- 402 TokenGrantV4
+#- 411 TokenGrantV4
 $CLI_EXE \
     --sn iam \
     --op TokenGrantV4 \
-    --codeChallenge '3OHohLwL' \
+    --codeChallenge 'I6nLo5zT' \
     --codeChallengeMethod 'plain' \
-    --additionalData 'cJFS1RIN' \
-    --client_id 'KT0oT4bq' \
-    --client_secret 'PO0arIab' \
-    --code 'UbT00CL0' \
-    --code_verifier 'xkNIoS7F' \
-    --extendNamespace 'TP8Qh6em' \
+    --additionalData 'gfMIx2KE' \
+    --client_id 'cZjVaDyM' \
+    --client_secret 'csdsQFDj' \
+    --code 'cQVTmdJn' \
+    --code_verifier '6BvpqYKi' \
+    --extendNamespace 'i49PILan' \
     --extend_exp 'false' \
-    --login_queue_ticket '3ZCqX6Nw' \
-    --password 'Br7UsFfj' \
-    --redirect_uri 'OcRzcBYe' \
-    --refresh_token 'lpNTJP37' \
-    --scope '5tyzx5NK' \
-    --username 'jkrRsIPy' \
-    --grant_type 'urn:ietf:params:oauth:grant-type:login_queue_ticket' \
+    --login_queue_ticket 'YDqZiCZh' \
+    --password 'nIImR5PI' \
+    --redirect_uri 'dot4y4xF' \
+    --refresh_token 'tWsPlDto' \
+    --scope 'WSgnOwKj' \
+    --username 'zjLLzrKb' \
+    --grant_type 'urn:ietf:params:oauth:grant-type:extend_client_credentials' \
     > test.out 2>&1
-eval_tap $? 402 'TokenGrantV4' test.out
+eval_tap $? 411 'TokenGrantV4' test.out
 
-#- 403 RequestTargetTokenResponseV4
+#- 412 RequestTargetTokenResponseV4
 $CLI_EXE \
     --sn iam \
     --op RequestTargetTokenResponseV4 \
-    --additionalData 'A5gyn5HC' \
-    --code 'rhHSWpbw' \
+    --additionalData 'K31VF3Bi' \
+    --code 'fc6TGzyM' \
     > test.out 2>&1
-eval_tap $? 403 'RequestTargetTokenResponseV4' test.out
+eval_tap $? 412 'RequestTargetTokenResponseV4' test.out
 
-#- 404 PublicListUserIDByPlatformUserIDsV4
+#- 413 PublicListUserIDByPlatformUserIDsV4
 # body param: body
-echo '{"pidType": "47cUPgdb", "platformUserIds": ["lOhrk3aa", "riJa5Mvh", "3nZyrSyX"]}' > $TEMP_JSON_INPUT
+echo '{"pidType": "1mgz3eRd", "platformUserIds": ["zm8efCFC", "WPXog6u4", "4ZIYEwFe"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicListUserIDByPlatformUserIDsV4 \
     --namespace $AB_NAMESPACE \
-    --platformId 'GIGMDYJq' \
+    --platformId '89sEQZ4t' \
     --rawPUID 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 404 'PublicListUserIDByPlatformUserIDsV4' test.out
+eval_tap $? 413 'PublicListUserIDByPlatformUserIDsV4' test.out
 
-#- 405 PublicGetUserByPlatformUserIDV4
+#- 414 PublicGetUserByPlatformUserIDV4
 $CLI_EXE \
     --sn iam \
     --op PublicGetUserByPlatformUserIDV4 \
     --namespace $AB_NAMESPACE \
-    --platformId 'BBNY4qxI' \
-    --platformUserId 'LEBGUzjH' \
+    --platformId 'QnqHUK4a' \
+    --platformUserId 'Ya808Juc' \
     > test.out 2>&1
-eval_tap $? 405 'PublicGetUserByPlatformUserIDV4' test.out
+eval_tap $? 414 'PublicGetUserByPlatformUserIDV4' test.out
 
-#- 406 PublicCreateTestUserV4
+#- 415 PublicCreateTestUserV4
 # body param: body
-echo '{"acceptedPolicies": [{"isAccepted": false, "localizedPolicyVersionId": "WCMgKS40", "policyId": "ISp7wokN", "policyVersionId": "7PS3nqw4"}, {"isAccepted": true, "localizedPolicyVersionId": "aDY2qhxf", "policyId": "G0g22GTQ", "policyVersionId": "CWNdyAuU"}, {"isAccepted": false, "localizedPolicyVersionId": "l1ehaDQ7", "policyId": "I7mF6AOg", "policyVersionId": "6988xRZh"}], "authType": "EMAILPASSWD", "country": "TaJUcQit", "dateOfBirth": "JF6OXAk7", "displayName": "M6Xoim7J", "emailAddress": "RVNJKTiD", "password": "4wXfCf25", "passwordMD5Sum": "AcWi6DC5", "uniqueDisplayName": "OJXDkVjU", "username": "G69cqsui", "verified": false}' > $TEMP_JSON_INPUT
+echo '{"acceptedPolicies": [{"isAccepted": true, "localizedPolicyVersionId": "Xck78yBQ", "policyId": "dqyKG5Oa", "policyVersionId": "J6Ga7Yvu"}, {"isAccepted": false, "localizedPolicyVersionId": "q59lXQKr", "policyId": "SGd8A1Lo", "policyVersionId": "e76XPpMD"}, {"isAccepted": false, "localizedPolicyVersionId": "pcaNci7K", "policyId": "nlFadcgG", "policyVersionId": "o64aDACp"}], "authType": "EMAILPASSWD", "country": "2U3SEhmo", "dateOfBirth": "cuKI9aqX", "displayName": "d9g57HiH", "emailAddress": "WVQXFkGv", "password": "4Vd7L7uj", "passwordMD5Sum": "HopxOkxN", "uniqueDisplayName": "IbhVpPuu", "username": "wfkDYAi6", "verified": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicCreateTestUserV4 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 406 'PublicCreateTestUserV4' test.out
+eval_tap $? 415 'PublicCreateTestUserV4' test.out
 
-#- 407 PublicCreateUserV4
+#- 416 PublicCreateUserV4
 # body param: body
-echo '{"acceptedPolicies": [{"isAccepted": true, "localizedPolicyVersionId": "RzCNNl2J", "policyId": "MhJ1yDjR", "policyVersionId": "NRVrg6aB"}, {"isAccepted": false, "localizedPolicyVersionId": "sPp0EJj7", "policyId": "7ggq7v8X", "policyVersionId": "6spcPbzz"}, {"isAccepted": true, "localizedPolicyVersionId": "DeRM07TJ", "policyId": "2b4o3XIk", "policyVersionId": "2O4cYUsK"}], "authType": "EMAILPASSWD", "code": "ar6iHJ9b", "country": "dxlRKuEX", "dateOfBirth": "lCMyP1lH", "displayName": "uk9ym0FS", "emailAddress": "cHMOhBUV", "password": "zU3OlFEp", "passwordMD5Sum": "G3T425tr", "reachMinimumAge": true, "uniqueDisplayName": "sTBBZC18", "username": "6eNlDb83"}' > $TEMP_JSON_INPUT
+echo '{"acceptedPolicies": [{"isAccepted": true, "localizedPolicyVersionId": "O7bMsoo2", "policyId": "PPqnpBGQ", "policyVersionId": "ud75hXqU"}, {"isAccepted": false, "localizedPolicyVersionId": "pu5h38Tf", "policyId": "0YHX1qBR", "policyVersionId": "oEgM2bg7"}, {"isAccepted": true, "localizedPolicyVersionId": "Hh2gTSHS", "policyId": "N1S8Jyq9", "policyVersionId": "wLlq5skv"}], "authType": "EMAILPASSWD", "code": "FHpIR0zI", "country": "Hampt9kV", "dateOfBirth": "IAVlZuQR", "displayName": "dpSOgMFn", "emailAddress": "0rW6FGhB", "password": "2tzdWRmp", "passwordMD5Sum": "uK90rqEE", "reachMinimumAge": true, "uniqueDisplayName": "9adLI5oX", "username": "oGxetndG"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicCreateUserV4 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 407 'PublicCreateUserV4' test.out
+eval_tap $? 416 'PublicCreateUserV4' test.out
 
-#- 408 CreateUserFromInvitationV4
+#- 417 CreateUserFromInvitationV4
 # body param: body
-echo '{"acceptedPolicies": [{"isAccepted": true, "localizedPolicyVersionId": "adqH99Ya", "policyId": "ItBfMkLt", "policyVersionId": "9sd9pHmJ"}, {"isAccepted": true, "localizedPolicyVersionId": "5RRKcZGn", "policyId": "ptYT2Khd", "policyVersionId": "GOcZgRT3"}, {"isAccepted": false, "localizedPolicyVersionId": "6Cre7IMo", "policyId": "Ot6kbXH6", "policyVersionId": "6bTwfrM2"}], "authType": "EMAILPASSWD", "code": "jgMxToax", "country": "kjCJV8z1", "dateOfBirth": "MeedwvIN", "displayName": "ycLvQdnX", "emailAddress": "yMutcvJo", "password": "0Irkfsk5", "passwordMD5Sum": "0Adnf1N8", "reachMinimumAge": false, "uniqueDisplayName": "ujTVE8Ns", "username": "percx0xo"}' > $TEMP_JSON_INPUT
+echo '{"acceptedPolicies": [{"isAccepted": true, "localizedPolicyVersionId": "0xcVk0o3", "policyId": "RllusuKO", "policyVersionId": "iT2cwH3s"}, {"isAccepted": true, "localizedPolicyVersionId": "fAxoYfFZ", "policyId": "bnFfUXh2", "policyVersionId": "4vnwFZEQ"}, {"isAccepted": false, "localizedPolicyVersionId": "ZAsJhS6H", "policyId": "mKB1mMCB", "policyVersionId": "ONNgl3oI"}], "authType": "EMAILPASSWD", "code": "OyquHhpO", "country": "z5uiTgQ9", "dateOfBirth": "fTLRdslq", "displayName": "GovmeaF7", "emailAddress": "js7Ho9Qb", "password": "p1bicoHU", "passwordMD5Sum": "hbkvXxYs", "reachMinimumAge": false, "uniqueDisplayName": "pPPmftGW", "username": "WHQwAWBW"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op CreateUserFromInvitationV4 \
-    --invitationId 'm0WdMTSi' \
+    --invitationId 'ICcbQlio' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 408 'CreateUserFromInvitationV4' test.out
+eval_tap $? 417 'CreateUserFromInvitationV4' test.out
 
-#- 409 PublicUpdateUserV4
+#- 418 PublicUpdateUserV4
 # body param: body
-echo '{"avatarUrl": "9Ko4L1KH", "country": "NmrVhhNk", "dateOfBirth": "GnCNdP90", "displayName": "FxhOJAEE", "languageTag": "W8XSe4Jf", "uniqueDisplayName": "YI2VTNzc", "userName": "NtCGZQsB"}' > $TEMP_JSON_INPUT
+echo '{"avatarUrl": "kSKnvAHR", "country": "p4l4wDsK", "dateOfBirth": "nCkCNXA8", "displayName": "YKIlR1xs", "languageTag": "5PQYZm3a", "uniqueDisplayName": "frxb3rhZ", "userName": "NylYmKWa"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicUpdateUserV4 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 409 'PublicUpdateUserV4' test.out
+eval_tap $? 418 'PublicUpdateUserV4' test.out
 
-#- 410 PublicUpdateUserEmailAddressV4
+#- 419 PublicUpdateUserEmailAddressV4
 # body param: body
-echo '{"code": "gh6U2nHG", "emailAddress": "S5IRjdYx"}' > $TEMP_JSON_INPUT
+echo '{"code": "jmCb3A5t", "emailAddress": "7le3RW07"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicUpdateUserEmailAddressV4 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 410 'PublicUpdateUserEmailAddressV4' test.out
+eval_tap $? 419 'PublicUpdateUserEmailAddressV4' test.out
 
-#- 411 PublicUpgradeHeadlessAccountWithVerificationCodeV4
+#- 420 PublicUpgradeHeadlessAccountWithVerificationCodeV4
 # body param: body
-echo '{"code": "1pYpoTHd", "country": "V8BV8q8o", "dateOfBirth": "6fwxbCiy", "displayName": "vudoZaqu", "emailAddress": "bTnbIYol", "password": "AdU5UJ9G", "reachMinimumAge": false, "uniqueDisplayName": "DkPSU4Ua", "username": "GPIxVZmI", "validateOnly": false}' > $TEMP_JSON_INPUT
+echo '{"code": "n9NKSM2G", "country": "IGsM6VSR", "dateOfBirth": "RyrfdTyt", "displayName": "xuLj79H3", "emailAddress": "iEwC76u4", "password": "vB125HIT", "reachMinimumAge": true, "uniqueDisplayName": "U4JbW5XC", "username": "EYU6AYgg", "validateOnly": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicUpgradeHeadlessAccountWithVerificationCodeV4 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 411 'PublicUpgradeHeadlessAccountWithVerificationCodeV4' test.out
+eval_tap $? 420 'PublicUpgradeHeadlessAccountWithVerificationCodeV4' test.out
 
-#- 412 PublicUpgradeHeadlessAccountV4
+#- 421 PublicUpgradeHeadlessAccountV4
 # body param: body
-echo '{"dateOfBirth": "ikPTEhDa", "displayName": "OkUDBMNj", "emailAddress": "kHDmpGBc", "password": "Zm1ESu5I", "uniqueDisplayName": "s9XrAiAX", "username": "ooysfE9V"}' > $TEMP_JSON_INPUT
+echo '{"dateOfBirth": "jNnexbyz", "displayName": "BLXvgoQO", "emailAddress": "PRbdZ795", "password": "ZSgJHcio", "uniqueDisplayName": "Oc3wA6NF", "username": "u3VcC2mY"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicUpgradeHeadlessAccountV4 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 412 'PublicUpgradeHeadlessAccountV4' test.out
+eval_tap $? 421 'PublicUpgradeHeadlessAccountV4' test.out
 
-#- 413 PublicDisableMyAuthenticatorV4
+#- 422 PublicDisableMyAuthenticatorV4
 # body param: body
-echo '{"factor": "J8u3X6Kl", "mfaToken": "YLCthHoU"}' > $TEMP_JSON_INPUT
+echo '{"factor": "m97b811A", "mfaToken": "9LXu3ykI"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicDisableMyAuthenticatorV4 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 413 'PublicDisableMyAuthenticatorV4' test.out
+eval_tap $? 422 'PublicDisableMyAuthenticatorV4' test.out
 
-#- 414 PublicEnableMyAuthenticatorV4
+#- 423 PublicEnableMyAuthenticatorV4
 $CLI_EXE \
     --sn iam \
     --op PublicEnableMyAuthenticatorV4 \
     --namespace $AB_NAMESPACE \
-    --code 'TKuljpdj' \
+    --code 'HGgyxpkH' \
     > test.out 2>&1
-eval_tap $? 414 'PublicEnableMyAuthenticatorV4' test.out
+eval_tap $? 423 'PublicEnableMyAuthenticatorV4' test.out
 
-#- 415 PublicGenerateMyAuthenticatorKeyV4
+#- 424 PublicGenerateMyAuthenticatorKeyV4
 $CLI_EXE \
     --sn iam \
     --op PublicGenerateMyAuthenticatorKeyV4 \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 415 'PublicGenerateMyAuthenticatorKeyV4' test.out
+eval_tap $? 424 'PublicGenerateMyAuthenticatorKeyV4' test.out
 
-#- 416 PublicGetMyBackupCodesV4
-eval_tap 0 416 'PublicGetMyBackupCodesV4 # SKIP deprecated' test.out
+#- 425 PublicGetMyBackupCodesV4
+eval_tap 0 425 'PublicGetMyBackupCodesV4 # SKIP deprecated' test.out
 
-#- 417 PublicGenerateMyBackupCodesV4
-eval_tap 0 417 'PublicGenerateMyBackupCodesV4 # SKIP deprecated' test.out
+#- 426 PublicGenerateMyBackupCodesV4
+eval_tap 0 426 'PublicGenerateMyBackupCodesV4 # SKIP deprecated' test.out
 
-#- 418 PublicDisableMyBackupCodesV4
+#- 427 PublicDisableMyBackupCodesV4
 # body param: body
-echo '{"factor": "RqiUnRWe", "mfaToken": "EZBZLHDx"}' > $TEMP_JSON_INPUT
+echo '{"factor": "9PLLG1ds", "mfaToken": "9IiiueQh"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicDisableMyBackupCodesV4 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 418 'PublicDisableMyBackupCodesV4' test.out
+eval_tap $? 427 'PublicDisableMyBackupCodesV4' test.out
 
-#- 419 PublicDownloadMyBackupCodesV4
-eval_tap 0 419 'PublicDownloadMyBackupCodesV4 # SKIP deprecated' test.out
+#- 428 PublicDownloadMyBackupCodesV4
+eval_tap 0 428 'PublicDownloadMyBackupCodesV4 # SKIP deprecated' test.out
 
-#- 420 PublicEnableMyBackupCodesV4
-eval_tap 0 420 'PublicEnableMyBackupCodesV4 # SKIP deprecated' test.out
+#- 429 PublicEnableMyBackupCodesV4
+eval_tap 0 429 'PublicEnableMyBackupCodesV4 # SKIP deprecated' test.out
 
-#- 421 PublicGetBackupCodesV4
+#- 430 PublicGetBackupCodesV4
 $CLI_EXE \
     --sn iam \
     --op PublicGetBackupCodesV4 \
     --namespace $AB_NAMESPACE \
-    --languageTag 'milucAKW' \
+    --languageTag 'kmJgTYhk' \
     > test.out 2>&1
-eval_tap $? 421 'PublicGetBackupCodesV4' test.out
+eval_tap $? 430 'PublicGetBackupCodesV4' test.out
 
-#- 422 PublicGenerateBackupCodesV4
+#- 431 PublicGenerateBackupCodesV4
 $CLI_EXE \
     --sn iam \
     --op PublicGenerateBackupCodesV4 \
     --namespace $AB_NAMESPACE \
-    --languageTag 'MDS9VyiW' \
+    --languageTag 'QJ62pJZe' \
     > test.out 2>&1
-eval_tap $? 422 'PublicGenerateBackupCodesV4' test.out
+eval_tap $? 431 'PublicGenerateBackupCodesV4' test.out
 
-#- 423 PublicEnableBackupCodesV4
+#- 432 PublicEnableBackupCodesV4
 $CLI_EXE \
     --sn iam \
     --op PublicEnableBackupCodesV4 \
     --namespace $AB_NAMESPACE \
-    --languageTag 'FVoJcCPW' \
+    --languageTag 'xKnwzge1' \
     > test.out 2>&1
-eval_tap $? 423 'PublicEnableBackupCodesV4' test.out
+eval_tap $? 432 'PublicEnableBackupCodesV4' test.out
 
-#- 424 PublicChallengeMyMFAV4
+#- 433 PublicChallengeMyMFAV4
 $CLI_EXE \
     --sn iam \
     --op PublicChallengeMyMFAV4 \
     --namespace $AB_NAMESPACE \
-    --code 'AQHBtWOJ' \
-    --factor 'qhJTzYOv' \
+    --code 'DyFlX83z' \
+    --factor 'YnvysKLa' \
     > test.out 2>&1
-eval_tap $? 424 'PublicChallengeMyMFAV4' test.out
+eval_tap $? 433 'PublicChallengeMyMFAV4' test.out
 
-#- 425 PublicRemoveTrustedDeviceV4
+#- 434 PublicRemoveTrustedDeviceV4
 $CLI_EXE \
     --sn iam \
     --op PublicRemoveTrustedDeviceV4 \
     --namespace $AB_NAMESPACE \
-    --device_token 'vVGgwxoI' \
+    --device_token 'rfMiU4Jl' \
     > test.out 2>&1
-eval_tap $? 425 'PublicRemoveTrustedDeviceV4' test.out
+eval_tap $? 434 'PublicRemoveTrustedDeviceV4' test.out
 
-#- 426 PublicSendMyMFAEmailCodeV4
+#- 435 PublicSendMyMFAEmailCodeV4
 $CLI_EXE \
     --sn iam \
     --op PublicSendMyMFAEmailCodeV4 \
     --namespace $AB_NAMESPACE \
-    --action 'cwNMs0St' \
-    --languageTag 'ytS4RG5z' \
+    --action 'SmaxdWIH' \
+    --languageTag 'hqXVjoRG' \
     > test.out 2>&1
-eval_tap $? 426 'PublicSendMyMFAEmailCodeV4' test.out
+eval_tap $? 435 'PublicSendMyMFAEmailCodeV4' test.out
 
-#- 427 PublicDisableMyEmailV4
+#- 436 PublicDisableMyEmailV4
 # body param: body
-echo '{"factor": "qRnTwi9s", "mfaToken": "ucsLrZJM"}' > $TEMP_JSON_INPUT
+echo '{"factor": "h9ZeuE7R", "mfaToken": "Tn7B2xMK"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicDisableMyEmailV4 \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 427 'PublicDisableMyEmailV4' test.out
+eval_tap $? 436 'PublicDisableMyEmailV4' test.out
 
-#- 428 PublicEnableMyEmailV4
+#- 437 PublicEnableMyEmailV4
 $CLI_EXE \
     --sn iam \
     --op PublicEnableMyEmailV4 \
     --namespace $AB_NAMESPACE \
-    --code '2jeF7VGw' \
+    --code 'zLwDQE4O' \
     > test.out 2>&1
-eval_tap $? 428 'PublicEnableMyEmailV4' test.out
+eval_tap $? 437 'PublicEnableMyEmailV4' test.out
 
-#- 429 PublicGetMyEnabledFactorsV4
+#- 438 PublicGetMyEnabledFactorsV4
 $CLI_EXE \
     --sn iam \
     --op PublicGetMyEnabledFactorsV4 \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 429 'PublicGetMyEnabledFactorsV4' test.out
+eval_tap $? 438 'PublicGetMyEnabledFactorsV4' test.out
 
-#- 430 PublicMakeFactorMyDefaultV4
+#- 439 PublicMakeFactorMyDefaultV4
 $CLI_EXE \
     --sn iam \
     --op PublicMakeFactorMyDefaultV4 \
     --namespace $AB_NAMESPACE \
-    --factor 'QRUCmcWj' \
+    --factor 'qceL0WWR' \
     > test.out 2>&1
-eval_tap $? 430 'PublicMakeFactorMyDefaultV4' test.out
+eval_tap $? 439 'PublicMakeFactorMyDefaultV4' test.out
 
-#- 431 PublicGetMyOwnMFAStatusV4
+#- 440 PublicGetMyOwnMFAStatusV4
 $CLI_EXE \
     --sn iam \
     --op PublicGetMyOwnMFAStatusV4 \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
-eval_tap $? 431 'PublicGetMyOwnMFAStatusV4' test.out
+eval_tap $? 440 'PublicGetMyOwnMFAStatusV4' test.out
 
-#- 432 PublicGetMyMFAStatusV4
-eval_tap 0 432 'PublicGetMyMFAStatusV4 # SKIP deprecated' test.out
+#- 441 PublicGetMyMFAStatusV4
+eval_tap 0 441 'PublicGetMyMFAStatusV4 # SKIP deprecated' test.out
 
-#- 433 PublicGetUserPublicInfoByUserIdV4
+#- 442 PublicGetUserPublicInfoByUserIdV4
 $CLI_EXE \
     --sn iam \
     --op PublicGetUserPublicInfoByUserIdV4 \
     --namespace $AB_NAMESPACE \
-    --userId 'sxy2oWl0' \
+    --userId 'YaB39sys' \
     > test.out 2>&1
-eval_tap $? 433 'PublicGetUserPublicInfoByUserIdV4' test.out
+eval_tap $? 442 'PublicGetUserPublicInfoByUserIdV4' test.out
 
-#- 434 PublicInviteUserV4
+#- 443 PublicInviteUserV4
 # body param: body
-echo '{"additionalData": "9YDMAgxo", "emailAddress": "ISwRdzwt", "languageTag": "9VJegQU5", "namespace": "Qi68ZuUV", "namespaceDisplayName": "Ib0KXWke"}' > $TEMP_JSON_INPUT
+echo '{"additionalData": "8peIdqOh", "emailAddress": "NG7gFFdt", "languageTag": "MzOI18cs", "namespace": "aE21w2QH", "namespaceDisplayName": "rYup4ITV"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicInviteUserV4 \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 434 'PublicInviteUserV4' test.out
+eval_tap $? 443 'PublicInviteUserV4' test.out
 
-#- 435 PublicUpgradeHeadlessWithCodeV4Forward
+#- 444 PublicUpgradeHeadlessWithCodeV4Forward
 # body param: body
-echo '{"acceptedPolicies": [{"isAccepted": true, "localizedPolicyVersionId": "iVmmOZEj", "policyId": "9hxBQDnE", "policyVersionId": "gUvjHFlY"}, {"isAccepted": false, "localizedPolicyVersionId": "WigSSHr8", "policyId": "HVA1JcO2", "policyVersionId": "PcLHlWcE"}, {"isAccepted": true, "localizedPolicyVersionId": "Y9dJxqke", "policyId": "Vy4i1MPk", "policyVersionId": "wiYfo50Z"}], "code": "v3XSbIXQ", "country": "MshqQh84", "dateOfBirth": "RIuV9OjD", "displayName": "Q3cyhuAF", "emailAddress": "9rM2ip8O", "password": "OljhW82z", "reachMinimumAge": false, "uniqueDisplayName": "48LYtAdU", "username": "5CFYO84A", "validateOnly": true}' > $TEMP_JSON_INPUT
+echo '{"acceptedPolicies": [{"isAccepted": false, "localizedPolicyVersionId": "KySz2hAz", "policyId": "Si1CKEwD", "policyVersionId": "ktEBGu8L"}, {"isAccepted": true, "localizedPolicyVersionId": "3lXvKYHV", "policyId": "SSN82fww", "policyVersionId": "atntLb2h"}, {"isAccepted": false, "localizedPolicyVersionId": "Zycmx0Os", "policyId": "hcxD9Byx", "policyVersionId": "ykaf7M0X"}], "code": "407IrGKf", "country": "MiQibk9t", "dateOfBirth": "uq85xXCY", "displayName": "RkCN0M4m", "emailAddress": "l1dkBweE", "password": "qe5vujxh", "reachMinimumAge": true, "uniqueDisplayName": "ilTecdQO", "username": "Ct7Vm10v", "validateOnly": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn iam \
     --op PublicUpgradeHeadlessWithCodeV4Forward \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
-eval_tap $? 435 'PublicUpgradeHeadlessWithCodeV4Forward' test.out
+eval_tap $? 444 'PublicUpgradeHeadlessWithCodeV4Forward' test.out
 
 
 # remove artifacts

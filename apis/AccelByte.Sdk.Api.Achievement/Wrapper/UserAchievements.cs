@@ -45,6 +45,17 @@ namespace AccelByte.Sdk.Api.Achievement.Wrapper
                     return opBuilder;
             }
         }
+        public AdminBatchQueryUserAchievements.AdminBatchQueryUserAchievementsBuilder AdminBatchQueryUserAchievementsOp
+        {
+            get
+            {
+                var opBuilder = new Operation.AdminBatchQueryUserAchievements.AdminBatchQueryUserAchievementsBuilder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
         public AdminBulkUnlockAchievement.AdminBulkUnlockAchievementBuilder AdminBulkUnlockAchievementOp
         {
             get
@@ -122,6 +133,22 @@ namespace AccelByte.Sdk.Api.Achievement.Wrapper
                     response.Payload);
         }
         public async Task<AdminListUserAchievements.Response> AdminListUserAchievementsAsync(AdminListUserAchievements input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public AdminBatchQueryUserAchievements.Response AdminBatchQueryUserAchievements(AdminBatchQueryUserAchievements input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<AdminBatchQueryUserAchievements.Response> AdminBatchQueryUserAchievementsAsync(AdminBatchQueryUserAchievements input)
         {
             var response = await _sdk.RunRequestAsync(input);
             return input.ParseResponse(

@@ -25,6 +25,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
     ///
     /// This API will return users who has accepted a specific policy version.
     /// </summary>
+    [Obsolete(DiagnosticId = "ab_deprecated_operation")]
     public class OldRetrieveAllUsersByPolicyVersion : AccelByte.Sdk.Core.Operation
     {
         #region Builder Part
@@ -102,6 +103,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
                 return op;
             }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             protected OldRetrieveAllUsersByPolicyVersion.Response InternalExecute(
                 string policyVersionId
             )
@@ -144,6 +146,7 @@ namespace AccelByte.Sdk.Api.Legal.Operation
 
             public OldRetrieveAllUsersByPolicyVersionBuilder(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public OldRetrieveAllUsersByPolicyVersion.Response Execute(
                 string policyVersionId
             )

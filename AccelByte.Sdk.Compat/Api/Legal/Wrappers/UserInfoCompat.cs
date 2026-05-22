@@ -27,12 +27,14 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
 
         #region Compat Operation Builders
 
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class GetUserInfoStatusBuilderCompat : GetUserInfoStatus.GetUserInfoStatusAbstractBuilder<GetUserInfoStatusBuilderCompat>
         {
             internal GetUserInfoStatusBuilderCompat() : base() { }
 
             internal GetUserInfoStatusBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public List<AccelByte.Sdk.Api.Legal.Model.RetrieveUserInfoCacheStatusResponse>? Execute(
             )
             {
@@ -105,6 +107,7 @@ namespace AccelByte.Sdk.Api.Legal.Wrapper
         #endregion
 
         #region Operation Builders
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public GetUserInfoStatusBuilderCompat GetUserInfoStatusOp
         {
             get

@@ -344,6 +344,158 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
                 return response.Data;
             }
         }
+
+        public class PublicReplaceSessionStorageLeaderV2BuilderCompat : PublicReplaceSessionStorageLeaderV2.PublicReplaceSessionStorageLeaderV2AbstractBuilder<PublicReplaceSessionStorageLeaderV2BuilderCompat>
+        {
+            internal PublicReplaceSessionStorageLeaderV2BuilderCompat() : base() { }
+
+            internal PublicReplaceSessionStorageLeaderV2BuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public Dictionary<string, object>? Execute(
+                Dictionary<string, object> body,
+                string namespace_,
+                string sessionId
+            )
+            {
+                var response = InternalExecute(
+                    body,
+                    namespace_,
+                    sessionId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<Dictionary<string, object>?> ExecuteAsync(
+                Dictionary<string, object> body,
+                string namespace_,
+                string sessionId
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    body,
+                    namespace_,
+                    sessionId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
+
+        public class PublicUpdateInsertSessionStorageLeaderV2BuilderCompat : PublicUpdateInsertSessionStorageLeaderV2.PublicUpdateInsertSessionStorageLeaderV2AbstractBuilder<PublicUpdateInsertSessionStorageLeaderV2BuilderCompat>
+        {
+            internal PublicUpdateInsertSessionStorageLeaderV2BuilderCompat() : base() { }
+
+            internal PublicUpdateInsertSessionStorageLeaderV2BuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public Dictionary<string, object>? Execute(
+                Dictionary<string, object> body,
+                string namespace_,
+                string sessionId
+            )
+            {
+                var response = InternalExecute(
+                    body,
+                    namespace_,
+                    sessionId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<Dictionary<string, object>?> ExecuteAsync(
+                Dictionary<string, object> body,
+                string namespace_,
+                string sessionId
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    body,
+                    namespace_,
+                    sessionId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
+
+        public class PublicReplaceSessionStorageUserV2BuilderCompat : PublicReplaceSessionStorageUserV2.PublicReplaceSessionStorageUserV2AbstractBuilder<PublicReplaceSessionStorageUserV2BuilderCompat>
+        {
+            internal PublicReplaceSessionStorageUserV2BuilderCompat() : base() { }
+
+            internal PublicReplaceSessionStorageUserV2BuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public Dictionary<string, object>? Execute(
+                Dictionary<string, object> body,
+                string namespace_,
+                string sessionId,
+                string userId
+            )
+            {
+                var response = InternalExecute(
+                    body,
+                    namespace_,
+                    sessionId,
+                    userId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<Dictionary<string, object>?> ExecuteAsync(
+                Dictionary<string, object> body,
+                string namespace_,
+                string sessionId,
+                string userId
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    body,
+                    namespace_,
+                    sessionId,
+                    userId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
+
+        public class PublicUpdateInsertSessionStorageUserV2BuilderCompat : PublicUpdateInsertSessionStorageUserV2.PublicUpdateInsertSessionStorageUserV2AbstractBuilder<PublicUpdateInsertSessionStorageUserV2BuilderCompat>
+        {
+            internal PublicUpdateInsertSessionStorageUserV2BuilderCompat() : base() { }
+
+            internal PublicUpdateInsertSessionStorageUserV2BuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public Dictionary<string, object>? Execute(
+                Dictionary<string, object> body,
+                string namespace_,
+                string sessionId,
+                string userId
+            )
+            {
+                var response = InternalExecute(
+                    body,
+                    namespace_,
+                    sessionId,
+                    userId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<Dictionary<string, object>?> ExecuteAsync(
+                Dictionary<string, object> body,
+                string namespace_,
+                string sessionId,
+                string userId
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    body,
+                    namespace_,
+                    sessionId,
+                    userId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
         #endregion
 
         #region Operation Builders
@@ -416,6 +568,38 @@ namespace AccelByte.Sdk.Api.Session.Wrapper
             get
             {
                 var opBuilder = new PublicUpdateInsertSessionStorageBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public PublicReplaceSessionStorageLeaderV2BuilderCompat PublicReplaceSessionStorageLeaderV2Op
+        {
+            get
+            {
+                var opBuilder = new PublicReplaceSessionStorageLeaderV2BuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public PublicUpdateInsertSessionStorageLeaderV2BuilderCompat PublicUpdateInsertSessionStorageLeaderV2Op
+        {
+            get
+            {
+                var opBuilder = new PublicUpdateInsertSessionStorageLeaderV2BuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public PublicReplaceSessionStorageUserV2BuilderCompat PublicReplaceSessionStorageUserV2Op
+        {
+            get
+            {
+                var opBuilder = new PublicReplaceSessionStorageUserV2BuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public PublicUpdateInsertSessionStorageUserV2BuilderCompat PublicUpdateInsertSessionStorageUserV2Op
+        {
+            get
+            {
+                var opBuilder = new PublicUpdateInsertSessionStorageUserV2BuilderCompat(_sdk);
                 return opBuilder;
             }
         }

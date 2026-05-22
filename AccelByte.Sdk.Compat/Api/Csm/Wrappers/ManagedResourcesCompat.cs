@@ -27,12 +27,50 @@ namespace AccelByte.Sdk.Api.Csm.Wrapper
 
         #region Compat Operation Builders
 
+        public class CreateNewNoSQLDatabaseCredentialV2BuilderCompat : CreateNewNoSQLDatabaseCredentialV2.CreateNewNoSQLDatabaseCredentialV2AbstractBuilder<CreateNewNoSQLDatabaseCredentialV2BuilderCompat>
+        {
+            internal CreateNewNoSQLDatabaseCredentialV2BuilderCompat() : base() { }
+
+            internal CreateNewNoSQLDatabaseCredentialV2BuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public AccelByte.Sdk.Api.Csm.Model.ApimodelNoSQLDatabaseCredentialResponse? Execute(
+                ApimodelCreateNoSQLDatabaseCredentialRequest body,
+                string app,
+                string namespace_
+            )
+            {
+                var response = InternalExecute(
+                    body,
+                    app,
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<AccelByte.Sdk.Api.Csm.Model.ApimodelNoSQLDatabaseCredentialResponse?> ExecuteAsync(
+                ApimodelCreateNoSQLDatabaseCredentialRequest body,
+                string app,
+                string namespace_
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    body,
+                    app,
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
+
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class CreateNoSQLDatabaseCredentialV2BuilderCompat : CreateNoSQLDatabaseCredentialV2.CreateNoSQLDatabaseCredentialV2AbstractBuilder<CreateNoSQLDatabaseCredentialV2BuilderCompat>
         {
             internal CreateNoSQLDatabaseCredentialV2BuilderCompat() : base() { }
 
             internal CreateNoSQLDatabaseCredentialV2BuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public AccelByte.Sdk.Api.Csm.Model.ApimodelNoSQLDatabaseCredentialResponse? Execute(
                 ApimodelCreateNoSQLDatabaseCredentialRequest body,
                 string app,
@@ -397,6 +435,15 @@ namespace AccelByte.Sdk.Api.Csm.Wrapper
         #endregion
 
         #region Operation Builders
+        public CreateNewNoSQLDatabaseCredentialV2BuilderCompat CreateNewNoSQLDatabaseCredentialV2Op
+        {
+            get
+            {
+                var opBuilder = new CreateNewNoSQLDatabaseCredentialV2BuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public CreateNoSQLDatabaseCredentialV2BuilderCompat CreateNoSQLDatabaseCredentialV2Op
         {
             get

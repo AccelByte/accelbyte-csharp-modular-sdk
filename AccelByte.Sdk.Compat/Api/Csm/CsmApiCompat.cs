@@ -15,6 +15,17 @@ namespace AccelByte.Sdk.Api.Csm
     {
         private IAccelByteSdk _Sdk;
 
+        public Wrapper.AppUICompat AppUI
+        {
+            get
+            {
+                if (_AppUICompat == null)
+                    _AppUICompat = new Wrapper.AppUICompat(_Sdk);
+                return _AppUICompat;
+            }
+        }
+        private Wrapper.AppUICompat? _AppUICompat = null;
+
         public Wrapper.AppCompat App
         {
             get
@@ -58,6 +69,17 @@ namespace AccelByte.Sdk.Api.Csm
             }
         }
         private Wrapper.ConfigurationCompat? _ConfigurationCompat = null;
+
+        public Wrapper.ExtendFilesCompat ExtendFiles
+        {
+            get
+            {
+                if (_ExtendFilesCompat == null)
+                    _ExtendFilesCompat = new Wrapper.ExtendFilesCompat(_Sdk);
+                return _ExtendFilesCompat;
+            }
+        }
+        private Wrapper.ExtendFilesCompat? _ExtendFilesCompat = null;
 
         public Wrapper.MessagesCompat Messages
         {
@@ -114,6 +136,17 @@ namespace AccelByte.Sdk.Api.Csm
         }
         private Wrapper.ImageV2Compat? _ImageV2Compat = null;
 
+        public Wrapper.ManagedResourcesKeyValueCompat ManagedResourcesKeyValue
+        {
+            get
+            {
+                if (_ManagedResourcesKeyValueCompat == null)
+                    _ManagedResourcesKeyValueCompat = new Wrapper.ManagedResourcesKeyValueCompat(_Sdk);
+                return _ManagedResourcesKeyValueCompat;
+            }
+        }
+        private Wrapper.ManagedResourcesKeyValueCompat? _ManagedResourcesKeyValueCompat = null;
+
         public Wrapper.ManagedResourcesCompat ManagedResources
         {
             get
@@ -135,6 +168,17 @@ namespace AccelByte.Sdk.Api.Csm
             }
         }
         private Wrapper.ConfigurationV2Compat? _ConfigurationV2Compat = null;
+
+        public Wrapper.ManagedResourcesSQLCompat ManagedResourcesSQL
+        {
+            get
+            {
+                if (_ManagedResourcesSQLCompat == null)
+                    _ManagedResourcesSQLCompat = new Wrapper.ManagedResourcesSQLCompat(_Sdk);
+                return _ManagedResourcesSQLCompat;
+            }
+        }
+        private Wrapper.ManagedResourcesSQLCompat? _ManagedResourcesSQLCompat = null;
 
         public Wrapper.NotificationSubscriptionCompat NotificationSubscription
         {

@@ -42,6 +42,7 @@ namespace AccelByte.Sdk.Sample.Cli.ApiCommand.Inventory
         {
             AccelByte.Sdk.Api.Inventory.Wrapper.AdminChainingOperations wrapper = new AccelByte.Sdk.Api.Inventory.Wrapper.AdminChainingOperations(_SDK);
 
+#pragma warning disable ab_deprecated_operation
             var opBuilder = AccelByte.Sdk.Api.Inventory.Operation.AdminCreateChainingOperations.Builder;
 
 
@@ -53,7 +54,9 @@ namespace AccelByte.Sdk.Sample.Cli.ApiCommand.Inventory
                 Namespace
             );
 
+#pragma warning restore ab_deprecated_operation
 
+#pragma warning disable ab_deprecated_operation_wrapper
             var response = wrapper.AdminCreateChainingOperations(operation);
             if (response.IsSuccess)
             {
@@ -66,6 +69,7 @@ namespace AccelByte.Sdk.Sample.Cli.ApiCommand.Inventory
                 return CommandResult.Fail(response.Error.Code, response.Error.Message);
             else
                 return CommandResult.Fail("-", "Valid error message unavailable");
+#pragma warning restore ab_deprecated_operation_wrapper
         }
     }
 }

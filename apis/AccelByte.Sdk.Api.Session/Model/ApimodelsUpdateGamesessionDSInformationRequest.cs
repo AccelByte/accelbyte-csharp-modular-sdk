@@ -7,6 +7,8 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 using System.Text.Json.Serialization;
+using AccelByte.Sdk.Core;
+using AccelByte.Sdk.Core.Converters;
 
 namespace AccelByte.Sdk.Api.Session.Model
 {
@@ -37,9 +39,37 @@ namespace AccelByte.Sdk.Api.Session.Model
         public string? Source { get; set; }
 
         [JsonPropertyName("status")]
-        public string? Status { get; set; }
+        [JsonStringEnum]
+        public ApimodelsUpdateGamesessionDSInformationRequestStatus? Status { get; set; }
 
     }
 
 
+
+    public class ApimodelsUpdateGamesessionDSInformationRequestStatus : StringEnum<ApimodelsUpdateGamesessionDSInformationRequestStatus>
+    {
+        public static readonly ApimodelsUpdateGamesessionDSInformationRequestStatus AVAILABLE
+            = new ApimodelsUpdateGamesessionDSInformationRequestStatus("AVAILABLE");
+
+        public static readonly ApimodelsUpdateGamesessionDSInformationRequestStatus DSERROR
+            = new ApimodelsUpdateGamesessionDSInformationRequestStatus("DS_ERROR");
+
+        public static readonly ApimodelsUpdateGamesessionDSInformationRequestStatus ENDED
+            = new ApimodelsUpdateGamesessionDSInformationRequestStatus("ENDED");
+
+        public static readonly ApimodelsUpdateGamesessionDSInformationRequestStatus FAILEDTOREQUEST
+            = new ApimodelsUpdateGamesessionDSInformationRequestStatus("FAILED_TO_REQUEST");
+
+
+        public static implicit operator ApimodelsUpdateGamesessionDSInformationRequestStatus(string value)
+        {
+            return NewValue(value);
+        }
+
+        public ApimodelsUpdateGamesessionDSInformationRequestStatus(string enumValue)
+            : base(enumValue)
+        {
+
+        }
+    }
 }

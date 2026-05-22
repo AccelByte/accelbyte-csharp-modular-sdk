@@ -241,7 +241,7 @@ namespace AccelByte.Sdk.Api.Platform.Wrapper
 
             internal CheckBalanceBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
-            public void Execute(
+            public AccelByte.Sdk.Api.Platform.Model.CheckBalanceResponse? Execute(
                 DebitByWalletPlatformRequest request,
                 string currencyCode,
                 string namespace_,
@@ -255,8 +255,9 @@ namespace AccelByte.Sdk.Api.Platform.Wrapper
                     userId
                 );
                 response.ThrowHttpExceptionIfError();
+                return response.Data;
             }
-            public async Task ExecuteAsync(
+            public async Task<AccelByte.Sdk.Api.Platform.Model.CheckBalanceResponse?> ExecuteAsync(
                 DebitByWalletPlatformRequest request,
                 string currencyCode,
                 string namespace_,
@@ -270,6 +271,7 @@ namespace AccelByte.Sdk.Api.Platform.Wrapper
                     userId
                 );
                 response.ThrowHttpExceptionIfError();
+                return response.Data;
             }
         }
 

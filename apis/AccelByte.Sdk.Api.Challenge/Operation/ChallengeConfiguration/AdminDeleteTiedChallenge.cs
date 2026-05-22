@@ -34,6 +34,8 @@ namespace AccelByte.Sdk.Api.Challenge.Operation
         public interface IAdminDeleteTiedChallengeBuilder
         {
 
+            string? SafeDelete { get; }
+
 
 
 
@@ -44,6 +46,8 @@ namespace AccelByte.Sdk.Api.Challenge.Operation
             : OperationBuilder<TImpl>, IAdminDeleteTiedChallengeBuilder
             where TImpl : AdminDeleteTiedChallengeAbstractBuilder<TImpl>
         {
+
+            public string? SafeDelete { get; set; }
 
 
 
@@ -56,6 +60,12 @@ namespace AccelByte.Sdk.Api.Challenge.Operation
                 _Sdk = sdk;
             }
 
+
+            public TImpl SetSafeDelete(string _safeDelete)
+            {
+                SafeDelete = _safeDelete;
+                return (TImpl)this;
+            }
 
 
 
@@ -152,6 +162,7 @@ namespace AccelByte.Sdk.Api.Challenge.Operation
             PathParams["challengeCode"] = challengeCode;
             PathParams["namespace"] = namespace_;
 
+            if (builder.SafeDelete is not null) QueryParams["safeDelete"] = builder.SafeDelete;
 
 
 
@@ -184,12 +195,14 @@ namespace AccelByte.Sdk.Api.Challenge.Operation
 
         public AdminDeleteTiedChallenge(
             string challengeCode,
-            string namespace_
+            string namespace_,
+            string? safeDelete
         )
         {
             PathParams["challengeCode"] = challengeCode;
             PathParams["namespace"] = namespace_;
 
+            if (safeDelete is not null) QueryParams["safeDelete"] = safeDelete;
 
 
 

@@ -193,6 +193,42 @@ namespace AccelByte.Sdk.Api.Csm.Wrapper
             }
         }
 
+        public class ApplyAppConfigV2BuilderCompat : ApplyAppConfigV2.ApplyAppConfigV2AbstractBuilder<ApplyAppConfigV2BuilderCompat>
+        {
+            internal ApplyAppConfigV2BuilderCompat() : base() { }
+
+            internal ApplyAppConfigV2BuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public AccelByte.Sdk.Api.Csm.Model.ApimodelAppItem? Execute(
+                ApimodelApplyAppConfigRequest body,
+                string app,
+                string namespace_
+            )
+            {
+                var response = InternalExecute(
+                    body,
+                    app,
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<AccelByte.Sdk.Api.Csm.Model.ApimodelAppItem?> ExecuteAsync(
+                ApimodelApplyAppConfigRequest body,
+                string app,
+                string namespace_
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    body,
+                    app,
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
+
         public class UpdateAppResourcesV2BuilderCompat : UpdateAppResourcesV2.UpdateAppResourcesV2AbstractBuilder<UpdateAppResourcesV2BuilderCompat>
         {
             internal UpdateAppResourcesV2BuilderCompat() : base() { }
@@ -362,6 +398,14 @@ namespace AccelByte.Sdk.Api.Csm.Wrapper
             get
             {
                 var opBuilder = new UpdateAppV2BuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public ApplyAppConfigV2BuilderCompat ApplyAppConfigV2Op
+        {
+            get
+            {
+                var opBuilder = new ApplyAppConfigV2BuilderCompat(_sdk);
                 return opBuilder;
             }
         }

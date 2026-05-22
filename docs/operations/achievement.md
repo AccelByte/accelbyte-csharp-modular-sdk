@@ -47,6 +47,7 @@
 | Endpoint | Method | ID | Class | Example |
 |---|---|---|---|---|
 | `/achievement/v1/admin/namespaces/{namespace}/users/{userId}/achievements` | GET | AdminListUserAchievements | [AdminListUserAchievements](../../apis/AccelByte.Sdk.Api.Achievement/Operation/UserAchievements/AdminListUserAchievements.cs) | [AdminListUserAchievements](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Achievement/UserAchievements/AdminListUserAchievements.cs) |
+| `/achievement/v1/admin/namespaces/{namespace}/users/{userId}/achievements/batchQuery` | POST | AdminBatchQueryUserAchievements | [AdminBatchQueryUserAchievements](../../apis/AccelByte.Sdk.Api.Achievement/Operation/UserAchievements/AdminBatchQueryUserAchievements.cs) | [AdminBatchQueryUserAchievements](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Achievement/UserAchievements/AdminBatchQueryUserAchievements.cs) |
 | `/achievement/v1/admin/namespaces/{namespace}/users/{userId}/achievements/bulkUnlock` | PUT | AdminBulkUnlockAchievement | [AdminBulkUnlockAchievement](../../apis/AccelByte.Sdk.Api.Achievement/Operation/UserAchievements/AdminBulkUnlockAchievement.cs) | [AdminBulkUnlockAchievement](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Achievement/UserAchievements/AdminBulkUnlockAchievement.cs) |
 | `/achievement/v1/admin/namespaces/{namespace}/users/{userId}/achievements/{achievementCode}/reset` | DELETE | AdminResetAchievement | [AdminResetAchievement](../../apis/AccelByte.Sdk.Api.Achievement/Operation/UserAchievements/AdminResetAchievement.cs) | [AdminResetAchievement](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Achievement/UserAchievements/AdminResetAchievement.cs) |
 | `/achievement/v1/admin/namespaces/{namespace}/users/{userId}/achievements/{achievementCode}/unlock` | PUT | AdminUnlockAchievement | [AdminUnlockAchievement](../../apis/AccelByte.Sdk.Api.Achievement/Operation/UserAchievements/AdminUnlockAchievement.cs) | [AdminUnlockAchievement](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Achievement/UserAchievements/AdminUnlockAchievement.cs) |
@@ -104,6 +105,7 @@
 | `models.AchievementResponse` | [ModelsAchievementResponse](../../apis/AccelByte.Sdk.Api.Achievement/Model/ModelsAchievementResponse.cs) |
 | `models.AchievementUpdateRequest` | [ModelsAchievementUpdateRequest](../../apis/AccelByte.Sdk.Api.Achievement/Model/ModelsAchievementUpdateRequest.cs) |
 | `models.AdditionalInfo` | [ModelsAdditionalInfo](../../apis/AccelByte.Sdk.Api.Achievement/Model/ModelsAdditionalInfo.cs) |
+| `models.BatchQueryUserAchievementRequest` | [ModelsBatchQueryUserAchievementRequest](../../apis/AccelByte.Sdk.Api.Achievement/Model/ModelsBatchQueryUserAchievementRequest.cs) |
 | `models.BulkCreatePSNEventResponse` | [ModelsBulkCreatePSNEventResponse](../../apis/AccelByte.Sdk.Api.Achievement/Model/ModelsBulkCreatePSNEventResponse.cs) |
 | `models.BulkCreatePSNEvents` | [ModelsBulkCreatePSNEvents](../../apis/AccelByte.Sdk.Api.Achievement/Model/ModelsBulkCreatePSNEvents.cs) |
 | `models.BulkUnlockAchievementRequest` | [ModelsBulkUnlockAchievementRequest](../../apis/AccelByte.Sdk.Api.Achievement/Model/ModelsBulkUnlockAchievementRequest.cs) |

@@ -1391,6 +1391,40 @@ namespace AccelByte.Sdk.Api.Platform.Wrapper
             }
         }
 
+        public class AdminSyncTwitchDropsEntitlementBuilderCompat : AdminSyncTwitchDropsEntitlement.AdminSyncTwitchDropsEntitlementAbstractBuilder<AdminSyncTwitchDropsEntitlementBuilderCompat>
+        {
+            internal AdminSyncTwitchDropsEntitlementBuilderCompat() : base() { }
+
+            internal AdminSyncTwitchDropsEntitlementBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public void Execute(
+                TwitchSyncRequest body,
+                string namespace_,
+                string userId
+            )
+            {
+                var response = InternalExecute(
+                    body,
+                    namespace_,
+                    userId
+                );
+                response.ThrowHttpExceptionIfError();
+            }
+            public async Task ExecuteAsync(
+                TwitchSyncRequest body,
+                string namespace_,
+                string userId
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    body,
+                    namespace_,
+                    userId
+                );
+                response.ThrowHttpExceptionIfError();
+            }
+        }
+
         public class GetAppleConfigVersionBuilderCompat : GetAppleConfigVersion.GetAppleConfigVersionAbstractBuilder<GetAppleConfigVersionBuilderCompat>
         {
             internal GetAppleConfigVersionBuilderCompat() : base() { }
@@ -2278,6 +2312,14 @@ namespace AccelByte.Sdk.Api.Platform.Wrapper
             get
             {
                 var opBuilder = new AdminSyncSteamIAPByTransactionBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public AdminSyncTwitchDropsEntitlementBuilderCompat AdminSyncTwitchDropsEntitlementOp
+        {
+            get
+            {
+                var opBuilder = new AdminSyncTwitchDropsEntitlementBuilderCompat(_sdk);
                 return opBuilder;
             }
         }

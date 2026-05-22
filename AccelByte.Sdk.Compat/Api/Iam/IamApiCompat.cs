@@ -15,6 +15,17 @@ namespace AccelByte.Sdk.Api.Iam
     {
         private IAccelByteSdk _Sdk;
 
+        public Wrapper.OAuth20Compat OAuth20
+        {
+            get
+            {
+                if (_OAuth20Compat == null)
+                    _OAuth20Compat = new Wrapper.OAuth20Compat(_Sdk);
+                return _OAuth20Compat;
+            }
+        }
+        private Wrapper.OAuth20Compat? _OAuth20Compat = null;
+
         public Wrapper.BansCompat Bans
         {
             get
@@ -190,17 +201,6 @@ namespace AccelByte.Sdk.Api.Iam
             }
         }
         private Wrapper.OAuth20ExtensionCompat? _OAuth20ExtensionCompat = null;
-
-        public Wrapper.OAuth20Compat OAuth20
-        {
-            get
-            {
-                if (_OAuth20Compat == null)
-                    _OAuth20Compat = new Wrapper.OAuth20Compat(_Sdk);
-                return _OAuth20Compat;
-            }
-        }
-        private Wrapper.OAuth20Compat? _OAuth20Compat = null;
 
         public Wrapper.SSOSAML20Compat SSOSAML20
         {

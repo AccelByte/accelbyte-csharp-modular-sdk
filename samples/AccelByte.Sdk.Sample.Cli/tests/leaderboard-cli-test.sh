@@ -56,16 +56,16 @@ $CLI_EXE \
     --sn leaderboard \
     --op GetLeaderboardConfigurationsAdminV1 \
     --namespace $AB_NAMESPACE \
-    --isArchived 'true' \
+    --isArchived 'false' \
     --isDeleted 'true' \
-    --limit '96' \
-    --offset '8' \
+    --limit '99' \
+    --offset '56' \
     > test.out 2>&1
 eval_tap $? 2 'GetLeaderboardConfigurationsAdminV1' test.out
 
 #- 3 CreateLeaderboardConfigurationAdminV1
 # body param: body
-echo '{"daily": {"resetTime": "LVgnS5Dq"}, "descending": false, "iconURL": "ocIQqk2U", "leaderboardCode": "Rk49Ciyn", "monthly": {"resetDate": 93, "resetTime": "ld6uDzMz"}, "name": "B3KgrDDx", "seasonPeriod": 20, "startTime": "YjWxCNBZ", "statCode": "mX3ZxzQI", "weekly": {"resetDay": 84, "resetTime": "bBLb4976"}}' > $TEMP_JSON_INPUT
+echo '{"daily": {"resetTime": "ucdv1URE"}, "descending": true, "iconURL": "jX3HD6oQ", "leaderboardCode": "GNT7pLju", "monthly": {"resetDate": 71, "resetTime": "Cplx83wU"}, "name": "X03j6rbR", "seasonPeriod": 99, "startTime": "456wevDr", "statCode": "fLm9kkAD", "weekly": {"resetDay": 40, "resetTime": "M6u6CkK1"}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn leaderboard \
     --op CreateLeaderboardConfigurationAdminV1 \
@@ -79,14 +79,14 @@ $CLI_EXE \
     --sn leaderboard \
     --op AdminGetArchivedLeaderboardRankingDataV1Handler \
     --namespace $AB_NAMESPACE \
-    --slug 'A9pTZ1Qj' \
-    --leaderboardCodes 'Zs6hDej0' \
+    --slug 'sjc7r1IZ' \
+    --leaderboardCodes 'jGZNmuxM' \
     > test.out 2>&1
 eval_tap $? 4 'AdminGetArchivedLeaderboardRankingDataV1Handler' test.out
 
 #- 5 CreateArchivedLeaderboardRankingDataV1Handler
 # body param: body
-echo '{"leaderboardCodes": ["h2BrOUvd", "MtmseLu0", "QX6UXT3k"], "limit": 10, "slug": "eNczmTiS"}' > $TEMP_JSON_INPUT
+echo '{"leaderboardCodes": ["CqwNuslD", "HDccVRMs", "uzQIJlmo"], "limit": 71, "slug": "gyOlbUag"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn leaderboard \
     --op CreateArchivedLeaderboardRankingDataV1Handler \
@@ -97,7 +97,7 @@ eval_tap $? 5 'CreateArchivedLeaderboardRankingDataV1Handler' test.out
 
 #- 6 DeleteBulkLeaderboardConfigurationAdminV1
 # body param: body
-echo '{"leaderboardCodes": ["CSnIqB70", "FA066ajL", "kJyp6JFs"]}' > $TEMP_JSON_INPUT
+echo '{"leaderboardCodes": ["vDwNEEXW", "Pis41M5z", "PhRIJzVR"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn leaderboard \
     --op DeleteBulkLeaderboardConfigurationAdminV1 \
@@ -110,18 +110,18 @@ eval_tap $? 6 'DeleteBulkLeaderboardConfigurationAdminV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetLeaderboardConfigurationAdminV1 \
-    --leaderboardCode 'kjaZkPNZ' \
+    --leaderboardCode 'V7JQQetM' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 7 'GetLeaderboardConfigurationAdminV1' test.out
 
 #- 8 UpdateLeaderboardConfigurationAdminV1
 # body param: body
-echo '{"daily": {"resetTime": "omNjJJEO"}, "descending": true, "iconURL": "Tq7p1K6h", "monthly": {"resetDate": 80, "resetTime": "DVqtAzKw"}, "name": "KEwlDvyq", "seasonPeriod": 34, "startTime": "mxpNAarL", "statCode": "fK4PqRsk", "weekly": {"resetDay": 20, "resetTime": "00KNUsHK"}}' > $TEMP_JSON_INPUT
+echo '{"daily": {"resetTime": "wv9q87sb"}, "descending": true, "iconURL": "9SGMS5tp", "monthly": {"resetDate": 16, "resetTime": "xAZRoBMQ"}, "name": "C9EkUOjV", "seasonPeriod": 68, "startTime": "uypcCEJS", "statCode": "1LXGpK5n", "weekly": {"resetDay": 16, "resetTime": "3eXS7j8L"}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn leaderboard \
     --op UpdateLeaderboardConfigurationAdminV1 \
-    --leaderboardCode 'tVPLMG2A' \
+    --leaderboardCode 'S9DEc60Y' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -131,7 +131,7 @@ eval_tap $? 8 'UpdateLeaderboardConfigurationAdminV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op DeleteLeaderboardConfigurationAdminV1 \
-    --leaderboardCode 'YmDh7UAZ' \
+    --leaderboardCode 'mFtJ3oBt' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 9 'DeleteLeaderboardConfigurationAdminV1' test.out
@@ -140,10 +140,10 @@ eval_tap $? 9 'DeleteLeaderboardConfigurationAdminV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetAllTimeLeaderboardRankingAdminV1 \
-    --leaderboardCode '4nHrY3bq' \
+    --leaderboardCode 'S9XGkaZr' \
     --namespace $AB_NAMESPACE \
-    --limit '39' \
-    --offset '40' \
+    --limit '34' \
+    --offset '33' \
     > test.out 2>&1
 eval_tap $? 10 'GetAllTimeLeaderboardRankingAdminV1' test.out
 
@@ -151,7 +151,7 @@ eval_tap $? 10 'GetAllTimeLeaderboardRankingAdminV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op HardDeleteLeaderboardAdminV1 \
-    --leaderboardCode '5CId4iyx' \
+    --leaderboardCode 'LEjAybOc' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 11 'HardDeleteLeaderboardAdminV1' test.out
@@ -160,11 +160,11 @@ eval_tap $? 11 'HardDeleteLeaderboardAdminV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetCurrentMonthLeaderboardRankingAdminV1 \
-    --leaderboardCode '5K37oIVu' \
+    --leaderboardCode '7i2hDuNm' \
     --namespace $AB_NAMESPACE \
     --limit '8' \
-    --offset '75' \
-    --previousVersion '38' \
+    --offset '17' \
+    --previousVersion '25' \
     > test.out 2>&1
 eval_tap $? 12 'GetCurrentMonthLeaderboardRankingAdminV1' test.out
 
@@ -172,7 +172,7 @@ eval_tap $? 12 'GetCurrentMonthLeaderboardRankingAdminV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op DeleteUserRankingByLeaderboardCodeAdminV1 \
-    --leaderboardCode 'hXEh19nq' \
+    --leaderboardCode 'dxhdih3q' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 13 'DeleteUserRankingByLeaderboardCodeAdminV1' test.out
@@ -181,11 +181,11 @@ eval_tap $? 13 'DeleteUserRankingByLeaderboardCodeAdminV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetCurrentSeasonLeaderboardRankingAdminV1 \
-    --leaderboardCode 'PDJXW8Hb' \
+    --leaderboardCode 'AGBZO3O4' \
     --namespace $AB_NAMESPACE \
-    --limit '30' \
-    --offset '36' \
-    --previousVersion '76' \
+    --limit '9' \
+    --offset '23' \
+    --previousVersion '51' \
     > test.out 2>&1
 eval_tap $? 14 'GetCurrentSeasonLeaderboardRankingAdminV1' test.out
 
@@ -193,11 +193,11 @@ eval_tap $? 14 'GetCurrentSeasonLeaderboardRankingAdminV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetTodayLeaderboardRankingAdminV1 \
-    --leaderboardCode '3y64t7Pg' \
+    --leaderboardCode 'FXqF9bvD' \
     --namespace $AB_NAMESPACE \
-    --limit '29' \
-    --offset '78' \
-    --previousVersion '86' \
+    --limit '77' \
+    --offset '42' \
+    --previousVersion '2' \
     > test.out 2>&1
 eval_tap $? 15 'GetTodayLeaderboardRankingAdminV1' test.out
 
@@ -205,22 +205,22 @@ eval_tap $? 15 'GetTodayLeaderboardRankingAdminV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetUserRankingAdminV1 \
-    --leaderboardCode 'ECyrGu5i' \
+    --leaderboardCode 'wT3ATW3v' \
     --namespace $AB_NAMESPACE \
-    --userId '5Np9tESD' \
-    --previousVersion '31' \
+    --userId 'lWE2mCf5' \
+    --previousVersion '79' \
     > test.out 2>&1
 eval_tap $? 16 'GetUserRankingAdminV1' test.out
 
 #- 17 UpdateUserPointAdminV1
 # body param: body
-echo '{"inc": 0.9525084325635774, "latestValue": 0.7572265813642319}' > $TEMP_JSON_INPUT
+echo '{"inc": 0.40978617518602944, "latestValue": 0.7749564436484809}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn leaderboard \
     --op UpdateUserPointAdminV1 \
-    --leaderboardCode 'TgeOu5Mt' \
+    --leaderboardCode 'qnZUI7JH' \
     --namespace $AB_NAMESPACE \
-    --userId 'LKV6nuaD' \
+    --userId 'j5iuMkQB' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 17 'UpdateUserPointAdminV1' test.out
@@ -229,9 +229,9 @@ eval_tap $? 17 'UpdateUserPointAdminV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op DeleteUserRankingAdminV1 \
-    --leaderboardCode 'kp842Yzz' \
+    --leaderboardCode 'BoX9ByjC' \
     --namespace $AB_NAMESPACE \
-    --userId 'yo6RfIOO' \
+    --userId 'sDIneGkL' \
     > test.out 2>&1
 eval_tap $? 18 'DeleteUserRankingAdminV1' test.out
 
@@ -239,11 +239,11 @@ eval_tap $? 18 'DeleteUserRankingAdminV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetCurrentWeekLeaderboardRankingAdminV1 \
-    --leaderboardCode '9n38hXiv' \
+    --leaderboardCode 'ZrnJzLss' \
     --namespace $AB_NAMESPACE \
-    --limit '20' \
-    --offset '43' \
-    --previousVersion '28' \
+    --limit '71' \
+    --offset '51' \
+    --previousVersion '52' \
     > test.out 2>&1
 eval_tap $? 19 'GetCurrentWeekLeaderboardRankingAdminV1' test.out
 
@@ -252,8 +252,8 @@ $CLI_EXE \
     --sn leaderboard \
     --op DeleteUserRankingsAdminV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'sSpay9jd' \
-    --leaderboardCode '["NQLvDgka", "nAQVhTza", "gmJyzT1b"]' \
+    --userId 'WUGb0nK4' \
+    --leaderboardCode '["8OpLRI31", "djrXT4Cl", "Uh6YijLA"]' \
     > test.out 2>&1
 eval_tap $? 20 'DeleteUserRankingsAdminV1' test.out
 
@@ -262,7 +262,7 @@ $CLI_EXE \
     --sn leaderboard \
     --op AdminAnonymizeUserLeaderboardAdminV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'gffANzD8' \
+    --userId '3w921Gow' \
     > test.out 2>&1
 eval_tap $? 21 'AdminAnonymizeUserLeaderboardAdminV1' test.out
 
@@ -271,10 +271,10 @@ $CLI_EXE \
     --sn leaderboard \
     --op GetUserLeaderboardRankingsAdminV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'GkKDcjdO' \
-    --limit '67' \
-    --offset '65' \
-    --previousVersion '44' \
+    --userId 'vyTebSEg' \
+    --limit '41' \
+    --offset '83' \
+    --previousVersion '16' \
     > test.out 2>&1
 eval_tap $? 22 'GetUserLeaderboardRankingsAdminV1' test.out
 
@@ -283,16 +283,16 @@ $CLI_EXE \
     --sn leaderboard \
     --op GetLeaderboardConfigurationsPublicV1 \
     --namespace $AB_NAMESPACE \
-    --isArchived 'false' \
-    --isDeleted 'false' \
-    --limit '78' \
-    --offset '66' \
+    --isArchived 'true' \
+    --isDeleted 'true' \
+    --limit '21' \
+    --offset '61' \
     > test.out 2>&1
 eval_tap $? 23 'GetLeaderboardConfigurationsPublicV1' test.out
 
 #- 24 CreateLeaderboardConfigurationPublicV1
 # body param: body
-echo '{"daily": {"resetTime": "OcxvQKIa"}, "descending": true, "iconURL": "GXfiVufu", "leaderboardCode": "o7YJtRgH", "monthly": {"resetDate": 16, "resetTime": "ChhDY10x"}, "name": "HY2W65cw", "seasonPeriod": 50, "startTime": "0cxRl5Md", "statCode": "GaaOxZG9", "weekly": {"resetDay": 80, "resetTime": "x9iw1Ux3"}}' > $TEMP_JSON_INPUT
+echo '{"daily": {"resetTime": "QP94ItC6"}, "descending": false, "iconURL": "P0lMubSh", "leaderboardCode": "qYyl6ofx", "monthly": {"resetDate": 62, "resetTime": "raE8eU6d"}, "name": "RVzan1XN", "seasonPeriod": 85, "startTime": "1sIQAoWL", "statCode": "Ow49JcHW", "weekly": {"resetDay": 97, "resetTime": "Bqkx0uJQ"}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn leaderboard \
     --op CreateLeaderboardConfigurationPublicV1 \
@@ -305,10 +305,10 @@ eval_tap $? 24 'CreateLeaderboardConfigurationPublicV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetAllTimeLeaderboardRankingPublicV1 \
-    --leaderboardCode 'CDcycSd7' \
+    --leaderboardCode 'y6rONwUk' \
     --namespace $AB_NAMESPACE \
-    --limit '88' \
-    --offset '49' \
+    --limit '48' \
+    --offset '98' \
     > test.out 2>&1
 eval_tap $? 25 'GetAllTimeLeaderboardRankingPublicV1' test.out
 
@@ -316,10 +316,10 @@ eval_tap $? 25 'GetAllTimeLeaderboardRankingPublicV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetArchivedLeaderboardRankingDataV1Handler \
-    --leaderboardCode 'DLtBEZwy' \
+    --leaderboardCode '90QbqZwW' \
     --namespace $AB_NAMESPACE \
-    --slug 'bypu2gJK' \
-    --leaderboardCodes 'BGxzoHuw' \
+    --slug 'qkQNOcSV' \
+    --leaderboardCodes '6mszNYxd' \
     > test.out 2>&1
 eval_tap $? 26 'GetArchivedLeaderboardRankingDataV1Handler' test.out
 
@@ -327,11 +327,11 @@ eval_tap $? 26 'GetArchivedLeaderboardRankingDataV1Handler' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetCurrentMonthLeaderboardRankingPublicV1 \
-    --leaderboardCode 'CHf6dndu' \
+    --leaderboardCode 'CvJNFAX8' \
     --namespace $AB_NAMESPACE \
-    --limit '81' \
-    --offset '95' \
-    --previousVersion '13' \
+    --limit '44' \
+    --offset '76' \
+    --previousVersion '99' \
     > test.out 2>&1
 eval_tap $? 27 'GetCurrentMonthLeaderboardRankingPublicV1' test.out
 
@@ -339,11 +339,11 @@ eval_tap $? 27 'GetCurrentMonthLeaderboardRankingPublicV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetCurrentSeasonLeaderboardRankingPublicV1 \
-    --leaderboardCode 'uFwPfS5o' \
+    --leaderboardCode 'j0p2cqjw' \
     --namespace $AB_NAMESPACE \
-    --limit '0' \
-    --offset '40' \
-    --previousVersion '96' \
+    --limit '42' \
+    --offset '69' \
+    --previousVersion '20' \
     > test.out 2>&1
 eval_tap $? 28 'GetCurrentSeasonLeaderboardRankingPublicV1' test.out
 
@@ -351,11 +351,11 @@ eval_tap $? 28 'GetCurrentSeasonLeaderboardRankingPublicV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetTodayLeaderboardRankingPublicV1 \
-    --leaderboardCode '60mxcW38' \
+    --leaderboardCode 'OBUZkymc' \
     --namespace $AB_NAMESPACE \
-    --limit '36' \
-    --offset '95' \
-    --previousVersion '85' \
+    --limit '78' \
+    --offset '98' \
+    --previousVersion '45' \
     > test.out 2>&1
 eval_tap $? 29 'GetTodayLeaderboardRankingPublicV1' test.out
 
@@ -363,10 +363,10 @@ eval_tap $? 29 'GetTodayLeaderboardRankingPublicV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetUserRankingPublicV1 \
-    --leaderboardCode '311cMSK0' \
+    --leaderboardCode 'YqYuEq0B' \
     --namespace $AB_NAMESPACE \
-    --userId 'QwyFex2Z' \
-    --previousVersion '77' \
+    --userId 'bWzO3VY9' \
+    --previousVersion '90' \
     > test.out 2>&1
 eval_tap $? 30 'GetUserRankingPublicV1' test.out
 
@@ -374,9 +374,9 @@ eval_tap $? 30 'GetUserRankingPublicV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op DeleteUserRankingPublicV1 \
-    --leaderboardCode 'IYMe2pVy' \
+    --leaderboardCode 'YM62YcVR' \
     --namespace $AB_NAMESPACE \
-    --userId 'UYefkSAN' \
+    --userId 'MP79rLZV' \
     > test.out 2>&1
 eval_tap $? 31 'DeleteUserRankingPublicV1' test.out
 
@@ -384,11 +384,11 @@ eval_tap $? 31 'DeleteUserRankingPublicV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetCurrentWeekLeaderboardRankingPublicV1 \
-    --leaderboardCode 'j6EiaZzE' \
+    --leaderboardCode 'vHvLCjgL' \
     --namespace $AB_NAMESPACE \
-    --limit '87' \
-    --offset '46' \
-    --previousVersion '77' \
+    --limit '31' \
+    --offset '55' \
+    --previousVersion '35' \
     > test.out 2>&1
 eval_tap $? 32 'GetCurrentWeekLeaderboardRankingPublicV1' test.out
 
@@ -396,10 +396,10 @@ eval_tap $? 32 'GetCurrentWeekLeaderboardRankingPublicV1' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetHiddenUsersV2 \
-    --leaderboardCode 'TLUO6Ibi' \
+    --leaderboardCode 'nsmtkkrh' \
     --namespace $AB_NAMESPACE \
-    --limit '25' \
-    --offset '68' \
+    --limit '93' \
+    --offset '6' \
     > test.out 2>&1
 eval_tap $? 33 'GetHiddenUsersV2' test.out
 
@@ -407,9 +407,9 @@ eval_tap $? 33 'GetHiddenUsersV2' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetUserVisibilityStatusV2 \
-    --leaderboardCode '7l0LYX4K' \
+    --leaderboardCode 'oLn6Vidw' \
     --namespace $AB_NAMESPACE \
-    --userId 'gYG7gA9b' \
+    --userId 'eCpDGXt7' \
     > test.out 2>&1
 eval_tap $? 34 'GetUserVisibilityStatusV2' test.out
 
@@ -419,21 +419,21 @@ echo '{"visibility": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn leaderboard \
     --op SetUserLeaderboardVisibilityStatusV2 \
-    --leaderboardCode 'LJ6EGiZ8' \
+    --leaderboardCode 'xuMWkOi4' \
     --namespace $AB_NAMESPACE \
-    --userId 'OkCbRT4x' \
+    --userId 'xS0fZsOH' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 35 'SetUserLeaderboardVisibilityStatusV2' test.out
 
 #- 36 SetUserVisibilityStatusV2
 # body param: body
-echo '{"visibility": false}' > $TEMP_JSON_INPUT
+echo '{"visibility": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn leaderboard \
     --op SetUserVisibilityStatusV2 \
     --namespace $AB_NAMESPACE \
-    --userId 'ZVc4ozzi' \
+    --userId 'k14CATmO' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 36 'SetUserVisibilityStatusV2' test.out
@@ -443,8 +443,8 @@ $CLI_EXE \
     --sn leaderboard \
     --op GetLeaderboardConfigurationsPublicV2 \
     --namespace $AB_NAMESPACE \
-    --limit '83' \
-    --offset '44' \
+    --limit '28' \
+    --offset '97' \
     > test.out 2>&1
 eval_tap $? 37 'GetLeaderboardConfigurationsPublicV2' test.out
 
@@ -452,10 +452,10 @@ eval_tap $? 37 'GetLeaderboardConfigurationsPublicV2' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetAllTimeLeaderboardRankingPublicV2 \
-    --leaderboardCode 'muB8bh7n' \
+    --leaderboardCode 'stUvaOxc' \
     --namespace $AB_NAMESPACE \
-    --limit '100' \
-    --offset '87' \
+    --limit '80' \
+    --offset '22' \
     > test.out 2>&1
 eval_tap $? 38 'GetAllTimeLeaderboardRankingPublicV2' test.out
 
@@ -464,15 +464,15 @@ $CLI_EXE \
     --sn leaderboard \
     --op GetLeaderboardConfigurationsAdminV3 \
     --namespace $AB_NAMESPACE \
-    --isDeleted 'true' \
-    --limit '25' \
-    --offset '17' \
+    --isDeleted 'false' \
+    --limit '54' \
+    --offset '58' \
     > test.out 2>&1
 eval_tap $? 39 'GetLeaderboardConfigurationsAdminV3' test.out
 
 #- 40 CreateLeaderboardConfigurationAdminV3
 # body param: body
-echo '{"allTime": false, "cycleIds": ["sr9tMjMe", "8phxWMnQ", "dceSmdbG"], "descending": false, "description": "FRNtYo1N", "iconURL": "dehQ3MVF", "leaderboardCode": "pzlYzpMl", "name": "ebBRWess", "statCode": "qK8S9qvy"}' > $TEMP_JSON_INPUT
+echo '{"allTime": true, "cycleIds": ["l3XwHCrl", "I5rG1587", "dPkxsXly"], "descending": false, "description": "oHYO8trk", "iconURL": "0hsf1wNe", "leaderboardCode": "vJJQ04nn", "name": "DXYNuYZE", "statCode": "aG84oyeb"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn leaderboard \
     --op CreateLeaderboardConfigurationAdminV3 \
@@ -483,7 +483,7 @@ eval_tap $? 40 'CreateLeaderboardConfigurationAdminV3' test.out
 
 #- 41 DeleteBulkLeaderboardConfigurationAdminV3
 # body param: body
-echo '{"leaderboardCodes": ["pWgQUNOt", "mGkLoJub", "SYlfYX03"]}' > $TEMP_JSON_INPUT
+echo '{"leaderboardCodes": ["rlpY1goO", "QbSGJ0E2", "n3MY1M1u"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn leaderboard \
     --op DeleteBulkLeaderboardConfigurationAdminV3 \
@@ -496,18 +496,18 @@ eval_tap $? 41 'DeleteBulkLeaderboardConfigurationAdminV3' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetLeaderboardConfigurationAdminV3 \
-    --leaderboardCode 'fxHcogLq' \
+    --leaderboardCode 'BETQlpZD' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 42 'GetLeaderboardConfigurationAdminV3' test.out
 
 #- 43 UpdateLeaderboardConfigurationAdminV3
 # body param: body
-echo '{"allTime": false, "cycleIds": ["nPWOXNTg", "RLUfm7DQ", "GiPnwPhh"], "descending": false, "description": "2sv3eB8S", "iconURL": "bko88DtM", "name": "WvJbrCev"}' > $TEMP_JSON_INPUT
+echo '{"allTime": false, "cycleIds": ["yH1X7xeC", "7mf0p7cf", "WjoPPraA"], "descending": true, "description": "ouG8Xp2V", "iconURL": "ogs6KXPQ", "name": "kZENWpfy"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn leaderboard \
     --op UpdateLeaderboardConfigurationAdminV3 \
-    --leaderboardCode 'wpxBR6Qg' \
+    --leaderboardCode 'KxW0fCW0' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -517,7 +517,7 @@ eval_tap $? 43 'UpdateLeaderboardConfigurationAdminV3' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op DeleteLeaderboardConfigurationAdminV3 \
-    --leaderboardCode 'zSuLrUdJ' \
+    --leaderboardCode 'VF0OdGd4' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 44 'DeleteLeaderboardConfigurationAdminV3' test.out
@@ -526,10 +526,10 @@ eval_tap $? 44 'DeleteLeaderboardConfigurationAdminV3' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetAllTimeLeaderboardRankingAdminV3 \
-    --leaderboardCode 'dZNI85Sj' \
+    --leaderboardCode 't9WTupWe' \
     --namespace $AB_NAMESPACE \
-    --limit '65' \
-    --offset '11' \
+    --limit '52' \
+    --offset '58' \
     > test.out 2>&1
 eval_tap $? 45 'GetAllTimeLeaderboardRankingAdminV3' test.out
 
@@ -537,12 +537,12 @@ eval_tap $? 45 'GetAllTimeLeaderboardRankingAdminV3' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetCurrentCycleLeaderboardRankingAdminV3 \
-    --cycleId 'cCBNGrqw' \
-    --leaderboardCode 'a3ZVitWu' \
+    --cycleId 'c9bSkdj7' \
+    --leaderboardCode 'wQJPgPTh' \
     --namespace $AB_NAMESPACE \
-    --limit '70' \
-    --offset '13' \
-    --previousVersion '82' \
+    --limit '90' \
+    --offset '56' \
+    --previousVersion '50' \
     > test.out 2>&1
 eval_tap $? 46 'GetCurrentCycleLeaderboardRankingAdminV3' test.out
 
@@ -550,8 +550,8 @@ eval_tap $? 46 'GetCurrentCycleLeaderboardRankingAdminV3' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op DeleteAllUserRankingByCycleIdAdminV3 \
-    --cycleId 'C0DFTpbY' \
-    --leaderboardCode '4t37IoCJ' \
+    --cycleId 'rYqa5eAL' \
+    --leaderboardCode '3CvHZZ3X' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 47 'DeleteAllUserRankingByCycleIdAdminV3' test.out
@@ -560,10 +560,10 @@ eval_tap $? 47 'DeleteAllUserRankingByCycleIdAdminV3' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op DeleteUserRankingByCycleIdAdminV3 \
-    --cycleId 'M1hZCkta' \
-    --leaderboardCode '9ZlzHRPO' \
+    --cycleId 'Lv6W5SO0' \
+    --leaderboardCode 'urIdASw2' \
     --namespace $AB_NAMESPACE \
-    --userId 'DoiM3UDy' \
+    --userId 'N8YQBED2' \
     > test.out 2>&1
 eval_tap $? 48 'DeleteUserRankingByCycleIdAdminV3' test.out
 
@@ -571,7 +571,7 @@ eval_tap $? 48 'DeleteUserRankingByCycleIdAdminV3' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op HardDeleteLeaderboardAdminV3 \
-    --leaderboardCode 'ljRMFNz6' \
+    --leaderboardCode 'gy0k93vx' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 49 'HardDeleteLeaderboardAdminV3' test.out
@@ -580,7 +580,7 @@ eval_tap $? 49 'HardDeleteLeaderboardAdminV3' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op DeleteUserRankingByLeaderboardCodeAdminV3 \
-    --leaderboardCode 'kfXZdfpD' \
+    --leaderboardCode 'szsNYYVf' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 50 'DeleteUserRankingByLeaderboardCodeAdminV3' test.out
@@ -589,10 +589,10 @@ eval_tap $? 50 'DeleteUserRankingByLeaderboardCodeAdminV3' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetHiddenUsersV3 \
-    --leaderboardCode 'giizy17L' \
+    --leaderboardCode 'OV5mhwKU' \
     --namespace $AB_NAMESPACE \
-    --limit '79' \
-    --offset '76' \
+    --limit '34' \
+    --offset '90' \
     > test.out 2>&1
 eval_tap $? 51 'GetHiddenUsersV3' test.out
 
@@ -600,10 +600,10 @@ eval_tap $? 51 'GetHiddenUsersV3' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetUserRankingAdminV3 \
-    --leaderboardCode 'OKDY6FlU' \
+    --leaderboardCode 'ZHdsmQKt' \
     --namespace $AB_NAMESPACE \
-    --userId '9kR6Wk7p' \
-    --previousVersion '89' \
+    --userId 'mxe4qkYg' \
+    --previousVersion '37' \
     > test.out 2>&1
 eval_tap $? 52 'GetUserRankingAdminV3' test.out
 
@@ -611,9 +611,9 @@ eval_tap $? 52 'GetUserRankingAdminV3' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op DeleteUserRankingAdminV3 \
-    --leaderboardCode 'iUQxQ8Zi' \
+    --leaderboardCode 'DougoZVM' \
     --namespace $AB_NAMESPACE \
-    --userId 'K3xLkeZs' \
+    --userId 'WCIy1DT7' \
     > test.out 2>&1
 eval_tap $? 53 'DeleteUserRankingAdminV3' test.out
 
@@ -621,21 +621,21 @@ eval_tap $? 53 'DeleteUserRankingAdminV3' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetUserVisibilityStatusV3 \
-    --leaderboardCode '13xAgeM0' \
+    --leaderboardCode 'K9mwudn2' \
     --namespace $AB_NAMESPACE \
-    --userId 'Q611yQcQ' \
+    --userId '1KNX4Iyq' \
     > test.out 2>&1
 eval_tap $? 54 'GetUserVisibilityStatusV3' test.out
 
 #- 55 SetUserLeaderboardVisibilityV3
 # body param: body
-echo '{"visibility": true}' > $TEMP_JSON_INPUT
+echo '{"visibility": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn leaderboard \
     --op SetUserLeaderboardVisibilityV3 \
-    --leaderboardCode 'qRaERvvO' \
+    --leaderboardCode 'tb1Cbmf0' \
     --namespace $AB_NAMESPACE \
-    --userId 'bUdP2lyh' \
+    --userId 'yloB5aLc' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 55 'SetUserLeaderboardVisibilityV3' test.out
@@ -645,8 +645,8 @@ $CLI_EXE \
     --sn leaderboard \
     --op DeleteUserRankingsAdminV3 \
     --namespace $AB_NAMESPACE \
-    --userId 'yGBAy5Hx' \
-    --leaderboardCode '["nxDlZ0rb", "ILo8RcXP", "ogCNtRGM"]' \
+    --userId 'M8LIwWFU' \
+    --leaderboardCode '["g8u1JJE9", "v1ZYDiTY", "JsNZhGP6"]' \
     > test.out 2>&1
 eval_tap $? 56 'DeleteUserRankingsAdminV3' test.out
 
@@ -655,10 +655,10 @@ $CLI_EXE \
     --sn leaderboard \
     --op GetUserLeaderboardRankingsAdminV3 \
     --namespace $AB_NAMESPACE \
-    --userId '5KbEKhHp' \
-    --limit '94' \
-    --offset '93' \
-    --previousVersion '53' \
+    --userId 'WjZNLrsw' \
+    --limit '15' \
+    --offset '42' \
+    --previousVersion '16' \
     > test.out 2>&1
 eval_tap $? 57 'GetUserLeaderboardRankingsAdminV3' test.out
 
@@ -669,7 +669,7 @@ $CLI_EXE \
     --sn leaderboard \
     --op SetUserVisibilityV3 \
     --namespace $AB_NAMESPACE \
-    --userId '3biVnKuC' \
+    --userId 'Ik03F60E' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 58 'SetUserVisibilityV3' test.out
@@ -679,9 +679,9 @@ $CLI_EXE \
     --sn leaderboard \
     --op GetLeaderboardConfigurationsPublicV3 \
     --namespace $AB_NAMESPACE \
-    --isDeleted 'true' \
-    --limit '51' \
-    --offset '49' \
+    --isDeleted 'false' \
+    --limit '89' \
+    --offset '74' \
     > test.out 2>&1
 eval_tap $? 59 'GetLeaderboardConfigurationsPublicV3' test.out
 
@@ -689,7 +689,7 @@ eval_tap $? 59 'GetLeaderboardConfigurationsPublicV3' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetLeaderboardConfigurationPublicV3 \
-    --leaderboardCode 'SkVXsmk8' \
+    --leaderboardCode 'fwjYZjrc' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 60 'GetLeaderboardConfigurationPublicV3' test.out
@@ -698,10 +698,10 @@ eval_tap $? 60 'GetLeaderboardConfigurationPublicV3' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetAllTimeLeaderboardRankingPublicV3 \
-    --leaderboardCode 'ir3aPwd8' \
+    --leaderboardCode 'UdCZdmg4' \
     --namespace $AB_NAMESPACE \
-    --limit '42' \
-    --offset '68' \
+    --limit '93' \
+    --offset '39' \
     > test.out 2>&1
 eval_tap $? 61 'GetAllTimeLeaderboardRankingPublicV3' test.out
 
@@ -709,24 +709,24 @@ eval_tap $? 61 'GetAllTimeLeaderboardRankingPublicV3' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetCurrentCycleLeaderboardRankingPublicV3 \
-    --cycleId 'PUzVvBo1' \
-    --leaderboardCode 'n1n226hQ' \
+    --cycleId 'C3UnfS7k' \
+    --leaderboardCode 'gXmXWiHz' \
     --namespace $AB_NAMESPACE \
-    --limit '14' \
-    --offset '27' \
-    --previousVersion '49' \
+    --limit '45' \
+    --offset '9' \
+    --previousVersion '87' \
     > test.out 2>&1
 eval_tap $? 62 'GetCurrentCycleLeaderboardRankingPublicV3' test.out
 
 #- 63 BulkGetUsersRankingPublicV3
 # body param: body
-echo '{"userIds": ["d64oKdqS", "e0fvl5xN", "dO1ydX3L"]}' > $TEMP_JSON_INPUT
+echo '{"userIds": ["beI1RunJ", "bhrf4FXq", "8GIKncnX"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn leaderboard \
     --op BulkGetUsersRankingPublicV3 \
-    --leaderboardCode 'KHYzXPQF' \
+    --leaderboardCode 'n2ptcCYV' \
     --namespace $AB_NAMESPACE \
-    --previousVersion '29' \
+    --previousVersion '96' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 63 'BulkGetUsersRankingPublicV3' test.out
@@ -735,10 +735,10 @@ eval_tap $? 63 'BulkGetUsersRankingPublicV3' test.out
 $CLI_EXE \
     --sn leaderboard \
     --op GetUserRankingPublicV3 \
-    --leaderboardCode 'PQObrcWf' \
+    --leaderboardCode '42Id3ogb' \
     --namespace $AB_NAMESPACE \
-    --userId 'IkYwT0aO' \
-    --previousVersion '65' \
+    --userId 'TB9MGMw6' \
+    --previousVersion '73' \
     > test.out 2>&1
 eval_tap $? 64 'GetUserRankingPublicV3' test.out
 

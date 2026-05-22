@@ -23,8 +23,10 @@ namespace AccelByte.Sdk.Api.Iam.Operation
     /// <summary>
     /// AdminResetInputValidations
     ///
-    /// This endpoint is used to reset input validation to the default input validation configurations
+    /// Resets input validation to the default input validation configurations.
+    /// **Substitute endpoint:** /iam/v3/admin/namespaces/{namespace}/inputValidations/{field}[DELETE]
     /// </summary>
+    [Obsolete(DiagnosticId = "ab_deprecated_operation")]
     public class AdminResetInputValidations : AccelByte.Sdk.Core.Operation
     {
         #region Builder Part
@@ -72,6 +74,7 @@ namespace AccelByte.Sdk.Api.Iam.Operation
                 return op;
             }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             protected AdminResetInputValidations.Response InternalExecute(
                 string field
             )
@@ -114,6 +117,7 @@ namespace AccelByte.Sdk.Api.Iam.Operation
 
             public AdminResetInputValidationsBuilder(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public AdminResetInputValidations.Response Execute(
                 string field
             )

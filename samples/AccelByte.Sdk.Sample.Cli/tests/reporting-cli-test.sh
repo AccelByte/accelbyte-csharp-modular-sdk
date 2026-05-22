@@ -60,7 +60,7 @@ eval_tap $? 2 'AdminFindActionList' test.out
 
 #- 3 AdminCreateModAction
 # body param: body
-echo '{"actionId": "yaZkYa0W", "actionName": "UUDRO7iH", "eventName": "OGAxaXaM"}' > $TEMP_JSON_INPUT
+echo '{"actionId": "KymwkcMw", "actionName": "VdaI2H7h", "eventName": "elAcQIPb"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn reporting \
     --op AdminCreateModAction \
@@ -72,14 +72,14 @@ eval_tap $? 3 'AdminCreateModAction' test.out
 $CLI_EXE \
     --sn reporting \
     --op AdminFindExtensionCategoryList \
-    --order 'asc' \
-    --sortBy 'extensionCategory' \
+    --order 'descending' \
+    --sortBy 'extensionCategoryName' \
     > test.out 2>&1
 eval_tap $? 4 'AdminFindExtensionCategoryList' test.out
 
 #- 5 AdminCreateExtensionCategory
 # body param: body
-echo '{"extensionCategory": "WBaDCvcA", "extensionCategoryName": "2q2OZHeR", "serviceSource": "KywaPQPX"}' > $TEMP_JSON_INPUT
+echo '{"extensionCategory": "BAz7fzTH", "extensionCategoryName": "LuFhylM7", "serviceSource": "eKv7aaaq"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn reporting \
     --op AdminCreateExtensionCategory \
@@ -92,13 +92,13 @@ $CLI_EXE \
     --sn reporting \
     --op Get \
     --namespace $AB_NAMESPACE \
-    --category 'all' \
+    --category 'extension' \
     > test.out 2>&1
 eval_tap $? 6 'Get' test.out
 
 #- 7 Upsert
 # body param: body
-echo '{"categoryLimits": [{"extensionCategory": "GCEq8l13", "maxReportPerTicket": 75, "name": "XrLQiBPN"}, {"extensionCategory": "creyuO5U", "maxReportPerTicket": 94, "name": "NDncLlEx"}, {"extensionCategory": "NVRQkUp9", "maxReportPerTicket": 68, "name": "mvLJIyb0"}], "timeInterval": 44, "userMaxReportPerTimeInterval": 25}' > $TEMP_JSON_INPUT
+echo '{"categoryLimits": [{"extensionCategory": "katt1iWP", "maxReportPerTicket": 43, "name": "axRFdWmI"}, {"extensionCategory": "9qJUlvhF", "maxReportPerTicket": 47, "name": "cuAhM76j"}, {"extensionCategory": "TXPPYNFm", "maxReportPerTicket": 70, "name": "dVmVkHLA"}], "timeInterval": 70, "userMaxReportPerTimeInterval": 17}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn reporting \
     --op Upsert \
@@ -112,14 +112,14 @@ $CLI_EXE \
     --sn reporting \
     --op AdminListReasonGroups \
     --namespace $AB_NAMESPACE \
-    --limit '81' \
-    --offset '85' \
+    --limit '34' \
+    --offset '22' \
     > test.out 2>&1
 eval_tap $? 8 'AdminListReasonGroups' test.out
 
 #- 9 CreateReasonGroup
 # body param: body
-echo '{"reasonIds": ["gDNWe5lf", "ciQ7KRtM", "9mxd5cCo"], "title": "OrIfhG2K"}' > $TEMP_JSON_INPUT
+echo '{"reasonIds": ["E5VEU2f3", "QZMUS5OC", "l1Unurgf"], "title": "zKizeEoP"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn reporting \
     --op CreateReasonGroup \
@@ -132,7 +132,7 @@ eval_tap $? 9 'CreateReasonGroup' test.out
 $CLI_EXE \
     --sn reporting \
     --op GetReasonGroup \
-    --groupId 'IyiqtzcS' \
+    --groupId 'b4Qf2XtR' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 10 'GetReasonGroup' test.out
@@ -141,18 +141,18 @@ eval_tap $? 10 'GetReasonGroup' test.out
 $CLI_EXE \
     --sn reporting \
     --op DeleteReasonGroup \
-    --groupId 'Uug8C516' \
+    --groupId 'iiOar2UI' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 11 'DeleteReasonGroup' test.out
 
 #- 12 UpdateReasonGroup
 # body param: body
-echo '{"reasonIds": ["KG7n0Rct", "x0vVCQbf", "ZuxVBmnj"], "title": "Ammqc7aS"}' > $TEMP_JSON_INPUT
+echo '{"reasonIds": ["B87Ti2X8", "sD5su8tF", "c7YIdOs5"], "title": "KwsoGvWi"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn reporting \
     --op UpdateReasonGroup \
-    --groupId 'qAXi9jsB' \
+    --groupId 'qJvWKQmr' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -163,16 +163,16 @@ $CLI_EXE \
     --sn reporting \
     --op AdminGetReasons \
     --namespace $AB_NAMESPACE \
-    --group 'dvc5l7c9' \
-    --limit '24' \
-    --offset '37' \
-    --title 'Mc4VNGaL' \
+    --group 'GBY0gUOF' \
+    --limit '44' \
+    --offset '95' \
+    --title 'IJ4hFue8' \
     > test.out 2>&1
 eval_tap $? 13 'AdminGetReasons' test.out
 
 #- 14 CreateReason
 # body param: body
-echo '{"description": "06EDfAeI", "groupIds": ["cogwIAbe", "vI6zwfTO", "lKzyR19B"], "title": "vph36z7V"}' > $TEMP_JSON_INPUT
+echo '{"description": "BpEqIUzX", "groupIds": ["mDwoNMbp", "5GY2YtX8", "L3DWg2G9"], "title": "mAJNC0ET"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn reporting \
     --op CreateReason \
@@ -194,8 +194,8 @@ $CLI_EXE \
     --sn reporting \
     --op AdminGetUnusedReasons \
     --namespace $AB_NAMESPACE \
-    --extensionCategory 'D5oCWURd' \
-    --category 'cxt02Ts7' \
+    --extensionCategory 'XunwhEgy' \
+    --category '2n588xKN' \
     > test.out 2>&1
 eval_tap $? 16 'AdminGetUnusedReasons' test.out
 
@@ -204,7 +204,7 @@ $CLI_EXE \
     --sn reporting \
     --op AdminGetReason \
     --namespace $AB_NAMESPACE \
-    --reasonId 'eV3pG5bf' \
+    --reasonId 'gewGS904' \
     > test.out 2>&1
 eval_tap $? 17 'AdminGetReason' test.out
 
@@ -213,18 +213,18 @@ $CLI_EXE \
     --sn reporting \
     --op DeleteReason \
     --namespace $AB_NAMESPACE \
-    --reasonId 'IBZCrrTV' \
+    --reasonId '0EyunjFr' \
     > test.out 2>&1
 eval_tap $? 18 'DeleteReason' test.out
 
 #- 19 UpdateReason
 # body param: body
-echo '{"description": "AmpVpOyz", "groupIds": ["GiI1y1fY", "ZxYpc7yk", "YQmg3W8F"], "title": "6xLobkr7"}' > $TEMP_JSON_INPUT
+echo '{"description": "efBe0pxE", "groupIds": ["QJ7bWpnp", "HGCd7cbg", "mWpwmsce"], "title": "lu7qLoy3"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn reporting \
     --op UpdateReason \
     --namespace $AB_NAMESPACE \
-    --reasonId 'jMikzp6g' \
+    --reasonId 'GdhAGjWX' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 19 'UpdateReason' test.out
@@ -234,17 +234,17 @@ $CLI_EXE \
     --sn reporting \
     --op ListReports \
     --namespace $AB_NAMESPACE \
-    --category 'VPl2EJUe' \
-    --limit '82' \
-    --offset '28' \
-    --reportedUserId 'ZqKZqTYd' \
-    --sortBy 'XLdW4AzX' \
+    --category 'wdmO8QUq' \
+    --limit '43' \
+    --offset '7' \
+    --reportedUserId 'GeXzWuiw' \
+    --sortBy 'IBfiV5M4' \
     > test.out 2>&1
 eval_tap $? 20 'ListReports' test.out
 
 #- 21 AdminSubmitReport
 # body param: body
-echo '{"additionalInfo": {"y68Zy7e8": {}, "YP5URrJf": {}, "1mX8Vmg7": {}}, "category": "CHAT", "comment": "yWwhvc5H", "extensionCategory": "VYFjyvQa", "objectId": "SoMpJrI0", "objectType": "IdIpPG2s", "reason": "Jv0re69W", "userId": "XCEfLGQT"}' > $TEMP_JSON_INPUT
+echo '{"additionalInfo": {"JsF1bIDX": {}, "sFvpIe2E": {}, "O8Z8KXNq": {}}, "category": "UGC", "comment": "K70W2k8k", "extensionCategory": "q86NOXJC", "objectId": "Ky4EnC73", "objectType": "y9QVTCbp", "reason": "6sHDF3cN", "userId": "mlViYTzW"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn reporting \
     --op AdminSubmitReport \
@@ -255,7 +255,7 @@ eval_tap $? 21 'AdminSubmitReport' test.out
 
 #- 22 CreateModerationRule
 # body param: body
-echo '{"action": "HideContent", "actions": {"banAccount": {"comment": "RpGq6EzK", "duration": 63, "reason": "7QcGIrGr", "skipNotif": true, "type": "37x8Zq8Y"}, "deleteChat": true, "extensionActionIds": ["ziNaG6tO", "3zlyfYSh", "6Ff953RW"], "hideContent": false}, "active": true, "category": "USER", "extensionCategory": "yAJNW1dM", "reason": "YpQUgdNj", "threshold": 84}' > $TEMP_JSON_INPUT
+echo '{"action": "HideContent", "actions": {"banAccount": {"comment": "Nny4jQie", "duration": 71, "reason": "QxaSQ5Vc", "skipNotif": true, "type": "EleIKJw5"}, "deleteChat": true, "extensionActionIds": ["rZnEJRw9", "vaGLwDMl", "f6ijLRrF"], "hideContent": false}, "active": false, "category": "UGC", "extensionCategory": "wT9DSkTA", "reason": "iGscI24L", "threshold": 50}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn reporting \
     --op CreateModerationRule \
@@ -266,12 +266,12 @@ eval_tap $? 22 'CreateModerationRule' test.out
 
 #- 23 UpdateModerationRule
 # body param: body
-echo '{"action": "HideContent", "actions": {"banAccount": {"comment": "kQB9RxiP", "duration": 46, "reason": "qmwjAO71", "skipNotif": true, "type": "WQRRycNz"}, "deleteChat": true, "extensionActionIds": ["D6p0RqBJ", "jgyTRtmk", "T4oSKUh6"], "hideContent": false}, "active": false, "category": "CHAT", "extensionCategory": "5n4csNTX", "reason": "E6uTclKI", "threshold": 56}' > $TEMP_JSON_INPUT
+echo '{"action": "HideContent", "actions": {"banAccount": {"comment": "NWkOgbfq", "duration": 94, "reason": "FYHEyaET", "skipNotif": false, "type": "m6ZPthfl"}, "deleteChat": false, "extensionActionIds": ["x3e5u7DC", "YmPWzJiO", "JEXYuE2I"], "hideContent": true}, "active": false, "category": "UGC", "extensionCategory": "ONrFmqYk", "reason": "EeUMribf", "threshold": 53}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn reporting \
     --op UpdateModerationRule \
     --namespace $AB_NAMESPACE \
-    --ruleId 'cof9eMgo' \
+    --ruleId 'LCToPN7P' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 23 'UpdateModerationRule' test.out
@@ -281,7 +281,7 @@ $CLI_EXE \
     --sn reporting \
     --op DeleteModerationRule \
     --namespace $AB_NAMESPACE \
-    --ruleId 'kwgQN2UO' \
+    --ruleId 'uy5Cpbv5' \
     > test.out 2>&1
 eval_tap $? 24 'DeleteModerationRule' test.out
 
@@ -292,7 +292,7 @@ $CLI_EXE \
     --sn reporting \
     --op UpdateModerationRuleStatus \
     --namespace $AB_NAMESPACE \
-    --ruleId 'ezGDC2j7' \
+    --ruleId 'VqBJLIiF' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 25 'UpdateModerationRuleStatus' test.out
@@ -302,10 +302,10 @@ $CLI_EXE \
     --sn reporting \
     --op GetModerationRules \
     --namespace $AB_NAMESPACE \
-    --category 'PD9adq28' \
-    --extensionCategory 'Pk2CnhL9' \
-    --limit '58' \
-    --offset '6' \
+    --category 'k1RqhLDT' \
+    --extensionCategory 'Xr8A4B1I' \
+    --limit '8' \
+    --offset '59' \
     > test.out 2>&1
 eval_tap $? 26 'GetModerationRules' test.out
 
@@ -314,7 +314,7 @@ $CLI_EXE \
     --sn reporting \
     --op GetModerationRuleDetails \
     --namespace $AB_NAMESPACE \
-    --ruleId 'LMpFER7O' \
+    --ruleId 'YDoxcqcc' \
     > test.out 2>&1
 eval_tap $? 27 'GetModerationRuleDetails' test.out
 
@@ -323,14 +323,14 @@ $CLI_EXE \
     --sn reporting \
     --op ListTickets \
     --namespace $AB_NAMESPACE \
-    --category 'MEzQ17so' \
-    --extensionCategory 'cZ0pcCva' \
-    --limit '27' \
-    --offset '36' \
-    --order 'RSVWxRG7' \
-    --reportedUserId 'CRCWm6B9' \
-    --sortBy '4cz29r21' \
-    --status 'RDVSrVQX' \
+    --category 'MG7iE6rt' \
+    --extensionCategory 'hjMpqvBy' \
+    --limit '43' \
+    --offset '7' \
+    --order 'zHUsF8AJ' \
+    --reportedUserId 'ra5lGIyd' \
+    --sortBy 'dH2Jkj12' \
+    --status 'BzefEJP8' \
     > test.out 2>&1
 eval_tap $? 28 'ListTickets' test.out
 
@@ -339,8 +339,8 @@ $CLI_EXE \
     --sn reporting \
     --op TicketStatistic \
     --namespace $AB_NAMESPACE \
-    --extensionCategory '4LzmXZxl' \
-    --category 'iV7O0ijc' \
+    --extensionCategory 'sPYyYhs3' \
+    --category 'VD81peRF' \
     > test.out 2>&1
 eval_tap $? 29 'TicketStatistic' test.out
 
@@ -349,7 +349,7 @@ $CLI_EXE \
     --sn reporting \
     --op GetTicketDetail \
     --namespace $AB_NAMESPACE \
-    --ticketId 'U3pKwrUL' \
+    --ticketId 'ChIW7iGM' \
     > test.out 2>&1
 eval_tap $? 30 'GetTicketDetail' test.out
 
@@ -358,7 +358,7 @@ $CLI_EXE \
     --sn reporting \
     --op DeleteTicket \
     --namespace $AB_NAMESPACE \
-    --ticketId '4gxcooaY' \
+    --ticketId '4ZqiCLY1' \
     > test.out 2>&1
 eval_tap $? 31 'DeleteTicket' test.out
 
@@ -367,20 +367,20 @@ $CLI_EXE \
     --sn reporting \
     --op GetReportsByTicket \
     --namespace $AB_NAMESPACE \
-    --ticketId '4l6h1qOQ' \
-    --limit '34' \
-    --offset '58' \
+    --ticketId 'fhH575Df' \
+    --limit '86' \
+    --offset '23' \
     > test.out 2>&1
 eval_tap $? 32 'GetReportsByTicket' test.out
 
 #- 33 UpdateTicketResolutions
 # body param: body
-echo '{"notes": "2An8ZTQd", "status": "AUTO_MODERATED"}' > $TEMP_JSON_INPUT
+echo '{"notes": "hVQLrOTo", "status": "OPEN"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn reporting \
     --op UpdateTicketResolutions \
     --namespace $AB_NAMESPACE \
-    --ticketId 'ryriNu7h' \
+    --ticketId '9ssVMHRh' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 33 'UpdateTicketResolutions' test.out
@@ -390,8 +390,8 @@ $CLI_EXE \
     --sn reporting \
     --op PublicListReasonGroups \
     --namespace $AB_NAMESPACE \
-    --limit '29' \
-    --offset '6' \
+    --limit '13' \
+    --offset '44' \
     > test.out 2>&1
 eval_tap $? 34 'PublicListReasonGroups' test.out
 
@@ -400,16 +400,16 @@ $CLI_EXE \
     --sn reporting \
     --op PublicGetReasons \
     --namespace $AB_NAMESPACE \
-    --group 'N76LNbzd' \
-    --limit '78' \
-    --offset '71' \
-    --title 'TQGyi5TV' \
+    --group 'ssq08F1J' \
+    --limit '56' \
+    --offset '51' \
+    --title 'T0vt0OXI' \
     > test.out 2>&1
 eval_tap $? 35 'PublicGetReasons' test.out
 
 #- 36 SubmitReport
 # body param: body
-echo '{"additionalInfo": {"nZGBQOce": {}, "9xe6X2kC": {}, "wWUtHclW": {}}, "category": "UGC", "comment": "eElLCqXH", "extensionCategory": "VBX0HK1S", "objectId": "FKfL3tXF", "objectType": "9ryosQEz", "reason": "CHq5bECB", "userId": "KLb6tONA"}' > $TEMP_JSON_INPUT
+echo '{"additionalInfo": {"CRSrzqyj": {}, "i15f7vXg": {}, "UZy8Zltb": {}}, "category": "UGC", "comment": "DhCCGD5m", "extensionCategory": "FFvc44Pa", "objectId": "38vFUFAZ", "objectType": "MnIuO4Hy", "reason": "Rnngmiud", "userId": "svZid88D"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn reporting \
     --op SubmitReport \
