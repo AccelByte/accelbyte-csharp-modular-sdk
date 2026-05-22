@@ -167,8 +167,10 @@ namespace AccelByte.Sdk.Tests.Mod.Services
             _Player2.Run((sdk, player) =>
             {
                 #region Join a game session
+                ApimodelsJoinSessionRequest joinRequest = new ApimodelsJoinSessionRequest();
+
                 ApimodelsGameSessionResponse p2GsJoin = sdk.GetSessionApi().GameSession.JoinGameSessionOp
-                    .Execute(sdk.Namespace, gameSessionId)
+                    .Execute(joinRequest, sdk.Namespace, gameSessionId)
                     .EnsureSuccess();
                 #endregion
                 Assert.IsNotNull(p2GsJoin);
