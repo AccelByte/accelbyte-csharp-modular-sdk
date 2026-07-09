@@ -45,11 +45,11 @@ namespace AccelByte.Sdk.Api.Ams.Wrapper
                     return opBuilder;
             }
         }
-        public Func1.Func1Builder Func1Op
+        public VersionInfo.VersionInfoBuilder VersionInfoOp
         {
             get
             {
-                var opBuilder = new Operation.Func1.Func1Builder(_sdk);
+                var opBuilder = new Operation.VersionInfo.VersionInfoBuilder(_sdk);
                 if (_CustomBasePath != "")
                     return opBuilder.UseCustomBasePath(_CustomBasePath);
                 else
@@ -85,7 +85,7 @@ namespace AccelByte.Sdk.Api.Ams.Wrapper
                     response.ContentType,
                     response.Payload);
         }
-        public Func1.Response Func1(Func1 input)
+        public VersionInfo.Response VersionInfo(VersionInfo input)
         {
             var response = _sdk.RunRequest(input);
             return input.ParseResponse(
@@ -93,7 +93,7 @@ namespace AccelByte.Sdk.Api.Ams.Wrapper
                     response.ContentType,
                     response.Payload);
         }
-        public async Task<Func1.Response> Func1Async(Func1 input)
+        public async Task<VersionInfo.Response> VersionInfoAsync(VersionInfo input)
         {
             var response = await _sdk.RunRequestAsync(input);
             return input.ParseResponse(

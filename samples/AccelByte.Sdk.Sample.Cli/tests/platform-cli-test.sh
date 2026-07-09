@@ -62,17 +62,17 @@ eval_tap $? 2 'ListFulfillmentScripts' test.out
 $CLI_EXE \
     --sn platform \
     --op GetFulfillmentScript \
-    --id 'UvuR3LFs' \
+    --id 'qChldt6u' \
     > test.out 2>&1
 eval_tap $? 3 'GetFulfillmentScript' test.out
 
 #- 4 CreateFulfillmentScript
 # body param: body
-echo '{"grantDays": "bhQFzoN1"}' > $TEMP_JSON_INPUT
+echo '{"grantDays": "mZ7ke52I"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CreateFulfillmentScript \
-    --id 'DMqRB3mH' \
+    --id 'io7VKSHp' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 4 'CreateFulfillmentScript' test.out
@@ -81,17 +81,17 @@ eval_tap $? 4 'CreateFulfillmentScript' test.out
 $CLI_EXE \
     --sn platform \
     --op DeleteFulfillmentScript \
-    --id 'B0Scsydl' \
+    --id 'okTtNhUZ' \
     > test.out 2>&1
 eval_tap $? 5 'DeleteFulfillmentScript' test.out
 
 #- 6 UpdateFulfillmentScript
 # body param: body
-echo '{"grantDays": "MHweYh4W"}' > $TEMP_JSON_INPUT
+echo '{"grantDays": "SEyy9fq1"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateFulfillmentScript \
-    --id 'ITpT7FGY' \
+    --id 'EaZLTkC4' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 6 'UpdateFulfillmentScript' test.out
@@ -105,7 +105,7 @@ eval_tap $? 7 'ListItemTypeConfigs' test.out
 
 #- 8 CreateItemTypeConfig
 # body param: body
-echo '{"clazz": "OvUXTvne", "dryRun": true, "fulfillmentUrl": "eHjuoDIS", "itemType": "APP", "purchaseConditionUrl": "8XMeEXAK"}' > $TEMP_JSON_INPUT
+echo '{"clazz": "CthIriLp", "dryRun": false, "fulfillmentUrl": "5Mk3FXyO", "itemType": "EXTENSION", "purchaseConditionUrl": "HUWKZUW6"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CreateItemTypeConfig \
@@ -117,8 +117,8 @@ eval_tap $? 8 'CreateItemTypeConfig' test.out
 $CLI_EXE \
     --sn platform \
     --op SearchItemTypeConfig \
-    --clazz 'vweKOUeY' \
-    --itemType 'OPTIONBOX' \
+    --clazz 'R46glBPg' \
+    --itemType 'APP' \
     > test.out 2>&1
 eval_tap $? 9 'SearchItemTypeConfig' test.out
 
@@ -126,17 +126,17 @@ eval_tap $? 9 'SearchItemTypeConfig' test.out
 $CLI_EXE \
     --sn platform \
     --op GetItemTypeConfig \
-    --id 'sfnFmQCW' \
+    --id 'O63DCBN3' \
     > test.out 2>&1
 eval_tap $? 10 'GetItemTypeConfig' test.out
 
 #- 11 UpdateItemTypeConfig
 # body param: body
-echo '{"clazz": "ke0AwLev", "dryRun": true, "fulfillmentUrl": "FZM7CGMJ", "purchaseConditionUrl": "h2enAoMD"}' > $TEMP_JSON_INPUT
+echo '{"clazz": "5NIy8f5l", "dryRun": true, "fulfillmentUrl": "YMXjjBJT", "purchaseConditionUrl": "pVKP31oo"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateItemTypeConfig \
-    --id 'd4rF4vxU' \
+    --id 'mSGYs0Mj' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 11 'UpdateItemTypeConfig' test.out
@@ -145,7 +145,7 @@ eval_tap $? 11 'UpdateItemTypeConfig' test.out
 $CLI_EXE \
     --sn platform \
     --op DeleteItemTypeConfig \
-    --id 's9fedUUp' \
+    --id 'g4VhhAzf' \
     > test.out 2>&1
 eval_tap $? 12 'DeleteItemTypeConfig' test.out
 
@@ -154,16 +154,16 @@ $CLI_EXE \
     --sn platform \
     --op QueryCampaigns \
     --namespace $AB_NAMESPACE \
-    --limit '57' \
-    --name 'VJceFFSI' \
-    --offset '40' \
-    --tag '46T1GUwa' \
+    --limit '96' \
+    --name 'esu28a3I' \
+    --offset '25' \
+    --tag 'ZzJQKPvb' \
     > test.out 2>&1
 eval_tap $? 13 'QueryCampaigns' test.out
 
 #- 14 CreateCampaign
 # body param: body
-echo '{"description": "M6W8fNXj", "discountConfig": {"categories": [{"categoryPath": "5uM2bQSX", "includeSubCategories": false}, {"categoryPath": "MymdQHg6", "includeSubCategories": false}, {"categoryPath": "xOEhJIOE", "includeSubCategories": false}], "currencyCode": "7S6b5HUw", "currencyNamespace": "JjB8S9Hi", "discountAmount": 76, "discountPercentage": 1, "discountType": "AMOUNT", "items": [{"itemId": "6pikncgQ", "itemName": "DHLtWaGN"}, {"itemId": "Ngqy5mTe", "itemName": "VuPhWTdM"}, {"itemId": "kmtYRLsX", "itemName": "yPocHTAE"}], "restrictType": "NONE", "stackable": false}, "items": [{"extraSubscriptionDays": 1, "itemId": "DtTbrtIs", "itemName": "ysyJkpI2", "quantity": 2}, {"extraSubscriptionDays": 46, "itemId": "QfU7HCDR", "itemName": "TAoyOELB", "quantity": 58}, {"extraSubscriptionDays": 95, "itemId": "zGVhjvgs", "itemName": "mnifhbJi", "quantity": 47}], "maxRedeemCountPerCampaignPerUser": 65, "maxRedeemCountPerCode": 34, "maxRedeemCountPerCodePerUser": 14, "maxSaleCount": 62, "name": "JrcFcu2c", "redeemEnd": "1995-11-05T00:00:00Z", "redeemStart": "1998-08-05T00:00:00Z", "redeemType": "ITEM", "status": "ACTIVE", "tags": ["Oa8bDfeV", "rO0uU1DG", "MZUJOBl4"], "type": "REDEMPTION"}' > $TEMP_JSON_INPUT
+echo '{"description": "hjEZwyBF", "discountConfig": {"categories": [{"categoryPath": "7z1zTwly", "includeSubCategories": true}, {"categoryPath": "Eor78S9r", "includeSubCategories": true}, {"categoryPath": "8LkGx2gK", "includeSubCategories": false}], "currencyCode": "N6Ns8ug2", "currencyNamespace": "Rmc44Z6T", "discountAmount": 75, "discountPercentage": 51, "discountType": "AMOUNT", "items": [{"itemId": "KNmfhX8s", "itemName": "r3yM8Ofx"}, {"itemId": "er4EakeI", "itemName": "GjS9jzPc"}, {"itemId": "yIfkWTpj", "itemName": "lOoETBWP"}], "restrictType": "ITEMS_AND_CATEGORIES", "stackable": true}, "items": [{"extraSubscriptionDays": 72, "itemId": "C1i8RpJY", "itemName": "gSjazLAt", "quantity": 81}, {"extraSubscriptionDays": 11, "itemId": "ZNNpJ0g7", "itemName": "9US3y81x", "quantity": 81}, {"extraSubscriptionDays": 19, "itemId": "u7HKl70Y", "itemName": "OtY5jHB3", "quantity": 70}], "maxRedeemCountPerCampaignPerUser": 1, "maxRedeemCountPerCode": 86, "maxRedeemCountPerCodePerUser": 83, "maxSaleCount": 81, "name": "TKRbSx7i", "redeemEnd": "1984-12-23T00:00:00Z", "redeemStart": "1971-05-16T00:00:00Z", "redeemType": "DISCOUNT", "status": "ACTIVE", "tags": ["t0raxZAx", "KSsY6nUw", "Kac3QFPo"], "type": "REDEMPTION"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CreateCampaign \
@@ -176,18 +176,18 @@ eval_tap $? 14 'CreateCampaign' test.out
 $CLI_EXE \
     --sn platform \
     --op GetCampaign \
-    --campaignId 'j9yHej2M' \
+    --campaignId 'huECBjuv' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 15 'GetCampaign' test.out
 
 #- 16 UpdateCampaign
 # body param: body
-echo '{"description": "gBrP4bpa", "discountConfig": {"categories": [{"categoryPath": "XAVMZceQ", "includeSubCategories": true}, {"categoryPath": "nGsylw4o", "includeSubCategories": false}, {"categoryPath": "aCDSmZY1", "includeSubCategories": true}], "currencyCode": "Dr1OOan1", "currencyNamespace": "w7OBDN2V", "discountAmount": 37, "discountPercentage": 52, "discountType": "PERCENTAGE", "items": [{"itemId": "2rap7NnJ", "itemName": "DuVTwUPW"}, {"itemId": "FlvUGsDj", "itemName": "iPuvgZzP"}, {"itemId": "85M7goXC", "itemName": "V1quYDvo"}], "restrictType": "ITEMS_AND_CATEGORIES", "stackable": false}, "items": [{"extraSubscriptionDays": 14, "itemId": "huy51YUL", "itemName": "bsZAWqNF", "quantity": 41}, {"extraSubscriptionDays": 66, "itemId": "QkvJ3TFi", "itemName": "etq5ne4S", "quantity": 66}, {"extraSubscriptionDays": 27, "itemId": "1CexZpmE", "itemName": "MnhJ0Qxe", "quantity": 82}], "maxRedeemCountPerCampaignPerUser": 52, "maxRedeemCountPerCode": 35, "maxRedeemCountPerCodePerUser": 77, "maxSaleCount": 78, "name": "ZZCSh3rS", "redeemEnd": "1986-09-04T00:00:00Z", "redeemStart": "1983-12-25T00:00:00Z", "redeemType": "DISCOUNT", "status": "ACTIVE", "tags": ["VY9UvOE0", "KnXwTP3n", "jZg3uUXT"]}' > $TEMP_JSON_INPUT
+echo '{"description": "umbqcYMN", "discountConfig": {"categories": [{"categoryPath": "p6nJvViO", "includeSubCategories": true}, {"categoryPath": "1qmZXdjO", "includeSubCategories": true}, {"categoryPath": "57Hg6g5s", "includeSubCategories": false}], "currencyCode": "Pb7md7Hd", "currencyNamespace": "UuxkruEg", "discountAmount": 70, "discountPercentage": 69, "discountType": "AMOUNT", "items": [{"itemId": "WSV7hSlH", "itemName": "vNxUylM6"}, {"itemId": "sCNMqGI3", "itemName": "QRd5xwIW"}, {"itemId": "XI2pl2FD", "itemName": "bzPlthHp"}], "restrictType": "ITEMS_AND_CATEGORIES", "stackable": false}, "items": [{"extraSubscriptionDays": 84, "itemId": "ubdf0Dpk", "itemName": "MQGsOEIm", "quantity": 30}, {"extraSubscriptionDays": 21, "itemId": "P5qqChL8", "itemName": "wfCASXjc", "quantity": 8}, {"extraSubscriptionDays": 81, "itemId": "HqWo3Tev", "itemName": "ja6RM3Dj", "quantity": 99}], "maxRedeemCountPerCampaignPerUser": 1, "maxRedeemCountPerCode": 22, "maxRedeemCountPerCodePerUser": 81, "maxSaleCount": 8, "name": "Twi09O4p", "redeemEnd": "1993-08-06T00:00:00Z", "redeemStart": "1987-09-22T00:00:00Z", "redeemType": "ITEM", "status": "ACTIVE", "tags": ["avlY2i1p", "yOgbuJNm", "jdFNUmW1"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateCampaign \
-    --campaignId 'gLph6lDd' \
+    --campaignId 'FrG7iYRv' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -195,11 +195,11 @@ eval_tap $? 16 'UpdateCampaign' test.out
 
 #- 17 RenameBatch
 # body param: body
-echo '{"newName": "fjq3n6Kc", "oldName": "pcI0bnzA"}' > $TEMP_JSON_INPUT
+echo '{"newName": "Ds6in2KG", "oldName": "irkadcfI"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op RenameBatch \
-    --campaignId 'h9tyQum4' \
+    --campaignId 'dGCGEH49' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -209,10 +209,10 @@ eval_tap $? 17 'RenameBatch' test.out
 $CLI_EXE \
     --sn platform \
     --op QueryCampaignBatchNames \
-    --campaignId '2SmjCLEd' \
+    --campaignId 'GoKo38NG' \
     --namespace $AB_NAMESPACE \
-    --batchName '7dmwD9Pj' \
-    --limit '61' \
+    --batchName 'wiJJx7gE' \
+    --limit '29' \
     > test.out 2>&1
 eval_tap $? 18 'QueryCampaignBatchNames' test.out
 
@@ -220,7 +220,7 @@ eval_tap $? 18 'QueryCampaignBatchNames' test.out
 $CLI_EXE \
     --sn platform \
     --op GetCampaignDynamic \
-    --campaignId 'gcEgPcC6' \
+    --campaignId 'nWgRc1DA' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 19 'GetCampaignDynamic' test.out
@@ -235,7 +235,7 @@ eval_tap $? 20 'GetCatalogConfig' test.out
 
 #- 21 UpdateCatalogConfig
 # body param: body
-echo '{"enableInventoryCheck": false, "itemDeletionCheckConfig": ["REWARD", "CATALOG"]}' > $TEMP_JSON_INPUT
+echo '{"enableInventoryCheck": true, "itemDeletionCheckConfig": ["ENTITLEMENT", "DLC"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateCatalogConfig \
@@ -254,7 +254,7 @@ eval_tap $? 22 'GetLootBoxPluginConfig' test.out
 
 #- 23 UpdateLootBoxPluginConfig
 # body param: body
-echo '{"appConfig": {"appName": "stdBzhjD"}, "customConfig": {"connectionType": "TLS", "grpcServerAddress": "qVebCgN7"}, "extendType": "APP"}' > $TEMP_JSON_INPUT
+echo '{"appConfig": {"appName": "meLI0wxx"}, "customConfig": {"connectionType": "INSECURE", "grpcServerAddress": "YSD1Q8Gm"}, "extendType": "APP"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateLootBoxPluginConfig \
@@ -287,7 +287,7 @@ $CLI_EXE \
     --sn platform \
     --op GetLootBoxGrpcInfo \
     --namespace $AB_NAMESPACE \
-    --force 'true' \
+    --force 'false' \
     > test.out 2>&1
 eval_tap $? 26 'GetLootBoxGrpcInfo' test.out
 
@@ -301,7 +301,7 @@ eval_tap $? 27 'GetSectionPluginConfig' test.out
 
 #- 28 UpdateSectionPluginConfig
 # body param: body
-echo '{"appConfig": {"appName": "qeIEbX1g"}, "customConfig": {"connectionType": "INSECURE", "grpcServerAddress": "Vu5L615s"}, "extendType": "APP"}' > $TEMP_JSON_INPUT
+echo '{"appConfig": {"appName": "MCPjlKQv"}, "customConfig": {"connectionType": "INSECURE", "grpcServerAddress": "knBcuG83"}, "extendType": "CUSTOM"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateSectionPluginConfig \
@@ -334,18 +334,18 @@ $CLI_EXE \
     --sn platform \
     --op GetRootCategories \
     --namespace $AB_NAMESPACE \
-    --storeId 'HTveB65F' \
+    --storeId 'QZozjDkB' \
     > test.out 2>&1
 eval_tap $? 31 'GetRootCategories' test.out
 
 #- 32 CreateCategory
 # body param: body
-echo '{"categoryPath": "6fDxL0ef", "localizationDisplayNames": {"KfgzRuYI": "ppRzFt5n", "Uze4vhDW": "SGc1wT2F", "vuJH6ntu": "Dy8nt8WN"}}' > $TEMP_JSON_INPUT
+echo '{"categoryPath": "Y7TOeFCY", "localizationDisplayNames": {"FBHECTK8": "F7TEJqMp", "W2WYvVNV": "KRwbrLwf", "tkBexqiq": "NFN4tooU"}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CreateCategory \
     --namespace $AB_NAMESPACE \
-    --storeId 'gt0ewmfC' \
+    --storeId 'nvOS75HK' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 32 'CreateCategory' test.out
@@ -355,7 +355,7 @@ $CLI_EXE \
     --sn platform \
     --op ListCategoriesBasic \
     --namespace $AB_NAMESPACE \
-    --storeId '086nDZ7E' \
+    --storeId '4pkKjGOZ' \
     > test.out 2>&1
 eval_tap $? 33 'ListCategoriesBasic' test.out
 
@@ -363,21 +363,21 @@ eval_tap $? 33 'ListCategoriesBasic' test.out
 $CLI_EXE \
     --sn platform \
     --op GetCategory \
-    --categoryPath 'AGc1cgCx' \
+    --categoryPath '0l6UHrP3' \
     --namespace $AB_NAMESPACE \
-    --storeId '4YB9ptjw' \
+    --storeId 'CJN5Cx7S' \
     > test.out 2>&1
 eval_tap $? 34 'GetCategory' test.out
 
 #- 35 UpdateCategory
 # body param: body
-echo '{"localizationDisplayNames": {"mEUYWrYz": "lSt0U4Uv", "uoVSiNK5": "yg347KmA", "7WUVl3LP": "XePWjgXH"}}' > $TEMP_JSON_INPUT
+echo '{"localizationDisplayNames": {"QUH5CluO": "xrQQuyLm", "LMvjvO3U": "Sg3t4VYu", "i4xENMOD": "blBbR5zD"}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateCategory \
-    --categoryPath 'K1DFJNxN' \
+    --categoryPath 'wwGIAJdB' \
     --namespace $AB_NAMESPACE \
-    --storeId 'ZhjJRdYB' \
+    --storeId 'zozbLCQw' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 35 'UpdateCategory' test.out
@@ -386,9 +386,9 @@ eval_tap $? 35 'UpdateCategory' test.out
 $CLI_EXE \
     --sn platform \
     --op DeleteCategory \
-    --categoryPath 'zxuvi0xk' \
+    --categoryPath '9mSbJ6rY' \
     --namespace $AB_NAMESPACE \
-    --storeId 'oT4MiBdu' \
+    --storeId 'xJDKryJj' \
     > test.out 2>&1
 eval_tap $? 36 'DeleteCategory' test.out
 
@@ -396,9 +396,9 @@ eval_tap $? 36 'DeleteCategory' test.out
 $CLI_EXE \
     --sn platform \
     --op GetChildCategories \
-    --categoryPath 'IDRR8w5q' \
+    --categoryPath 'AS11IhlN' \
     --namespace $AB_NAMESPACE \
-    --storeId 'mPeMIWS3' \
+    --storeId 'wWeX9XeN' \
     > test.out 2>&1
 eval_tap $? 37 'GetChildCategories' test.out
 
@@ -406,9 +406,9 @@ eval_tap $? 37 'GetChildCategories' test.out
 $CLI_EXE \
     --sn platform \
     --op GetDescendantCategories \
-    --categoryPath 'o1O4oiC6' \
+    --categoryPath 'BIelt4ZU' \
     --namespace $AB_NAMESPACE \
-    --storeId 'PmAVJPEq' \
+    --storeId 'ziCQZ393' \
     > test.out 2>&1
 eval_tap $? 38 'GetDescendantCategories' test.out
 
@@ -416,25 +416,25 @@ eval_tap $? 38 'GetDescendantCategories' test.out
 $CLI_EXE \
     --sn platform \
     --op QueryCodes \
-    --campaignId 'xg5i4CXD' \
+    --campaignId '9OMq0R4Y' \
     --namespace $AB_NAMESPACE \
-    --activeOnly 'false' \
-    --batchName 'hlRR3eoW' \
-    --batchNo '[30, 98, 1]' \
-    --code 'slSUbB4X' \
-    --limit '66' \
-    --offset '13' \
-    --withBatchName 'false' \
+    --activeOnly 'true' \
+    --batchName 'WYLj1yoX' \
+    --batchNo '[92, 45, 45]' \
+    --code 'WeDPcZE3' \
+    --limit '65' \
+    --offset '28' \
+    --withBatchName 'true' \
     > test.out 2>&1
 eval_tap $? 39 'QueryCodes' test.out
 
 #- 40 CreateCodes
 # body param: body
-echo '{"batchName": "o85coCEA", "codeValue": "M9MCR5C4", "quantity": 14}' > $TEMP_JSON_INPUT
+echo '{"batchName": "gEWzJSJV", "codeValue": "VGmmL0GZ", "quantity": 40}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CreateCodes \
-    --campaignId 'ki5rPt5T' \
+    --campaignId 'eftwLti2' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -444,11 +444,11 @@ eval_tap $? 40 'CreateCodes' test.out
 $CLI_EXE \
     --sn platform \
     --op Download \
-    --campaignId 'xYRrq9U5' \
+    --campaignId '6MXsW9YN' \
     --namespace $AB_NAMESPACE \
-    --batchName 'IG4pExQP' \
-    --batchNo '[73, 40, 13]' \
-    --withBatchName 'false' \
+    --batchName 'ZwJ8Xiki' \
+    --batchNo '[11, 23, 86]' \
+    --withBatchName 'true' \
     > test.out 2>&1
 eval_tap $? 41 'Download' test.out
 
@@ -456,10 +456,10 @@ eval_tap $? 41 'Download' test.out
 $CLI_EXE \
     --sn platform \
     --op BulkDisableCodes \
-    --campaignId 'iAgLUpgw' \
+    --campaignId 'YcnJEDY7' \
     --namespace $AB_NAMESPACE \
-    --batchName 'IEZ5otYa' \
-    --batchNo '[22, 79, 60]' \
+    --batchName 'kw297Fr9' \
+    --batchNo '[74, 57, 92]' \
     > test.out 2>&1
 eval_tap $? 42 'BulkDisableCodes' test.out
 
@@ -467,10 +467,10 @@ eval_tap $? 42 'BulkDisableCodes' test.out
 $CLI_EXE \
     --sn platform \
     --op BulkEnableCodes \
-    --campaignId 'dJllrjOL' \
+    --campaignId '2IivyK64' \
     --namespace $AB_NAMESPACE \
-    --batchName '6qyjgUV0' \
-    --batchNo '[85, 96, 10]' \
+    --batchName 'TbHI9fkw' \
+    --batchNo '[2, 20, 96]' \
     > test.out 2>&1
 eval_tap $? 43 'BulkEnableCodes' test.out
 
@@ -478,12 +478,12 @@ eval_tap $? 43 'BulkEnableCodes' test.out
 $CLI_EXE \
     --sn platform \
     --op QueryRedeemHistory \
-    --campaignId 'tAe2ibgz' \
+    --campaignId 'ioEM6w7f' \
     --namespace $AB_NAMESPACE \
-    --code 'Ev9VKGcC' \
-    --limit '64' \
-    --offset '16' \
-    --userId 'EsORzDJk' \
+    --code 'pyJSvjQs' \
+    --limit '75' \
+    --offset '29' \
+    --userId '2AIH2XXS' \
     > test.out 2>&1
 eval_tap $? 44 'QueryRedeemHistory' test.out
 
@@ -491,7 +491,7 @@ eval_tap $? 44 'QueryRedeemHistory' test.out
 $CLI_EXE \
     --sn platform \
     --op GetCode \
-    --code 'RO8T60y5' \
+    --code 'tQVQ2xCq' \
     --namespace $AB_NAMESPACE \
     --redeemable 'true' \
     --withBatchName 'true' \
@@ -502,7 +502,7 @@ eval_tap $? 45 'GetCode' test.out
 $CLI_EXE \
     --sn platform \
     --op DisableCode \
-    --code 'AQ9REr9Y' \
+    --code '8MtD5FBe' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 46 'DisableCode' test.out
@@ -511,7 +511,7 @@ eval_tap $? 46 'DisableCode' test.out
 $CLI_EXE \
     --sn platform \
     --op EnableCode \
-    --code 'u3UDbvXW' \
+    --code 'ITNo6OKj' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 47 'EnableCode' test.out
@@ -536,7 +536,7 @@ eval_tap $? 51 'ListCurrencies' test.out
 
 #- 52 CreateCurrency
 # body param: body
-echo '{"currencyCode": "fqpiQAZz", "currencySymbol": "RcvJdHXt", "currencyType": "REAL", "decimals": 92, "localizationDescriptions": {"VO1r2I9R": "aPt6ChnQ", "1gQPcilw": "LBwlL6Ys", "2vXoxaxy": "jckCpBLx"}}' > $TEMP_JSON_INPUT
+echo '{"currencyCode": "qbRd1TdK", "currencySymbol": "CcmxacwH", "currencyType": "VIRTUAL", "decimals": 39, "localizationDescriptions": {"4id8TRmf": "zcPQq601", "Fe6uMsuC": "D7x3qFWV", "wiIwMkX6": "exGHppFx"}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CreateCurrency \
@@ -547,11 +547,11 @@ eval_tap $? 52 'CreateCurrency' test.out
 
 #- 53 UpdateCurrency
 # body param: body
-echo '{"localizationDescriptions": {"Hld3CUAg": "6Vio4Pfd", "uxI6GNDx": "ZRN8uNxk", "57FHQpLo": "V94Ar96T"}}' > $TEMP_JSON_INPUT
+echo '{"localizationDescriptions": {"tNwLIayl": "556YXGUN", "poGXCN3p": "0iwyOnzZ", "TjYzAs2H": "UmnNLwaW"}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateCurrency \
-    --currencyCode '7e1yn2Iq' \
+    --currencyCode 'KNy6Yu2q' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -561,7 +561,7 @@ eval_tap $? 53 'UpdateCurrency' test.out
 $CLI_EXE \
     --sn platform \
     --op DeleteCurrency \
-    --currencyCode 'nPevg6Yn' \
+    --currencyCode 'SLaw4WSg' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 54 'DeleteCurrency' test.out
@@ -570,7 +570,7 @@ eval_tap $? 54 'DeleteCurrency' test.out
 $CLI_EXE \
     --sn platform \
     --op GetCurrencyConfig \
-    --currencyCode '3tq558Tv' \
+    --currencyCode 'VsLOTlnY' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 55 'GetCurrencyConfig' test.out
@@ -579,7 +579,7 @@ eval_tap $? 55 'GetCurrencyConfig' test.out
 $CLI_EXE \
     --sn platform \
     --op GetCurrencySummary \
-    --currencyCode 'n3jaEUBk' \
+    --currencyCode 't15dq5Xm' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 56 'GetCurrencySummary' test.out
@@ -589,7 +589,7 @@ $CLI_EXE \
     --sn platform \
     --op GetDLCItemConfigHistory \
     --namespace $AB_NAMESPACE \
-    --dlcId 'LiO0YXp3' \
+    --dlcId 'zQQB8Ise' \
     > test.out 2>&1
 eval_tap $? 57 'GetDLCItemConfigHistory' test.out
 
@@ -597,7 +597,7 @@ eval_tap $? 57 'GetDLCItemConfigHistory' test.out
 $CLI_EXE \
     --sn platform \
     --op RestoreDLCItemConfigHistory \
-    --id 'Xr6OfdRk' \
+    --id '5ilZrtS3' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 58 'RestoreDLCItemConfigHistory' test.out
@@ -612,7 +612,7 @@ eval_tap $? 59 'GetDLCItemConfig' test.out
 
 #- 60 UpdateDLCItemConfig
 # body param: body
-echo '{"data": [{"autoUpdate": true, "enableRevocation": true, "id": "hsOVZZoi", "rewards": [{"currency": {"currencyCode": "5tqsdvUs", "namespace": "BFyiHyFe"}, "item": {"itemId": "xhXpB8PF", "itemName": "68Xfgrc3", "itemSku": "LisLE6xe", "itemType": "20fIv0Hk"}, "quantity": 93, "type": "CURRENCY"}, {"currency": {"currencyCode": "xrCAeguh", "namespace": "xIWwbuw7"}, "item": {"itemId": "HakJRzu1", "itemName": "JnKqgnAT", "itemSku": "1ZPHfRQz", "itemType": "GfuvDMlW"}, "quantity": 22, "type": "CURRENCY"}, {"currency": {"currencyCode": "IH5pJ973", "namespace": "FnQsSRVA"}, "item": {"itemId": "Fhdg6bnG", "itemName": "EJ9x7Ic2", "itemSku": "FtpHBeKS", "itemType": "EYpzO0e6"}, "quantity": 6, "type": "CURRENCY"}], "rvn": 20}, {"autoUpdate": true, "enableRevocation": true, "id": "BVP8ZCfB", "rewards": [{"currency": {"currencyCode": "65SkeoD8", "namespace": "XGI4J5Yy"}, "item": {"itemId": "rcAKNuRC", "itemName": "heEXXEmm", "itemSku": "r21TxlNZ", "itemType": "GS9aJHLz"}, "quantity": 10, "type": "CURRENCY"}, {"currency": {"currencyCode": "9r161aIc", "namespace": "xknBI8tB"}, "item": {"itemId": "28veJnA5", "itemName": "faZg1wac", "itemSku": "kpgc7vCs", "itemType": "bmR54zUz"}, "quantity": 47, "type": "CURRENCY"}, {"currency": {"currencyCode": "wXretwfO", "namespace": "7itGLOvC"}, "item": {"itemId": "mivVsg6s", "itemName": "Tzmt7VAN", "itemSku": "yXvPLEKk", "itemType": "jXyVUnXt"}, "quantity": 10, "type": "ITEM"}], "rvn": 45}, {"autoUpdate": false, "enableRevocation": false, "id": "G4Lpm5Og", "rewards": [{"currency": {"currencyCode": "oyU7ib1c", "namespace": "7QkIxcW0"}, "item": {"itemId": "AQprbFKv", "itemName": "L5gdUVEt", "itemSku": "MeZ5QFi3", "itemType": "7Pm9jNNZ"}, "quantity": 45, "type": "CURRENCY"}, {"currency": {"currencyCode": "Pmd3C4G0", "namespace": "989XkloC"}, "item": {"itemId": "OCOArryz", "itemName": "15foOGvd", "itemSku": "3hRBdPD0", "itemType": "8nE02cKy"}, "quantity": 44, "type": "CURRENCY"}, {"currency": {"currencyCode": "1PTXbISc", "namespace": "ruDWML6E"}, "item": {"itemId": "QXmvy7OT", "itemName": "nBoOj8G7", "itemSku": "oFOqp9tI", "itemType": "r8EUnI55"}, "quantity": 45, "type": "ITEM"}], "rvn": 66}]}' > $TEMP_JSON_INPUT
+echo '{"data": [{"autoUpdate": false, "enableRevocation": false, "id": "szP6BaVS", "rewards": [{"currency": {"currencyCode": "HdkiwvpI", "namespace": "u4YlTpka"}, "item": {"itemId": "dGAHZXjf", "itemName": "VOOTysLY", "itemSku": "Tty2v4tt", "itemType": "THCvSjAi"}, "quantity": 26, "type": "CURRENCY"}, {"currency": {"currencyCode": "s2I8KBoh", "namespace": "Mgy3Rxvz"}, "item": {"itemId": "tNJzXuQs", "itemName": "W7Ti1Rdi", "itemSku": "FSOEczTk", "itemType": "bWlBFuz9"}, "quantity": 57, "type": "ITEM"}, {"currency": {"currencyCode": "hPRITEpN", "namespace": "khUPkWck"}, "item": {"itemId": "ymCpHRXB", "itemName": "Hx6EMifi", "itemSku": "Gvck5Jn8", "itemType": "WE1XuJBI"}, "quantity": 84, "type": "ITEM"}], "rvn": 56}, {"autoUpdate": true, "enableRevocation": false, "id": "jp7k9paH", "rewards": [{"currency": {"currencyCode": "XMabxS5d", "namespace": "fpcSEx55"}, "item": {"itemId": "6mkLLtPR", "itemName": "YED3eoxA", "itemSku": "GGADpUWI", "itemType": "miRKqa5C"}, "quantity": 58, "type": "CURRENCY"}, {"currency": {"currencyCode": "TW6s8bZh", "namespace": "4eLA0cPi"}, "item": {"itemId": "MSEj4hHC", "itemName": "2y5xKf5P", "itemSku": "E9LgVSy0", "itemType": "IIw8rmlI"}, "quantity": 28, "type": "ITEM"}, {"currency": {"currencyCode": "KnMWImPd", "namespace": "cUp0EHRw"}, "item": {"itemId": "kMCmBu1O", "itemName": "3B6EyCvj", "itemSku": "aQaFKxqQ", "itemType": "OleCevAN"}, "quantity": 81, "type": "ITEM"}], "rvn": 83}, {"autoUpdate": true, "enableRevocation": true, "id": "IT2jR6H4", "rewards": [{"currency": {"currencyCode": "iCaPgH5V", "namespace": "RO8njL1g"}, "item": {"itemId": "O3a96QNh", "itemName": "PfPGLqBu", "itemSku": "0qJOSBd1", "itemType": "DT5jxf6L"}, "quantity": 54, "type": "CURRENCY"}, {"currency": {"currencyCode": "aLufog5S", "namespace": "2li7ugDF"}, "item": {"itemId": "aBK3Jb8b", "itemName": "c6pPOa4w", "itemSku": "B3veRaxz", "itemType": "CYWL8iZf"}, "quantity": 88, "type": "CURRENCY"}, {"currency": {"currencyCode": "huMfcRNv", "namespace": "cbpsA6dW"}, "item": {"itemId": "riahKHwV", "itemName": "zEjeARXb", "itemSku": "sqcgu17x", "itemType": "59qMgMNs"}, "quantity": 25, "type": "ITEM"}], "rvn": 97}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateDLCItemConfig \
@@ -639,7 +639,7 @@ eval_tap $? 62 'GetPlatformDLCConfig' test.out
 
 #- 63 UpdatePlatformDLCConfig
 # body param: body
-echo '{"data": [{"platform": "XBOX", "platformDlcIdMap": {"GsnGx9WK": "2RCmAxdv", "QkZ9jS1Q": "OTdtRPfl", "SL1Vgoy7": "NiyupgEt"}}, {"platform": "XBOX", "platformDlcIdMap": {"ptmF9DrW": "CkmVuf2W", "lFJeWACk": "exaaxbWP", "WGSzQGkf": "vUfxuz11"}}, {"platform": "PSN", "platformDlcIdMap": {"Hx6b9heK": "t0Ex2bNA", "7dYVwSER": "8aBWaikb", "UQ3HpxGU": "h2PzN5iK"}}]}' > $TEMP_JSON_INPUT
+echo '{"data": [{"platform": "EPICGAMES", "platformDlcIdMap": {"pOGLvrrE": "xrNugYKp", "uOAHEaEK": "lkdm3WfA", "KgAh8Zwn": "qU7o3ysf"}}, {"platform": "STEAM", "platformDlcIdMap": {"OCyunRxF": "ZjKh4gvf", "BDHuBwGK": "6Mu4Of6n", "a2XkZmbw": "oi60EcpC"}}, {"platform": "EPICGAMES", "platformDlcIdMap": {"uF9riFzw": "Lc7RlxZG", "afOBOUSb": "8hXTPFFI", "zjaxLoHj": "CeZoVZ8F"}}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdatePlatformDLCConfig \
@@ -662,14 +662,14 @@ $CLI_EXE \
     --op QueryEntitlements \
     --namespace $AB_NAMESPACE \
     --activeOnly 'false' \
-    --appType 'GAME' \
-    --entitlementClazz 'SUBSCRIPTION' \
-    --entitlementName 'NnoiDOH2' \
-    --itemId '["iQ8IQxc3", "NcyHLoRT", "3DI34El7"]' \
-    --limit '3' \
-    --offset '95' \
-    --origin 'Xbox' \
-    --userId 'HA2L25z4' \
+    --appType 'DLC' \
+    --entitlementClazz 'CODE' \
+    --entitlementName 'Ziivbvk2' \
+    --itemId '["OSyLN4V8", "LEi3xTw2", "2CDT4Lqg"]' \
+    --limit '84' \
+    --offset '37' \
+    --origin 'Epic' \
+    --userId 'UBLF5k8u' \
     > test.out 2>&1
 eval_tap $? 65 'QueryEntitlements' test.out
 
@@ -678,10 +678,10 @@ $CLI_EXE \
     --sn platform \
     --op QueryEntitlementsByItemIds \
     --namespace $AB_NAMESPACE \
-    --activeOnly 'false' \
-    --itemIds '["ASdrnirK", "Mra7TC0O", "iT6xG3Cm"]' \
-    --limit '21' \
-    --offset '55' \
+    --activeOnly 'true' \
+    --itemIds '["oMctHrdm", "Huy8jYZl", "bifdg7OY"]' \
+    --limit '23' \
+    --offset '52' \
     > test.out 2>&1
 eval_tap $? 66 'QueryEntitlementsByItemIds' test.out
 
@@ -704,7 +704,7 @@ eval_tap $? 68 'GetEntitlementConfigInfo' test.out
 
 #- 69 GrantEntitlements
 # body param: body
-echo '{"entitlementGrantList": [{"collectionId": "o183aATg", "endDate": "1975-03-02T00:00:00Z", "grantedCode": "9d4AGhmM", "itemId": "8OXyuBMH", "itemNamespace": "1G4dcLJI", "language": "pSpU-RNAS", "metadata": {"KELfIFtw": {}, "jIVzz3Sq": {}, "0oCUk4xy": {}}, "origin": "GooglePlay", "quantity": 5, "region": "uW9lGQhW", "source": "OTHER", "startDate": "1995-11-05T00:00:00Z", "storeId": "YNcdfUxa"}, {"collectionId": "2L26e4kb", "endDate": "1976-07-21T00:00:00Z", "grantedCode": "SzDNk6bD", "itemId": "FTPMUbWN", "itemNamespace": "vpI61VgQ", "language": "qV-tghI_ER", "metadata": {"RBykUIsK": {}, "3r1xf3hO": {}, "v5w8xLFl": {}}, "origin": "Epic", "quantity": 43, "region": "Gq81OB6B", "source": "REWARD", "startDate": "1999-10-14T00:00:00Z", "storeId": "FBiKT57r"}, {"collectionId": "X77sGetm", "endDate": "1981-03-27T00:00:00Z", "grantedCode": "1fCmvGEb", "itemId": "KC5NKLU5", "itemNamespace": "YsWvUUSp", "language": "JGIH", "metadata": {"pJb8wJa1": {}, "avWoevTX": {}, "no0tiGid": {}}, "origin": "Oculus", "quantity": 2, "region": "DzooRCWZ", "source": "IAP", "startDate": "1973-01-05T00:00:00Z", "storeId": "wBnj1YmK"}], "userIds": ["AjrSjRvx", "K4X9swDC", "dMvuuGVP"]}' > $TEMP_JSON_INPUT
+echo '{"entitlementGrantList": [{"collectionId": "JQiPVeTJ", "endDate": "1987-10-09T00:00:00Z", "grantedCode": "5k38xpCZ", "itemId": "U1D0q4eW", "itemNamespace": "hRKtcHap", "language": "lk-scNU-UH", "metadata": {"jvPJG1Vt": {}, "g9Fz4zIX": {}, "0QkY7jLj": {}}, "origin": "Xbox", "quantity": 66, "region": "ChiIy3GO", "source": "OTHER", "startDate": "1999-12-14T00:00:00Z", "storeId": "b5pBWPwi"}, {"collectionId": "g9O8dwfA", "endDate": "1997-12-29T00:00:00Z", "grantedCode": "AMS1SAfp", "itemId": "OOOOg6jz", "itemNamespace": "xKmQuO0x", "language": "CIGk_CkMI_042", "metadata": {"ALj1SWFy": {}, "dsnHBtWl": {}, "P5VcOTnn": {}}, "origin": "System", "quantity": 17, "region": "nXzL1RTu", "source": "PURCHASE", "startDate": "1997-03-25T00:00:00Z", "storeId": "2G2pTLEE"}, {"collectionId": "1L4EQ3UH", "endDate": "1993-03-02T00:00:00Z", "grantedCode": "B9c9OK6v", "itemId": "Qney49NK", "itemNamespace": "52tGsQ1F", "language": "Gd_biPu_hJ", "metadata": {"ytnfaPmO": {}, "rKX3W3V5": {}, "a2UBYsVA": {}}, "origin": "Epic", "quantity": 25, "region": "zJR4f3pY", "source": "ACHIEVEMENT", "startDate": "1985-01-03T00:00:00Z", "storeId": "3ivBVWmP"}], "userIds": ["o2piXWMN", "shneCt8L", "c7H1MPNL"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op GrantEntitlements \
@@ -715,7 +715,7 @@ eval_tap $? 69 'GrantEntitlements' test.out
 
 #- 70 RevokeEntitlements
 # body param: body
-echo '["sSZsQv7W", "EtMQlUEK", "yc1CFsdQ"]' > $TEMP_JSON_INPUT
+echo '["ASKGnEpF", "JgTfjM3A", "HwVhkGRx"]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op RevokeEntitlements \
@@ -728,7 +728,7 @@ eval_tap $? 70 'RevokeEntitlements' test.out
 $CLI_EXE \
     --sn platform \
     --op GetEntitlement \
-    --entitlementId 'w3XHWjei' \
+    --entitlementId 'ML9SfINK' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 71 'GetEntitlement' test.out
@@ -738,10 +738,10 @@ $CLI_EXE \
     --sn platform \
     --op QueryFulfillmentHistories \
     --namespace $AB_NAMESPACE \
-    --limit '98' \
-    --offset '83' \
+    --limit '0' \
+    --offset '23' \
     --status 'SUCCESS' \
-    --userId 'OF3M572M' \
+    --userId 'jlx0QqtD' \
     > test.out 2>&1
 eval_tap $? 72 'QueryFulfillmentHistories' test.out
 
@@ -750,20 +750,20 @@ $CLI_EXE \
     --sn platform \
     --op QueryIAPClawbackHistory \
     --namespace $AB_NAMESPACE \
-    --endTime 'pZq3PZW8' \
-    --eventType 'REVOKED' \
-    --externalOrderId 'wkdL0riU' \
-    --limit '2' \
-    --offset '35' \
-    --startTime 'I0aNO3jX' \
-    --status 'INIT' \
-    --userId 'oxHDzDZa' \
+    --endTime 'GO1KDtHj' \
+    --eventType 'REFUND' \
+    --externalOrderId 'IDKtTdD1' \
+    --limit '98' \
+    --offset '20' \
+    --startTime 'cd15N2Ii' \
+    --status 'IGNORED' \
+    --userId '8E2yXzW0' \
     > test.out 2>&1
 eval_tap $? 73 'QueryIAPClawbackHistory' test.out
 
 #- 74 MockPlayStationStreamEvent
 # body param: body
-echo '{"body": {"account": "Mn3QVZJt", "additionalData": {"entitlement": [{"clientTransaction": [{"amountConsumed": 55, "clientTransactionId": "MndxT40a"}, {"amountConsumed": 72, "clientTransactionId": "8dCBUS5X"}, {"amountConsumed": 18, "clientTransactionId": "czC74ALD"}], "entitlementId": "90F3AaKD", "usageCount": 33}, {"clientTransaction": [{"amountConsumed": 83, "clientTransactionId": "2BuL0j1p"}, {"amountConsumed": 74, "clientTransactionId": "FrLNcnCD"}, {"amountConsumed": 40, "clientTransactionId": "6IfX0UBq"}], "entitlementId": "iAnpiVay", "usageCount": 35}, {"clientTransaction": [{"amountConsumed": 62, "clientTransactionId": "A9gmn3zH"}, {"amountConsumed": 10, "clientTransactionId": "BDLT3SfD"}, {"amountConsumed": 33, "clientTransactionId": "ld5h2NV9"}], "entitlementId": "yEMpB8F2", "usageCount": 83}], "purpose": "kCY7klDo"}, "originalTitleName": "YskS4evw", "paymentProductSKU": "TVIXrcAS", "purchaseDate": "BOpyO7Ds", "sourceOrderItemId": "yFTSIFYc", "titleName": "x5U5eFCb"}, "eventDomain": "zGI0K8kx", "eventSource": "VNQlwDrX", "eventType": "TAkGrSZ6", "eventVersion": 1, "id": "1Bg9v3h6", "timestamp": "0IVO0QZy"}' > $TEMP_JSON_INPUT
+echo '{"body": {"account": "Prksplnh", "additionalData": {"entitlement": [{"clientTransaction": [{"amountConsumed": 82, "clientTransactionId": "QdBceEkb"}, {"amountConsumed": 86, "clientTransactionId": "Z4zQGMQn"}, {"amountConsumed": 12, "clientTransactionId": "Bx3X28tt"}], "entitlementId": "yORZAglF", "usageCount": 56}, {"clientTransaction": [{"amountConsumed": 82, "clientTransactionId": "SKIGeBN2"}, {"amountConsumed": 82, "clientTransactionId": "lqewQk7v"}, {"amountConsumed": 48, "clientTransactionId": "Npc6NrUU"}], "entitlementId": "CO10bzuR", "usageCount": 97}, {"clientTransaction": [{"amountConsumed": 56, "clientTransactionId": "AATI1Y4i"}, {"amountConsumed": 75, "clientTransactionId": "maod6HBt"}, {"amountConsumed": 14, "clientTransactionId": "9Pbx3EZd"}], "entitlementId": "A0nvRrth", "usageCount": 95}], "purpose": "6SbqE4Ge"}, "originalTitleName": "g1dAOwDL", "paymentProductSKU": "geS2busK", "purchaseDate": "UDOnrnaT", "sourceOrderItemId": "S6psCapS", "titleName": "oszCf21N"}, "eventDomain": "6YUnoTQ3", "eventSource": "65jMVzxH", "eventType": "YMUjiV63", "eventVersion": 2, "id": "imadzylp", "timestamp": "5f2PSG4I"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op MockPlayStationStreamEvent \
@@ -774,7 +774,7 @@ eval_tap $? 74 'MockPlayStationStreamEvent' test.out
 
 #- 75 MockXblClawbackEvent
 # body param: body
-echo '{"data": {"eventDate": "z9gJ3jG3", "eventState": "i5ocCdFQ", "lineItemId": "003TtlOm", "orderId": "fQSFnTgg", "productId": "CifnThXL", "productType": "yfhxKWxz", "purchasedDate": "xVyUukrE", "sandboxId": "v7fLjKIQ", "skuId": "SS47YDYl", "subscriptionData": {"consumedDurationInDays": 29, "dateTime": "Q529v0ca", "durationInDays": 77, "recurrenceId": "n8wEqrcJ"}}, "datacontenttype": "zCUpg55f", "id": "7eYjL0Nt", "source": "mqKxpJXg", "specVersion": "GXs00Gwo", "subject": "Muc0RJXq", "time": "mZScEJpn", "traceparent": "8bc1gkrJ", "type": "2q9FG5yZ"}' > $TEMP_JSON_INPUT
+echo '{"data": {"eventDate": "5KPYLedj", "eventState": "QKkgDOBq", "lineItemId": "mGbgBMMb", "orderId": "4KEhQXsN", "productId": "GUlnxd6r", "productType": "l4HKnnQ7", "purchasedDate": "d3rFvnLL", "sandboxId": "vWLHMX87", "skuId": "VhpT2KlD", "subscriptionData": {"consumedDurationInDays": 47, "dateTime": "YbNhf5Ak", "durationInDays": 89, "recurrenceId": "37EFpCYu"}}, "datacontenttype": "gu1IKnKI", "id": "38fecVhy", "source": "5jvLNsXS", "specVersion": "GP8KkWfK", "subject": "MHLmze5Y", "time": "kWDtMQBB", "traceparent": "ulAWoJYT", "type": "HOhR2auj"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op MockXblClawbackEvent \
@@ -793,7 +793,7 @@ eval_tap $? 76 'GetAppleIAPConfig' test.out
 
 #- 77 UpdateAppleIAPConfig
 # body param: body
-echo '{"appAppleId": 69, "bundleId": "sb5t3Diu", "issuerId": "oWC3edE1", "keyId": "zLaDcJ2G", "password": "y4D4E8NQ", "version": "V1"}' > $TEMP_JSON_INPUT
+echo '{"appAppleId": 29, "bundleId": "hFxuEyiR", "issuerId": "bJTZsAET", "keyId": "BT7Otn7H", "password": "GZZkFxEC", "version": "V2"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateAppleIAPConfig \
@@ -831,7 +831,7 @@ eval_tap $? 80 'GetEpicGamesIAPConfig' test.out
 
 #- 81 UpdateEpicGamesIAPConfig
 # body param: body
-echo '{"sandboxId": "w4gMy8zD"}' > $TEMP_JSON_INPUT
+echo '{"sandboxId": "XoOdPO4n"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateEpicGamesIAPConfig \
@@ -858,7 +858,7 @@ eval_tap $? 83 'GetGoogleIAPConfig' test.out
 
 #- 84 UpdateGoogleIAPConfig
 # body param: body
-echo '{"applicationName": "82v3lk3j", "notificationTokenAudience": "o2qdpsfg", "notificationTokenEmail": "nRwv0zWo", "packageName": "5Yqu2HtC", "serviceAccountId": "rWiGd2Fi"}' > $TEMP_JSON_INPUT
+echo '{"applicationName": "1kByWcU9", "notificationTokenAudience": "D2NGu8Zx", "notificationTokenEmail": "reRAiNJk", "packageName": "FkIHuEJR", "serviceAccountId": "DbcGaLCa"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateGoogleIAPConfig \
@@ -896,7 +896,7 @@ eval_tap $? 87 'GetIAPItemConfig' test.out
 
 #- 88 UpdateIAPItemConfig
 # body param: body
-echo '{"data": [{"itemIdentity": "p2AnsVBR", "itemIdentityType": "ITEM_ID", "platformProductIdMap": {"6Iw1Fq2x": "paP2fssG", "bs1e1qlF": "KxFZPWpY", "AUawFoQ0": "iYzt9RKW"}}, {"itemIdentity": "Xprap94f", "itemIdentityType": "ITEM_SKU", "platformProductIdMap": {"wXznQMH1": "U3RCa6J7", "1D7muHcZ": "sNecjbSX", "DlUmYt4k": "8vptBYy0"}}, {"itemIdentity": "YXH1Zhk1", "itemIdentityType": "ITEM_ID", "platformProductIdMap": {"fgvulBEl": "dVlVnsZn", "SEyblS38": "mugBxaBS", "V2WeRonT": "NconazRK"}}]}' > $TEMP_JSON_INPUT
+echo '{"data": [{"itemIdentity": "VqSxGJl7", "itemIdentityType": "ITEM_SKU", "platformProductIdMap": {"3dBCgfLL": "dyYXpWxH", "SqRfk5nI": "3Flq98eT", "DBq7JEfe": "u9rqdXUW"}}, {"itemIdentity": "KMp4FqO9", "itemIdentityType": "ITEM_SKU", "platformProductIdMap": {"WP99NOx7": "vDho5y1v", "aaXLXVTz": "9t7pQYnO", "MKMaqN0w": "a6pTeCYH"}}, {"itemIdentity": "9choIyXc", "itemIdentityType": "ITEM_SKU", "platformProductIdMap": {"89nv1oN5": "k9cAMZ8p", "XF7LcSgM": "ulrWrvCY", "UAQF6dDb": "bVQlXFCR"}}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateIAPItemConfig \
@@ -923,7 +923,7 @@ eval_tap $? 90 'GetOculusIAPConfig' test.out
 
 #- 91 UpdateOculusIAPConfig
 # body param: body
-echo '{"appId": "yTdH4xXO", "appSecret": "bLt93iob", "webhookVerifyToken": "YzSRQ9Oh"}' > $TEMP_JSON_INPUT
+echo '{"appId": "m3U50Fmo", "appSecret": "MnxztXpW", "webhookVerifyToken": "bMKEef5y"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateOculusIAPConfig \
@@ -950,7 +950,7 @@ eval_tap $? 93 'ListOculusSubscriptionGroups' test.out
 
 #- 94 CreateOculusSubscriptionGroup
 # body param: body
-echo '{"sku": "ypS2XBKg"}' > $TEMP_JSON_INPUT
+echo '{"sku": "UrpVQZ9g"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CreateOculusSubscriptionGroup \
@@ -964,7 +964,7 @@ $CLI_EXE \
     --sn platform \
     --op DeleteOculusSubscriptionGroup \
     --namespace $AB_NAMESPACE \
-    --sku 'HM0GLhOc' \
+    --sku '3jipaVkw' \
     > test.out 2>&1
 eval_tap $? 95 'DeleteOculusSubscriptionGroup' test.out
 
@@ -973,13 +973,13 @@ $CLI_EXE \
     --sn platform \
     --op ListOculusSubscriptionGroupTier \
     --namespace $AB_NAMESPACE \
-    --sku 'tV6Z1vHL' \
+    --sku '0QHhSsBI' \
     > test.out 2>&1
 eval_tap $? 96 'ListOculusSubscriptionGroupTier' test.out
 
 #- 97 AddTierIntoMetaQuestSubscriptionGroup
 # body param: body
-echo '{"groupSku": "i0mf2FD0", "sku": "0LhsX4Nt"}' > $TEMP_JSON_INPUT
+echo '{"groupSku": "SgVYEMJE", "sku": "Z5TQZ9ZC"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op AddTierIntoMetaQuestSubscriptionGroup \
@@ -993,7 +993,7 @@ $CLI_EXE \
     --sn platform \
     --op DeleteOculusSubscriptionTier \
     --namespace $AB_NAMESPACE \
-    --sku 'oiRF0ICV' \
+    --sku 'yvhRiPIC' \
     > test.out 2>&1
 eval_tap $? 98 'DeleteOculusSubscriptionTier' test.out
 
@@ -1007,7 +1007,7 @@ eval_tap $? 99 'GetPlayStationIAPConfig' test.out
 
 #- 100 UpdatePlaystationIAPConfig
 # body param: body
-echo '{"backOfficeServerClientId": "hkjWRvbY", "backOfficeServerClientSecret": "bha0zxax", "enableStreamJob": false, "environment": "E6xb0YSz", "streamName": "77n0JwAp", "streamPartnerName": "z2bjQSnH"}' > $TEMP_JSON_INPUT
+echo '{"backOfficeServerClientId": "YpSQQXqD", "backOfficeServerClientSecret": "ZLjyvJTG", "enableStreamJob": false, "environment": "EUGbMZck", "streamName": "GJ2UWFV1", "streamPartnerName": "1eTBC9RP"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdatePlaystationIAPConfig \
@@ -1034,7 +1034,7 @@ eval_tap $? 102 'ValidateExistedPlaystationIAPConfig' test.out
 
 #- 103 ValidatePlaystationIAPConfig
 # body param: body
-echo '{"backOfficeServerClientId": "wU6bVMBR", "backOfficeServerClientSecret": "0AgrOaqH", "enableStreamJob": true, "environment": "SqgzaYAm", "streamName": "IPXtbTQK", "streamPartnerName": "z2bQ74Xi"}' > $TEMP_JSON_INPUT
+echo '{"backOfficeServerClientId": "OI6oWucv", "backOfficeServerClientSecret": "FZPSANHq", "enableStreamJob": true, "environment": "iVFGKf3G", "streamName": "pSniOOlA", "streamPartnerName": "uYwgHa46"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op ValidatePlaystationIAPConfig \
@@ -1053,7 +1053,7 @@ eval_tap $? 104 'GetSteamIAPConfig' test.out
 
 #- 105 UpdateSteamIAPConfig
 # body param: body
-echo '{"appId": "dohZhTDU", "env": "SANDBOX", "publisherAuthenticationKey": "KksSvIW3", "syncMode": "INVENTORY"}' > $TEMP_JSON_INPUT
+echo '{"appId": "G7NNNvry", "env": "SANDBOX", "publisherAuthenticationKey": "gHv2ec0K", "syncMode": "TRANSACTION"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateSteamIAPConfig \
@@ -1080,7 +1080,7 @@ eval_tap $? 107 'GetTwitchIAPConfig' test.out
 
 #- 108 UpdateTwitchIAPConfig
 # body param: body
-echo '{"clientId": "ec9Q9xaE", "clientSecret": "nr5qfRg6", "organizationId": "lxm1wRhq"}' > $TEMP_JSON_INPUT
+echo '{"clientId": "30B2McoO", "clientSecret": "o5ezh2KC", "organizationId": "K3fOlBgm"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateTwitchIAPConfig \
@@ -1107,7 +1107,7 @@ eval_tap $? 110 'GetXblIAPConfig' test.out
 
 #- 111 UpdateXblIAPConfig
 # body param: body
-echo '{"enableClawback": false, "entraAppClientId": "iw6rFaLZ", "entraAppClientSecret": "8DEiDAT1", "entraTenantId": "FaHBSIQT", "relyingPartyCert": "zhI6f168"}' > $TEMP_JSON_INPUT
+echo '{"enableClawback": false, "entraAppClientId": "H2clHSEw", "entraAppClientSecret": "sakQ7fZs", "entraTenantId": "CdOVmwUQ", "relyingPartyCert": "T6faRjRn"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateXblIAPConfig \
@@ -1132,7 +1132,7 @@ $CLI_EXE \
     --op UpdateXblBPCertFile \
     --namespace $AB_NAMESPACE \
     --upload file $TEMP_FILE_UPLOAD \
-    --password 'Aya244c1' \
+    --password 'ee5YVzy2' \
     > test.out 2>&1
 eval_tap $? 113 'UpdateXblBPCertFile' test.out
 
@@ -1141,14 +1141,14 @@ $CLI_EXE \
     --sn platform \
     --op QueryThirdPartyNotifications \
     --namespace $AB_NAMESPACE \
-    --endDate 'BjcTL3bl' \
-    --externalId '63vsxjFI' \
-    --limit '27' \
-    --offset '75' \
-    --source 'XBOX' \
-    --startDate 'bmw5CTik' \
-    --status 'PROCESSED' \
-    --type 'Nyh5nQT2' \
+    --endDate 'ZkUPeFNU' \
+    --externalId 'RXzQmwfy' \
+    --limit '65' \
+    --offset '77' \
+    --source 'GOOGLE' \
+    --startDate '3Olg1cD1' \
+    --status 'WARN' \
+    --type 'E1C9Y0mR' \
     > test.out 2>&1
 eval_tap $? 114 'QueryThirdPartyNotifications' test.out
 
@@ -1157,10 +1157,10 @@ $CLI_EXE \
     --sn platform \
     --op QueryAbnormalTransactions \
     --namespace $AB_NAMESPACE \
-    --limit '73' \
-    --offset '97' \
-    --orderId '3gK1pwcE' \
-    --steamId 'an3R5n1q' \
+    --limit '36' \
+    --offset '56' \
+    --orderId 'qDfPWpI7' \
+    --steamId 'OWjoZzFx' \
     > test.out 2>&1
 eval_tap $? 115 'QueryAbnormalTransactions' test.out
 
@@ -1174,7 +1174,7 @@ eval_tap $? 116 'AdminGetSteamJobInfo' test.out
 
 #- 117 AdminResetSteamJobTime
 # body param: body
-echo '{"env": "LIVE", "lastTime": "1976-07-26T00:00:00Z"}' > $TEMP_JSON_INPUT
+echo '{"env": "SANDBOX", "lastTime": "1985-07-15T00:00:00Z"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op AdminResetSteamJobTime \
@@ -1187,7 +1187,7 @@ eval_tap $? 117 'AdminResetSteamJobTime' test.out
 $CLI_EXE \
     --sn platform \
     --op AdminRefundIAPOrder \
-    --iapOrderNo 'kUm949mB' \
+    --iapOrderNo 'V1Vvb8MS' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 118 'AdminRefundIAPOrder' test.out
@@ -1197,11 +1197,11 @@ $CLI_EXE \
     --sn platform \
     --op QuerySteamReportHistories \
     --namespace $AB_NAMESPACE \
-    --limit '43' \
-    --offset '84' \
-    --orderId '7tXFEbVZ' \
-    --processStatus 'IGNORED' \
-    --steamId 'dKPxed9T' \
+    --limit '68' \
+    --offset '96' \
+    --orderId 'EhGICW4M' \
+    --processStatus 'ERROR' \
+    --steamId 'sZVS1l3d' \
     > test.out 2>&1
 eval_tap $? 119 'QuerySteamReportHistories' test.out
 
@@ -1211,12 +1211,12 @@ $CLI_EXE \
     --op QueryThirdPartySubscription \
     --namespace $AB_NAMESPACE \
     --activeOnly 'false' \
-    --groupId 'hqt1hW9k' \
-    --limit '41' \
-    --offset '52' \
-    --platform 'EPICGAMES' \
-    --productId 'ybgcpeXt' \
-    --userId '5gbxZTUE' \
+    --groupId 'LLixBf1f' \
+    --limit '90' \
+    --offset '63' \
+    --platform 'GOOGLE' \
+    --productId 'mO42Plu1' \
+    --userId 'YdZiRRIp' \
     > test.out 2>&1
 eval_tap $? 120 'QueryThirdPartySubscription' test.out
 
@@ -1224,7 +1224,7 @@ eval_tap $? 120 'QueryThirdPartySubscription' test.out
 $CLI_EXE \
     --sn platform \
     --op GetIAPOrderConsumeDetails \
-    --iapOrderNo 'Oa5qltFQ' \
+    --iapOrderNo 'yBhnx0i6' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 121 'GetIAPOrderConsumeDetails' test.out
@@ -1234,11 +1234,11 @@ $CLI_EXE \
     --sn platform \
     --op DownloadInvoiceDetails \
     --namespace $AB_NAMESPACE \
-    --endTime 'gOcjLe32' \
-    --feature 'OqOLUfbi' \
-    --itemId 'DhzUVYUb' \
-    --itemType 'BUNDLE' \
-    --startTime 'Am8Y6TD5' \
+    --endTime '6sLB5KfO' \
+    --feature 'ImGVvFgd' \
+    --itemId 'YHsFakZ7' \
+    --itemType 'OPTIONBOX' \
+    --startTime 'UEzEoc1v' \
     > test.out 2>&1
 eval_tap $? 122 'DownloadInvoiceDetails' test.out
 
@@ -1247,34 +1247,34 @@ $CLI_EXE \
     --sn platform \
     --op GenerateInvoiceSummary \
     --namespace $AB_NAMESPACE \
-    --endTime 'qu9zXrPQ' \
-    --feature 'f6ramZbb' \
-    --itemId 'ARZ500ww' \
+    --endTime 'TQP5X7nU' \
+    --feature 'OOXiP2rm' \
+    --itemId '0wLKWBNu' \
     --itemType 'MEDIA' \
-    --startTime '4RkGVcSU' \
+    --startTime '3I2cUfOR' \
     > test.out 2>&1
 eval_tap $? 123 'GenerateInvoiceSummary' test.out
 
 #- 124 SyncInGameItem
 # body param: body
-echo '{"categoryPath": "tzbXun6B", "targetItemId": "lWEjBUKC", "targetNamespace": "cCnvOjir"}' > $TEMP_JSON_INPUT
+echo '{"categoryPath": "qbcvIHZr", "targetItemId": "b4nQkF7x", "targetNamespace": "vpt1VijD"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op SyncInGameItem \
     --namespace $AB_NAMESPACE \
-    --storeId 't4hrNeEA' \
+    --storeId 'UZKEcFEj' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 124 'SyncInGameItem' test.out
 
 #- 125 CreateItem
 # body param: body
-echo '{"appId": "XyQkjDUb", "appType": "SOFTWARE", "baseAppId": "o5McZFJe", "boothName": "TpUBozx0", "categoryPath": "V7TTueLR", "clazz": "mjRvdZv1", "displayOrder": 56, "entitlementType": "DURABLE", "ext": {"xEhn32tn": {}, "nXSDDIdJ": {}, "BuAUGyNx": {}}, "features": ["KoA1aeWt", "Lcht7THQ", "IawNTAx5"], "flexible": true, "images": [{"as": "Q7MYfbsv", "caption": "IZx0rmVq", "height": 16, "imageUrl": "gMgOdIuo", "smallImageUrl": "LQeC5yfd", "width": 51}, {"as": "E4FbinOi", "caption": "fnXjUe41", "height": 93, "imageUrl": "MfOMB6Ih", "smallImageUrl": "AYcsbHeb", "width": 23}, {"as": "HGAG7WQF", "caption": "WMSbGLyV", "height": 36, "imageUrl": "tqzEgwS2", "smallImageUrl": "A5Hlk7kO", "width": 95}], "inventoryConfig": {"customAttributes": {"JdyV4ly9": {}, "7bPNLLO8": {}, "RV2PlAt6": {}}, "serverCustomAttributes": {"ueaBWF3F": {}, "g3yDqjxJ": {}, "jxBYqUJn": {}}, "slotUsed": 19}, "itemId": "ZnDOPgYJ", "itemIds": ["T5mUZBqi", "T6ZABgPZ", "3nj4XH7y"], "itemQty": {"FrC9kHKi": 25, "tZbdI26B": 73, "snDxgpFF": 47}, "itemType": "COINS", "listable": true, "localizations": {"hosmqRgj": {"description": "zcNiZRk6", "localExt": {"nptMgwq1": {}, "23eDGJP0": {}, "wotH8VvN": {}}, "longDescription": "eexjVKk1", "title": "dNc6gQBR"}, "qiIphzYw": {"description": "3yYLUwIE", "localExt": {"WoVRcHIb": {}, "nBitpVJq": {}, "TJvV7eoU": {}}, "longDescription": "P5NNlO1r", "title": "uI65w7X4"}, "tZ0doPN2": {"description": "jyDnaJc6", "localExt": {"mslTpGQ7": {}, "612z5AnQ": {}, "RGmyOdvv": {}}, "longDescription": "ot9tLMz5", "title": "Z9oDjd52"}}, "lootBoxConfig": {"rewardCount": 89, "rewards": [{"lootBoxItems": [{"count": 92, "duration": 94, "endDate": "1995-04-07T00:00:00Z", "itemId": "OJWKfCn1", "itemSku": "xKfoNW5C", "itemType": "wZumgIVB"}, {"count": 78, "duration": 11, "endDate": "1976-05-13T00:00:00Z", "itemId": "0NQBe2n9", "itemSku": "h9PRShbr", "itemType": "C22SX3ae"}, {"count": 66, "duration": 70, "endDate": "1971-03-26T00:00:00Z", "itemId": "Dh4LGKkl", "itemSku": "tn79c2Gg", "itemType": "W7ZXqhR8"}], "name": "RY0vQq5t", "odds": 0.9071772347194034, "type": "PROBABILITY_GROUP", "weight": 45}, {"lootBoxItems": [{"count": 74, "duration": 2, "endDate": "1993-07-15T00:00:00Z", "itemId": "i5vJ5VPd", "itemSku": "SZAbqqA9", "itemType": "Jr9MmIAY"}, {"count": 23, "duration": 53, "endDate": "1975-10-05T00:00:00Z", "itemId": "WTdq5ior", "itemSku": "cTFYy5kZ", "itemType": "8I5FN8E3"}, {"count": 79, "duration": 25, "endDate": "1996-05-29T00:00:00Z", "itemId": "XYmvyJhe", "itemSku": "OhQVduWT", "itemType": "rU4ux5f9"}], "name": "82XQJ2Eh", "odds": 0.14238889739183358, "type": "REWARD", "weight": 51}, {"lootBoxItems": [{"count": 46, "duration": 32, "endDate": "1999-01-03T00:00:00Z", "itemId": "B85Wy58R", "itemSku": "vwMQ19jw", "itemType": "7JwjmUcy"}, {"count": 26, "duration": 76, "endDate": "1994-12-16T00:00:00Z", "itemId": "e5HUJGxw", "itemSku": "en4b0oRJ", "itemType": "VjK3LKr6"}, {"count": 3, "duration": 33, "endDate": "1972-12-02T00:00:00Z", "itemId": "vHt8D6yw", "itemSku": "rh8EzUwZ", "itemType": "8FJJH6RU"}], "name": "hniltXqR", "odds": 0.9477462124285441, "type": "REWARD_GROUP", "weight": 10}], "rollFunction": "CUSTOM"}, "maxCount": 52, "maxCountPerUser": 23, "name": "LpOHqQ7R", "optionBoxConfig": {"boxItems": [{"count": 88, "duration": 44, "endDate": "1972-06-08T00:00:00Z", "itemId": "aoXPX7SR", "itemSku": "b4KKTGnt", "itemType": "eCN28QbZ"}, {"count": 77, "duration": 93, "endDate": "1971-12-01T00:00:00Z", "itemId": "eTDpLKPU", "itemSku": "h8db4Niy", "itemType": "UfeQTdkp"}, {"count": 76, "duration": 39, "endDate": "1988-06-11T00:00:00Z", "itemId": "KZ9nY9AT", "itemSku": "dcp1RLBz", "itemType": "GUt4ALH0"}]}, "purchasable": false, "recurring": {"cycle": "YEARLY", "fixedFreeDays": 1, "fixedTrialCycles": 3, "graceDays": 11}, "regionData": {"mvNtZkcv": [{"currencyCode": "95pW6YHn", "currencyNamespace": "jPhiuEOL", "currencyType": "REAL", "discountAmount": 60, "discountExpireAt": "1987-02-16T00:00:00Z", "discountPercentage": 10, "discountPurchaseAt": "1977-11-30T00:00:00Z", "expireAt": "1978-05-08T00:00:00Z", "price": 9, "purchaseAt": "1992-06-20T00:00:00Z", "trialPrice": 9}, {"currencyCode": "EmDORBdt", "currencyNamespace": "D6kzcFWV", "currencyType": "VIRTUAL", "discountAmount": 31, "discountExpireAt": "1984-09-20T00:00:00Z", "discountPercentage": 5, "discountPurchaseAt": "1978-10-04T00:00:00Z", "expireAt": "1996-07-01T00:00:00Z", "price": 69, "purchaseAt": "1995-12-14T00:00:00Z", "trialPrice": 5}, {"currencyCode": "YhgGJfmc", "currencyNamespace": "hNmsk9zG", "currencyType": "REAL", "discountAmount": 53, "discountExpireAt": "1997-07-08T00:00:00Z", "discountPercentage": 40, "discountPurchaseAt": "1994-07-03T00:00:00Z", "expireAt": "1982-04-20T00:00:00Z", "price": 99, "purchaseAt": "1972-07-29T00:00:00Z", "trialPrice": 31}], "yn3N7823": [{"currencyCode": "UIx9aZLV", "currencyNamespace": "W2RxfwyK", "currencyType": "REAL", "discountAmount": 92, "discountExpireAt": "1975-10-07T00:00:00Z", "discountPercentage": 76, "discountPurchaseAt": "1977-06-21T00:00:00Z", "expireAt": "1974-09-08T00:00:00Z", "price": 31, "purchaseAt": "1971-01-16T00:00:00Z", "trialPrice": 19}, {"currencyCode": "Z83hiPFf", "currencyNamespace": "SfECBMXe", "currencyType": "VIRTUAL", "discountAmount": 84, "discountExpireAt": "1977-07-12T00:00:00Z", "discountPercentage": 98, "discountPurchaseAt": "1994-11-06T00:00:00Z", "expireAt": "1990-09-15T00:00:00Z", "price": 51, "purchaseAt": "1996-03-14T00:00:00Z", "trialPrice": 90}, {"currencyCode": "nbTucPbU", "currencyNamespace": "ME6u3as3", "currencyType": "REAL", "discountAmount": 25, "discountExpireAt": "1980-05-10T00:00:00Z", "discountPercentage": 18, "discountPurchaseAt": "1977-12-04T00:00:00Z", "expireAt": "1988-10-22T00:00:00Z", "price": 46, "purchaseAt": "1986-01-24T00:00:00Z", "trialPrice": 5}], "GVKHjtYW": [{"currencyCode": "PJTdvqpF", "currencyNamespace": "IDWkYREP", "currencyType": "REAL", "discountAmount": 45, "discountExpireAt": "1978-06-21T00:00:00Z", "discountPercentage": 12, "discountPurchaseAt": "1999-10-03T00:00:00Z", "expireAt": "1985-03-04T00:00:00Z", "price": 51, "purchaseAt": "1978-11-08T00:00:00Z", "trialPrice": 8}, {"currencyCode": "IFxSzeO6", "currencyNamespace": "Q5653wKx", "currencyType": "VIRTUAL", "discountAmount": 66, "discountExpireAt": "1977-09-08T00:00:00Z", "discountPercentage": 13, "discountPurchaseAt": "1971-06-04T00:00:00Z", "expireAt": "1981-07-31T00:00:00Z", "price": 59, "purchaseAt": "1978-07-08T00:00:00Z", "trialPrice": 97}, {"currencyCode": "616vDtEN", "currencyNamespace": "Dx6MfZCa", "currencyType": "REAL", "discountAmount": 13, "discountExpireAt": "1994-04-14T00:00:00Z", "discountPercentage": 12, "discountPurchaseAt": "1992-07-23T00:00:00Z", "expireAt": "1986-07-24T00:00:00Z", "price": 95, "purchaseAt": "1990-01-18T00:00:00Z", "trialPrice": 18}]}, "saleConfig": {"currencyCode": "BOjQOwMO", "price": 64}, "seasonType": "TIER", "sectionExclusive": true, "sellable": false, "sku": "bUK1tLFT", "stackable": true, "status": "ACTIVE", "tags": ["vnQM07q2", "TO6ETEZe", "aXckG75t"], "targetCurrencyCode": "LV1HuGhS", "targetNamespace": "HztOHRDM", "thumbnailUrl": "ivgiuV20", "useCount": 90}' > $TEMP_JSON_INPUT
+echo '{"appId": "0yUHS3D1", "appType": "DLC", "baseAppId": "3pbEU59v", "boothName": "kTD2NsFT", "categoryPath": "nUelAxV5", "clazz": "0GuaHMgt", "displayOrder": 100, "entitlementType": "CONSUMABLE", "ext": {"T0HJqrSy": {}, "NUXkyrb0": {}, "0W5PMeK4": {}}, "features": ["Cva7jBVr", "XvKw9VFV", "GKawlLqO"], "flexible": true, "images": [{"as": "ldRmSMSl", "caption": "QtGbjK2t", "height": 97, "imageUrl": "LGVBo1Zr", "smallImageUrl": "K1KHKdir", "width": 54}, {"as": "X6Xh7E1f", "caption": "X9kAXnN6", "height": 20, "imageUrl": "MEw8GoJK", "smallImageUrl": "0QJcQM4q", "width": 61}, {"as": "3jGZGR8q", "caption": "rLAOe6fQ", "height": 50, "imageUrl": "LbbKM4JZ", "smallImageUrl": "ECc24KNv", "width": 36}], "inventoryConfig": {"customAttributes": {"dtB6AnQt": {}, "0O3yFBzl": {}, "8RT2y18W": {}}, "serverCustomAttributes": {"CEXQ8NPb": {}, "bE6Texuu": {}, "ysoA1W10": {}}, "slotUsed": 32}, "itemId": "OVqBvt9N", "itemIds": ["uEjCr76m", "B5cuDPS5", "dN8Cyf2j"], "itemQty": {"7Kk39j56": 26, "uChk32CQ": 51, "SbZvAXmE": 70}, "itemType": "MEDIA", "listable": true, "localizations": {"c4B0FdDr": {"description": "fz5fJ1SG", "localExt": {"XWqO2pV2": {}, "uCxn8hwa": {}, "uimt4MtX": {}}, "longDescription": "6dr22yQ5", "title": "UturH9Zm"}, "HGwTn5Y7": {"description": "9PZA55Bg", "localExt": {"spj4UCPp": {}, "mvkMjRs1": {}, "bswIwHJ3": {}}, "longDescription": "nd4tVdia", "title": "mW7J6gGj"}, "sw6io6Py": {"description": "ZOtjlKQ7", "localExt": {"BsVYWIQD": {}, "xy36UVsh": {}, "HgvNbKvU": {}}, "longDescription": "DW9jisQB", "title": "EqgmoMci"}}, "lootBoxConfig": {"rewardCount": 36, "rewards": [{"lootBoxItems": [{"count": 48, "duration": 21, "endDate": "1985-12-20T00:00:00Z", "itemId": "SkCgGW54", "itemSku": "6mZhzCjx", "itemType": "sVQdm77x"}, {"count": 86, "duration": 51, "endDate": "1973-05-11T00:00:00Z", "itemId": "G2d7tiBC", "itemSku": "7GstoqT2", "itemType": "2ND5hznU"}, {"count": 22, "duration": 69, "endDate": "1975-10-06T00:00:00Z", "itemId": "eDMSrzZy", "itemSku": "um61MgQT", "itemType": "LJyhlO6Z"}], "name": "aS0NWtqL", "odds": 0.4016595358294711, "type": "REWARD_GROUP", "weight": 58}, {"lootBoxItems": [{"count": 52, "duration": 90, "endDate": "1987-01-31T00:00:00Z", "itemId": "x8gQqYso", "itemSku": "KIq3fBy8", "itemType": "Sox2Rci6"}, {"count": 83, "duration": 4, "endDate": "1974-06-09T00:00:00Z", "itemId": "Q7Gr6Jgi", "itemSku": "BQd4ZAMP", "itemType": "ugZHZf2u"}, {"count": 86, "duration": 35, "endDate": "1986-10-15T00:00:00Z", "itemId": "1qQDCKRS", "itemSku": "a4ubzoS5", "itemType": "dDiqzOWO"}], "name": "KXEnp9Ng", "odds": 0.32771665086472357, "type": "PROBABILITY_GROUP", "weight": 95}, {"lootBoxItems": [{"count": 36, "duration": 59, "endDate": "1999-11-14T00:00:00Z", "itemId": "pOrM5QLw", "itemSku": "XSzzl8bo", "itemType": "3OuL1Skg"}, {"count": 4, "duration": 47, "endDate": "1981-10-03T00:00:00Z", "itemId": "Ex5w9aP6", "itemSku": "ntDEhNLY", "itemType": "ernlKPnZ"}, {"count": 58, "duration": 23, "endDate": "1979-11-14T00:00:00Z", "itemId": "iazkCfBs", "itemSku": "zwKFvvh1", "itemType": "IrzqlP3q"}], "name": "wtkV5g2q", "odds": 0.3610606254310038, "type": "REWARD", "weight": 74}], "rollFunction": "DEFAULT"}, "maxCount": 68, "maxCountPerUser": 25, "name": "xGo6jFQo", "optionBoxConfig": {"boxItems": [{"count": 21, "duration": 30, "endDate": "1992-06-28T00:00:00Z", "itemId": "B6nJhj0L", "itemSku": "qDl1KerW", "itemType": "2v7D8xuc"}, {"count": 80, "duration": 34, "endDate": "1989-11-15T00:00:00Z", "itemId": "F1HM0mCM", "itemSku": "81UHDmwI", "itemType": "0J33glbW"}, {"count": 95, "duration": 12, "endDate": "1986-01-06T00:00:00Z", "itemId": "i0UEns14", "itemSku": "1xVadsEI", "itemType": "TlYApTZE"}]}, "purchasable": true, "recurring": {"cycle": "QUARTERLY", "fixedFreeDays": 45, "fixedTrialCycles": 75, "graceDays": 17}, "regionData": {"NaMiist2": [{"currencyCode": "4j9wDQco", "currencyNamespace": "E5j1vNPD", "currencyType": "REAL", "discountAmount": 56, "discountExpireAt": "1992-12-15T00:00:00Z", "discountPercentage": 52, "discountPurchaseAt": "1984-12-10T00:00:00Z", "expireAt": "1984-05-01T00:00:00Z", "price": 20, "purchaseAt": "1971-08-04T00:00:00Z", "trialPrice": 41}, {"currencyCode": "c3f9j3E6", "currencyNamespace": "qxsBosu7", "currencyType": "REAL", "discountAmount": 94, "discountExpireAt": "1989-02-20T00:00:00Z", "discountPercentage": 21, "discountPurchaseAt": "1985-09-13T00:00:00Z", "expireAt": "1974-03-05T00:00:00Z", "price": 15, "purchaseAt": "1987-12-07T00:00:00Z", "trialPrice": 80}, {"currencyCode": "pOT0PLDv", "currencyNamespace": "aU4AK9bV", "currencyType": "REAL", "discountAmount": 59, "discountExpireAt": "1972-04-03T00:00:00Z", "discountPercentage": 17, "discountPurchaseAt": "1984-11-07T00:00:00Z", "expireAt": "1981-06-11T00:00:00Z", "price": 43, "purchaseAt": "1974-06-22T00:00:00Z", "trialPrice": 46}], "3SwfSbV6": [{"currencyCode": "k16vI1EY", "currencyNamespace": "JutQmDRh", "currencyType": "VIRTUAL", "discountAmount": 46, "discountExpireAt": "1999-05-07T00:00:00Z", "discountPercentage": 55, "discountPurchaseAt": "1994-02-11T00:00:00Z", "expireAt": "1983-02-28T00:00:00Z", "price": 62, "purchaseAt": "1988-07-18T00:00:00Z", "trialPrice": 22}, {"currencyCode": "1whntNsD", "currencyNamespace": "HM9zAfmw", "currencyType": "VIRTUAL", "discountAmount": 55, "discountExpireAt": "1992-12-19T00:00:00Z", "discountPercentage": 77, "discountPurchaseAt": "1975-11-06T00:00:00Z", "expireAt": "1975-03-23T00:00:00Z", "price": 22, "purchaseAt": "1987-03-25T00:00:00Z", "trialPrice": 59}, {"currencyCode": "ssi3lXg0", "currencyNamespace": "yyGd3fld", "currencyType": "REAL", "discountAmount": 13, "discountExpireAt": "1982-09-11T00:00:00Z", "discountPercentage": 6, "discountPurchaseAt": "1992-03-21T00:00:00Z", "expireAt": "1982-04-24T00:00:00Z", "price": 44, "purchaseAt": "1993-08-08T00:00:00Z", "trialPrice": 84}], "IMpVEY0g": [{"currencyCode": "hcPIs9Kj", "currencyNamespace": "wJBr2XvL", "currencyType": "VIRTUAL", "discountAmount": 4, "discountExpireAt": "1978-07-04T00:00:00Z", "discountPercentage": 97, "discountPurchaseAt": "1975-01-03T00:00:00Z", "expireAt": "1993-04-17T00:00:00Z", "price": 55, "purchaseAt": "1986-02-11T00:00:00Z", "trialPrice": 96}, {"currencyCode": "5BqYHL3z", "currencyNamespace": "XynFM5ti", "currencyType": "VIRTUAL", "discountAmount": 37, "discountExpireAt": "1991-06-05T00:00:00Z", "discountPercentage": 73, "discountPurchaseAt": "1988-03-17T00:00:00Z", "expireAt": "1995-02-19T00:00:00Z", "price": 13, "purchaseAt": "1994-12-08T00:00:00Z", "trialPrice": 77}, {"currencyCode": "9uJXOkDV", "currencyNamespace": "CuXel01i", "currencyType": "REAL", "discountAmount": 37, "discountExpireAt": "1985-08-28T00:00:00Z", "discountPercentage": 69, "discountPurchaseAt": "1998-05-19T00:00:00Z", "expireAt": "1979-02-02T00:00:00Z", "price": 72, "purchaseAt": "1985-11-04T00:00:00Z", "trialPrice": 1}]}, "saleConfig": {"currencyCode": "41JHc0oL", "price": 99}, "seasonType": "TIER", "sectionExclusive": true, "sellable": true, "sku": "LJQ2zQC2", "stackable": true, "status": "INACTIVE", "tags": ["MZpx5Lzm", "UmcRp5d2", "GRtADB8f"], "targetCurrencyCode": "TIisUAMi", "targetNamespace": "BmhBrRtV", "thumbnailUrl": "iNJS3sBJ", "useCount": 7}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CreateItem \
     --namespace $AB_NAMESPACE \
-    --storeId 'kgxsfO23' \
+    --storeId 'rB8gSbnq' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 125 'CreateItem' test.out
@@ -1284,9 +1284,9 @@ $CLI_EXE \
     --sn platform \
     --op GetItemByAppId \
     --namespace $AB_NAMESPACE \
-    --activeOnly 'true' \
-    --storeId 'U2roksSt' \
-    --appId '9aZX52ZD' \
+    --activeOnly 'false' \
+    --storeId 'PD9r0U2R' \
+    --appId 'S7Fvbzh5' \
     > test.out 2>&1
 eval_tap $? 126 'GetItemByAppId' test.out
 
@@ -1296,20 +1296,20 @@ $CLI_EXE \
     --op QueryItems \
     --namespace $AB_NAMESPACE \
     --activeOnly 'false' \
-    --appType 'DEMO' \
-    --availableDate 'DVTuASCA' \
-    --baseAppId 'no2U9caf' \
-    --categoryPath 'f89EtaQv' \
-    --features 'd0v5AlMO' \
-    --includeSubCategoryItem 'false' \
-    --itemType 'MEDIA' \
-    --limit '2' \
-    --offset '11' \
-    --region 'jxCiQnel' \
-    --sortBy '["createdAt:asc", "name:desc", "displayOrder:desc"]' \
-    --storeId 'yXG56p6H' \
-    --tags 'gs33T8WU' \
-    --targetNamespace '7MHB94I8' \
+    --appType 'SOFTWARE' \
+    --availableDate 'gEbDNbGb' \
+    --baseAppId 'z9TA62nU' \
+    --categoryPath 'as2fS9sE' \
+    --features 'cvpFBHsO' \
+    --includeSubCategoryItem 'true' \
+    --itemType 'SUBSCRIPTION' \
+    --limit '36' \
+    --offset '44' \
+    --region 'Sjnvd4pF' \
+    --sortBy '["displayOrder:desc", "updatedAt", "createdAt"]' \
+    --storeId '0pm6dUeV' \
+    --tags 'NQyMTShb' \
+    --targetNamespace 'BCjHXDtk' \
     > test.out 2>&1
 eval_tap $? 127 'QueryItems' test.out
 
@@ -1318,8 +1318,8 @@ $CLI_EXE \
     --sn platform \
     --op ListBasicItemsByFeatures \
     --namespace $AB_NAMESPACE \
-    --activeOnly 'true' \
-    --features '["vDRuZZw7", "AlxY7fWx", "BbP07dtb"]' \
+    --activeOnly 'false' \
+    --features '["TgBBQqex", "wHRFV4ni", "QlvezBGT"]' \
     > test.out 2>&1
 eval_tap $? 128 'ListBasicItemsByFeatures' test.out
 
@@ -1328,9 +1328,9 @@ $CLI_EXE \
     --sn platform \
     --op GetItems \
     --namespace $AB_NAMESPACE \
-    --activeOnly 'false' \
-    --storeId 'oF9K3Ixa' \
-    --itemIds 'vMD4pwnZ' \
+    --activeOnly 'true' \
+    --storeId 'OGNvsjuG' \
+    --itemIds 'KcTUXSnK' \
     > test.out 2>&1
 eval_tap $? 129 'GetItems' test.out
 
@@ -1340,8 +1340,8 @@ $CLI_EXE \
     --op GetItemBySku \
     --namespace $AB_NAMESPACE \
     --activeOnly 'false' \
-    --storeId 'DvQmVzpI' \
-    --sku 'Fe3JA0Rn' \
+    --storeId '4y87IFtA' \
+    --sku 'KlK696Yf' \
     > test.out 2>&1
 eval_tap $? 130 'GetItemBySku' test.out
 
@@ -1351,11 +1351,11 @@ $CLI_EXE \
     --op GetLocaleItemBySku \
     --namespace $AB_NAMESPACE \
     --activeOnly 'true' \
-    --language 'UjFIR4Xs' \
+    --language 'fPiq4cbK' \
     --populateBundle 'true' \
-    --region 'rKExxeZK' \
-    --storeId 'UxITq3nJ' \
-    --sku 'zMB1088Y' \
+    --region 'djB898ge' \
+    --storeId '1g7oXDRM' \
+    --sku 'V2nmYL1j' \
     > test.out 2>&1
 eval_tap $? 131 'GetLocaleItemBySku' test.out
 
@@ -1364,11 +1364,11 @@ $CLI_EXE \
     --sn platform \
     --op GetEstimatedPrice \
     --namespace $AB_NAMESPACE \
-    --platform 'vA6w8isu' \
-    --region '5KZn3r4R' \
-    --storeId 'HtefObfg' \
-    --itemIds 'VBhuVfHV' \
-    --userId 'mBnm6Zzt' \
+    --platform 'ZnSVm3bD' \
+    --region '59rjUxcK' \
+    --storeId 'r2b7YiBA' \
+    --itemIds 'EcAsj5JZ' \
+    --userId 'pAvqiufQ' \
     > test.out 2>&1
 eval_tap $? 132 'GetEstimatedPrice' test.out
 
@@ -1378,8 +1378,8 @@ $CLI_EXE \
     --op GetItemIdBySku \
     --namespace $AB_NAMESPACE \
     --activeOnly 'false' \
-    --storeId 'kjPgfKJs' \
-    --sku '3G4gFIFO' \
+    --storeId 'Q1G5MEHn' \
+    --sku 'jjdORTav' \
     > test.out 2>&1
 eval_tap $? 133 'GetItemIdBySku' test.out
 
@@ -1388,8 +1388,8 @@ $CLI_EXE \
     --sn platform \
     --op GetBulkItemIdBySkus \
     --namespace $AB_NAMESPACE \
-    --sku '["GkrPyn7f", "UcbzMtDz", "f8i3vjse"]' \
-    --storeId 'cZKNniam' \
+    --sku '["LENhaENa", "D8YRqqps", "mvMDjKe3"]' \
+    --storeId '8S9fxU9w' \
     > test.out 2>&1
 eval_tap $? 134 'GetBulkItemIdBySkus' test.out
 
@@ -1399,10 +1399,10 @@ $CLI_EXE \
     --op BulkGetLocaleItems \
     --namespace $AB_NAMESPACE \
     --activeOnly 'false' \
-    --language 'ILdDYTqd' \
-    --region '27i02WTo' \
-    --storeId 'SWQDdbXq' \
-    --itemIds 'uDfAtzKm' \
+    --language '75oT9Pdj' \
+    --region 'eBGzdqR6' \
+    --storeId 'JdoQhuDa' \
+    --itemIds 'ZYRtsj1m' \
     > test.out 2>&1
 eval_tap $? 135 'BulkGetLocaleItems' test.out
 
@@ -1416,25 +1416,25 @@ eval_tap $? 136 'GetAvailablePredicateTypes' test.out
 
 #- 137 ValidateItemPurchaseCondition
 # body param: body
-echo '{"itemIds": ["7gmykqHO", "oQGiXGYi", "xmavsCZx"]}' > $TEMP_JSON_INPUT
+echo '{"itemIds": ["uyb6klWA", "ja1XmPiL", "pq6STtcR"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op ValidateItemPurchaseCondition \
     --namespace $AB_NAMESPACE \
-    --platform '6JLyb13X' \
-    --userId 'TB5NFSz8' \
+    --platform 'cNWNa4yX' \
+    --userId 'aABDkT5k' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 137 'ValidateItemPurchaseCondition' test.out
 
 #- 138 BulkUpdateRegionData
 # body param: body
-echo '{"changes": [{"itemIdentities": ["lfjCcQUQ", "4fFWLmlU", "ZY8wlR50"], "itemIdentityType": "ITEM_ID", "regionData": {"nbKM09mq": [{"currencyCode": "tO72sSlm", "currencyNamespace": "NjYBVWJU", "currencyType": "VIRTUAL", "discountAmount": 10, "discountExpireAt": "1994-03-25T00:00:00Z", "discountPercentage": 65, "discountPurchaseAt": "1982-08-01T00:00:00Z", "discountedPrice": 56, "expireAt": "1983-05-15T00:00:00Z", "price": 5, "purchaseAt": "1978-02-04T00:00:00Z", "trialPrice": 10}, {"currencyCode": "4WaHzW1Q", "currencyNamespace": "eXp9FNaD", "currencyType": "VIRTUAL", "discountAmount": 10, "discountExpireAt": "1983-09-18T00:00:00Z", "discountPercentage": 37, "discountPurchaseAt": "1998-03-27T00:00:00Z", "discountedPrice": 69, "expireAt": "1996-10-06T00:00:00Z", "price": 50, "purchaseAt": "1996-10-10T00:00:00Z", "trialPrice": 34}, {"currencyCode": "67XeU5r1", "currencyNamespace": "4i7vLhxN", "currencyType": "REAL", "discountAmount": 44, "discountExpireAt": "1992-03-11T00:00:00Z", "discountPercentage": 35, "discountPurchaseAt": "1991-07-22T00:00:00Z", "discountedPrice": 18, "expireAt": "1981-11-03T00:00:00Z", "price": 66, "purchaseAt": "1983-12-11T00:00:00Z", "trialPrice": 0}], "gHNVpt2X": [{"currencyCode": "pydfREhq", "currencyNamespace": "htN9SAgC", "currencyType": "VIRTUAL", "discountAmount": 36, "discountExpireAt": "1977-07-30T00:00:00Z", "discountPercentage": 24, "discountPurchaseAt": "1972-08-01T00:00:00Z", "discountedPrice": 62, "expireAt": "1999-05-09T00:00:00Z", "price": 57, "purchaseAt": "1990-05-30T00:00:00Z", "trialPrice": 72}, {"currencyCode": "48LgBqAW", "currencyNamespace": "PRRvOE1w", "currencyType": "VIRTUAL", "discountAmount": 100, "discountExpireAt": "1980-02-11T00:00:00Z", "discountPercentage": 53, "discountPurchaseAt": "1986-04-10T00:00:00Z", "discountedPrice": 55, "expireAt": "1981-12-11T00:00:00Z", "price": 79, "purchaseAt": "1971-12-06T00:00:00Z", "trialPrice": 90}, {"currencyCode": "OCs8pb7Q", "currencyNamespace": "Bp2F7X2E", "currencyType": "REAL", "discountAmount": 35, "discountExpireAt": "1999-02-10T00:00:00Z", "discountPercentage": 23, "discountPurchaseAt": "1999-04-03T00:00:00Z", "discountedPrice": 66, "expireAt": "1971-09-14T00:00:00Z", "price": 45, "purchaseAt": "1998-09-22T00:00:00Z", "trialPrice": 54}], "iaFNhmp2": [{"currencyCode": "GxsEGPfu", "currencyNamespace": "Zq0hvfWs", "currencyType": "VIRTUAL", "discountAmount": 83, "discountExpireAt": "1991-08-06T00:00:00Z", "discountPercentage": 85, "discountPurchaseAt": "1991-05-21T00:00:00Z", "discountedPrice": 73, "expireAt": "1987-06-06T00:00:00Z", "price": 2, "purchaseAt": "1977-11-26T00:00:00Z", "trialPrice": 26}, {"currencyCode": "HeI8k8XP", "currencyNamespace": "brMAghau", "currencyType": "VIRTUAL", "discountAmount": 54, "discountExpireAt": "1994-05-29T00:00:00Z", "discountPercentage": 0, "discountPurchaseAt": "1991-09-26T00:00:00Z", "discountedPrice": 99, "expireAt": "1982-01-05T00:00:00Z", "price": 83, "purchaseAt": "1981-01-07T00:00:00Z", "trialPrice": 65}, {"currencyCode": "YslvXNCK", "currencyNamespace": "0fgI7aDq", "currencyType": "VIRTUAL", "discountAmount": 24, "discountExpireAt": "1974-07-04T00:00:00Z", "discountPercentage": 97, "discountPurchaseAt": "1992-05-17T00:00:00Z", "discountedPrice": 81, "expireAt": "1977-02-10T00:00:00Z", "price": 25, "purchaseAt": "1972-12-18T00:00:00Z", "trialPrice": 62}]}}, {"itemIdentities": ["sodaMhca", "9uJlbeW6", "3lT6Nqle"], "itemIdentityType": "ITEM_ID", "regionData": {"RoiJwhaI": [{"currencyCode": "FBsNAyC6", "currencyNamespace": "QwrJzK9P", "currencyType": "VIRTUAL", "discountAmount": 53, "discountExpireAt": "1993-06-05T00:00:00Z", "discountPercentage": 43, "discountPurchaseAt": "1975-05-06T00:00:00Z", "discountedPrice": 65, "expireAt": "1983-06-02T00:00:00Z", "price": 61, "purchaseAt": "1971-01-20T00:00:00Z", "trialPrice": 70}, {"currencyCode": "C9ukOrMp", "currencyNamespace": "nbdIdAxW", "currencyType": "VIRTUAL", "discountAmount": 9, "discountExpireAt": "1974-03-02T00:00:00Z", "discountPercentage": 69, "discountPurchaseAt": "1981-06-25T00:00:00Z", "discountedPrice": 79, "expireAt": "1976-07-09T00:00:00Z", "price": 30, "purchaseAt": "1995-05-08T00:00:00Z", "trialPrice": 66}, {"currencyCode": "2TSaS2qB", "currencyNamespace": "owoNV3j7", "currencyType": "VIRTUAL", "discountAmount": 37, "discountExpireAt": "1975-04-27T00:00:00Z", "discountPercentage": 18, "discountPurchaseAt": "1977-09-30T00:00:00Z", "discountedPrice": 17, "expireAt": "1980-11-26T00:00:00Z", "price": 10, "purchaseAt": "1973-06-08T00:00:00Z", "trialPrice": 12}], "dTDG9D19": [{"currencyCode": "L06n9jEb", "currencyNamespace": "dmX5ijar", "currencyType": "REAL", "discountAmount": 80, "discountExpireAt": "1985-09-23T00:00:00Z", "discountPercentage": 26, "discountPurchaseAt": "1993-02-24T00:00:00Z", "discountedPrice": 48, "expireAt": "1996-06-28T00:00:00Z", "price": 46, "purchaseAt": "1991-04-10T00:00:00Z", "trialPrice": 40}, {"currencyCode": "0cRlKtqU", "currencyNamespace": "4AYy14he", "currencyType": "REAL", "discountAmount": 21, "discountExpireAt": "1993-09-02T00:00:00Z", "discountPercentage": 54, "discountPurchaseAt": "1979-07-19T00:00:00Z", "discountedPrice": 93, "expireAt": "1998-01-14T00:00:00Z", "price": 44, "purchaseAt": "1981-03-05T00:00:00Z", "trialPrice": 79}, {"currencyCode": "nmj3UFKE", "currencyNamespace": "Fz1MwSbJ", "currencyType": "REAL", "discountAmount": 45, "discountExpireAt": "1989-01-19T00:00:00Z", "discountPercentage": 31, "discountPurchaseAt": "1987-05-23T00:00:00Z", "discountedPrice": 84, "expireAt": "1998-07-31T00:00:00Z", "price": 29, "purchaseAt": "1992-12-31T00:00:00Z", "trialPrice": 51}], "xNcMaBD9": [{"currencyCode": "W7t6c2W1", "currencyNamespace": "TPx12YUX", "currencyType": "VIRTUAL", "discountAmount": 95, "discountExpireAt": "1977-02-23T00:00:00Z", "discountPercentage": 88, "discountPurchaseAt": "1975-10-16T00:00:00Z", "discountedPrice": 37, "expireAt": "1980-08-15T00:00:00Z", "price": 28, "purchaseAt": "1991-04-11T00:00:00Z", "trialPrice": 11}, {"currencyCode": "98qUTUGe", "currencyNamespace": "XkrKPLgV", "currencyType": "REAL", "discountAmount": 92, "discountExpireAt": "1995-03-13T00:00:00Z", "discountPercentage": 28, "discountPurchaseAt": "1988-02-15T00:00:00Z", "discountedPrice": 89, "expireAt": "1996-05-23T00:00:00Z", "price": 31, "purchaseAt": "1973-01-24T00:00:00Z", "trialPrice": 23}, {"currencyCode": "3tc3uTgm", "currencyNamespace": "uLVVO2Wo", "currencyType": "REAL", "discountAmount": 67, "discountExpireAt": "1982-11-02T00:00:00Z", "discountPercentage": 0, "discountPurchaseAt": "1971-12-19T00:00:00Z", "discountedPrice": 5, "expireAt": "1980-12-25T00:00:00Z", "price": 47, "purchaseAt": "1978-11-21T00:00:00Z", "trialPrice": 34}]}}, {"itemIdentities": ["5OnENGJF", "VsCQcIAw", "dMJmUTDb"], "itemIdentityType": "ITEM_ID", "regionData": {"3PgnBWJY": [{"currencyCode": "tlCuYN36", "currencyNamespace": "dSOjvm1U", "currencyType": "VIRTUAL", "discountAmount": 56, "discountExpireAt": "1978-06-09T00:00:00Z", "discountPercentage": 11, "discountPurchaseAt": "1985-03-04T00:00:00Z", "discountedPrice": 35, "expireAt": "1984-09-16T00:00:00Z", "price": 81, "purchaseAt": "1981-08-16T00:00:00Z", "trialPrice": 86}, {"currencyCode": "w4mu61Iw", "currencyNamespace": "eRVJD54d", "currencyType": "VIRTUAL", "discountAmount": 34, "discountExpireAt": "1975-12-25T00:00:00Z", "discountPercentage": 80, "discountPurchaseAt": "1997-03-18T00:00:00Z", "discountedPrice": 86, "expireAt": "1981-01-24T00:00:00Z", "price": 91, "purchaseAt": "1972-12-11T00:00:00Z", "trialPrice": 28}, {"currencyCode": "nUL4rBSl", "currencyNamespace": "Hboq7rFG", "currencyType": "VIRTUAL", "discountAmount": 56, "discountExpireAt": "1996-11-28T00:00:00Z", "discountPercentage": 14, "discountPurchaseAt": "1973-11-02T00:00:00Z", "discountedPrice": 24, "expireAt": "1979-05-21T00:00:00Z", "price": 84, "purchaseAt": "1979-03-13T00:00:00Z", "trialPrice": 86}], "TGU2ApU5": [{"currencyCode": "9T13MZK9", "currencyNamespace": "pr2hZwLR", "currencyType": "REAL", "discountAmount": 83, "discountExpireAt": "1999-04-05T00:00:00Z", "discountPercentage": 86, "discountPurchaseAt": "1988-03-29T00:00:00Z", "discountedPrice": 73, "expireAt": "1983-02-28T00:00:00Z", "price": 69, "purchaseAt": "1974-05-08T00:00:00Z", "trialPrice": 39}, {"currencyCode": "sFh56iOA", "currencyNamespace": "6RqQ9XR2", "currencyType": "VIRTUAL", "discountAmount": 0, "discountExpireAt": "1999-05-15T00:00:00Z", "discountPercentage": 52, "discountPurchaseAt": "1996-09-09T00:00:00Z", "discountedPrice": 96, "expireAt": "1995-01-04T00:00:00Z", "price": 5, "purchaseAt": "1983-01-05T00:00:00Z", "trialPrice": 96}, {"currencyCode": "3TChJmyQ", "currencyNamespace": "4o2ytWes", "currencyType": "VIRTUAL", "discountAmount": 67, "discountExpireAt": "1976-11-23T00:00:00Z", "discountPercentage": 40, "discountPurchaseAt": "1985-09-24T00:00:00Z", "discountedPrice": 75, "expireAt": "1998-11-15T00:00:00Z", "price": 76, "purchaseAt": "1971-01-09T00:00:00Z", "trialPrice": 35}], "cFcKUs8V": [{"currencyCode": "zdAG0ZW0", "currencyNamespace": "rwO15ULa", "currencyType": "REAL", "discountAmount": 38, "discountExpireAt": "1983-12-02T00:00:00Z", "discountPercentage": 71, "discountPurchaseAt": "1988-02-16T00:00:00Z", "discountedPrice": 42, "expireAt": "1977-11-21T00:00:00Z", "price": 31, "purchaseAt": "1977-11-06T00:00:00Z", "trialPrice": 30}, {"currencyCode": "qrtBIehy", "currencyNamespace": "67wUK7OY", "currencyType": "VIRTUAL", "discountAmount": 7, "discountExpireAt": "1991-08-26T00:00:00Z", "discountPercentage": 87, "discountPurchaseAt": "1993-12-12T00:00:00Z", "discountedPrice": 71, "expireAt": "1994-03-19T00:00:00Z", "price": 9, "purchaseAt": "1995-12-09T00:00:00Z", "trialPrice": 56}, {"currencyCode": "3gbYML1r", "currencyNamespace": "mlCpDXGE", "currencyType": "VIRTUAL", "discountAmount": 80, "discountExpireAt": "1975-11-22T00:00:00Z", "discountPercentage": 14, "discountPurchaseAt": "1984-04-04T00:00:00Z", "discountedPrice": 18, "expireAt": "1981-12-19T00:00:00Z", "price": 19, "purchaseAt": "1991-05-13T00:00:00Z", "trialPrice": 24}]}}]}' > $TEMP_JSON_INPUT
+echo '{"changes": [{"itemIdentities": ["M6jNDdUw", "tWylVdeh", "0vS7zrPB"], "itemIdentityType": "ITEM_SKU", "regionData": {"K6yeAXg6": [{"currencyCode": "lRQSxJIg", "currencyNamespace": "vDoVsgR8", "currencyType": "REAL", "discountAmount": 88, "discountExpireAt": "1998-06-26T00:00:00Z", "discountPercentage": 18, "discountPurchaseAt": "1981-10-01T00:00:00Z", "discountedPrice": 66, "expireAt": "1980-08-10T00:00:00Z", "price": 64, "purchaseAt": "1980-01-09T00:00:00Z", "trialPrice": 97}, {"currencyCode": "Npya9OAO", "currencyNamespace": "s39GJk7D", "currencyType": "REAL", "discountAmount": 47, "discountExpireAt": "1989-07-28T00:00:00Z", "discountPercentage": 79, "discountPurchaseAt": "1977-04-23T00:00:00Z", "discountedPrice": 99, "expireAt": "1982-09-15T00:00:00Z", "price": 2, "purchaseAt": "1986-03-29T00:00:00Z", "trialPrice": 88}, {"currencyCode": "ajnr6z8H", "currencyNamespace": "C79yKKoS", "currencyType": "REAL", "discountAmount": 71, "discountExpireAt": "1972-04-25T00:00:00Z", "discountPercentage": 79, "discountPurchaseAt": "1974-11-22T00:00:00Z", "discountedPrice": 62, "expireAt": "1990-08-28T00:00:00Z", "price": 72, "purchaseAt": "1984-01-19T00:00:00Z", "trialPrice": 73}], "e7s7Yekd": [{"currencyCode": "CPgjolg5", "currencyNamespace": "U94ixRSH", "currencyType": "VIRTUAL", "discountAmount": 76, "discountExpireAt": "1972-01-10T00:00:00Z", "discountPercentage": 35, "discountPurchaseAt": "1996-05-27T00:00:00Z", "discountedPrice": 83, "expireAt": "1996-09-19T00:00:00Z", "price": 98, "purchaseAt": "1982-10-22T00:00:00Z", "trialPrice": 41}, {"currencyCode": "w6BE12JJ", "currencyNamespace": "CzxU3KqF", "currencyType": "VIRTUAL", "discountAmount": 59, "discountExpireAt": "1982-03-02T00:00:00Z", "discountPercentage": 65, "discountPurchaseAt": "1989-07-14T00:00:00Z", "discountedPrice": 64, "expireAt": "1972-10-01T00:00:00Z", "price": 69, "purchaseAt": "1981-07-25T00:00:00Z", "trialPrice": 34}, {"currencyCode": "4hNOfCmf", "currencyNamespace": "w62Ozmdf", "currencyType": "REAL", "discountAmount": 66, "discountExpireAt": "1986-07-14T00:00:00Z", "discountPercentage": 42, "discountPurchaseAt": "1996-03-16T00:00:00Z", "discountedPrice": 74, "expireAt": "1996-06-22T00:00:00Z", "price": 44, "purchaseAt": "1978-02-15T00:00:00Z", "trialPrice": 34}], "9HHurqkl": [{"currencyCode": "Bfmv4w48", "currencyNamespace": "lLuVJTyK", "currencyType": "VIRTUAL", "discountAmount": 73, "discountExpireAt": "1994-09-22T00:00:00Z", "discountPercentage": 10, "discountPurchaseAt": "1994-02-09T00:00:00Z", "discountedPrice": 30, "expireAt": "1993-01-08T00:00:00Z", "price": 72, "purchaseAt": "1989-08-24T00:00:00Z", "trialPrice": 2}, {"currencyCode": "BdR1cE0A", "currencyNamespace": "14hCU3na", "currencyType": "VIRTUAL", "discountAmount": 87, "discountExpireAt": "1982-06-15T00:00:00Z", "discountPercentage": 69, "discountPurchaseAt": "1994-09-13T00:00:00Z", "discountedPrice": 46, "expireAt": "1993-05-13T00:00:00Z", "price": 64, "purchaseAt": "1974-08-14T00:00:00Z", "trialPrice": 19}, {"currencyCode": "OC5LWKbE", "currencyNamespace": "6kwBYfzo", "currencyType": "VIRTUAL", "discountAmount": 84, "discountExpireAt": "1985-11-14T00:00:00Z", "discountPercentage": 51, "discountPurchaseAt": "1997-06-05T00:00:00Z", "discountedPrice": 59, "expireAt": "1976-08-19T00:00:00Z", "price": 57, "purchaseAt": "1996-09-29T00:00:00Z", "trialPrice": 0}]}}, {"itemIdentities": ["pepXjwto", "7NJEGyYs", "HhxWCi2x"], "itemIdentityType": "ITEM_ID", "regionData": {"H3tEcska": [{"currencyCode": "BWVKtW9n", "currencyNamespace": "4FHERcE8", "currencyType": "REAL", "discountAmount": 84, "discountExpireAt": "1995-08-10T00:00:00Z", "discountPercentage": 82, "discountPurchaseAt": "1990-10-26T00:00:00Z", "discountedPrice": 93, "expireAt": "1997-01-23T00:00:00Z", "price": 56, "purchaseAt": "1991-04-08T00:00:00Z", "trialPrice": 91}, {"currencyCode": "xlEl4yaZ", "currencyNamespace": "8NfGhFWu", "currencyType": "VIRTUAL", "discountAmount": 57, "discountExpireAt": "1977-11-11T00:00:00Z", "discountPercentage": 68, "discountPurchaseAt": "1978-04-27T00:00:00Z", "discountedPrice": 9, "expireAt": "1972-07-31T00:00:00Z", "price": 29, "purchaseAt": "1977-03-08T00:00:00Z", "trialPrice": 89}, {"currencyCode": "iFNxTAvf", "currencyNamespace": "SxJHQG5F", "currencyType": "REAL", "discountAmount": 74, "discountExpireAt": "1988-07-08T00:00:00Z", "discountPercentage": 85, "discountPurchaseAt": "1982-06-10T00:00:00Z", "discountedPrice": 4, "expireAt": "1989-01-25T00:00:00Z", "price": 70, "purchaseAt": "1988-09-08T00:00:00Z", "trialPrice": 8}], "rBViEeEs": [{"currencyCode": "r6mPuwqm", "currencyNamespace": "JcciXRTz", "currencyType": "REAL", "discountAmount": 33, "discountExpireAt": "1984-07-11T00:00:00Z", "discountPercentage": 32, "discountPurchaseAt": "1995-07-23T00:00:00Z", "discountedPrice": 80, "expireAt": "1973-07-14T00:00:00Z", "price": 26, "purchaseAt": "1992-10-14T00:00:00Z", "trialPrice": 27}, {"currencyCode": "z4htllTK", "currencyNamespace": "PjoSsmhv", "currencyType": "REAL", "discountAmount": 17, "discountExpireAt": "1982-07-31T00:00:00Z", "discountPercentage": 44, "discountPurchaseAt": "1979-10-04T00:00:00Z", "discountedPrice": 73, "expireAt": "1971-03-09T00:00:00Z", "price": 45, "purchaseAt": "1999-08-31T00:00:00Z", "trialPrice": 95}, {"currencyCode": "yqCIOc9f", "currencyNamespace": "SPCqK3OE", "currencyType": "VIRTUAL", "discountAmount": 1, "discountExpireAt": "1987-11-09T00:00:00Z", "discountPercentage": 3, "discountPurchaseAt": "1997-07-31T00:00:00Z", "discountedPrice": 83, "expireAt": "1990-01-20T00:00:00Z", "price": 27, "purchaseAt": "1994-12-26T00:00:00Z", "trialPrice": 89}], "as4rIfzy": [{"currencyCode": "cyFcMAtm", "currencyNamespace": "1GyTjbcR", "currencyType": "REAL", "discountAmount": 0, "discountExpireAt": "1990-05-02T00:00:00Z", "discountPercentage": 23, "discountPurchaseAt": "1974-07-25T00:00:00Z", "discountedPrice": 40, "expireAt": "1993-02-24T00:00:00Z", "price": 31, "purchaseAt": "1974-04-29T00:00:00Z", "trialPrice": 73}, {"currencyCode": "gvGCbskZ", "currencyNamespace": "QETVYbEg", "currencyType": "REAL", "discountAmount": 8, "discountExpireAt": "1984-07-27T00:00:00Z", "discountPercentage": 14, "discountPurchaseAt": "1994-04-23T00:00:00Z", "discountedPrice": 20, "expireAt": "1988-03-15T00:00:00Z", "price": 44, "purchaseAt": "1976-01-30T00:00:00Z", "trialPrice": 23}, {"currencyCode": "tqTf0KTi", "currencyNamespace": "EeEPAbWL", "currencyType": "REAL", "discountAmount": 24, "discountExpireAt": "1987-07-25T00:00:00Z", "discountPercentage": 63, "discountPurchaseAt": "1981-08-28T00:00:00Z", "discountedPrice": 46, "expireAt": "1981-08-26T00:00:00Z", "price": 8, "purchaseAt": "1990-03-23T00:00:00Z", "trialPrice": 6}]}}, {"itemIdentities": ["EK4SkzyZ", "xIFSUOqJ", "T3DY9pBB"], "itemIdentityType": "ITEM_SKU", "regionData": {"m5IQr0t7": [{"currencyCode": "cikpQygX", "currencyNamespace": "gENz4hPv", "currencyType": "VIRTUAL", "discountAmount": 53, "discountExpireAt": "1976-01-17T00:00:00Z", "discountPercentage": 43, "discountPurchaseAt": "1979-12-15T00:00:00Z", "discountedPrice": 64, "expireAt": "1982-07-24T00:00:00Z", "price": 96, "purchaseAt": "1974-07-08T00:00:00Z", "trialPrice": 1}, {"currencyCode": "jVtMFs9J", "currencyNamespace": "YwDvDcj8", "currencyType": "REAL", "discountAmount": 30, "discountExpireAt": "1986-02-11T00:00:00Z", "discountPercentage": 68, "discountPurchaseAt": "1990-10-28T00:00:00Z", "discountedPrice": 94, "expireAt": "1974-05-19T00:00:00Z", "price": 86, "purchaseAt": "1978-08-13T00:00:00Z", "trialPrice": 68}, {"currencyCode": "2IsMDgJD", "currencyNamespace": "Cjnpgl1z", "currencyType": "VIRTUAL", "discountAmount": 2, "discountExpireAt": "1990-08-28T00:00:00Z", "discountPercentage": 30, "discountPurchaseAt": "1973-10-06T00:00:00Z", "discountedPrice": 63, "expireAt": "1978-04-26T00:00:00Z", "price": 78, "purchaseAt": "1997-11-07T00:00:00Z", "trialPrice": 76}], "cA0KBq9A": [{"currencyCode": "JKY7ZbGV", "currencyNamespace": "wNwVy8w2", "currencyType": "VIRTUAL", "discountAmount": 76, "discountExpireAt": "1978-07-26T00:00:00Z", "discountPercentage": 94, "discountPurchaseAt": "1982-07-24T00:00:00Z", "discountedPrice": 32, "expireAt": "1991-07-02T00:00:00Z", "price": 72, "purchaseAt": "1973-03-04T00:00:00Z", "trialPrice": 75}, {"currencyCode": "S3XmrhTA", "currencyNamespace": "7GzBDIvc", "currencyType": "VIRTUAL", "discountAmount": 79, "discountExpireAt": "1993-03-04T00:00:00Z", "discountPercentage": 0, "discountPurchaseAt": "1997-10-10T00:00:00Z", "discountedPrice": 19, "expireAt": "1985-05-20T00:00:00Z", "price": 91, "purchaseAt": "1980-06-01T00:00:00Z", "trialPrice": 53}, {"currencyCode": "u9SYc5yb", "currencyNamespace": "hpEyLtwm", "currencyType": "REAL", "discountAmount": 12, "discountExpireAt": "1993-04-06T00:00:00Z", "discountPercentage": 76, "discountPurchaseAt": "1990-07-23T00:00:00Z", "discountedPrice": 1, "expireAt": "1983-02-28T00:00:00Z", "price": 21, "purchaseAt": "1978-09-01T00:00:00Z", "trialPrice": 43}], "uf8zmAyo": [{"currencyCode": "wfmoU8Dw", "currencyNamespace": "632EFqFz", "currencyType": "VIRTUAL", "discountAmount": 40, "discountExpireAt": "1973-11-17T00:00:00Z", "discountPercentage": 88, "discountPurchaseAt": "1997-04-30T00:00:00Z", "discountedPrice": 84, "expireAt": "1986-06-03T00:00:00Z", "price": 9, "purchaseAt": "1976-02-28T00:00:00Z", "trialPrice": 21}, {"currencyCode": "raFgyPtT", "currencyNamespace": "cy8PXUjA", "currencyType": "REAL", "discountAmount": 81, "discountExpireAt": "1981-02-02T00:00:00Z", "discountPercentage": 4, "discountPurchaseAt": "1997-01-30T00:00:00Z", "discountedPrice": 89, "expireAt": "1994-06-17T00:00:00Z", "price": 56, "purchaseAt": "1995-01-23T00:00:00Z", "trialPrice": 1}, {"currencyCode": "ytBnZkvM", "currencyNamespace": "S8IPC1OZ", "currencyType": "REAL", "discountAmount": 75, "discountExpireAt": "1991-02-25T00:00:00Z", "discountPercentage": 58, "discountPurchaseAt": "1976-03-27T00:00:00Z", "discountedPrice": 18, "expireAt": "1972-02-23T00:00:00Z", "price": 10, "purchaseAt": "1980-09-19T00:00:00Z", "trialPrice": 84}]}}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op BulkUpdateRegionData \
     --namespace $AB_NAMESPACE \
-    --storeId 'nIO1uM1x' \
+    --storeId 'yNU0bC7F' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 138 'BulkUpdateRegionData' test.out
@@ -1445,13 +1445,13 @@ $CLI_EXE \
     --op SearchItems \
     --namespace $AB_NAMESPACE \
     --activeOnly 'true' \
-    --itemType 'LOOTBOX' \
-    --limit '91' \
-    --offset '70' \
-    --sortBy 'TRTp0AqL' \
-    --storeId 'jis0kFIM' \
-    --keyword 'OWUARePb' \
-    --language 'XI6X4LMa' \
+    --itemType 'CODE' \
+    --limit '58' \
+    --offset '49' \
+    --sortBy 'FGs3H4o6' \
+    --storeId 'bBPJAb0E' \
+    --keyword 'wzQuscfx' \
+    --language 'WTQl4GjR' \
     > test.out 2>&1
 eval_tap $? 139 'SearchItems' test.out
 
@@ -1460,11 +1460,11 @@ $CLI_EXE \
     --sn platform \
     --op QueryUncategorizedItems \
     --namespace $AB_NAMESPACE \
-    --activeOnly 'true' \
-    --limit '59' \
-    --offset '15' \
-    --sortBy '["createdAt:asc", "name:desc", "displayOrder"]' \
-    --storeId 'hkIBPrd2' \
+    --activeOnly 'false' \
+    --limit '85' \
+    --offset '81' \
+    --sortBy '["createdAt:desc", "createdAt:asc", "updatedAt:asc"]' \
+    --storeId 'if88Vgea' \
     > test.out 2>&1
 eval_tap $? 140 'QueryUncategorizedItems' test.out
 
@@ -1472,22 +1472,22 @@ eval_tap $? 140 'QueryUncategorizedItems' test.out
 $CLI_EXE \
     --sn platform \
     --op GetItem \
-    --itemId 'qTpJcshS' \
+    --itemId 'yWluXT37' \
     --namespace $AB_NAMESPACE \
     --activeOnly 'true' \
-    --storeId 'lGVn6zd1' \
+    --storeId 'yo3EcsWE' \
     > test.out 2>&1
 eval_tap $? 141 'GetItem' test.out
 
 #- 142 UpdateItem
 # body param: body
-echo '{"appId": "3d990KaX", "appType": "DEMO", "baseAppId": "UPXfebLq", "boothName": "5aKxQpdZ", "categoryPath": "EyO6OM6l", "clazz": "pycRto5Q", "displayOrder": 68, "entitlementType": "CONSUMABLE", "ext": {"FFwpe7OI": {}, "qdqYsvN7": {}, "DimYOwld": {}}, "features": ["aIp9MCWL", "xHO8GpWb", "is5qB2go"], "flexible": false, "images": [{"as": "MX3IVip8", "caption": "uZCBnpqb", "height": 86, "imageUrl": "W8OnGfyH", "smallImageUrl": "zXmi1rpW", "width": 41}, {"as": "sehiNW3j", "caption": "wmNx1Uqj", "height": 35, "imageUrl": "X0TOZkll", "smallImageUrl": "LxsVQQVk", "width": 60}, {"as": "cCUAINfn", "caption": "n82oF7LN", "height": 67, "imageUrl": "Zvji9iZ6", "smallImageUrl": "0qE0mOO6", "width": 34}], "inventoryConfig": {"customAttributes": {"dQjjWUrt": {}, "wcYmPI7g": {}, "fV62og2A": {}}, "serverCustomAttributes": {"Jfi6RyLL": {}, "6g41zq35": {}, "gSGzvL71": {}}, "slotUsed": 13}, "itemIds": ["5SznIjOs", "SbZAfHDZ", "pz9d03QB"], "itemQty": {"fsy0nsnb": 9, "xjcZKqA5": 23, "Nkpp1EBG": 57}, "itemType": "MEDIA", "listable": false, "localizations": {"J44e01QW": {"description": "ZrUO9B5i", "localExt": {"2gSwOdFx": {}, "aEfJgsT0": {}, "Dq234Rjf": {}}, "longDescription": "rSFA6Wup", "title": "7oeswb4u"}, "gC5PotZP": {"description": "r6nmLeIz", "localExt": {"3KRujsfL": {}, "YnlttBU9": {}, "Qb7jASaE": {}}, "longDescription": "F0JSDIom", "title": "UI0jXzh1"}, "RN5nwjye": {"description": "o5U818mS", "localExt": {"C33dSPFA": {}, "JIw9XyaV": {}, "Ijm9HNsg": {}}, "longDescription": "iuBElWmV", "title": "63tacgp0"}}, "lootBoxConfig": {"rewardCount": 37, "rewards": [{"lootBoxItems": [{"count": 76, "duration": 58, "endDate": "1985-05-29T00:00:00Z", "itemId": "wDOrS79l", "itemSku": "l0mAYZfp", "itemType": "QyWgdpjj"}, {"count": 36, "duration": 2, "endDate": "1987-10-16T00:00:00Z", "itemId": "iw0DXmEY", "itemSku": "pBiD3vpy", "itemType": "Dg1bPVTV"}, {"count": 67, "duration": 5, "endDate": "1986-08-01T00:00:00Z", "itemId": "RY8BbjBy", "itemSku": "2y57EdCz", "itemType": "cdrWN9de"}], "name": "9tESjXfk", "odds": 0.4357555775471147, "type": "REWARD", "weight": 59}, {"lootBoxItems": [{"count": 1, "duration": 75, "endDate": "1997-08-09T00:00:00Z", "itemId": "ErNUm1eS", "itemSku": "frVZ5IZ9", "itemType": "hFj4qZ59"}, {"count": 75, "duration": 12, "endDate": "1972-08-06T00:00:00Z", "itemId": "Ubu7JLie", "itemSku": "TjWIMgBD", "itemType": "tTqHND80"}, {"count": 99, "duration": 100, "endDate": "1980-03-17T00:00:00Z", "itemId": "9cb3pbLB", "itemSku": "cQMf4QJq", "itemType": "ZHXqYVUC"}], "name": "Ccd5kLkd", "odds": 0.9744945077578527, "type": "REWARD_GROUP", "weight": 13}, {"lootBoxItems": [{"count": 3, "duration": 7, "endDate": "1975-02-22T00:00:00Z", "itemId": "6UinS0XB", "itemSku": "TiRc98tt", "itemType": "i389qqwg"}, {"count": 13, "duration": 91, "endDate": "1997-10-19T00:00:00Z", "itemId": "oYh04aIV", "itemSku": "rTFUZkC6", "itemType": "wUjvQ9bO"}, {"count": 79, "duration": 87, "endDate": "1980-12-27T00:00:00Z", "itemId": "oBmiwkMQ", "itemSku": "Qxaxi9wt", "itemType": "1QkwhEcs"}], "name": "km9mV6Wl", "odds": 0.9658288895825655, "type": "REWARD", "weight": 84}], "rollFunction": "CUSTOM"}, "maxCount": 26, "maxCountPerUser": 27, "name": "s3uWVBv0", "optionBoxConfig": {"boxItems": [{"count": 26, "duration": 67, "endDate": "1985-03-13T00:00:00Z", "itemId": "6gYKAGYc", "itemSku": "c9mS60I6", "itemType": "5VlEJjsB"}, {"count": 23, "duration": 83, "endDate": "1973-10-04T00:00:00Z", "itemId": "j179GTG6", "itemSku": "io7bVADt", "itemType": "uXZhkigK"}, {"count": 85, "duration": 13, "endDate": "1977-12-08T00:00:00Z", "itemId": "6NSqNPrz", "itemSku": "1v5y1IoS", "itemType": "btgpOyLi"}]}, "purchasable": true, "recurring": {"cycle": "QUARTERLY", "fixedFreeDays": 73, "fixedTrialCycles": 92, "graceDays": 23}, "regionData": {"Oxw64shx": [{"currencyCode": "6UWJk0qC", "currencyNamespace": "mIglAY6S", "currencyType": "VIRTUAL", "discountAmount": 45, "discountExpireAt": "1991-11-25T00:00:00Z", "discountPercentage": 75, "discountPurchaseAt": "1983-02-22T00:00:00Z", "expireAt": "1992-09-27T00:00:00Z", "price": 39, "purchaseAt": "1984-01-04T00:00:00Z", "trialPrice": 85}, {"currencyCode": "VyqXfqsu", "currencyNamespace": "GelswzQE", "currencyType": "REAL", "discountAmount": 46, "discountExpireAt": "1977-11-22T00:00:00Z", "discountPercentage": 95, "discountPurchaseAt": "1992-07-14T00:00:00Z", "expireAt": "1985-09-08T00:00:00Z", "price": 33, "purchaseAt": "1995-09-02T00:00:00Z", "trialPrice": 77}, {"currencyCode": "r648d6Dc", "currencyNamespace": "FAj5fEj7", "currencyType": "VIRTUAL", "discountAmount": 0, "discountExpireAt": "1997-12-17T00:00:00Z", "discountPercentage": 44, "discountPurchaseAt": "1975-09-26T00:00:00Z", "expireAt": "1996-07-20T00:00:00Z", "price": 39, "purchaseAt": "1974-10-12T00:00:00Z", "trialPrice": 1}], "L2I6s9c1": [{"currencyCode": "76fj6wAQ", "currencyNamespace": "PIsrWd0j", "currencyType": "VIRTUAL", "discountAmount": 66, "discountExpireAt": "1988-10-17T00:00:00Z", "discountPercentage": 35, "discountPurchaseAt": "1990-08-19T00:00:00Z", "expireAt": "1984-05-29T00:00:00Z", "price": 82, "purchaseAt": "1981-10-13T00:00:00Z", "trialPrice": 29}, {"currencyCode": "QcyA9L4o", "currencyNamespace": "qFhIq8VH", "currencyType": "REAL", "discountAmount": 56, "discountExpireAt": "1973-01-16T00:00:00Z", "discountPercentage": 53, "discountPurchaseAt": "1989-11-24T00:00:00Z", "expireAt": "1986-04-08T00:00:00Z", "price": 60, "purchaseAt": "1975-09-02T00:00:00Z", "trialPrice": 42}, {"currencyCode": "KPdKkwtA", "currencyNamespace": "YQud4IDc", "currencyType": "REAL", "discountAmount": 3, "discountExpireAt": "1999-12-09T00:00:00Z", "discountPercentage": 11, "discountPurchaseAt": "1971-05-01T00:00:00Z", "expireAt": "1986-03-15T00:00:00Z", "price": 48, "purchaseAt": "1988-09-17T00:00:00Z", "trialPrice": 23}], "SQ9JHVf9": [{"currencyCode": "Ue5dMt3K", "currencyNamespace": "Xuq20vlY", "currencyType": "VIRTUAL", "discountAmount": 43, "discountExpireAt": "1976-01-02T00:00:00Z", "discountPercentage": 0, "discountPurchaseAt": "1982-04-26T00:00:00Z", "expireAt": "1971-12-26T00:00:00Z", "price": 81, "purchaseAt": "1978-07-05T00:00:00Z", "trialPrice": 25}, {"currencyCode": "dCdk0RXg", "currencyNamespace": "08Am1pue", "currencyType": "REAL", "discountAmount": 92, "discountExpireAt": "1999-05-18T00:00:00Z", "discountPercentage": 67, "discountPurchaseAt": "1990-02-11T00:00:00Z", "expireAt": "1993-01-11T00:00:00Z", "price": 28, "purchaseAt": "1979-04-23T00:00:00Z", "trialPrice": 26}, {"currencyCode": "iBAjRGat", "currencyNamespace": "qcDPwuHF", "currencyType": "VIRTUAL", "discountAmount": 15, "discountExpireAt": "1984-08-06T00:00:00Z", "discountPercentage": 40, "discountPurchaseAt": "1983-10-13T00:00:00Z", "expireAt": "1989-06-18T00:00:00Z", "price": 60, "purchaseAt": "1991-09-16T00:00:00Z", "trialPrice": 76}]}, "saleConfig": {"currencyCode": "Fs6nrjSy", "price": 58}, "seasonType": "TIER", "sectionExclusive": true, "sellable": false, "sku": "Ue3R3gxo", "stackable": true, "status": "INACTIVE", "tags": ["lpAHZWgy", "Xpn3m6Kj", "R8afI4ZX"], "targetCurrencyCode": "RyFWmyjA", "targetNamespace": "STRdI0fj", "thumbnailUrl": "igvoEUvI", "useCount": 25}' > $TEMP_JSON_INPUT
+echo '{"appId": "dYUeNrFm", "appType": "DEMO", "baseAppId": "iPIrL074", "boothName": "lCz1hS0a", "categoryPath": "nwIjng4L", "clazz": "MshbluCn", "displayOrder": 95, "entitlementType": "DURABLE", "ext": {"y6O63whQ": {}, "TnnzmB73": {}, "XNojEDNW": {}}, "features": ["H2XtJKB9", "c23DyM87", "sMLUOXtA"], "flexible": false, "images": [{"as": "MBh3EAxE", "caption": "EOuNqCZd", "height": 94, "imageUrl": "BvJqlVwt", "smallImageUrl": "UgsM13nP", "width": 75}, {"as": "Yrk7jGCD", "caption": "9ThjPoy5", "height": 90, "imageUrl": "vsOyqWtr", "smallImageUrl": "Df5FoDyD", "width": 70}, {"as": "mfkmemWw", "caption": "d5RhFsTZ", "height": 87, "imageUrl": "4ZTbyXyP", "smallImageUrl": "FKlsmyte", "width": 23}], "inventoryConfig": {"customAttributes": {"BHAHbQbX": {}, "lRadl0KD": {}, "Ye0IPrls": {}}, "serverCustomAttributes": {"6dHFQZwi": {}, "uGduj5Oz": {}, "Qi18kTKE": {}}, "slotUsed": 28}, "itemIds": ["1reDpv9n", "Ep5A1iFr", "dZEPjK79"], "itemQty": {"oWS2qZ8j": 48, "bwjucABZ": 16, "DWjqoKXQ": 40}, "itemType": "APP", "listable": true, "localizations": {"eEvwayMu": {"description": "OjYJAiZk", "localExt": {"p5LLGJR3": {}, "OKbrxMrT": {}, "0CRXj0Kt": {}}, "longDescription": "6EQcg9aI", "title": "hDPLne1s"}, "jCujKfUc": {"description": "xTzXGsiM", "localExt": {"LH49gdAJ": {}, "V7mhGbHT": {}, "PYcmbs4f": {}}, "longDescription": "PHC0dlAd", "title": "H89XkkEP"}, "pbyq8NfH": {"description": "ktmRJU3Q", "localExt": {"qCKz5hCS": {}, "Cq9BFJpE": {}, "iWRELjRx": {}}, "longDescription": "hcXhWP8i", "title": "7EgLpIvY"}}, "lootBoxConfig": {"rewardCount": 94, "rewards": [{"lootBoxItems": [{"count": 34, "duration": 46, "endDate": "1977-10-27T00:00:00Z", "itemId": "yQ74DVUi", "itemSku": "MuopfhY1", "itemType": "EHmOvGZh"}, {"count": 90, "duration": 91, "endDate": "1976-11-08T00:00:00Z", "itemId": "lHJGzS2Y", "itemSku": "LHkL3Ini", "itemType": "XSlJKuUy"}, {"count": 15, "duration": 64, "endDate": "1984-11-15T00:00:00Z", "itemId": "nNjkRCVJ", "itemSku": "77SNASmk", "itemType": "ILghbzbL"}], "name": "NtPxAgrQ", "odds": 0.4594904792798048, "type": "PROBABILITY_GROUP", "weight": 21}, {"lootBoxItems": [{"count": 53, "duration": 18, "endDate": "1996-01-17T00:00:00Z", "itemId": "JF9c5AbB", "itemSku": "wEztQEPe", "itemType": "EdrmaPMU"}, {"count": 69, "duration": 10, "endDate": "1982-07-04T00:00:00Z", "itemId": "THPx3v7S", "itemSku": "HF8VIjVD", "itemType": "mnAnSp9t"}, {"count": 9, "duration": 8, "endDate": "1986-07-23T00:00:00Z", "itemId": "x5toxJHe", "itemSku": "Lgem9UxC", "itemType": "F0xXYSHJ"}], "name": "XQ0aBTB0", "odds": 0.2463097249668481, "type": "REWARD_GROUP", "weight": 37}, {"lootBoxItems": [{"count": 96, "duration": 95, "endDate": "1989-08-08T00:00:00Z", "itemId": "l0TPxsxP", "itemSku": "RtR3b8sE", "itemType": "tv5ckxQq"}, {"count": 98, "duration": 20, "endDate": "1994-01-02T00:00:00Z", "itemId": "MuNwGc1p", "itemSku": "NNejMdG0", "itemType": "YyhNjmAD"}, {"count": 86, "duration": 95, "endDate": "1981-05-13T00:00:00Z", "itemId": "KTVc9ARF", "itemSku": "3SjDpKek", "itemType": "i78BAEjJ"}], "name": "smrrQlL9", "odds": 0.25038477667786807, "type": "REWARD", "weight": 69}], "rollFunction": "DEFAULT"}, "maxCount": 52, "maxCountPerUser": 69, "name": "lbGAMDiN", "optionBoxConfig": {"boxItems": [{"count": 2, "duration": 57, "endDate": "1994-10-19T00:00:00Z", "itemId": "uvdvvxYb", "itemSku": "B2UGFG7z", "itemType": "MbVKTOZH"}, {"count": 88, "duration": 38, "endDate": "1985-12-19T00:00:00Z", "itemId": "4V5zsonh", "itemSku": "BRV5m2ET", "itemType": "hxhwvGRK"}, {"count": 22, "duration": 21, "endDate": "1975-12-09T00:00:00Z", "itemId": "89qXLcP9", "itemSku": "3k7iez0C", "itemType": "qhbDIfyd"}]}, "purchasable": true, "recurring": {"cycle": "MONTHLY", "fixedFreeDays": 73, "fixedTrialCycles": 22, "graceDays": 71}, "regionData": {"nEPE2TR4": [{"currencyCode": "FxNqfTZN", "currencyNamespace": "6XMh9RcV", "currencyType": "VIRTUAL", "discountAmount": 84, "discountExpireAt": "1976-10-30T00:00:00Z", "discountPercentage": 74, "discountPurchaseAt": "1977-02-10T00:00:00Z", "expireAt": "1977-09-05T00:00:00Z", "price": 79, "purchaseAt": "1982-06-06T00:00:00Z", "trialPrice": 52}, {"currencyCode": "0CTo80l6", "currencyNamespace": "7qxlFrrT", "currencyType": "VIRTUAL", "discountAmount": 24, "discountExpireAt": "1974-08-29T00:00:00Z", "discountPercentage": 28, "discountPurchaseAt": "1998-07-23T00:00:00Z", "expireAt": "1983-01-21T00:00:00Z", "price": 55, "purchaseAt": "1988-08-27T00:00:00Z", "trialPrice": 31}, {"currencyCode": "P8YiI262", "currencyNamespace": "4SkeONFR", "currencyType": "REAL", "discountAmount": 6, "discountExpireAt": "1994-01-04T00:00:00Z", "discountPercentage": 81, "discountPurchaseAt": "1991-05-10T00:00:00Z", "expireAt": "1998-06-21T00:00:00Z", "price": 98, "purchaseAt": "1993-10-30T00:00:00Z", "trialPrice": 81}], "8lMKmhWX": [{"currencyCode": "4SwUv8LC", "currencyNamespace": "3zZjH1Nm", "currencyType": "VIRTUAL", "discountAmount": 55, "discountExpireAt": "1984-06-30T00:00:00Z", "discountPercentage": 59, "discountPurchaseAt": "1974-12-30T00:00:00Z", "expireAt": "1986-12-06T00:00:00Z", "price": 4, "purchaseAt": "1975-11-09T00:00:00Z", "trialPrice": 9}, {"currencyCode": "9LKGtJsg", "currencyNamespace": "G3T0lESH", "currencyType": "VIRTUAL", "discountAmount": 62, "discountExpireAt": "1974-09-08T00:00:00Z", "discountPercentage": 60, "discountPurchaseAt": "1992-06-12T00:00:00Z", "expireAt": "1983-02-11T00:00:00Z", "price": 20, "purchaseAt": "1977-06-09T00:00:00Z", "trialPrice": 53}, {"currencyCode": "yDWlRDVc", "currencyNamespace": "wFlJ0mak", "currencyType": "VIRTUAL", "discountAmount": 28, "discountExpireAt": "1979-11-20T00:00:00Z", "discountPercentage": 78, "discountPurchaseAt": "1974-04-10T00:00:00Z", "expireAt": "1980-01-11T00:00:00Z", "price": 78, "purchaseAt": "1984-03-11T00:00:00Z", "trialPrice": 63}], "6PhlQj0X": [{"currencyCode": "LEG0ywWh", "currencyNamespace": "2o9GDGlw", "currencyType": "VIRTUAL", "discountAmount": 27, "discountExpireAt": "1979-03-03T00:00:00Z", "discountPercentage": 39, "discountPurchaseAt": "1974-10-29T00:00:00Z", "expireAt": "1997-08-03T00:00:00Z", "price": 54, "purchaseAt": "1979-03-24T00:00:00Z", "trialPrice": 56}, {"currencyCode": "Ya23bGYH", "currencyNamespace": "bQkqNMOy", "currencyType": "VIRTUAL", "discountAmount": 39, "discountExpireAt": "1984-10-18T00:00:00Z", "discountPercentage": 20, "discountPurchaseAt": "1982-06-20T00:00:00Z", "expireAt": "1991-06-18T00:00:00Z", "price": 75, "purchaseAt": "1988-10-02T00:00:00Z", "trialPrice": 22}, {"currencyCode": "mpVICIeq", "currencyNamespace": "b5whiUyp", "currencyType": "REAL", "discountAmount": 21, "discountExpireAt": "1980-10-02T00:00:00Z", "discountPercentage": 94, "discountPurchaseAt": "1996-10-30T00:00:00Z", "expireAt": "1989-06-17T00:00:00Z", "price": 49, "purchaseAt": "1983-02-05T00:00:00Z", "trialPrice": 26}]}, "saleConfig": {"currencyCode": "rsBzsRCs", "price": 13}, "seasonType": "TIER", "sectionExclusive": false, "sellable": false, "sku": "eowuQbiB", "stackable": false, "status": "INACTIVE", "tags": ["IHNVP3gU", "qvIkl8yt", "XRFV5EFn"], "targetCurrencyCode": "nsJt99vH", "targetNamespace": "FyWaDx5G", "thumbnailUrl": "MScL9RHW", "useCount": 11}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateItem \
-    --itemId 'ir3wl22Q' \
+    --itemId 'YWiDdLkx' \
     --namespace $AB_NAMESPACE \
-    --storeId '9dkkqNTU' \
+    --storeId 'UROpZqZ3' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 142 'UpdateItem' test.out
@@ -1496,21 +1496,21 @@ eval_tap $? 142 'UpdateItem' test.out
 $CLI_EXE \
     --sn platform \
     --op DeleteItem \
-    --itemId '202M0DDM' \
+    --itemId 'tF56oAuy' \
     --namespace $AB_NAMESPACE \
-    --featuresToCheck '["CATALOG", "CATALOG", "ENTITLEMENT"]' \
-    --force 'false' \
-    --storeId 'jlwlSgPj' \
+    --featuresToCheck '["CATALOG", "ENTITLEMENT", "REWARD"]' \
+    --force 'true' \
+    --storeId 'tUIAa601' \
     > test.out 2>&1
 eval_tap $? 143 'DeleteItem' test.out
 
 #- 144 AcquireItem
 # body param: body
-echo '{"count": 90, "orderNo": "YuD4WqpT"}' > $TEMP_JSON_INPUT
+echo '{"count": 3, "orderNo": "h6DRkEkp"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op AcquireItem \
-    --itemId 'wbDWSnYD' \
+    --itemId 'izp3nhlx' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -1520,35 +1520,35 @@ eval_tap $? 144 'AcquireItem' test.out
 $CLI_EXE \
     --sn platform \
     --op GetApp \
-    --itemId 'frHhLBSY' \
+    --itemId 'FFNeCpIs' \
     --namespace $AB_NAMESPACE \
-    --activeOnly 'false' \
-    --storeId '8Qkgomgu' \
+    --activeOnly 'true' \
+    --storeId 'hShGbhFD' \
     > test.out 2>&1
 eval_tap $? 145 'GetApp' test.out
 
 #- 146 UpdateApp
 # body param: body
-echo '{"carousel": [{"alt": "nVLLAFLd", "previewUrl": "I92pBFzb", "thumbnailUrl": "vaQtpgLL", "type": "image", "url": "v1q1Nbkd", "videoSource": "generic"}, {"alt": "vV2nIMay", "previewUrl": "BCA020hq", "thumbnailUrl": "4d7cbsdt", "type": "video", "url": "X3imeAIc", "videoSource": "youtube"}, {"alt": "ge5MWeuh", "previewUrl": "DJ5WeSV3", "thumbnailUrl": "CTeX6ctD", "type": "video", "url": "EQKNvgzn", "videoSource": "youtube"}], "developer": "StslOevE", "forumUrl": "q3TLf5st", "genres": ["FreeToPlay", "Adventure", "Sports"], "localizations": {"VHfx8pog": {"announcement": "4n5yPA2l", "slogan": "0gztQ4AA"}, "y9ddQO4l": {"announcement": "TlYhkFhS", "slogan": "QWabmLMw"}, "iaLBA6r3": {"announcement": "k3Sc2MGp", "slogan": "xZuMdk4s"}}, "platformRequirements": {"IqNLTv4j": [{"additionals": "8E1PnkM8", "directXVersion": "TbjAvaJh", "diskSpace": "dAm0nJSx", "graphics": "9QLh3NBq", "label": "MWiUKKBn", "osVersion": "V7QJwjjz", "processor": "qsnHt5VP", "ram": "WvpKbgPo", "soundCard": "lO6ZA5xA"}, {"additionals": "OI7TW0LO", "directXVersion": "Lup2FAMH", "diskSpace": "Qfn54NAy", "graphics": "AuGLtJaH", "label": "G1jYuViH", "osVersion": "XqcXiiIk", "processor": "Jz4ngkdM", "ram": "tEP9SGxR", "soundCard": "a7mCtYaj"}, {"additionals": "L6RVZLc1", "directXVersion": "G7zlH3VT", "diskSpace": "EQgxvdMF", "graphics": "fICtSPYV", "label": "t1vRqn0c", "osVersion": "R4TRsF7o", "processor": "VBEN3wLH", "ram": "k1AXaN6B", "soundCard": "7pNUagIE"}], "We1QVIMZ": [{"additionals": "9P64mB4p", "directXVersion": "xkg0HSlk", "diskSpace": "9g2LnevZ", "graphics": "6rdEwC2s", "label": "80qPWvJu", "osVersion": "EQXtWEK6", "processor": "g3KF909l", "ram": "ZOY5WOSS", "soundCard": "BWM3blCS"}, {"additionals": "j9qZ5fL7", "directXVersion": "uvM8QQMN", "diskSpace": "FUJuSlCV", "graphics": "8nbGQVH7", "label": "5FdV2874", "osVersion": "wHjPW0do", "processor": "IvJa8UtV", "ram": "wEZ8BYMV", "soundCard": "hoyx6G4W"}, {"additionals": "9O1vI5jF", "directXVersion": "4nImv7Mp", "diskSpace": "7dfgsD0K", "graphics": "z2XTfEqx", "label": "rLg36UNh", "osVersion": "I1MbUtEX", "processor": "KRakLqkf", "ram": "kIvwbcnr", "soundCard": "K8E2lMHV"}], "SarSjrBh": [{"additionals": "3tbcRtxx", "directXVersion": "jx49Y4oo", "diskSpace": "I9YgCiay", "graphics": "VUIsEnzs", "label": "0mSfXlp3", "osVersion": "XDycer2d", "processor": "Lk5bCEsO", "ram": "JEAMToDk", "soundCard": "WrohkAgE"}, {"additionals": "NST8tr2J", "directXVersion": "o1M32nv2", "diskSpace": "HUS4Gq7c", "graphics": "YeMgdz5s", "label": "OMRnwPZF", "osVersion": "ug0UZkYG", "processor": "rx4e9a2o", "ram": "Hi2AOfks", "soundCard": "I4I17Ihq"}, {"additionals": "6AChboss", "directXVersion": "k2l5isSq", "diskSpace": "NWdVjzqa", "graphics": "Y3qeZScZ", "label": "8vv5CXUi", "osVersion": "Y79Wot8L", "processor": "bsyujDpo", "ram": "DOoFN3Ys", "soundCard": "HK2ZO6um"}]}, "platforms": ["Android", "MacOS", "Android"], "players": ["CrossPlatformMulti", "Multi", "LocalCoop"], "primaryGenre": "Adventure", "publisher": "8aRNMMvq", "releaseDate": "1980-12-27T00:00:00Z", "websiteUrl": "ktfBafe3"}' > $TEMP_JSON_INPUT
+echo '{"carousel": [{"alt": "nJVzffEI", "previewUrl": "qwcl8sJD", "thumbnailUrl": "104K0m1v", "type": "image", "url": "UvitRCi8", "videoSource": "youtube"}, {"alt": "fKwgdBR3", "previewUrl": "1oyupGFJ", "thumbnailUrl": "YVdUwnpZ", "type": "image", "url": "41lLMNqG", "videoSource": "vimeo"}, {"alt": "guEAfOGs", "previewUrl": "df7BXAyf", "thumbnailUrl": "ZPiVWofl", "type": "video", "url": "xpMDMMJs", "videoSource": "youtube"}], "developer": "LxLXYOya", "forumUrl": "jO3ytWPG", "genres": ["Indie", "Adventure", "Casual"], "localizations": {"tqqf1v4P": {"announcement": "nGkfNrNv", "slogan": "bmqrcqDY"}, "RBZ1beY2": {"announcement": "jS7HZAyo", "slogan": "BVsgVmlt"}, "yLeBhr1t": {"announcement": "Z5AVS8Oj", "slogan": "ShAwuzjP"}}, "platformRequirements": {"uRMGKnyd": [{"additionals": "PSSZlfj9", "directXVersion": "e3qfx0tM", "diskSpace": "MZJ9WJBF", "graphics": "4w0di30w", "label": "RGYrPdgf", "osVersion": "FlBq4BF8", "processor": "3LNVg0Go", "ram": "yZBG0RXK", "soundCard": "XYyfZjL4"}, {"additionals": "i9xFBWXW", "directXVersion": "s1vz7CA2", "diskSpace": "dPStbEwA", "graphics": "5l8DycCS", "label": "gXirZG2y", "osVersion": "RgO01iur", "processor": "u1S89J9H", "ram": "OXfQKkcZ", "soundCard": "j5aZjMHZ"}, {"additionals": "ymrKRAmr", "directXVersion": "Upi62yGt", "diskSpace": "rOloLc9R", "graphics": "W5H6ec2W", "label": "jM88s7Vh", "osVersion": "v1trC05t", "processor": "jnCOepWB", "ram": "YvyrYmGY", "soundCard": "ztMgZlpw"}], "dOB9qvsU": [{"additionals": "L2NmrJqn", "directXVersion": "2Hsg2MI1", "diskSpace": "I9cIT4ub", "graphics": "KBoSviFu", "label": "zQP1a4uD", "osVersion": "HOtLs7Yr", "processor": "1iafmK6f", "ram": "fSYkq117", "soundCard": "RUUtn9Z6"}, {"additionals": "fFKaP2zd", "directXVersion": "18op917j", "diskSpace": "F8rUzXl3", "graphics": "FXuoDuO7", "label": "Gts7xLlO", "osVersion": "BAJfVlJA", "processor": "PRRkoaaP", "ram": "Tx4zbPUE", "soundCard": "b4liSSNi"}, {"additionals": "CDlsfl2k", "directXVersion": "d6tDXPOu", "diskSpace": "nrV4P4dt", "graphics": "Tw9weoVV", "label": "6TGy0PzX", "osVersion": "8accy7FT", "processor": "NVJLe509", "ram": "0EsyIiFm", "soundCard": "Z17r8xpv"}], "uuCUWPqg": [{"additionals": "MiScVObg", "directXVersion": "KXzbqZc7", "diskSpace": "ydPFNpAd", "graphics": "AB5aInm7", "label": "zDsABLTX", "osVersion": "p6SoKG74", "processor": "K4JYaOmq", "ram": "QH5u7bJh", "soundCard": "ldrPI9fd"}, {"additionals": "4SI6IJHe", "directXVersion": "N8AcnR5P", "diskSpace": "IeQFvBzt", "graphics": "E3gCnsnj", "label": "GCQrXhTK", "osVersion": "VwNDDNCG", "processor": "XySQPbJW", "ram": "ZWJZyrjr", "soundCard": "RAFNGd49"}, {"additionals": "luGv1Y9U", "directXVersion": "OCxucXIS", "diskSpace": "mswxjKMR", "graphics": "pOtqdtzw", "label": "1K1eKbxQ", "osVersion": "UjCB1pqa", "processor": "TseTuNTP", "ram": "2hOAGq0G", "soundCard": "eTFMEEYh"}]}, "platforms": ["MacOS", "Android", "Android"], "players": ["Multi", "MMO", "Single"], "primaryGenre": "FreeToPlay", "publisher": "P3ux2QYs", "releaseDate": "1990-04-10T00:00:00Z", "websiteUrl": "Hi6XmRe8"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateApp \
-    --itemId 'st1Rcamt' \
+    --itemId 'AbbFqRN2' \
     --namespace $AB_NAMESPACE \
-    --storeId 'O7Soq4cC' \
+    --storeId 'aJbuJpfR' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 146 'UpdateApp' test.out
 
 #- 147 DisableItem
 # body param: body
-echo '{"featuresToCheck": ["DLC", "ENTITLEMENT"]}' > $TEMP_JSON_INPUT
+echo '{"featuresToCheck": ["ENTITLEMENT", "IAP", "CATALOG"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op DisableItem \
-    --itemId 'jtEPpq57' \
+    --itemId 'ovrvzZzl' \
     --namespace $AB_NAMESPACE \
-    --storeId 'kZdE6Wdg' \
+    --storeId 'AtAwAkyz' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 147 'DisableItem' test.out
@@ -1557,7 +1557,7 @@ eval_tap $? 147 'DisableItem' test.out
 $CLI_EXE \
     --sn platform \
     --op GetItemDynamicData \
-    --itemId 'hRbdsvsE' \
+    --itemId 'jhNYXr31' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 148 'GetItemDynamicData' test.out
@@ -1566,9 +1566,9 @@ eval_tap $? 148 'GetItemDynamicData' test.out
 $CLI_EXE \
     --sn platform \
     --op EnableItem \
-    --itemId 'avV7JFUs' \
+    --itemId 'mPWGLzYs' \
     --namespace $AB_NAMESPACE \
-    --storeId 'AmmUhJHZ' \
+    --storeId 'Knm0avVF' \
     > test.out 2>&1
 eval_tap $? 149 'EnableItem' test.out
 
@@ -1576,10 +1576,10 @@ eval_tap $? 149 'EnableItem' test.out
 $CLI_EXE \
     --sn platform \
     --op FeatureItem \
-    --feature 'KaYRp7Cf' \
-    --itemId 'DFIDmq5K' \
+    --feature 'B5eQTw5O' \
+    --itemId 'SXqsoELT' \
     --namespace $AB_NAMESPACE \
-    --storeId 'iULUj4Xq' \
+    --storeId 'YQQfm5nW' \
     > test.out 2>&1
 eval_tap $? 150 'FeatureItem' test.out
 
@@ -1587,10 +1587,10 @@ eval_tap $? 150 'FeatureItem' test.out
 $CLI_EXE \
     --sn platform \
     --op DefeatureItem \
-    --feature '1k2xo8YN' \
-    --itemId 'lT1JEscS' \
+    --feature '7ALsXah8' \
+    --itemId 'wSnsUBQ7' \
     --namespace $AB_NAMESPACE \
-    --storeId 'SQbosSST' \
+    --storeId 'V2yawwQ5' \
     > test.out 2>&1
 eval_tap $? 151 'DefeatureItem' test.out
 
@@ -1598,25 +1598,25 @@ eval_tap $? 151 'DefeatureItem' test.out
 $CLI_EXE \
     --sn platform \
     --op GetLocaleItem \
-    --itemId '4bV6MQwc' \
+    --itemId 'o83uI2iD' \
     --namespace $AB_NAMESPACE \
-    --activeOnly 'true' \
-    --language 'RPHn6kth' \
+    --activeOnly 'false' \
+    --language 'vAILbRRn' \
     --populateBundle 'true' \
-    --region 'xJ3emPI2' \
-    --storeId 'Y7dDqxse' \
+    --region 'lbcLwIHR' \
+    --storeId 'xcKsEC6Z' \
     > test.out 2>&1
 eval_tap $? 152 'GetLocaleItem' test.out
 
 #- 153 UpdateItemPurchaseCondition
 # body param: body
-echo '{"purchaseCondition": {"conditionGroups": [{"operator": "and", "predicates": [{"anyOf": 38, "code": "kuVAA3wA", "comparison": "excludes", "name": "ykY7BuxP", "predicateType": "StatisticCodePredicate", "value": "CnWy23wI", "values": ["LxRD79lh", "7r4GU8gW", "fVPXXe5h"]}, {"anyOf": 54, "code": "VOOmhhu3", "comparison": "is", "name": "aiLbPHbS", "predicateType": "EntitlementPredicate", "value": "0y33vEb6", "values": ["y3aSDKKB", "ZygG8C61", "dVJSx91l"]}, {"anyOf": 25, "code": "ULNO0dTU", "comparison": "excludes", "name": "i3QOhGmL", "predicateType": "EntitlementPredicate", "value": "NvIRB2hB", "values": ["RgqgmlXA", "p1zYYkaU", "mR4yfHDI"]}]}, {"operator": "or", "predicates": [{"anyOf": 85, "code": "v1luLWXW", "comparison": "isNot", "name": "Wfv5Ay8w", "predicateType": "SeasonPassPredicate", "value": "fWdnWGLi", "values": ["9XdYgrlC", "FoANh1g2", "AtkQAI9b"]}, {"anyOf": 62, "code": "oqPZHZMX", "comparison": "excludes", "name": "uIgu2SUu", "predicateType": "StatisticCodePredicate", "value": "HKBYdEGs", "values": ["RPNdSzNG", "9SKhk1hB", "6WnsNt8P"]}, {"anyOf": 17, "code": "uQeNMuxY", "comparison": "isGreaterThan", "name": "ak1P0xE2", "predicateType": "SeasonPassPredicate", "value": "N3lrGna5", "values": ["JVa1x4zv", "6OjAbRVE", "9Rc8cvN8"]}]}, {"operator": "or", "predicates": [{"anyOf": 27, "code": "8P3YIcwW", "comparison": "isNot", "name": "gPp5LVIJ", "predicateType": "StatisticCodePredicate", "value": "tObTQ6Lk", "values": ["B4vGR4JS", "jaNgFzv8", "lS5dgy5F"]}, {"anyOf": 23, "code": "y9YLZJ7x", "comparison": "isLessThan", "name": "mOlaKIPc", "predicateType": "SeasonTierPredicate", "value": "DyIIAGrF", "values": ["w0fj1RPA", "abaZXVKG", "ejBWUhj7"]}, {"anyOf": 3, "code": "YcmPJrmN", "comparison": "excludes", "name": "5xoOilPQ", "predicateType": "StatisticCodePredicate", "value": "Jj4S04v2", "values": ["XpdKmoCp", "TpWJ4Tdy", "lks1RbZA"]}]}]}}' > $TEMP_JSON_INPUT
+echo '{"purchaseCondition": {"conditionGroups": [{"operator": "and", "predicates": [{"anyOf": 72, "code": "Lepfq5HG", "comparison": "isGreaterThanOrEqual", "name": "wwZ6fJ0F", "predicateType": "EntitlementPredicate", "value": "193siR6v", "values": ["s2V6pZDz", "2W86uOiz", "QY7CZspW"]}, {"anyOf": 48, "code": "T4bTj2vj", "comparison": "isLessThanOrEqual", "name": "qrWc8UZm", "predicateType": "EntitlementPredicate", "value": "8Y0ZxBJK", "values": ["Y4C8A8uX", "M5kjKKCL", "x27IT2lh"]}, {"anyOf": 56, "code": "8EEfQLsu", "comparison": "isLessThanOrEqual", "name": "2NJxTafU", "predicateType": "SeasonTierPredicate", "value": "C9wR71oU", "values": ["i1QvJkbg", "msviJ3Gb", "zLgqnvxo"]}]}, {"operator": "or", "predicates": [{"anyOf": 25, "code": "FNKiaFsL", "comparison": "isLessThan", "name": "7pfejG8o", "predicateType": "SeasonTierPredicate", "value": "ChD7dc9N", "values": ["PXlG4EGn", "YlUsgPJE", "Ib7Xs94Q"]}, {"anyOf": 67, "code": "dhc8T9ra", "comparison": "isLessThanOrEqual", "name": "adCrNCe3", "predicateType": "StatisticCodePredicate", "value": "4tWDem6c", "values": ["SRKsDo2C", "JBfdGLo7", "JA5QbpGw"]}, {"anyOf": 21, "code": "0EayYC2o", "comparison": "excludes", "name": "uEfeTiXE", "predicateType": "SeasonTierPredicate", "value": "tfKkiCou", "values": ["O5lIdCwE", "aKhpw70H", "VQ5uWJyV"]}]}, {"operator": "and", "predicates": [{"anyOf": 67, "code": "3vIfCKXQ", "comparison": "isGreaterThan", "name": "PhqnOdv8", "predicateType": "EntitlementPredicate", "value": "2otVvxDF", "values": ["xIUWKqe2", "yMSkZGZu", "t7rX3Ka9"]}, {"anyOf": 37, "code": "CnXgaxaJ", "comparison": "isNot", "name": "W7ygSHmL", "predicateType": "SeasonPassPredicate", "value": "tZMCPWuF", "values": ["g58M7F8q", "DYJDtz4w", "SRSHuhF1"]}, {"anyOf": 6, "code": "ld4Cy1Hr", "comparison": "isGreaterThanOrEqual", "name": "6w67QaE0", "predicateType": "EntitlementPredicate", "value": "PbuoI1Jh", "values": ["vgKhn4c1", "yce44dYU", "REVyKyA3"]}]}]}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateItemPurchaseCondition \
-    --itemId 'Synb9YgK' \
+    --itemId 'FIWYryOr' \
     --namespace $AB_NAMESPACE \
-    --storeId 'fjB46ddS' \
+    --storeId 'KLWKN8lO' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 153 'UpdateItemPurchaseCondition' test.out
@@ -1625,20 +1625,20 @@ eval_tap $? 153 'UpdateItemPurchaseCondition' test.out
 $CLI_EXE \
     --sn platform \
     --op QueryItemReferences \
-    --itemId 'oUXannHB' \
+    --itemId 'QxNJ8rd6' \
     --namespace $AB_NAMESPACE \
-    --featuresToCheck '["ENTITLEMENT", "CAMPAIGN", "DLC"]' \
-    --storeId 'wD9u0SKI' \
+    --featuresToCheck '["IAP", "IAP", "DLC"]' \
+    --storeId 'gNaY9cDB' \
     > test.out 2>&1
 eval_tap $? 154 'QueryItemReferences' test.out
 
 #- 155 ReturnItem
 # body param: body
-echo '{"orderNo": "QQegAQFP"}' > $TEMP_JSON_INPUT
+echo '{"orderNo": "IkixpBT5"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op ReturnItem \
-    --itemId 'SmhztFPK' \
+    --itemId '4AoFraW9' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -1649,16 +1649,16 @@ $CLI_EXE \
     --sn platform \
     --op QueryKeyGroups \
     --namespace $AB_NAMESPACE \
-    --limit '21' \
-    --name 'pMMtH0LD' \
-    --offset '77' \
-    --tag 'l7BBYOZv' \
+    --limit '43' \
+    --name 'yFPKV0Jq' \
+    --offset '40' \
+    --tag 'nS7pPCTF' \
     > test.out 2>&1
 eval_tap $? 156 'QueryKeyGroups' test.out
 
 #- 157 CreateKeyGroup
 # body param: body
-echo '{"description": "kdvS2web", "name": "PK5161kE", "status": "ACTIVE", "tags": ["3VNE1gNp", "A7ij9NqW", "wxnDowB7"]}' > $TEMP_JSON_INPUT
+echo '{"description": "fJuiKUu8", "name": "DYwRsLD7", "status": "INACTIVE", "tags": ["zE1U5Eik", "pLE3tfEK", "4npvC3rn"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CreateKeyGroup \
@@ -1674,18 +1674,18 @@ eval_tap 0 158 'GetKeyGroupByBoothName # SKIP deprecated' test.out
 $CLI_EXE \
     --sn platform \
     --op GetKeyGroup \
-    --keyGroupId 'jx23JpSg' \
+    --keyGroupId 'Gl0gtc4K' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 159 'GetKeyGroup' test.out
 
 #- 160 UpdateKeyGroup
 # body param: body
-echo '{"description": "ONR5rhaz", "name": "7wISr5tt", "status": "ACTIVE", "tags": ["4AhAQFhq", "5liZtqqU", "aE5HxhHB"]}' > $TEMP_JSON_INPUT
+echo '{"description": "zxws7Unf", "name": "9nzA2TmU", "status": "INACTIVE", "tags": ["qKL5trYQ", "yvvSM6Y4", "SfZOnRVs"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateKeyGroup \
-    --keyGroupId 'C6Olmnxy' \
+    --keyGroupId 'G7ndFVRc' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -1695,7 +1695,7 @@ eval_tap $? 160 'UpdateKeyGroup' test.out
 $CLI_EXE \
     --sn platform \
     --op GetKeyGroupDynamic \
-    --keyGroupId 'ATT8gsOq' \
+    --keyGroupId '6jH0Z34R' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 161 'GetKeyGroupDynamic' test.out
@@ -1704,11 +1704,11 @@ eval_tap $? 161 'GetKeyGroupDynamic' test.out
 $CLI_EXE \
     --sn platform \
     --op ListKeys \
-    --keyGroupId '4QVO1J9F' \
+    --keyGroupId 'VZFKirZB' \
     --namespace $AB_NAMESPACE \
-    --limit '50' \
-    --offset '41' \
-    --status 'ACQUIRED' \
+    --limit '4' \
+    --offset '97' \
+    --status 'ACTIVE' \
     > test.out 2>&1
 eval_tap $? 162 'ListKeys' test.out
 
@@ -1718,7 +1718,7 @@ echo 'tmp.dat' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --sn platform \
     --op UploadKeys \
-    --keyGroupId 'qMhucIdr' \
+    --keyGroupId 'LC3v2ato' \
     --namespace $AB_NAMESPACE \
     --upload file $TEMP_FILE_UPLOAD \
     > test.out 2>&1
@@ -1729,14 +1729,14 @@ $CLI_EXE \
     --sn platform \
     --op QueryOrders \
     --namespace $AB_NAMESPACE \
-    --endTime 'ZWbHJfYm' \
-    --limit '26' \
-    --offset '60' \
-    --orderNos '["aCHyzjXo", "GhMNtr0c", "dpdOEjmN"]' \
-    --sortBy 'XgWpSkKF' \
-    --startTime 'zIZN0BkC' \
+    --endTime '0o8ay147' \
+    --limit '44' \
+    --offset '21' \
+    --orderNos '["ebrLlGk6", "fqDWtG0z", "iUbthGZv"]' \
+    --sortBy 'aByoq1cU' \
+    --startTime '9WZ8VBSv' \
     --status 'CHARGED' \
-    --withTotal 'true' \
+    --withTotal 'false' \
     > test.out 2>&1
 eval_tap $? 164 'QueryOrders' test.out
 
@@ -1753,18 +1753,18 @@ $CLI_EXE \
     --sn platform \
     --op GetOrder \
     --namespace $AB_NAMESPACE \
-    --orderNo 'e8jHMaZI' \
+    --orderNo 'ZFOMzJn6' \
     > test.out 2>&1
 eval_tap $? 166 'GetOrder' test.out
 
 #- 167 RefundOrder
 # body param: body
-echo '{"description": "2TjCD9ER"}' > $TEMP_JSON_INPUT
+echo '{"description": "645qcSes"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op RefundOrder \
     --namespace $AB_NAMESPACE \
-    --orderNo '5dQXGinu' \
+    --orderNo 'IXhR1Pbq' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 167 'RefundOrder' test.out
@@ -1785,7 +1785,7 @@ eval_tap $? 170 'GetPaymentMerchantConfig' test.out
 
 #- 171 UpdatePaymentDomainWhitelistConfig
 # body param: body
-echo '{"domains": ["Ty0J6KuI", "mU6aYwYB", "9QxXrZDg"]}' > $TEMP_JSON_INPUT
+echo '{"domains": ["BVuZAMvg", "AuzuOScC", "WPnDOQY8"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdatePaymentDomainWhitelistConfig \
@@ -1799,15 +1799,15 @@ $CLI_EXE \
     --sn platform \
     --op QueryPaymentNotifications \
     --namespace $AB_NAMESPACE \
-    --endDate 'XM35wC3J' \
-    --externalId 'HPO4DrPe' \
-    --limit '75' \
+    --endDate 'fOuLjtBn' \
+    --externalId 'cEg3ViVT' \
+    --limit '34' \
     --notificationSource 'WXPAY' \
-    --notificationType 'whnoFSar' \
-    --offset '29' \
-    --paymentOrderNo 'yjXK6MNm' \
-    --startDate 'CGAk9n0x' \
-    --status 'PROCESSED' \
+    --notificationType 'fOEqGban' \
+    --offset '66' \
+    --paymentOrderNo 'qRfVXRib' \
+    --startDate 'kc50Ugaj' \
+    --status 'ERROR' \
     > test.out 2>&1
 eval_tap $? 172 'QueryPaymentNotifications' test.out
 
@@ -1816,17 +1816,17 @@ $CLI_EXE \
     --sn platform \
     --op QueryPaymentOrders \
     --namespace $AB_NAMESPACE \
-    --channel 'EXTERNAL' \
-    --extTxId '5LhatxpG' \
-    --limit '90' \
-    --offset '44' \
-    --status 'CHARGE_FAILED' \
+    --channel 'INTERNAL' \
+    --extTxId '3LC3OxyV' \
+    --limit '51' \
+    --offset '41' \
+    --status 'REFUNDED' \
     > test.out 2>&1
 eval_tap $? 173 'QueryPaymentOrders' test.out
 
 #- 174 CreatePaymentOrderByDedicated
 # body param: body
-echo '{"currencyCode": "BvN342MY", "currencyNamespace": "Xk3KLdvv", "customParameters": {"ZTZ1e8cr": {}, "R5KEdNDL": {}, "3013iUi7": {}}, "description": "F84jEXbo", "extOrderNo": "B89vQnLQ", "extUserId": "Nnyrl8Pw", "itemType": "OPTIONBOX", "language": "BtFs-kRUB_zF", "metadata": {"p3Qw4BH6": "TUgb43lI", "oU5heNtn": "Ip9KvDx6", "E2geHoyA": "X7a6YIrx"}, "notifyUrl": "aGkbBsmU", "omitNotification": true, "platform": "i9ouBS1W", "price": 6, "recurringPaymentOrderNo": "8hMa3j0r", "region": "BWurAOQi", "returnUrl": "M11i6fG4", "sandbox": false, "sku": "PgxQQqH3", "subscriptionId": "ocEzymGO", "targetNamespace": "BeGcYy0X", "targetUserId": "78XXeMHZ", "title": "ouGWhvwA"}' > $TEMP_JSON_INPUT
+echo '{"currencyCode": "pyvVsQ6S", "currencyNamespace": "8bjBnwsD", "customParameters": {"XrxMmF3w": {}, "7Bf5pnjj": {}, "ktBqCB3h": {}}, "description": "xIb6ZeUr", "extOrderNo": "WA5GNRhV", "extUserId": "1y593K9w", "itemType": "SUBSCRIPTION", "language": "GxW_JrQH-RH", "metadata": {"LBMdtGCd": "YNbnQSdJ", "srUfPlJT": "XZUggcWW", "yfmnsLdN": "CUizfRuP"}, "notifyUrl": "6uXaU7U0", "omitNotification": true, "platform": "g7PKA6I9", "price": 14, "recurringPaymentOrderNo": "z0JO7gdn", "region": "wrY1O8eM", "returnUrl": "yhdwt1f2", "sandbox": true, "sku": "kyZb891P", "subscriptionId": "JMnBkQg9", "targetNamespace": "rW0ZpxnZ", "targetUserId": "27O02sWf", "title": "DFotyyLu"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CreatePaymentOrderByDedicated \
@@ -1840,7 +1840,7 @@ $CLI_EXE \
     --sn platform \
     --op ListExtOrderNoByExtTxId \
     --namespace $AB_NAMESPACE \
-    --extTxId 'rmr3XaQC' \
+    --extTxId 'nokbxM1c' \
     > test.out 2>&1
 eval_tap $? 175 'ListExtOrderNoByExtTxId' test.out
 
@@ -1849,42 +1849,42 @@ $CLI_EXE \
     --sn platform \
     --op GetPaymentOrder \
     --namespace $AB_NAMESPACE \
-    --paymentOrderNo 'wJHcX4wt' \
+    --paymentOrderNo 'CtvWHMen' \
     > test.out 2>&1
 eval_tap $? 176 'GetPaymentOrder' test.out
 
 #- 177 ChargePaymentOrder
 # body param: body
-echo '{"extTxId": "CoZ4TgGT", "paymentMethod": "9GjO10TL", "paymentProvider": "ADYEN"}' > $TEMP_JSON_INPUT
+echo '{"extTxId": "nitejKqv", "paymentMethod": "LEMytAQd", "paymentProvider": "CHECKOUT"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op ChargePaymentOrder \
     --namespace $AB_NAMESPACE \
-    --paymentOrderNo 'NCCOTuYD' \
+    --paymentOrderNo 'VyxRZdzr' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 177 'ChargePaymentOrder' test.out
 
 #- 178 RefundPaymentOrderByDedicated
 # body param: body
-echo '{"description": "PFnU11G7"}' > $TEMP_JSON_INPUT
+echo '{"description": "Q3KowPJL"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op RefundPaymentOrderByDedicated \
     --namespace $AB_NAMESPACE \
-    --paymentOrderNo 'e7p9lwFs' \
+    --paymentOrderNo 'jmbhrGKs' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 178 'RefundPaymentOrderByDedicated' test.out
 
 #- 179 SimulatePaymentOrderNotification
 # body param: body
-echo '{"amount": 92, "currencyCode": "mRIHk3SW", "notifyType": "REFUND", "paymentProvider": "ADYEN", "salesTax": 48, "vat": 15}' > $TEMP_JSON_INPUT
+echo '{"amount": 66, "currencyCode": "dl25BKkl", "notifyType": "CHARGE", "paymentProvider": "ADYEN", "salesTax": 53, "vat": 62}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op SimulatePaymentOrderNotification \
     --namespace $AB_NAMESPACE \
-    --paymentOrderNo '8AjuH2mV' \
+    --paymentOrderNo '8JAejkgA' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 179 'SimulatePaymentOrderNotification' test.out
@@ -1894,17 +1894,17 @@ $CLI_EXE \
     --sn platform \
     --op GetPaymentOrderChargeStatus \
     --namespace $AB_NAMESPACE \
-    --paymentOrderNo 'vTGqw139' \
+    --paymentOrderNo '63ZyK0ug' \
     > test.out 2>&1
 eval_tap $? 180 'GetPaymentOrderChargeStatus' test.out
 
 #- 181 GetPsnEntitlementOwnership
 # body param: body
-echo '{"accessToken": "QI3bsFU4", "serviceLabel": 77}' > $TEMP_JSON_INPUT
+echo '{"accessToken": "2ZmA0DfQ", "serviceLabel": 87}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op GetPsnEntitlementOwnership \
-    --entitlementLabel 'MBevM8xp' \
+    --entitlementLabel 'J6PmYvU3' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -1912,12 +1912,12 @@ eval_tap $? 181 'GetPsnEntitlementOwnership' test.out
 
 #- 182 GetXboxEntitlementOwnership
 # body param: body
-echo '{"delegationToken": "uZsxYz3b", "sandboxId": "jwzxGgdU"}' > $TEMP_JSON_INPUT
+echo '{"delegationToken": "OT0qhz5m", "sandboxId": "32NIo3JK"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op GetXboxEntitlementOwnership \
     --namespace $AB_NAMESPACE \
-    --productSku 'uzbYzrH0' \
+    --productSku 'NTcoDg8a' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 182 'GetXboxEntitlementOwnership' test.out
@@ -1927,18 +1927,18 @@ $CLI_EXE \
     --sn platform \
     --op GetPlatformEntitlementConfig \
     --namespace $AB_NAMESPACE \
-    --platform 'IOS' \
+    --platform 'Steam' \
     > test.out 2>&1
 eval_tap $? 183 'GetPlatformEntitlementConfig' test.out
 
 #- 184 UpdatePlatformEntitlementConfig
 # body param: body
-echo '{"allowedPlatformOrigins": ["Steam", "GooglePlay", "Twitch"]}' > $TEMP_JSON_INPUT
+echo '{"allowedPlatformOrigins": ["Steam", "Oculus", "Playstation"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdatePlatformEntitlementConfig \
     --namespace $AB_NAMESPACE \
-    --platform 'Epic' \
+    --platform 'Other' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 184 'UpdatePlatformEntitlementConfig' test.out
@@ -1948,18 +1948,18 @@ $CLI_EXE \
     --sn platform \
     --op GetPlatformWalletConfig \
     --namespace $AB_NAMESPACE \
-    --platform 'Other' \
+    --platform 'Nintendo' \
     > test.out 2>&1
 eval_tap $? 185 'GetPlatformWalletConfig' test.out
 
 #- 186 UpdatePlatformWalletConfig
 # body param: body
-echo '{"allowedBalanceOrigins": ["Nintendo", "Playstation", "Playstation"]}' > $TEMP_JSON_INPUT
+echo '{"allowedBalanceOrigins": ["Steam", "Epic", "Playstation"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdatePlatformWalletConfig \
     --namespace $AB_NAMESPACE \
-    --platform 'Nintendo' \
+    --platform 'Xbox' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 186 'UpdatePlatformWalletConfig' test.out
@@ -1969,7 +1969,7 @@ $CLI_EXE \
     --sn platform \
     --op ResetPlatformWalletConfig \
     --namespace $AB_NAMESPACE \
-    --platform 'IOS' \
+    --platform 'Oculus' \
     > test.out 2>&1
 eval_tap $? 187 'ResetPlatformWalletConfig' test.out
 
@@ -1983,7 +1983,7 @@ eval_tap $? 188 'GetRevocationConfig' test.out
 
 #- 189 UpdateRevocationConfig
 # body param: body
-echo '{"entitlement": {"consumable": {"enabled": false, "strategy": "REVOKE_OR_REPORT"}, "durable": {"enabled": false, "strategy": "CUSTOM"}}, "wallet": {"enabled": true, "strategy": "ALWAYS_REVOKE"}}' > $TEMP_JSON_INPUT
+echo '{"entitlement": {"consumable": {"enabled": true, "strategy": "CUSTOM"}, "durable": {"enabled": false, "strategy": "CUSTOM"}}, "wallet": {"enabled": false, "strategy": "REVOKE_OR_REPORT"}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateRevocationConfig \
@@ -2005,14 +2005,14 @@ $CLI_EXE \
     --sn platform \
     --op QueryRevocationHistories \
     --namespace $AB_NAMESPACE \
-    --endTime '9ChAa0sr' \
-    --limit '48' \
-    --offset '5' \
-    --source 'OTHER' \
-    --startTime 'CDPegkCZ' \
-    --status 'SUCCESS' \
-    --transactionId 'ttGTydxa' \
-    --userId 'AchNECdo' \
+    --endTime 'cAXujTNF' \
+    --limit '73' \
+    --offset '30' \
+    --source 'IAP' \
+    --startTime '8DKQQ261' \
+    --status 'FAIL' \
+    --transactionId '6lv8pYVL' \
+    --userId 'yTcRrldP' \
     > test.out 2>&1
 eval_tap $? 191 'QueryRevocationHistories' test.out
 
@@ -2026,7 +2026,7 @@ eval_tap $? 192 'GetRevocationPluginConfig' test.out
 
 #- 193 UpdateRevocationPluginConfig
 # body param: body
-echo '{"appConfig": {"appName": "hmsl4Gck"}, "customConfig": {"connectionType": "INSECURE", "grpcServerAddress": "1z38Ybg8"}, "extendType": "APP"}' > $TEMP_JSON_INPUT
+echo '{"appConfig": {"appName": "XKa8rowk"}, "customConfig": {"connectionType": "INSECURE", "grpcServerAddress": "zMBG63Ja"}, "extendType": "CUSTOM"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateRevocationPluginConfig \
@@ -2059,7 +2059,7 @@ eval_tap 0 196 'UploadRevocationPluginConfigCert # SKIP deprecated' test.out
 
 #- 197 CreateReward
 # body param: body
-echo '{"description": "TFOveo77", "eventTopic": "Fu8WF51N", "maxAwarded": 23, "maxAwardedPerUser": 41, "namespaceExpression": "fSYJ9W49", "rewardCode": "004cguyy", "rewardConditions": [{"condition": "kC7rV0Ry", "conditionName": "e8f8Q3Rv", "eventName": "9dps4yEi", "rewardItems": [{"duration": 94, "endDate": "1999-02-04T00:00:00Z", "identityType": "ITEM_ID", "itemId": "2HuphURj", "quantity": 50, "sku": "LSp589qP"}, {"duration": 93, "endDate": "1986-03-27T00:00:00Z", "identityType": "ITEM_ID", "itemId": "FXt3uujJ", "quantity": 85, "sku": "fYfggHmz"}, {"duration": 55, "endDate": "1999-08-03T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "taO2IWzn", "quantity": 68, "sku": "CYYBarNG"}]}, {"condition": "hqGNDtoj", "conditionName": "qT8AnNob", "eventName": "1XXXV74G", "rewardItems": [{"duration": 38, "endDate": "1972-07-31T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "SF69O1h4", "quantity": 3, "sku": "L6cwJRYm"}, {"duration": 68, "endDate": "1976-08-18T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "WfKgRqVw", "quantity": 42, "sku": "xoceKbnp"}, {"duration": 64, "endDate": "1974-12-11T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "blUp8VZu", "quantity": 88, "sku": "VJSZ2j4C"}]}, {"condition": "mNUAtEJ2", "conditionName": "HdCa3kUP", "eventName": "4rZ9Uhik", "rewardItems": [{"duration": 100, "endDate": "1977-04-20T00:00:00Z", "identityType": "ITEM_ID", "itemId": "OGKdwX6g", "quantity": 36, "sku": "Y0V2hCyc"}, {"duration": 71, "endDate": "1976-07-21T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "HBP4bjDB", "quantity": 4, "sku": "5BwGZ8tc"}, {"duration": 81, "endDate": "1996-12-22T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "PsAZ4qrw", "quantity": 6, "sku": "kAzaW8FJ"}]}], "userIdExpression": "3A0iR9nb"}' > $TEMP_JSON_INPUT
+echo '{"description": "8s8VBWZl", "eventTopic": "ZaArOo2s", "maxAwarded": 17, "maxAwardedPerUser": 33, "namespaceExpression": "yr8FqxUI", "rewardCode": "bZYgrg2y", "rewardConditions": [{"condition": "C7l3ERhH", "conditionName": "b0TGAglC", "eventName": "BqOHTepe", "rewardItems": [{"duration": 30, "endDate": "1986-09-24T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "P9TNTndB", "quantity": 53, "sku": "zrRvVceF"}, {"duration": 17, "endDate": "1997-07-14T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "FPJ8XtKA", "quantity": 43, "sku": "ZAQerOTn"}, {"duration": 60, "endDate": "1992-09-08T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "60zsl8mU", "quantity": 100, "sku": "lrVLToLf"}]}, {"condition": "0rLHvn6b", "conditionName": "vHpYfuB0", "eventName": "YR3FodMs", "rewardItems": [{"duration": 95, "endDate": "1979-06-19T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "Bmtjz1ob", "quantity": 36, "sku": "ClwcTgWD"}, {"duration": 68, "endDate": "1996-06-28T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "C4JyGoNR", "quantity": 95, "sku": "AgXYuWVh"}, {"duration": 76, "endDate": "1972-09-21T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "6hBw14sF", "quantity": 79, "sku": "FBbn7pfq"}]}, {"condition": "Vb0M3CoS", "conditionName": "Ra1cLnHa", "eventName": "u7PZTebm", "rewardItems": [{"duration": 61, "endDate": "1998-08-24T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "6w5DSuQa", "quantity": 17, "sku": "tjtVYdvA"}, {"duration": 42, "endDate": "1995-05-01T00:00:00Z", "identityType": "ITEM_ID", "itemId": "VpjxRf30", "quantity": 26, "sku": "j8zUZIXc"}, {"duration": 12, "endDate": "1984-10-21T00:00:00Z", "identityType": "ITEM_ID", "itemId": "NUQuWpCX", "quantity": 40, "sku": "vWqK9Mga"}]}], "userIdExpression": "NLmmTVq6"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CreateReward \
@@ -2073,10 +2073,10 @@ $CLI_EXE \
     --sn platform \
     --op QueryRewards \
     --namespace $AB_NAMESPACE \
-    --eventTopic '5zeyN98F' \
-    --limit '84' \
-    --offset '43' \
-    --sortBy '["namespace", "rewardCode:desc", "namespace:desc"]' \
+    --eventTopic 'j3faamdx' \
+    --limit '44' \
+    --offset '83' \
+    --sortBy '["rewardCode", "rewardCode:desc", "namespace"]' \
     > test.out 2>&1
 eval_tap $? 198 'QueryRewards' test.out
 
@@ -2105,18 +2105,18 @@ $CLI_EXE \
     --sn platform \
     --op GetReward \
     --namespace $AB_NAMESPACE \
-    --rewardId 'mlHerJcA' \
+    --rewardId 'D9ZeqIv1' \
     > test.out 2>&1
 eval_tap $? 201 'GetReward' test.out
 
 #- 202 UpdateReward
 # body param: body
-echo '{"description": "TJHKf5o2", "eventTopic": "29OEFCjN", "maxAwarded": 18, "maxAwardedPerUser": 15, "namespaceExpression": "keuKUWFi", "rewardCode": "GDq7RZDR", "rewardConditions": [{"condition": "YNhunSte", "conditionName": "1jsgeyV6", "eventName": "0T7LXuXT", "rewardItems": [{"duration": 2, "endDate": "1999-04-13T00:00:00Z", "identityType": "ITEM_ID", "itemId": "9vIMdHBx", "quantity": 42, "sku": "qeQ6HL6Y"}, {"duration": 25, "endDate": "1989-07-09T00:00:00Z", "identityType": "ITEM_ID", "itemId": "XxkOlyVu", "quantity": 0, "sku": "6V7bESux"}, {"duration": 96, "endDate": "1989-06-24T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "V5plzDHt", "quantity": 66, "sku": "T9adPVLQ"}]}, {"condition": "8ekvCmB2", "conditionName": "3P59XLdW", "eventName": "kiHz9JKE", "rewardItems": [{"duration": 95, "endDate": "1988-05-21T00:00:00Z", "identityType": "ITEM_ID", "itemId": "DwKhsLrK", "quantity": 57, "sku": "whN5eZNP"}, {"duration": 19, "endDate": "1974-01-03T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "qttrNMUR", "quantity": 80, "sku": "WkpqoCgR"}, {"duration": 4, "endDate": "1976-10-07T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "iB0dKQAn", "quantity": 92, "sku": "MnIGrDFp"}]}, {"condition": "YAj5d7J2", "conditionName": "IqSLibB2", "eventName": "edFsSfa8", "rewardItems": [{"duration": 90, "endDate": "1973-04-15T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "lDNyxMHI", "quantity": 91, "sku": "tVQ2b6TO"}, {"duration": 87, "endDate": "1994-10-16T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "HF4PAZTx", "quantity": 32, "sku": "J8dNJ5EI"}, {"duration": 46, "endDate": "1978-03-10T00:00:00Z", "identityType": "ITEM_ID", "itemId": "QDSc3nTP", "quantity": 96, "sku": "9TlAIKHT"}]}], "userIdExpression": "1SD0S7p7"}' > $TEMP_JSON_INPUT
+echo '{"description": "tsNwEFT2", "eventTopic": "gMpvmCxR", "maxAwarded": 21, "maxAwardedPerUser": 33, "namespaceExpression": "3xxx7Smk", "rewardCode": "dQ35kRZH", "rewardConditions": [{"condition": "MrSS2yBI", "conditionName": "MIY3qbfW", "eventName": "xhVG7YZi", "rewardItems": [{"duration": 77, "endDate": "1987-07-13T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "yaJXfCUo", "quantity": 80, "sku": "oBvu47Sg"}, {"duration": 74, "endDate": "1995-08-31T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "QLde59ny", "quantity": 79, "sku": "9zx60v8C"}, {"duration": 37, "endDate": "1989-07-25T00:00:00Z", "identityType": "ITEM_ID", "itemId": "Je2gCfMx", "quantity": 55, "sku": "FXI9z0Nn"}]}, {"condition": "aYJzulRx", "conditionName": "76Ol8wnG", "eventName": "muAmezye", "rewardItems": [{"duration": 12, "endDate": "1993-04-12T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "7uBYKYQR", "quantity": 48, "sku": "ZDNe0ior"}, {"duration": 40, "endDate": "1977-05-06T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "L2jYhznq", "quantity": 97, "sku": "8oZKHnct"}, {"duration": 90, "endDate": "1977-08-04T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "Ux1PnFFx", "quantity": 43, "sku": "0niS9zbs"}]}, {"condition": "Aud7tMoA", "conditionName": "2cHJcZNT", "eventName": "Nsxzn091", "rewardItems": [{"duration": 18, "endDate": "1974-03-01T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "zRekx20B", "quantity": 99, "sku": "hcxJORwL"}, {"duration": 42, "endDate": "1991-08-23T00:00:00Z", "identityType": "ITEM_ID", "itemId": "KHgeJ9Hu", "quantity": 17, "sku": "t1JoCl67"}, {"duration": 46, "endDate": "1979-01-20T00:00:00Z", "identityType": "ITEM_SKU", "itemId": "WJttaf2h", "quantity": 33, "sku": "BGgzVzPq"}]}], "userIdExpression": "2yuuk0S5"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateReward \
     --namespace $AB_NAMESPACE \
-    --rewardId 'BbcWW5wD' \
+    --rewardId 'FPM9F4Fj' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 202 'UpdateReward' test.out
@@ -2126,30 +2126,30 @@ $CLI_EXE \
     --sn platform \
     --op DeleteReward \
     --namespace $AB_NAMESPACE \
-    --rewardId 'XSnVzSQg' \
+    --rewardId 'WcuPG7sS' \
     > test.out 2>&1
 eval_tap $? 203 'DeleteReward' test.out
 
 #- 204 CheckEventCondition
 # body param: body
-echo '{"payload": {"vixMiByI": {}, "xghcdf8r": {}, "x8LOxteE": {}}}' > $TEMP_JSON_INPUT
+echo '{"payload": {"C7z4Pjxu": {}, "W0axoXT9": {}, "vYg7KLk5": {}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CheckEventCondition \
     --namespace $AB_NAMESPACE \
-    --rewardId 'rLZOEvEJ' \
+    --rewardId 'dyL9ThWJ' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 204 'CheckEventCondition' test.out
 
 #- 205 DeleteRewardConditionRecord
 # body param: body
-echo '{"conditionName": "MhBiboDz", "userId": "FDfVaMT5"}' > $TEMP_JSON_INPUT
+echo '{"conditionName": "7uSr9C3r", "userId": "bhOxWsC3"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op DeleteRewardConditionRecord \
     --namespace $AB_NAMESPACE \
-    --rewardId 'ka1g1qET' \
+    --rewardId 'mIqc6Ff3' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 205 'DeleteRewardConditionRecord' test.out
@@ -2159,23 +2159,23 @@ $CLI_EXE \
     --sn platform \
     --op QuerySections \
     --namespace $AB_NAMESPACE \
-    --end 'YhhGccFI' \
-    --limit '85' \
-    --offset '98' \
-    --start 'QcsrmkE3' \
-    --storeId 'eRhVjkhV' \
-    --viewId 'y98dgyUP' \
+    --end 'VdffPI0f' \
+    --limit '15' \
+    --offset '4' \
+    --start 'tqw58s1F' \
+    --storeId 't8wmVXai' \
+    --viewId 'F9fSvXIf' \
     > test.out 2>&1
 eval_tap $? 206 'QuerySections' test.out
 
 #- 207 CreateSection
 # body param: body
-echo '{"active": false, "displayOrder": 57, "endDate": "1971-08-30T00:00:00Z", "ext": {"HxBK47vg": {}, "MQAYRyp7": {}, "iyfGNhk3": {}}, "fixedPeriodRotationConfig": {"backfillType": "NONE", "duration": 41, "itemCount": 32, "rule": "SEQUENCE"}, "items": [{"id": "WFcXnOvN", "sku": "BxXKxX8J"}, {"id": "0UB70LYq", "sku": "3oygg7GH"}, {"id": "JWZlMmGV", "sku": "W9c5BD40"}], "localizations": {"yGbOJbRa": {"description": "pj535XHq", "localExt": {"HxFoXm1F": {}, "CZ890jcV": {}, "7sYSEYos": {}}, "longDescription": "WZup45M3", "title": "H4GGNp8S"}, "MJ0sEG8X": {"description": "2RAudjD3", "localExt": {"m0bj4gKp": {}, "9S2I7f1o": {}, "E95lsr2B": {}}, "longDescription": "TXuSvY5a", "title": "EoTOEoFS"}, "A5QlTtmF": {"description": "HQZw6aNl", "localExt": {"WxZYAZVn": {}, "vBRp3tDM": {}, "xv7LRBVJ": {}}, "longDescription": "1esbxetF", "title": "vLNXwRuf"}}, "name": "MXaPWbWd", "rotationType": "NONE", "startDate": "1991-09-06T00:00:00Z", "viewId": "jfEiKoNt"}' > $TEMP_JSON_INPUT
+echo '{"active": true, "displayOrder": 86, "endDate": "1981-04-15T00:00:00Z", "ext": {"w5oOuFAP": {}, "bVVurp9b": {}, "eCZ0Nwqf": {}}, "fixedPeriodRotationConfig": {"backfillType": "CUSTOM", "duration": 49, "itemCount": 10, "rule": "LOOP"}, "items": [{"id": "XaMGJNt7", "sku": "KSNv4bQ3"}, {"id": "SXbQFQWO", "sku": "n9WQ1Jdi"}, {"id": "WbTj2o2b", "sku": "oOGB2sCa"}], "localizations": {"HOOCQmLD": {"description": "xZZndv5F", "localExt": {"zUK32b6R": {}, "BU4unbIY": {}, "5bwImuDs": {}}, "longDescription": "BEa8tyk3", "title": "Xol10XaC"}, "w7S06ZW5": {"description": "hiQE6v6V", "localExt": {"Jg1UBVix": {}, "azhu4AqE": {}, "7OEij8iz": {}}, "longDescription": "DXDSrK66", "title": "5abMNV5Y"}, "DkNRm0Hq": {"description": "6igzdI7n", "localExt": {"psz7luVk": {}, "2Ntruaf4": {}, "CgUhRZBG": {}}, "longDescription": "YU2qxGCM", "title": "NluzqBaV"}}, "name": "0YGVdKk1", "rotationType": "NONE", "startDate": "1977-07-03T00:00:00Z", "viewId": "leiLnAEg"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CreateSection \
     --namespace $AB_NAMESPACE \
-    --storeId 'CxjHnpEH' \
+    --storeId '9BrzMqgx' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 207 'CreateSection' test.out
@@ -2185,7 +2185,7 @@ $CLI_EXE \
     --sn platform \
     --op PurgeExpiredSection \
     --namespace $AB_NAMESPACE \
-    --storeId 'wJtWbag2' \
+    --storeId '7LVCFevI' \
     > test.out 2>&1
 eval_tap $? 208 'PurgeExpiredSection' test.out
 
@@ -2194,20 +2194,20 @@ $CLI_EXE \
     --sn platform \
     --op GetSection \
     --namespace $AB_NAMESPACE \
-    --sectionId 'HeeKqfJB' \
-    --storeId 'QwdulRiq' \
+    --sectionId '61SQpMFR' \
+    --storeId 'Kn0TOtm9' \
     > test.out 2>&1
 eval_tap $? 209 'GetSection' test.out
 
 #- 210 UpdateSection
 # body param: body
-echo '{"active": false, "displayOrder": 83, "endDate": "1985-03-06T00:00:00Z", "ext": {"dwH9uyo2": {}, "mUICHvgs": {}, "Qx4UofVK": {}}, "fixedPeriodRotationConfig": {"backfillType": "NONE", "duration": 70, "itemCount": 34, "rule": "LOOP"}, "items": [{"id": "GtldQJ4x", "sku": "7sQolAfi"}, {"id": "h7T0i4Qp", "sku": "ljxUnLUi"}, {"id": "pX8H7roC", "sku": "pHsYwlAs"}], "localizations": {"YQFdutFS": {"description": "WfQiGBxz", "localExt": {"SkV9Hj2d": {}, "7Atos7FJ": {}, "YKOu2JMT": {}}, "longDescription": "DyN9EclC", "title": "QtbwtOXT"}, "pcEtYajQ": {"description": "iWzSWyqI", "localExt": {"Gyps2WWq": {}, "O6pQCDTn": {}, "FX9INoW9": {}}, "longDescription": "GQR9TRah", "title": "w6qQJ0la"}, "jWwVbTvE": {"description": "qdQfZBsf", "localExt": {"aDU9WC3Z": {}, "S7qxvnNt": {}, "JrBUi224": {}}, "longDescription": "Q9BqM2Ky", "title": "fNo72J2H"}}, "name": "iBer4X68", "rotationType": "FIXED_PERIOD", "startDate": "1976-09-19T00:00:00Z", "viewId": "iab15KfS"}' > $TEMP_JSON_INPUT
+echo '{"active": true, "displayOrder": 78, "endDate": "1986-09-15T00:00:00Z", "ext": {"aOkgwZWU": {}, "wOx7AQHj": {}, "nWJEwfwR": {}}, "fixedPeriodRotationConfig": {"backfillType": "NONE", "duration": 45, "itemCount": 79, "rule": "SEQUENCE"}, "items": [{"id": "esy3UgIN", "sku": "kdVhSKKN"}, {"id": "r2HEQJZM", "sku": "w1ES37JT"}, {"id": "cCgza1Wu", "sku": "GOKrzj3e"}], "localizations": {"NlhgroNG": {"description": "k6LzCoU8", "localExt": {"UKek0aNE": {}, "oUpplgSv": {}, "rpWh25X0": {}}, "longDescription": "JYO1T9Rl", "title": "3EReQ7i9"}, "StY7mSBT": {"description": "ai41kQW9", "localExt": {"tlPe9zfO": {}, "dsblxe1v": {}, "DhFHfhzV": {}}, "longDescription": "qI9SfONZ", "title": "VM5ZRDck"}, "U59HLMTB": {"description": "6tipHa8e", "localExt": {"wzjhx0U8": {}, "sg6DOh3h": {}, "9TX7e7Iq": {}}, "longDescription": "uVuDyCnR", "title": "QLjMX3zm"}}, "name": "tMSi9KYO", "rotationType": "CUSTOM", "startDate": "1976-02-29T00:00:00Z", "viewId": "hUB3C84y"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateSection \
     --namespace $AB_NAMESPACE \
-    --sectionId 'Gp8RifqS' \
-    --storeId 'WmkKqlj8' \
+    --sectionId '4crlimYO' \
+    --storeId 'UJipkxYr' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 210 'UpdateSection' test.out
@@ -2217,8 +2217,8 @@ $CLI_EXE \
     --sn platform \
     --op DeleteSection \
     --namespace $AB_NAMESPACE \
-    --sectionId 'iR6T3H0k' \
-    --storeId 'yOyWBZn0' \
+    --sectionId 'LrerXOp4' \
+    --storeId '7RPJ1uLI' \
     > test.out 2>&1
 eval_tap $? 211 'DeleteSection' test.out
 
@@ -2232,7 +2232,7 @@ eval_tap $? 212 'ListStores' test.out
 
 #- 213 CreateStore
 # body param: body
-echo '{"defaultLanguage": "GYG2OGIL", "defaultRegion": "sNcsf3Pb", "description": "QqhFcAtr", "supportedLanguages": ["rGxbRj5P", "7s2QSz5f", "yVg4BDnD"], "supportedRegions": ["ydylPbGA", "LYf4CkW4", "o5C9qZrn"], "title": "fTBwxSS9"}' > $TEMP_JSON_INPUT
+echo '{"defaultLanguage": "wTuVCUUV", "defaultRegion": "cHKdfuTA", "description": "xp6j9LoI", "supportedLanguages": ["loipPWub", "5jom2q6a", "VBncqDkl"], "supportedRegions": ["Zpl4doZh", "aMkL4Wje", "RO4fUi1A"], "title": "5CjUbiUt"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CreateStore \
@@ -2246,7 +2246,7 @@ $CLI_EXE \
     --sn platform \
     --op GetCatalogDefinition \
     --namespace $AB_NAMESPACE \
-    --catalogType 'VIEW' \
+    --catalogType 'ITEM' \
     > test.out 2>&1
 eval_tap $? 214 'GetCatalogDefinition' test.out
 
@@ -2260,7 +2260,7 @@ eval_tap $? 215 'DownloadCSVTemplates' test.out
 
 #- 216 ExportStoreByCSV
 # body param: body
-echo '{"catalogType": "SECTION", "fieldsToBeIncluded": ["qp8rsl6b", "2Oq9tGh6", "H5qf0gHk"], "idsToBeExported": ["bxTanA9h", "cOGZrhj1", "kXdVkCWI"], "storeId": "zSbrwt9s"}' > $TEMP_JSON_INPUT
+echo '{"catalogType": "CATEGORY", "fieldsToBeIncluded": ["avQ4aoLZ", "C16EYi1Z", "qeKzcSHK"], "idsToBeExported": ["2RtN7XNf", "cNE3AHIS", "LomkRT2o"], "storeId": "tpDDEIyW"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op ExportStoreByCSV \
@@ -2309,18 +2309,18 @@ $CLI_EXE \
     --sn platform \
     --op GetStore \
     --namespace $AB_NAMESPACE \
-    --storeId 'm6zBpMql' \
+    --storeId 'E1a4oFfD' \
     > test.out 2>&1
 eval_tap $? 222 'GetStore' test.out
 
 #- 223 UpdateStore
 # body param: body
-echo '{"defaultLanguage": "WjlVNnmg", "defaultRegion": "izeIdNiW", "description": "OAedVnJw", "supportedLanguages": ["hLf96Gga", "drGNfSTy", "cbaDCIEO"], "supportedRegions": ["lMPASsNw", "PBAoJpzU", "Cq6KMpke"], "title": "Ni8UDaCG"}' > $TEMP_JSON_INPUT
+echo '{"defaultLanguage": "xYVmYre9", "defaultRegion": "nPLOCIEG", "description": "1Kyh0fah", "supportedLanguages": ["IEDJiPOZ", "OMch7Rrn", "dA2hmb7W"], "supportedRegions": ["S72aBhDg", "0SMF0pBu", "AjffQPOK"], "title": "Kyu9OQ1B"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateStore \
     --namespace $AB_NAMESPACE \
-    --storeId '9Hs2JO3y' \
+    --storeId 'qea8x3c6' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 223 'UpdateStore' test.out
@@ -2330,7 +2330,7 @@ $CLI_EXE \
     --sn platform \
     --op DeleteStore \
     --namespace $AB_NAMESPACE \
-    --storeId 'ZbgFhBM3' \
+    --storeId 'cvefZ9CN' \
     > test.out 2>&1
 eval_tap $? 224 'DeleteStore' test.out
 
@@ -2339,19 +2339,19 @@ $CLI_EXE \
     --sn platform \
     --op QueryChanges \
     --namespace $AB_NAMESPACE \
-    --storeId 'o5o6B3ZO' \
-    --action 'DELETE' \
-    --itemSku 'OMPZ8rbv' \
+    --storeId 'NadYjL1c' \
+    --action 'UPDATE' \
+    --itemSku 'kiLWb3az' \
     --itemType 'EXTENSION' \
-    --limit '10' \
-    --offset '63' \
-    --selected 'false' \
-    --sortBy '["updatedAt:asc", "createdAt:asc", "updatedAt"]' \
+    --limit '87' \
+    --offset '94' \
+    --selected 'true' \
+    --sortBy '["createdAt:desc", "updatedAt:desc", "createdAt:asc"]' \
     --status 'PUBLISHED' \
-    --type 'ITEM' \
-    --updatedAtEnd '5f0ku2sz' \
-    --updatedAtStart '1nf6D68h' \
-    --withTotal 'false' \
+    --type 'STORE' \
+    --updatedAtEnd '8fm47QXy' \
+    --updatedAtStart 'zLWYGsDA' \
+    --withTotal 'true' \
     > test.out 2>&1
 eval_tap $? 225 'QueryChanges' test.out
 
@@ -2360,7 +2360,7 @@ $CLI_EXE \
     --sn platform \
     --op PublishAll \
     --namespace $AB_NAMESPACE \
-    --storeId '6NYn5v3z' \
+    --storeId 'Dkwx5Tcz' \
     > test.out 2>&1
 eval_tap $? 226 'PublishAll' test.out
 
@@ -2369,7 +2369,7 @@ $CLI_EXE \
     --sn platform \
     --op PublishSelected \
     --namespace $AB_NAMESPACE \
-    --storeId '7Z4EC3Nr' \
+    --storeId 'aDLgABSd' \
     > test.out 2>&1
 eval_tap $? 227 'PublishSelected' test.out
 
@@ -2378,7 +2378,7 @@ $CLI_EXE \
     --sn platform \
     --op SelectAllRecords \
     --namespace $AB_NAMESPACE \
-    --storeId 'TtCIpgL9' \
+    --storeId 'PkZUr6mS' \
     > test.out 2>&1
 eval_tap $? 228 'SelectAllRecords' test.out
 
@@ -2387,14 +2387,14 @@ $CLI_EXE \
     --sn platform \
     --op SelectAllRecordsByCriteria \
     --namespace $AB_NAMESPACE \
-    --storeId 'MLuH4iQF' \
-    --action 'UPDATE' \
-    --itemSku 'VHvmHBAg' \
-    --itemType 'LOOTBOX' \
-    --selected 'true' \
-    --type 'CATEGORY' \
-    --updatedAtEnd 'CWojHD5M' \
-    --updatedAtStart 'H59yhRUO' \
+    --storeId '9xyhm0FC' \
+    --action 'CREATE' \
+    --itemSku 'hcIxuZsW' \
+    --itemType 'INGAMEITEM' \
+    --selected 'false' \
+    --type 'ITEM' \
+    --updatedAtEnd 'TRooXKXH' \
+    --updatedAtStart '1UbYQ9Fk' \
     > test.out 2>&1
 eval_tap $? 229 'SelectAllRecordsByCriteria' test.out
 
@@ -2403,13 +2403,13 @@ $CLI_EXE \
     --sn platform \
     --op GetStatistic \
     --namespace $AB_NAMESPACE \
-    --storeId 'wz1rlnqD' \
-    --action 'UPDATE' \
-    --itemSku 'CPor5oUW' \
-    --itemType 'COINS' \
-    --type 'ITEM' \
-    --updatedAtEnd 'o9jTT6jl' \
-    --updatedAtStart 'Mu0GFSWE' \
+    --storeId 'p762mZ7A' \
+    --action 'CREATE' \
+    --itemSku 'XmJSPp0G' \
+    --itemType 'APP' \
+    --type 'VIEW' \
+    --updatedAtEnd 'm9dg02fP' \
+    --updatedAtStart 'arqIh8ZU' \
     > test.out 2>&1
 eval_tap $? 230 'GetStatistic' test.out
 
@@ -2418,7 +2418,7 @@ $CLI_EXE \
     --sn platform \
     --op UnselectAllRecords \
     --namespace $AB_NAMESPACE \
-    --storeId 'Rb1b5aBA' \
+    --storeId 'ggLvoxtP' \
     > test.out 2>&1
 eval_tap $? 231 'UnselectAllRecords' test.out
 
@@ -2426,9 +2426,9 @@ eval_tap $? 231 'UnselectAllRecords' test.out
 $CLI_EXE \
     --sn platform \
     --op SelectRecord \
-    --changeId 'lKu8uSAP' \
+    --changeId '7ue9hEKa' \
     --namespace $AB_NAMESPACE \
-    --storeId '7zeYdudN' \
+    --storeId 'ULyu5L0P' \
     > test.out 2>&1
 eval_tap $? 232 'SelectRecord' test.out
 
@@ -2436,9 +2436,9 @@ eval_tap $? 232 'SelectRecord' test.out
 $CLI_EXE \
     --sn platform \
     --op UnselectRecord \
-    --changeId 'abJItw4W' \
+    --changeId 'yFq6Dxsi' \
     --namespace $AB_NAMESPACE \
-    --storeId 'SdJv93Ht' \
+    --storeId 'RtId5MRQ' \
     > test.out 2>&1
 eval_tap $? 233 'UnselectRecord' test.out
 
@@ -2447,8 +2447,8 @@ $CLI_EXE \
     --sn platform \
     --op CloneStore \
     --namespace $AB_NAMESPACE \
-    --storeId 'yL3fvDcq' \
-    --targetStoreId 'oRoF3EU1' \
+    --storeId 'DpK47TCN' \
+    --targetStoreId 'Av2Gpzhk' \
     > test.out 2>&1
 eval_tap $? 234 'CloneStore' test.out
 
@@ -2460,13 +2460,13 @@ $CLI_EXE \
     --sn platform \
     --op QueryImportHistory \
     --namespace $AB_NAMESPACE \
-    --storeId 'Fo8UObVV' \
-    --end 'g6IqFtP5' \
-    --limit '52' \
-    --offset '68' \
-    --sortBy 'gBcn6DS7' \
-    --start '3wj6y5wA' \
-    --success 'true' \
+    --storeId 'hUq3j9U8' \
+    --end 'CMuqFXiW' \
+    --limit '77' \
+    --offset '37' \
+    --sortBy 's5eZ5xEo' \
+    --start '1JhhiP9h' \
+    --success 'false' \
     > test.out 2>&1
 eval_tap $? 236 'QueryImportHistory' test.out
 
@@ -2483,11 +2483,11 @@ $CLI_EXE \
     --sn platform \
     --op ImportStoreByCSV \
     --namespace $AB_NAMESPACE \
-    --storeId 'ywE2lkkU' \
+    --storeId 'pqiZQauE' \
     --upload category $TEMP_FILE_UPLOAD \
     --upload display $TEMP_FILE_UPLOAD \
     --upload item $TEMP_FILE_UPLOAD \
-    --notes 'rrPRRvZJ' \
+    --notes 'Eh5oquoI' \
     --upload section $TEMP_FILE_UPLOAD \
     > test.out 2>&1
 eval_tap $? 237 'ImportStoreByCSV' test.out
@@ -2498,13 +2498,13 @@ $CLI_EXE \
     --op QuerySubscriptions \
     --namespace $AB_NAMESPACE \
     --chargeStatus 'NEVER' \
-    --itemId '0abvMjmz' \
-    --limit '74' \
-    --offset '34' \
-    --sku 'D65EvWIV' \
-    --status 'INIT' \
+    --itemId 'zqudBAQV' \
+    --limit '57' \
+    --offset '90' \
+    --sku 'FYDxLgzY' \
+    --status 'EXPIRED' \
     --subscribedBy 'PLATFORM' \
-    --userId 'ZwakFZyQ' \
+    --userId 'gSvu5cjy' \
     > test.out 2>&1
 eval_tap $? 238 'QuerySubscriptions' test.out
 
@@ -2513,7 +2513,7 @@ $CLI_EXE \
     --sn platform \
     --op RecurringChargeSubscription \
     --namespace $AB_NAMESPACE \
-    --subscriptionId 'PN6XeZSN' \
+    --subscriptionId '5sE5WokI' \
     > test.out 2>&1
 eval_tap $? 239 'RecurringChargeSubscription' test.out
 
@@ -2521,18 +2521,18 @@ eval_tap $? 239 'RecurringChargeSubscription' test.out
 $CLI_EXE \
     --sn platform \
     --op GetTicketDynamic \
-    --boothName 'YuyJMePC' \
+    --boothName 'VpeC2yni' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 240 'GetTicketDynamic' test.out
 
 #- 241 DecreaseTicketSale
 # body param: body
-echo '{"orderNo": "ZryvLAPi"}' > $TEMP_JSON_INPUT
+echo '{"orderNo": "sfGp3OIT"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op DecreaseTicketSale \
-    --boothName 'zAV4q6OW' \
+    --boothName 'J6ApSUYy' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -2542,18 +2542,18 @@ eval_tap $? 241 'DecreaseTicketSale' test.out
 $CLI_EXE \
     --sn platform \
     --op GetTicketBoothID \
-    --boothName '956yDTtW' \
+    --boothName 'pHf5Maul' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 242 'GetTicketBoothID' test.out
 
 #- 243 IncreaseTicketSale
 # body param: body
-echo '{"count": 5, "orderNo": "HSJB2D2g"}' > $TEMP_JSON_INPUT
+echo '{"count": 68, "orderNo": "Z5pBYfeR"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op IncreaseTicketSale \
-    --boothName 'rB4R8utO' \
+    --boothName 'k5GVfnQ8' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -2561,7 +2561,7 @@ eval_tap $? 243 'IncreaseTicketSale' test.out
 
 #- 244 Commit
 # body param: body
-echo '{"actions": [{"operations": [{"creditPayload": {"balanceOrigin": "Twitch", "count": 91, "currencyCode": "vnMbp6On", "expireAt": "1989-05-16T00:00:00Z"}, "debitPayload": {"count": 65, "currencyCode": "IdD1DuD6", "walletPlatform": "Epic"}, "fulFillItemPayload": {"count": 40, "entitlementCollectionId": "3ciDkCbv", "entitlementOrigin": "Epic", "itemIdentity": "aKDDt9iq", "itemIdentityType": "ITEM_ID"}, "revokeEntitlementPayload": {"count": 60, "entitlementId": "FOD3HVpl"}, "type": "DEBIT_WALLET"}, {"creditPayload": {"balanceOrigin": "Nintendo", "count": 66, "currencyCode": "C4E6GPa0", "expireAt": "1998-11-15T00:00:00Z"}, "debitPayload": {"count": 95, "currencyCode": "WNx0VQT7", "walletPlatform": "Nintendo"}, "fulFillItemPayload": {"count": 10, "entitlementCollectionId": "knehaOez", "entitlementOrigin": "Twitch", "itemIdentity": "EEfSJ45W", "itemIdentityType": "ITEM_SKU"}, "revokeEntitlementPayload": {"count": 2, "entitlementId": "HhMPHMxR"}, "type": "DEBIT_WALLET"}, {"creditPayload": {"balanceOrigin": "System", "count": 64, "currencyCode": "S1z2PGmv", "expireAt": "1972-03-14T00:00:00Z"}, "debitPayload": {"count": 49, "currencyCode": "vydLq7k0", "walletPlatform": "Other"}, "fulFillItemPayload": {"count": 53, "entitlementCollectionId": "Vqeq59Gv", "entitlementOrigin": "Steam", "itemIdentity": "DWxKERLi", "itemIdentityType": "ITEM_ID"}, "revokeEntitlementPayload": {"count": 62, "entitlementId": "cXBqEwPJ"}, "type": "FULFILL_ITEM"}], "userId": "cV39UoN3"}, {"operations": [{"creditPayload": {"balanceOrigin": "Steam", "count": 2, "currencyCode": "73AiDPLK", "expireAt": "1984-07-08T00:00:00Z"}, "debitPayload": {"count": 87, "currencyCode": "6FPR1j8L", "walletPlatform": "Epic"}, "fulFillItemPayload": {"count": 28, "entitlementCollectionId": "PulHvJdg", "entitlementOrigin": "Xbox", "itemIdentity": "c0h72ijQ", "itemIdentityType": "ITEM_SKU"}, "revokeEntitlementPayload": {"count": 84, "entitlementId": "03uitvqV"}, "type": "DEBIT_WALLET"}, {"creditPayload": {"balanceOrigin": "Nintendo", "count": 97, "currencyCode": "TMGulVZA", "expireAt": "1992-03-02T00:00:00Z"}, "debitPayload": {"count": 40, "currencyCode": "ckpzTY9Z", "walletPlatform": "Playstation"}, "fulFillItemPayload": {"count": 1, "entitlementCollectionId": "JOXfN45P", "entitlementOrigin": "Oculus", "itemIdentity": "mwyrrjOK", "itemIdentityType": "ITEM_ID"}, "revokeEntitlementPayload": {"count": 72, "entitlementId": "tpbRz7FR"}, "type": "CREDIT_WALLET"}, {"creditPayload": {"balanceOrigin": "IOS", "count": 3, "currencyCode": "yflKjknP", "expireAt": "1990-01-29T00:00:00Z"}, "debitPayload": {"count": 27, "currencyCode": "1A5gofaa", "walletPlatform": "Epic"}, "fulFillItemPayload": {"count": 47, "entitlementCollectionId": "XgBktmBA", "entitlementOrigin": "Other", "itemIdentity": "OcnmOkOi", "itemIdentityType": "ITEM_SKU"}, "revokeEntitlementPayload": {"count": 13, "entitlementId": "j3b44MoF"}, "type": "FULFILL_ITEM"}], "userId": "699POGof"}, {"operations": [{"creditPayload": {"balanceOrigin": "Twitch", "count": 77, "currencyCode": "3qGfzCl2", "expireAt": "1988-08-19T00:00:00Z"}, "debitPayload": {"count": 35, "currencyCode": "xEc7U519", "walletPlatform": "Epic"}, "fulFillItemPayload": {"count": 40, "entitlementCollectionId": "5U8fsbqF", "entitlementOrigin": "Epic", "itemIdentity": "QWHmJku3", "itemIdentityType": "ITEM_ID"}, "revokeEntitlementPayload": {"count": 4, "entitlementId": "X7xWHBH2"}, "type": "REVOKE_ENTITLEMENT"}, {"creditPayload": {"balanceOrigin": "Playstation", "count": 8, "currencyCode": "U7PBi7Et", "expireAt": "1998-12-23T00:00:00Z"}, "debitPayload": {"count": 2, "currencyCode": "JrsYZUqN", "walletPlatform": "Nintendo"}, "fulFillItemPayload": {"count": 4, "entitlementCollectionId": "XrZ3GpCS", "entitlementOrigin": "Playstation", "itemIdentity": "gAEqTxTw", "itemIdentityType": "ITEM_ID"}, "revokeEntitlementPayload": {"count": 7, "entitlementId": "KfcIXJzd"}, "type": "CREDIT_WALLET"}, {"creditPayload": {"balanceOrigin": "Steam", "count": 24, "currencyCode": "Gprj4EBl", "expireAt": "1993-12-16T00:00:00Z"}, "debitPayload": {"count": 18, "currencyCode": "83WfE31W", "walletPlatform": "Playstation"}, "fulFillItemPayload": {"count": 84, "entitlementCollectionId": "htrCPgLG", "entitlementOrigin": "IOS", "itemIdentity": "UX8ltlvc", "itemIdentityType": "ITEM_SKU"}, "revokeEntitlementPayload": {"count": 54, "entitlementId": "FbRNSJAl"}, "type": "FULFILL_ITEM"}], "userId": "gGIIBJ4g"}], "metadata": {"sElVnnKG": {}, "qxyddCIS": {}, "MipNug9Z": {}}, "needPreCheck": true, "transactionId": "NGi3qpye", "type": "WqGOaYmH"}' > $TEMP_JSON_INPUT
+echo '{"actions": [{"operations": [{"creditPayload": {"balanceOrigin": "Steam", "count": 39, "currencyCode": "nR3igjnn", "expireAt": "1974-09-30T00:00:00Z"}, "debitPayload": {"count": 6, "currencyCode": "22SGr9py", "walletPlatform": "IOS"}, "fulFillItemPayload": {"count": 56, "entitlementCollectionId": "QZzkIxcy", "entitlementOrigin": "Xbox", "itemIdentity": "E4qGCjkV", "itemIdentityType": "ITEM_ID"}, "revokeEntitlementPayload": {"count": 89, "entitlementId": "8Q7r1Iq1"}, "type": "REVOKE_ENTITLEMENT"}, {"creditPayload": {"balanceOrigin": "Xbox", "count": 47, "currencyCode": "aXCkCNmI", "expireAt": "1987-11-15T00:00:00Z"}, "debitPayload": {"count": 11, "currencyCode": "JujGIash", "walletPlatform": "Nintendo"}, "fulFillItemPayload": {"count": 56, "entitlementCollectionId": "OiBcvK89", "entitlementOrigin": "System", "itemIdentity": "9m4f7mT0", "itemIdentityType": "ITEM_SKU"}, "revokeEntitlementPayload": {"count": 86, "entitlementId": "buO7qSm7"}, "type": "REVOKE_ENTITLEMENT"}, {"creditPayload": {"balanceOrigin": "GooglePlay", "count": 74, "currencyCode": "IdLqLzV1", "expireAt": "1997-03-22T00:00:00Z"}, "debitPayload": {"count": 31, "currencyCode": "H3TSToR3", "walletPlatform": "Playstation"}, "fulFillItemPayload": {"count": 28, "entitlementCollectionId": "UkmYNE7j", "entitlementOrigin": "Playstation", "itemIdentity": "TGncS0u6", "itemIdentityType": "ITEM_SKU"}, "revokeEntitlementPayload": {"count": 11, "entitlementId": "AECOUJJ9"}, "type": "FULFILL_ITEM"}], "userId": "g4Do0g8q"}, {"operations": [{"creditPayload": {"balanceOrigin": "GooglePlay", "count": 57, "currencyCode": "RmEWxzK0", "expireAt": "1991-12-09T00:00:00Z"}, "debitPayload": {"count": 30, "currencyCode": "QF8kWTko", "walletPlatform": "Other"}, "fulFillItemPayload": {"count": 70, "entitlementCollectionId": "9Fvxd0Ps", "entitlementOrigin": "IOS", "itemIdentity": "FjMqfkCj", "itemIdentityType": "ITEM_SKU"}, "revokeEntitlementPayload": {"count": 3, "entitlementId": "EEg4wLbq"}, "type": "REVOKE_ENTITLEMENT"}, {"creditPayload": {"balanceOrigin": "GooglePlay", "count": 88, "currencyCode": "wrBcWwmF", "expireAt": "1994-10-28T00:00:00Z"}, "debitPayload": {"count": 68, "currencyCode": "fn4mTr1g", "walletPlatform": "IOS"}, "fulFillItemPayload": {"count": 19, "entitlementCollectionId": "FqClmUnw", "entitlementOrigin": "Other", "itemIdentity": "ZPNFzUUy", "itemIdentityType": "ITEM_SKU"}, "revokeEntitlementPayload": {"count": 99, "entitlementId": "FlbYNIuH"}, "type": "DEBIT_WALLET"}, {"creditPayload": {"balanceOrigin": "Oculus", "count": 21, "currencyCode": "Z3eFHMH0", "expireAt": "1976-09-25T00:00:00Z"}, "debitPayload": {"count": 36, "currencyCode": "8po43s76", "walletPlatform": "Xbox"}, "fulFillItemPayload": {"count": 32, "entitlementCollectionId": "sUKqs3jP", "entitlementOrigin": "Nintendo", "itemIdentity": "4TzuoWJc", "itemIdentityType": "ITEM_ID"}, "revokeEntitlementPayload": {"count": 68, "entitlementId": "pGZSPXMz"}, "type": "CREDIT_WALLET"}], "userId": "iknbFNh3"}, {"operations": [{"creditPayload": {"balanceOrigin": "GooglePlay", "count": 43, "currencyCode": "Cfxv16uH", "expireAt": "1982-07-16T00:00:00Z"}, "debitPayload": {"count": 58, "currencyCode": "cMR0XIOc", "walletPlatform": "Nintendo"}, "fulFillItemPayload": {"count": 37, "entitlementCollectionId": "uqTn3D1W", "entitlementOrigin": "Playstation", "itemIdentity": "T3irDHDP", "itemIdentityType": "ITEM_SKU"}, "revokeEntitlementPayload": {"count": 79, "entitlementId": "i7GyiRfv"}, "type": "DEBIT_WALLET"}, {"creditPayload": {"balanceOrigin": "IOS", "count": 22, "currencyCode": "cpZ6hX7G", "expireAt": "1998-05-22T00:00:00Z"}, "debitPayload": {"count": 71, "currencyCode": "qRiZuBDw", "walletPlatform": "IOS"}, "fulFillItemPayload": {"count": 15, "entitlementCollectionId": "obRoRZ1G", "entitlementOrigin": "Oculus", "itemIdentity": "2GM417aa", "itemIdentityType": "ITEM_SKU"}, "revokeEntitlementPayload": {"count": 8, "entitlementId": "OlVSHuVp"}, "type": "DEBIT_WALLET"}, {"creditPayload": {"balanceOrigin": "GooglePlay", "count": 56, "currencyCode": "qJ2TA9uF", "expireAt": "1980-09-01T00:00:00Z"}, "debitPayload": {"count": 32, "currencyCode": "OgVqqUHg", "walletPlatform": "Other"}, "fulFillItemPayload": {"count": 90, "entitlementCollectionId": "hMldRmmu", "entitlementOrigin": "GooglePlay", "itemIdentity": "2q78BaZx", "itemIdentityType": "ITEM_SKU"}, "revokeEntitlementPayload": {"count": 61, "entitlementId": "Ijfzv7jV"}, "type": "FULFILL_ITEM"}], "userId": "W5y9xNmp"}], "metadata": {"vbzeTrbJ": {}, "lqPypA7J": {}, "adPS9HQP": {}}, "needPreCheck": false, "transactionId": "PRXBUQxW", "type": "eu0wsO72"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op Commit \
@@ -2575,11 +2575,11 @@ $CLI_EXE \
     --sn platform \
     --op GetTradeHistoryByCriteria \
     --namespace $AB_NAMESPACE \
-    --limit '60' \
-    --offset '63' \
-    --status 'FAILED' \
-    --type 'YwgVDGzJ' \
-    --userId 'tQVEoAJd' \
+    --limit '8' \
+    --offset '24' \
+    --status 'INIT' \
+    --type 'DJ5hYyZ7' \
+    --userId '8Ofy8UJ2' \
     > test.out 2>&1
 eval_tap $? 245 'GetTradeHistoryByCriteria' test.out
 
@@ -2588,18 +2588,18 @@ $CLI_EXE \
     --sn platform \
     --op GetTradeHistoryByTransactionId \
     --namespace $AB_NAMESPACE \
-    --transactionId 'lO6EQvww' \
+    --transactionId 'EVGkQQuQ' \
     > test.out 2>&1
 eval_tap $? 246 'GetTradeHistoryByTransactionId' test.out
 
 #- 247 UnlockSteamUserAchievement
 # body param: body
-echo '{"achievements": [{"id": "Ab2S6AQH", "value": 22}, {"id": "2xegCaDq", "value": 76}, {"id": "v0O0vOdW", "value": 3}], "steamUserId": "iDNiQIiJ"}' > $TEMP_JSON_INPUT
+echo '{"achievements": [{"id": "tU6KEGbN", "value": 46}, {"id": "ILXBOQk1", "value": 30}, {"id": "UQqpSKsz", "value": 61}], "steamUserId": "pGdQiaKF"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UnlockSteamUserAchievement \
     --namespace $AB_NAMESPACE \
-    --userId 'hsPav4ED' \
+    --userId '1sqif2WX' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 247 'UnlockSteamUserAchievement' test.out
@@ -2609,19 +2609,19 @@ $CLI_EXE \
     --sn platform \
     --op GetXblUserAchievements \
     --namespace $AB_NAMESPACE \
-    --userId 'z5AwzhKT' \
-    --xboxUserId 'TJbtWY3U' \
+    --userId 'tJuf6JXi' \
+    --xboxUserId 'REMWHM2u' \
     > test.out 2>&1
 eval_tap $? 248 'GetXblUserAchievements' test.out
 
 #- 249 UpdateXblUserAchievement
 # body param: body
-echo '{"achievements": [{"id": "0BLp2eaK", "percentComplete": 76}, {"id": "6jJYPhBE", "percentComplete": 82}, {"id": "ktG214xY", "percentComplete": 90}], "serviceConfigId": "zh1qgfIN", "titleId": "0O4HawpR", "xboxUserId": "14pkiAn7"}' > $TEMP_JSON_INPUT
+echo '{"achievements": [{"id": "AeirOCU6", "percentComplete": 36}, {"id": "9u3x38c1", "percentComplete": 94}, {"id": "Hx3FemE3", "percentComplete": 1}], "serviceConfigId": "bEyhhJT6", "titleId": "j9NxTtPK", "xboxUserId": "m2q4217d"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateXblUserAchievement \
     --namespace $AB_NAMESPACE \
-    --userId 'Ey9PY4sR' \
+    --userId 'G3jActVt' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 249 'UpdateXblUserAchievement' test.out
@@ -2631,7 +2631,7 @@ $CLI_EXE \
     --sn platform \
     --op AnonymizeCampaign \
     --namespace $AB_NAMESPACE \
-    --userId '3x8BcH0J' \
+    --userId 's589yWvr' \
     > test.out 2>&1
 eval_tap $? 250 'AnonymizeCampaign' test.out
 
@@ -2640,7 +2640,7 @@ $CLI_EXE \
     --sn platform \
     --op AnonymizeEntitlement \
     --namespace $AB_NAMESPACE \
-    --userId 'RHbp3RBO' \
+    --userId 'U3oKfpLn' \
     > test.out 2>&1
 eval_tap $? 251 'AnonymizeEntitlement' test.out
 
@@ -2649,7 +2649,7 @@ $CLI_EXE \
     --sn platform \
     --op AnonymizeFulfillment \
     --namespace $AB_NAMESPACE \
-    --userId 'aOfe3Ing' \
+    --userId 'KFP94f0F' \
     > test.out 2>&1
 eval_tap $? 252 'AnonymizeFulfillment' test.out
 
@@ -2658,7 +2658,7 @@ $CLI_EXE \
     --sn platform \
     --op AnonymizeIntegration \
     --namespace $AB_NAMESPACE \
-    --userId 'Zmj86Arp' \
+    --userId 'KMsN08Ia' \
     > test.out 2>&1
 eval_tap $? 253 'AnonymizeIntegration' test.out
 
@@ -2667,7 +2667,7 @@ $CLI_EXE \
     --sn platform \
     --op AnonymizeOrder \
     --namespace $AB_NAMESPACE \
-    --userId 'ihllrcDF' \
+    --userId 'zMVJqk5w' \
     > test.out 2>&1
 eval_tap $? 254 'AnonymizeOrder' test.out
 
@@ -2676,7 +2676,7 @@ $CLI_EXE \
     --sn platform \
     --op AnonymizePayment \
     --namespace $AB_NAMESPACE \
-    --userId 'nu2VxYq7' \
+    --userId 'jVkxhiAp' \
     > test.out 2>&1
 eval_tap $? 255 'AnonymizePayment' test.out
 
@@ -2685,7 +2685,7 @@ $CLI_EXE \
     --sn platform \
     --op AnonymizeRevocation \
     --namespace $AB_NAMESPACE \
-    --userId 'GX7eqnvg' \
+    --userId 'cBK3x6kS' \
     > test.out 2>&1
 eval_tap $? 256 'AnonymizeRevocation' test.out
 
@@ -2694,7 +2694,7 @@ $CLI_EXE \
     --sn platform \
     --op AnonymizeSubscription \
     --namespace $AB_NAMESPACE \
-    --userId 's3DRgvly' \
+    --userId 'ciHuILlD' \
     > test.out 2>&1
 eval_tap $? 257 'AnonymizeSubscription' test.out
 
@@ -2703,7 +2703,7 @@ $CLI_EXE \
     --sn platform \
     --op AnonymizeWallet \
     --namespace $AB_NAMESPACE \
-    --userId '828ibK31' \
+    --userId 'EXrWJ63d' \
     > test.out 2>&1
 eval_tap $? 258 'AnonymizeWallet' test.out
 
@@ -2712,7 +2712,7 @@ $CLI_EXE \
     --sn platform \
     --op GetUserDLCByPlatform \
     --namespace $AB_NAMESPACE \
-    --userId 'QfqVznQ4' \
+    --userId 'AV1xhIVZ' \
     --type 'EPICGAMES' \
     > test.out 2>&1
 eval_tap $? 259 'GetUserDLCByPlatform' test.out
@@ -2722,10 +2722,10 @@ $CLI_EXE \
     --sn platform \
     --op GetUserDLC \
     --namespace $AB_NAMESPACE \
-    --userId 'txq6DHw6' \
-    --includeAllNamespaces 'false' \
+    --userId 'y47yauJv' \
+    --includeAllNamespaces 'true' \
     --status 'REVOKE_FAILED' \
-    --type 'STEAM' \
+    --type 'EPICGAMES' \
     > test.out 2>&1
 eval_tap $? 260 'GetUserDLC' test.out
 
@@ -2734,30 +2734,30 @@ $CLI_EXE \
     --sn platform \
     --op QueryUserEntitlements \
     --namespace $AB_NAMESPACE \
-    --userId 'AmSrZRuw' \
-    --activeOnly 'false' \
-    --appType 'GAME' \
-    --collectionId 'm5ak6lll' \
-    --entitlementClazz 'CODE' \
-    --entitlementName 'PkjHZ0eo' \
-    --features '["aL7ejUBW", "PQfccNSr", "kJ0xedoC"]' \
+    --userId 'OkyD90q5' \
+    --activeOnly 'true' \
+    --appType 'DLC' \
+    --collectionId 'd6TXH6sZ' \
+    --entitlementClazz 'ENTITLEMENT' \
+    --entitlementName 'kt44Z5Sd' \
+    --features '["VC2n7tZm", "KqsmCC6w", "sWowOLlT"]' \
     --fuzzyMatchName 'true' \
-    --ignoreActiveDate 'false' \
-    --itemId '["8xLDad2O", "uYEQTotQ", "3ZqscAAU"]' \
-    --limit '64' \
-    --offset '4' \
-    --origin 'Epic' \
+    --ignoreActiveDate 'true' \
+    --itemId '["TmmrCbTF", "OGcQUtW8", "OwsIOLFL"]' \
+    --limit '71' \
+    --offset '94' \
+    --origin 'Steam' \
     > test.out 2>&1
 eval_tap $? 261 'QueryUserEntitlements' test.out
 
 #- 262 GrantUserEntitlement
 # body param: body
-echo '[{"collectionId": "9jMnmFs1", "endDate": "1975-01-04T00:00:00Z", "grantedCode": "fXFLbjiD", "itemId": "tt90vGCD", "itemNamespace": "mweHaFd8", "language": "sfn-UeFj_Ck", "metadata": {"Lz1Cpefq": {}, "jrBaliKJ": {}, "7ai8ASOZ": {}}, "origin": "Oculus", "quantity": 1, "region": "PC8fMugo", "source": "ACHIEVEMENT", "startDate": "1987-01-16T00:00:00Z", "storeId": "Ut4LTLUO"}, {"collectionId": "u69NY0UN", "endDate": "1978-10-02T00:00:00Z", "grantedCode": "u4WTHllS", "itemId": "4AFUCFyc", "itemNamespace": "ixNEOdm0", "language": "nShF-kw", "metadata": {"ts9sIS1r": {}, "cN0XBRaZ": {}, "1HNHHmj9": {}}, "origin": "IOS", "quantity": 18, "region": "H50yANQR", "source": "OTHER", "startDate": "1975-11-07T00:00:00Z", "storeId": "4SJcKZGe"}, {"collectionId": "RYQcONyB", "endDate": "1985-10-15T00:00:00Z", "grantedCode": "jhLh5fuf", "itemId": "kbs4N2Qh", "itemNamespace": "F1QwMljF", "language": "rHOC", "metadata": {"QSaI9WNJ": {}, "hOIaLC7m": {}, "pPGSGhzE": {}}, "origin": "Epic", "quantity": 10, "region": "5MD8XUZp", "source": "REFERRAL_BONUS", "startDate": "1977-11-08T00:00:00Z", "storeId": "mJ9jVPoX"}]' > $TEMP_JSON_INPUT
+echo '[{"collectionId": "eRYuEeGT", "endDate": "1997-03-21T00:00:00Z", "grantedCode": "OfHtxsJq", "itemId": "NuHGDB78", "itemNamespace": "L5G4orpR", "language": "CrSd", "metadata": {"zhskvNC5": {}, "kvPh5644": {}, "V4pR6FaA": {}}, "origin": "Xbox", "quantity": 97, "region": "vdqkk1zI", "source": "REWARD", "startDate": "1992-08-09T00:00:00Z", "storeId": "nimxBqbC"}, {"collectionId": "pDpKvhTo", "endDate": "1979-06-22T00:00:00Z", "grantedCode": "d8BSwm88", "itemId": "wZN1zWnm", "itemNamespace": "rrIw2qst", "language": "Llm_873", "metadata": {"QzKX0sVZ": {}, "PmzdAiOX": {}, "W0fscGm6": {}}, "origin": "Xbox", "quantity": 13, "region": "wRwVbkNa", "source": "REFERRAL_BONUS", "startDate": "1979-12-27T00:00:00Z", "storeId": "vcucrsBb"}, {"collectionId": "NiKBw9ke", "endDate": "1986-08-08T00:00:00Z", "grantedCode": "FLLB9fbr", "itemId": "UabuBqZG", "itemNamespace": "c3j7zQff", "language": "ovvL-FCjw_426", "metadata": {"PSpLDbEY": {}, "ADBHDPSm": {}, "IIEIXAzn": {}}, "origin": "Epic", "quantity": 82, "region": "TQxrI82b", "source": "ACHIEVEMENT", "startDate": "1987-12-28T00:00:00Z", "storeId": "2kty2T3f"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op GrantUserEntitlement \
     --namespace $AB_NAMESPACE \
-    --userId 'uF7uty10' \
+    --userId '75j0FJ9j' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 262 'GrantUserEntitlement' test.out
@@ -2767,9 +2767,9 @@ $CLI_EXE \
     --sn platform \
     --op GetUserAppEntitlementByAppId \
     --namespace $AB_NAMESPACE \
-    --userId '7vJVg9M4' \
-    --activeOnly 'true' \
-    --appId 'iQf1kMxR' \
+    --userId 'JicfcRqe' \
+    --activeOnly 'false' \
+    --appId 'SlRp6BnS' \
     > test.out 2>&1
 eval_tap $? 263 'GetUserAppEntitlementByAppId' test.out
 
@@ -2778,10 +2778,10 @@ $CLI_EXE \
     --sn platform \
     --op QueryUserEntitlementsByAppType \
     --namespace $AB_NAMESPACE \
-    --userId 'aVLURY3V' \
-    --activeOnly 'true' \
-    --limit '91' \
-    --offset '13' \
+    --userId 'wB7OPyST' \
+    --activeOnly 'false' \
+    --limit '8' \
+    --offset '62' \
     --appType 'SOFTWARE' \
     > test.out 2>&1
 eval_tap $? 264 'QueryUserEntitlementsByAppType' test.out
@@ -2791,8 +2791,8 @@ $CLI_EXE \
     --sn platform \
     --op GetUserEntitlementsByIds \
     --namespace $AB_NAMESPACE \
-    --userId '3pMhBHBx' \
-    --ids '["02aw3684", "qH4L7Wlx", "BpDO6ELo"]' \
+    --userId 'J31b5O3e' \
+    --ids '["5QPDtDU1", "AHhKdL7Z", "plcEZIMe"]' \
     > test.out 2>&1
 eval_tap $? 265 'GetUserEntitlementsByIds' test.out
 
@@ -2801,11 +2801,11 @@ $CLI_EXE \
     --sn platform \
     --op GetUserEntitlementByItemId \
     --namespace $AB_NAMESPACE \
-    --userId 'srjN6MEE' \
+    --userId 'v3rgY6KG' \
     --activeOnly 'true' \
-    --entitlementClazz 'APP' \
-    --platform 'H7fVwivf' \
-    --itemId 'xTQpjtju' \
+    --entitlementClazz 'ENTITLEMENT' \
+    --platform 'wz0F4qs9' \
+    --itemId 'k3nuKRcn' \
     > test.out 2>&1
 eval_tap $? 266 'GetUserEntitlementByItemId' test.out
 
@@ -2814,9 +2814,9 @@ $CLI_EXE \
     --sn platform \
     --op GetUserActiveEntitlementsByItemIds \
     --namespace $AB_NAMESPACE \
-    --userId 'CXxipw12' \
-    --ids '["Q9NeJOaG", "CVypZgB9", "txMyWrZA"]' \
-    --platform 'RcMNeFn9' \
+    --userId 'WL88pZly' \
+    --ids '["UB6Dzq9g", "F54jVpWp", "cSKH4ee1"]' \
+    --platform 'i6pcZHxE' \
     > test.out 2>&1
 eval_tap $? 267 'GetUserActiveEntitlementsByItemIds' test.out
 
@@ -2825,11 +2825,11 @@ $CLI_EXE \
     --sn platform \
     --op GetUserEntitlementBySku \
     --namespace $AB_NAMESPACE \
-    --userId 'SkYnq2rd' \
-    --activeOnly 'false' \
+    --userId 'b19UXmJz' \
+    --activeOnly 'true' \
     --entitlementClazz 'APP' \
-    --platform '3RWSaA7v' \
-    --sku '3hLJ6AYJ' \
+    --platform 'EOXzDv9P' \
+    --sku 'iyUS79v7' \
     > test.out 2>&1
 eval_tap $? 268 'GetUserEntitlementBySku' test.out
 
@@ -2838,11 +2838,11 @@ $CLI_EXE \
     --sn platform \
     --op ExistsAnyUserActiveEntitlement \
     --namespace $AB_NAMESPACE \
-    --userId 'nBgJUEQu' \
-    --appIds '["VMv073ct", "8nv492Ev", "UjohChLf"]' \
-    --itemIds '["i1ghWEHz", "lDlDj7gy", "Z9nOLP3A"]' \
-    --platform 'E5li7V85' \
-    --skus '["Lk2Tb0Bc", "fxNFYBQU", "SsfLR539"]' \
+    --userId 'AGC4HLP4' \
+    --appIds '["yNO3W5x3", "kFIaMaYV", "JFEEKKgn"]' \
+    --itemIds '["ITqLlmj4", "N52pKw6S", "xkik86uT"]' \
+    --platform 'Tj8hmCsi' \
+    --skus '["XfZdYB3T", "djOjK8Q5", "a3218MmS"]' \
     > test.out 2>&1
 eval_tap $? 269 'ExistsAnyUserActiveEntitlement' test.out
 
@@ -2851,9 +2851,9 @@ $CLI_EXE \
     --sn platform \
     --op ExistsAnyUserActiveEntitlementByItemIds \
     --namespace $AB_NAMESPACE \
-    --userId 'NkWikUnn' \
-    --platform 'KDED2kJ9' \
-    --itemIds '["G7JVB6CH", "XRgBf6ca", "PUS0Kqt3"]' \
+    --userId 'SKHQyaZ4' \
+    --platform 'F1kUagGt' \
+    --itemIds '["6aDrBvSe", "6Ea2rIUm", "nbw5YNro"]' \
     > test.out 2>&1
 eval_tap $? 270 'ExistsAnyUserActiveEntitlementByItemIds' test.out
 
@@ -2862,8 +2862,8 @@ $CLI_EXE \
     --sn platform \
     --op GetUserAppEntitlementOwnershipByAppId \
     --namespace $AB_NAMESPACE \
-    --userId 'I2sG4eox' \
-    --appId 'OcqZBlsm' \
+    --userId '9gPRX88o' \
+    --appId 'Ykr2a8RW' \
     > test.out 2>&1
 eval_tap $? 271 'GetUserAppEntitlementOwnershipByAppId' test.out
 
@@ -2872,10 +2872,10 @@ $CLI_EXE \
     --sn platform \
     --op GetUserEntitlementOwnershipByItemId \
     --namespace $AB_NAMESPACE \
-    --userId '52rOeWCA' \
-    --entitlementClazz 'SUBSCRIPTION' \
-    --platform '7BulkpVB' \
-    --itemId 'pAR6Eh7v' \
+    --userId 'TQH7AgXu' \
+    --entitlementClazz 'CODE' \
+    --platform 'GSeNeS5i' \
+    --itemId 'wj6zh6ip' \
     > test.out 2>&1
 eval_tap $? 272 'GetUserEntitlementOwnershipByItemId' test.out
 
@@ -2884,9 +2884,9 @@ $CLI_EXE \
     --sn platform \
     --op GetUserEntitlementOwnershipByItemIds \
     --namespace $AB_NAMESPACE \
-    --userId 'Gy5WLzsK' \
-    --ids '["OREs6Uls", "MAVNDyNv", "APda2xg4"]' \
-    --platform '8hsgyTu0' \
+    --userId 'SoRX0XDi' \
+    --ids '["CBhjmTyE", "UDXIbFiQ", "DUgkATtL"]' \
+    --platform 'YzteamJc' \
     > test.out 2>&1
 eval_tap $? 273 'GetUserEntitlementOwnershipByItemIds' test.out
 
@@ -2895,10 +2895,10 @@ $CLI_EXE \
     --sn platform \
     --op GetUserEntitlementOwnershipBySku \
     --namespace $AB_NAMESPACE \
-    --userId 'iGTrnCjJ' \
-    --entitlementClazz 'SUBSCRIPTION' \
-    --platform 'cdb8Oe2K' \
-    --sku 's32KGLjZ' \
+    --userId '8NQRF6up' \
+    --entitlementClazz 'LOOTBOX' \
+    --platform 'Ss3Zq835' \
+    --sku 'RSj5zCbg' \
     > test.out 2>&1
 eval_tap $? 274 'GetUserEntitlementOwnershipBySku' test.out
 
@@ -2907,7 +2907,7 @@ $CLI_EXE \
     --sn platform \
     --op RevokeAllEntitlements \
     --namespace $AB_NAMESPACE \
-    --userId 'yWHOXgFY' \
+    --userId 'mWE5tU3A' \
     > test.out 2>&1
 eval_tap $? 275 'RevokeAllEntitlements' test.out
 
@@ -2916,8 +2916,8 @@ $CLI_EXE \
     --sn platform \
     --op RevokeUserEntitlements \
     --namespace $AB_NAMESPACE \
-    --userId 'GvHyTe6u' \
-    --entitlementIds 'enTpoZdH' \
+    --userId 'u4bQ5Up3' \
+    --entitlementIds 's15VzvOJ' \
     > test.out 2>&1
 eval_tap $? 276 'RevokeUserEntitlements' test.out
 
@@ -2925,34 +2925,34 @@ eval_tap $? 276 'RevokeUserEntitlements' test.out
 $CLI_EXE \
     --sn platform \
     --op GetUserEntitlement \
-    --entitlementId '9FZOZ3gA' \
+    --entitlementId 'xsu8W35e' \
     --namespace $AB_NAMESPACE \
-    --userId 'PuqF4tJx' \
+    --userId 'DYlYSORL' \
     > test.out 2>&1
 eval_tap $? 277 'GetUserEntitlement' test.out
 
 #- 278 UpdateUserEntitlement
 # body param: body
-echo '{"collectionId": "tP2TG7yz", "endDate": "1979-01-29T00:00:00Z", "nullFieldList": ["RD3TqgfP", "S4y2ec6L", "CAgZA9yU"], "origin": "GooglePlay", "reason": "GVjtv8Xo", "startDate": "1980-05-21T00:00:00Z", "status": "REVOKED", "useCount": 97}' > $TEMP_JSON_INPUT
+echo '{"collectionId": "yN6ZXrjv", "endDate": "1990-12-09T00:00:00Z", "nullFieldList": ["kMjoz4fP", "Ei4emcIB", "tFuueKBs"], "origin": "Xbox", "reason": "0Ks1zxjR", "startDate": "1983-08-29T00:00:00Z", "status": "ACTIVE", "useCount": 63}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateUserEntitlement \
-    --entitlementId 'Qc47csFu' \
+    --entitlementId 'Za8bMDG6' \
     --namespace $AB_NAMESPACE \
-    --userId 'eFN0mnQY' \
+    --userId 'AVyIAUos' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 278 'UpdateUserEntitlement' test.out
 
 #- 279 ConsumeUserEntitlement
 # body param: body
-echo '{"metadata": {"CK7EyMSP": {}, "Pcnr1RTv": {}, "0ihjF7ha": {}}, "options": ["TGcEVsYt", "g60HW7Gy", "VSTuzj8p"], "platform": "2p4Pf3Jn", "requestId": "KjEhuMcw", "useCount": 0}' > $TEMP_JSON_INPUT
+echo '{"metadata": {"7GWO8c0K": {}, "9gDRlvRn": {}, "7VCwGT0k": {}}, "options": ["zbsfiPdU", "PA2p0AZO", "O54BniYn"], "platform": "jFbZtj69", "requestId": "Js0H8ynF", "useCount": 44}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op ConsumeUserEntitlement \
-    --entitlementId '53fy3Qb5' \
+    --entitlementId '0M47U0DI' \
     --namespace $AB_NAMESPACE \
-    --userId 'LGdHkKzK' \
+    --userId 'uDrhAqKC' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 279 'ConsumeUserEntitlement' test.out
@@ -2961,9 +2961,9 @@ eval_tap $? 279 'ConsumeUserEntitlement' test.out
 $CLI_EXE \
     --sn platform \
     --op DisableUserEntitlement \
-    --entitlementId 'ipy2VWi5' \
+    --entitlementId '7KGBfxuX' \
     --namespace $AB_NAMESPACE \
-    --userId 'uEISymQ7' \
+    --userId 'DgUoY2os' \
     > test.out 2>&1
 eval_tap $? 280 'DisableUserEntitlement' test.out
 
@@ -2971,9 +2971,9 @@ eval_tap $? 280 'DisableUserEntitlement' test.out
 $CLI_EXE \
     --sn platform \
     --op EnableUserEntitlement \
-    --entitlementId 'iacNoqsr' \
+    --entitlementId 'jLycISnW' \
     --namespace $AB_NAMESPACE \
-    --userId 'QS0GvsLL' \
+    --userId 'wDDOq7sf' \
     > test.out 2>&1
 eval_tap $? 281 'EnableUserEntitlement' test.out
 
@@ -2981,34 +2981,34 @@ eval_tap $? 281 'EnableUserEntitlement' test.out
 $CLI_EXE \
     --sn platform \
     --op GetUserEntitlementHistories \
-    --entitlementId 'KmANVp75' \
+    --entitlementId 'Y6uagpt4' \
     --namespace $AB_NAMESPACE \
-    --userId 'Ueqki8BM' \
+    --userId 'UGvFjReq' \
     > test.out 2>&1
 eval_tap $? 282 'GetUserEntitlementHistories' test.out
 
 #- 283 RevokeUserEntitlement
 # body param: body
-echo '{"metadata": {"8QiAwOW8": {}, "1Hf5zwln": {}, "fq1YST49": {}}}' > $TEMP_JSON_INPUT
+echo '{"metadata": {"hz6UkIE6": {}, "NKClrX7a": {}, "rf5eLW5Z": {}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op RevokeUserEntitlement \
-    --entitlementId 'i7h3qAPn' \
+    --entitlementId 'aeChLD7e' \
     --namespace $AB_NAMESPACE \
-    --userId 'O13KKMXD' \
+    --userId 'mjgN7khT' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 283 'RevokeUserEntitlement' test.out
 
 #- 284 RevokeUserEntitlementByUseCount
 # body param: body
-echo '{"reason": "xFuGKLEf", "useCount": 60}' > $TEMP_JSON_INPUT
+echo '{"reason": "2IzhrZR7", "useCount": 20}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op RevokeUserEntitlementByUseCount \
-    --entitlementId 'JzkA4SRF' \
+    --entitlementId '3BNeE6Lp' \
     --namespace $AB_NAMESPACE \
-    --userId 'aX0sk2nu' \
+    --userId 'rRD26p9d' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 284 'RevokeUserEntitlementByUseCount' test.out
@@ -3017,10 +3017,10 @@ eval_tap $? 284 'RevokeUserEntitlementByUseCount' test.out
 $CLI_EXE \
     --sn platform \
     --op PreCheckRevokeUserEntitlementByUseCount \
-    --entitlementId 'aURIblv9' \
+    --entitlementId 'MRRpwwmo' \
     --namespace $AB_NAMESPACE \
-    --userId 'VZcQf1a7' \
-    --quantity '69' \
+    --userId 'gGTZykfe' \
+    --quantity '11' \
     > test.out 2>&1
 eval_tap $? 285 'PreCheckRevokeUserEntitlementByUseCount' test.out
 
@@ -3029,61 +3029,61 @@ eval_tap 0 286 'RevokeUseCount # SKIP deprecated' test.out
 
 #- 287 SellUserEntitlement
 # body param: body
-echo '{"platform": "wVtqbfVQ", "requestId": "EXW5baQv", "useCount": 38}' > $TEMP_JSON_INPUT
+echo '{"platform": "4H7ms0RU", "requestId": "PRVxQmRK", "useCount": 44}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op SellUserEntitlement \
-    --entitlementId 'eHegwX0G' \
+    --entitlementId 'V24e3w6F' \
     --namespace $AB_NAMESPACE \
-    --userId 'V5WYCH88' \
+    --userId 'YsRf3waG' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 287 'SellUserEntitlement' test.out
 
 #- 288 FulfillItem
 # body param: body
-echo '{"duration": 74, "endDate": "1975-04-02T00:00:00Z", "entitlementCollectionId": "5FKTUVRo", "entitlementOrigin": "Epic", "itemId": "6y3l5ixW", "itemSku": "wmsWs8qM", "language": "tzPPPMEF", "metadata": {"hS83B7T1": {}, "Mh4Tsc5b": {}, "U0mVpJJC": {}}, "order": {"currency": {"currencyCode": "RSz3x9ts", "currencySymbol": "YsMRHxuA", "currencyType": "REAL", "decimals": 38, "namespace": "Mza9pbPU"}, "ext": {"UsLKoQxZ": {}, "lXM06qqE": {}, "oznmeBWn": {}}, "free": false}, "orderNo": "lkKBJsB8", "origin": "IOS", "overrideBundleItemQty": {"UgXFi7eG": 98, "bDq3yY15": 84, "7jTijhHN": 60}, "quantity": 100, "region": "QQqaVKkW", "source": "EXPIRATION", "startDate": "1985-02-06T00:00:00Z", "storeId": "kG3munBJ"}' > $TEMP_JSON_INPUT
+echo '{"duration": 23, "endDate": "1996-10-12T00:00:00Z", "entitlementCollectionId": "OJka5vwA", "entitlementOrigin": "Xbox", "itemId": "Gk85Rfa3", "itemSku": "E9yq8Dgr", "language": "W1lZDL02", "metadata": {"oHNDAg9K": {}, "AKmrB8Y8": {}, "L1TTrjmS": {}}, "order": {"currency": {"currencyCode": "rhFZL2kn", "currencySymbol": "iysUy8Fd", "currencyType": "VIRTUAL", "decimals": 40, "namespace": "05H1NNUA"}, "ext": {"fdjvQrfH": {}, "fAujCF3j": {}, "Jna5UADI": {}}, "free": true}, "orderNo": "l6jwlkWW", "origin": "IOS", "overrideBundleItemQty": {"HBCr3rmT": 10, "7K5sMRGQ": 78, "8oPfdCSO": 17}, "quantity": 53, "region": "NHdRqQpH", "source": "PURCHASE", "startDate": "1993-11-15T00:00:00Z", "storeId": "IKhPHso1"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op FulfillItem \
     --namespace $AB_NAMESPACE \
-    --userId 'jTNltGBi' \
+    --userId 'uU3tvaME' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 288 'FulfillItem' test.out
 
 #- 289 RedeemCode
 # body param: body
-echo '{"code": "G55YRlvr", "language": "vL_OVRy-393", "region": "iKDCtj8M"}' > $TEMP_JSON_INPUT
+echo '{"code": "C7GVQOER", "language": "Du-zHwG", "region": "eg695paD"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op RedeemCode \
     --namespace $AB_NAMESPACE \
-    --userId 'b4IItJ5O' \
+    --userId 'VOWvqpXw' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 289 'RedeemCode' test.out
 
 #- 290 PreCheckFulfillItem
 # body param: body
-echo '{"itemId": "AiBw5aUU", "itemSku": "h1kiqGD3", "quantity": 36}' > $TEMP_JSON_INPUT
+echo '{"itemId": "B1m8ZLoY", "itemSku": "NtkAwQvn", "quantity": 77}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PreCheckFulfillItem \
     --namespace $AB_NAMESPACE \
-    --userId 'rKvzwR3j' \
+    --userId 'tlnkd5sf' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 290 'PreCheckFulfillItem' test.out
 
 #- 291 FulfillRewards
 # body param: body
-echo '{"entitlementCollectionId": "9MPoOkfo", "entitlementOrigin": "Nintendo", "metadata": {"TwGsyko8": {}, "4H73G43q": {}, "gkFpuDGz": {}}, "origin": "Twitch", "rewards": [{"currency": {"currencyCode": "tgJo2ASZ", "namespace": "iJJ35lWy"}, "item": {"itemId": "woXnnEFs", "itemName": "rJiXcIKR", "itemSku": "OTUwKhmT", "itemType": "bWqO7kzZ"}, "quantity": 46, "type": "ITEM"}, {"currency": {"currencyCode": "57YsKPLF", "namespace": "HJtVIXq7"}, "item": {"itemId": "ueD4HW2n", "itemName": "A7YWCZdN", "itemSku": "VciE8CFC", "itemType": "CWsIP0Il"}, "quantity": 46, "type": "ITEM"}, {"currency": {"currencyCode": "tqkqjpPE", "namespace": "nhjh2LJk"}, "item": {"itemId": "zPCtPB8Z", "itemName": "fRYGl9MY", "itemSku": "SYCfVk60", "itemType": "NG8ngHqJ"}, "quantity": 0, "type": "CURRENCY"}], "source": "GIFT", "transactionId": "AQG1Uoj9"}' > $TEMP_JSON_INPUT
+echo '{"entitlementCollectionId": "kUKpwAIT", "entitlementOrigin": "Steam", "metadata": {"C7QTmWhn": {}, "r9N0NdRA": {}, "RpfgfAHs": {}}, "origin": "Other", "rewards": [{"currency": {"currencyCode": "ntJHFrlQ", "namespace": "ULeLAagN"}, "item": {"itemId": "XIVWsGPr", "itemName": "d110QHCZ", "itemSku": "XUH3q1vS", "itemType": "Eeqmf7SG"}, "quantity": 58, "type": "CURRENCY"}, {"currency": {"currencyCode": "r5AV70xu", "namespace": "IirWctW6"}, "item": {"itemId": "RWU8fkJ8", "itemName": "xjqLkvW2", "itemSku": "dcv8Ycgd", "itemType": "j7A8s4eH"}, "quantity": 60, "type": "CURRENCY"}, {"currency": {"currencyCode": "3HGbDp6A", "namespace": "wF7nPCo8"}, "item": {"itemId": "gM70VB8N", "itemName": "6vyZ5mUA", "itemSku": "aGONySkT", "itemType": "JGOacElP"}, "quantity": 35, "type": "CURRENCY"}], "source": "REFERRAL_BONUS", "transactionId": "ZNV0HLrI"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op FulfillRewards \
     --namespace $AB_NAMESPACE \
-    --userId 'WKzuqEZI' \
+    --userId 'sCqeywAN' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 291 'FulfillRewards' test.out
@@ -3093,13 +3093,13 @@ $CLI_EXE \
     --sn platform \
     --op QueryUserIAPOrders \
     --namespace $AB_NAMESPACE \
-    --userId 'pVbmt9ao' \
-    --endTime 'AGuksyT0' \
-    --limit '12' \
+    --userId 'rpFAfcC9' \
+    --endTime '8g8efhfi' \
+    --limit '68' \
     --offset '62' \
-    --productId 'U5qt1ABo' \
-    --startTime 'jCLPTydj' \
-    --status 'FULFILLED' \
+    --productId 'c71Vuu6p' \
+    --startTime 'Vk5O8ByN' \
+    --status 'FAILED' \
     --type 'XBOX' \
     > test.out 2>&1
 eval_tap $? 292 'QueryUserIAPOrders' test.out
@@ -3109,7 +3109,7 @@ $CLI_EXE \
     --sn platform \
     --op QueryAllUserIAPOrders \
     --namespace $AB_NAMESPACE \
-    --userId 'K5MU6HDc' \
+    --userId '5pHz8lZx' \
     > test.out 2>&1
 eval_tap $? 293 'QueryAllUserIAPOrders' test.out
 
@@ -3118,36 +3118,36 @@ $CLI_EXE \
     --sn platform \
     --op QueryUserIAPConsumeHistory \
     --namespace $AB_NAMESPACE \
-    --userId 'YNXimtXq' \
-    --endTime 'H6Eex8xA' \
-    --limit '28' \
-    --offset '78' \
-    --startTime 'pryxIW66' \
-    --status 'PENDING' \
-    --type 'PLAYSTATION' \
+    --userId 'wknkvF8Z' \
+    --endTime 'EmYTKtap' \
+    --limit '12' \
+    --offset '84' \
+    --startTime 'hwfcCbE8' \
+    --status 'FAIL' \
+    --type 'XBOX' \
     > test.out 2>&1
 eval_tap $? 294 'QueryUserIAPConsumeHistory' test.out
 
 #- 295 MockFulfillIAPItem
 # body param: body
-echo '{"itemIdentityType": "ITEM_ID", "language": "eaVT", "productId": "7pPVuUvT", "region": "U8NKpRMu", "transactionId": "izsvfU2X", "type": "EPICGAMES"}' > $TEMP_JSON_INPUT
+echo '{"itemIdentityType": "ITEM_ID", "language": "rF-748", "productId": "uNUmr9Ts", "region": "s913CUPP", "transactionId": "FSy0cphW", "type": "STADIA"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op MockFulfillIAPItem \
     --namespace $AB_NAMESPACE \
-    --userId 'PVbXrtxb' \
+    --userId 'eaSsdgT8' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 295 'MockFulfillIAPItem' test.out
 
 #- 296 AdminSyncOculusSubscriptions
 # body param: body
-echo '{"skus": ["BqCUmYRM", "dEnRhCYp", "wRrJ1SCe"]}' > $TEMP_JSON_INPUT
+echo '{"skus": ["QMQBdmdZ", "pp5rxRBo", "Tq0YJkPY"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op AdminSyncOculusSubscriptions \
     --namespace $AB_NAMESPACE \
-    --userId 'V4faH51L' \
+    --userId 'GwL6miWl' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 296 'AdminSyncOculusSubscriptions' test.out
@@ -3156,9 +3156,9 @@ eval_tap $? 296 'AdminSyncOculusSubscriptions' test.out
 $CLI_EXE \
     --sn platform \
     --op AdminGetIAPOrderLineItems \
-    --iapOrderNo 'aCbMOYm8' \
+    --iapOrderNo 'sTq1ldBW' \
     --namespace $AB_NAMESPACE \
-    --userId 'gH40RyBl' \
+    --userId 'PTSyH9kd' \
     > test.out 2>&1
 eval_tap $? 297 'AdminGetIAPOrderLineItems' test.out
 
@@ -3167,18 +3167,18 @@ $CLI_EXE \
     --sn platform \
     --op AdminSyncSteamAbnormalTransaction \
     --namespace $AB_NAMESPACE \
-    --userId 'kqwrrxqa' \
+    --userId '8PtlIwEh' \
     > test.out 2>&1
 eval_tap $? 298 'AdminSyncSteamAbnormalTransaction' test.out
 
 #- 299 AdminSyncSteamIAPByTransaction
 # body param: body
-echo '{"orderId": "t5s4reVm"}' > $TEMP_JSON_INPUT
+echo '{"orderId": "gd17h4k9"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op AdminSyncSteamIAPByTransaction \
     --namespace $AB_NAMESPACE \
-    --userId '8vGKDwK5' \
+    --userId 'deZiUkIa' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 299 'AdminSyncSteamIAPByTransaction' test.out
@@ -3188,13 +3188,13 @@ $CLI_EXE \
     --sn platform \
     --op QueryUserThirdPartySubscription \
     --namespace $AB_NAMESPACE \
-    --userId 'd0Uqd8uz' \
-    --activeOnly 'true' \
-    --groupId '7HggejWx' \
-    --limit '60' \
-    --offset '45' \
-    --platform 'EPICGAMES' \
-    --productId 'eIuwCRaO' \
+    --userId 'P6lVkBgM' \
+    --activeOnly 'false' \
+    --groupId 'gTwDE8Ks' \
+    --limit '15' \
+    --offset '46' \
+    --platform 'PLAYSTATION' \
+    --productId 'WgQD6vjd' \
     > test.out 2>&1
 eval_tap $? 300 'QueryUserThirdPartySubscription' test.out
 
@@ -3203,9 +3203,9 @@ $CLI_EXE \
     --sn platform \
     --op GetThirdPartyPlatformSubscriptionOwnershipByGroupId \
     --namespace $AB_NAMESPACE \
-    --platform 'GOOGLE' \
-    --userId 'In31nXWC' \
-    --groupId 'W5CAcd37' \
+    --platform 'XBOX' \
+    --userId 'GzqrcY7g' \
+    --groupId 'pFK8kFnd' \
     > test.out 2>&1
 eval_tap $? 301 'GetThirdPartyPlatformSubscriptionOwnershipByGroupId' test.out
 
@@ -3214,9 +3214,9 @@ $CLI_EXE \
     --sn platform \
     --op GetThirdPartyPlatformSubscriptionOwnershipByProductId \
     --namespace $AB_NAMESPACE \
-    --platform 'OCULUS' \
-    --userId 'bP46Kpqj' \
-    --productId 'FqIthPvZ' \
+    --platform 'GOOGLE' \
+    --userId '0JNI2TUD' \
+    --productId 'Oya3QFiy' \
     > test.out 2>&1
 eval_tap $? 302 'GetThirdPartyPlatformSubscriptionOwnershipByProductId' test.out
 
@@ -3225,13 +3225,13 @@ $CLI_EXE \
     --sn platform \
     --op QueryUserThirdPartySubscriptionTransactions \
     --namespace $AB_NAMESPACE \
-    --userId 'WmxPW0lg' \
-    --activeOnly 'true' \
-    --groupId 'wl56fxHj' \
-    --limit '63' \
-    --offset '75' \
+    --userId 'yn7cKchA' \
+    --activeOnly 'false' \
+    --groupId 'mj49TauP' \
+    --limit '49' \
+    --offset '87' \
     --platform 'GOOGLE' \
-    --productId 'T7Zh8mrn' \
+    --productId 'fExSHnhV' \
     > test.out 2>&1
 eval_tap $? 303 'QueryUserThirdPartySubscriptionTransactions' test.out
 
@@ -3239,9 +3239,9 @@ eval_tap $? 303 'QueryUserThirdPartySubscriptionTransactions' test.out
 $CLI_EXE \
     --sn platform \
     --op GetThirdPartySubscriptionDetails \
-    --id 'MYCTVLpW' \
+    --id '1kREVvR2' \
     --namespace $AB_NAMESPACE \
-    --userId '8LGQ0k8v' \
+    --userId '2EG5fVAQ' \
     > test.out 2>&1
 eval_tap $? 304 'GetThirdPartySubscriptionDetails' test.out
 
@@ -3249,11 +3249,11 @@ eval_tap $? 304 'GetThirdPartySubscriptionDetails' test.out
 $CLI_EXE \
     --sn platform \
     --op GetSubscriptionHistory \
-    --id '0LttnNpo' \
+    --id 'fudRJZAS' \
     --namespace $AB_NAMESPACE \
-    --userId '3gY8DinQ' \
-    --limit '8' \
-    --offset '6' \
+    --userId 'nO57bR9H' \
+    --limit '41' \
+    --offset '81' \
     > test.out 2>&1
 eval_tap $? 305 'GetSubscriptionHistory' test.out
 
@@ -3261,9 +3261,9 @@ eval_tap $? 305 'GetSubscriptionHistory' test.out
 $CLI_EXE \
     --sn platform \
     --op SyncSubscriptionTransaction \
-    --id 'xF0yegY2' \
+    --id 'GdUeAsKf' \
     --namespace $AB_NAMESPACE \
-    --userId 'f6fHQ6UG' \
+    --userId 'FymHjOS6' \
     > test.out 2>&1
 eval_tap $? 306 'SyncSubscriptionTransaction' test.out
 
@@ -3271,9 +3271,9 @@ eval_tap $? 306 'SyncSubscriptionTransaction' test.out
 $CLI_EXE \
     --sn platform \
     --op GetThirdPartyUserSubscriptionDetails \
-    --id '57yCHoW6' \
+    --id 'E4GVBf5x' \
     --namespace $AB_NAMESPACE \
-    --userId '4l7FAxFH' \
+    --userId 'MANG4RAo' \
     > test.out 2>&1
 eval_tap $? 307 'GetThirdPartyUserSubscriptionDetails' test.out
 
@@ -3281,20 +3281,20 @@ eval_tap $? 307 'GetThirdPartyUserSubscriptionDetails' test.out
 $CLI_EXE \
     --sn platform \
     --op SyncSubscription \
-    --id 'AoOxcqyr' \
+    --id 'cKTK8avj' \
     --namespace $AB_NAMESPACE \
-    --userId 'oK5ArR9S' \
+    --userId 'pD1vC9SY' \
     > test.out 2>&1
 eval_tap $? 308 'SyncSubscription' test.out
 
 #- 309 AdminSyncTwitchDropsEntitlement
 # body param: body
-echo '{"gameId": "twmbBAal", "language": "gD-Qsfb-206", "region": "WfqOhKo1"}' > $TEMP_JSON_INPUT
+echo '{"gameId": "Wldi2K3A", "language": "ff", "region": "wD86IkYf"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op AdminSyncTwitchDropsEntitlement \
     --namespace $AB_NAMESPACE \
-    --userId 'uJBKL0kt' \
+    --userId 'hDKFwkBk' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 309 'AdminSyncTwitchDropsEntitlement' test.out
@@ -3304,23 +3304,23 @@ $CLI_EXE \
     --sn platform \
     --op QueryUserOrders \
     --namespace $AB_NAMESPACE \
-    --userId 'k9HF5lzM' \
+    --userId 'u586Fvum' \
     --discounted 'true' \
-    --itemId '9vxUDWVS' \
-    --limit '84' \
-    --offset '32' \
-    --status 'CHARGEBACK_REVERSED' \
+    --itemId 'dfDKe0ky' \
+    --limit '85' \
+    --offset '60' \
+    --status 'CHARGED' \
     > test.out 2>&1
 eval_tap $? 310 'QueryUserOrders' test.out
 
 #- 311 AdminCreateUserOrder
 # body param: body
-echo '{"currencyCode": "wg0RJRQ3", "currencyNamespace": "v7QVak4d", "discountCodes": ["WZHV7bYe", "s5XCmNsx", "6sxo1p7l"], "discountedPrice": 97, "entitlementPlatform": "Xbox", "ext": {"s10wXbCy": {}, "5zUlVzId": {}, "LbgwNrWQ": {}}, "itemId": "RGVffaA1", "language": "3ppTXp9V", "options": {"skipPriceValidation": true}, "platform": "Steam", "price": 55, "quantity": 39, "region": "t0CKzHin", "returnUrl": "LzMw5POs", "sandbox": true, "sectionId": "AnYMPbnc"}' > $TEMP_JSON_INPUT
+echo '{"currencyCode": "sz0T5Fz9", "currencyNamespace": "aVBSsUut", "discountCodes": ["MbSJBQ6y", "Z202wCVc", "SlPPLAuM"], "discountedPrice": 42, "entitlementPlatform": "Playstation", "ext": {"gBkI8Fh3": {}, "tvsdONYk": {}, "W9dHhTRk": {}}, "itemId": "Z9gBlhfa", "language": "DUUkd4km", "options": {"skipPriceValidation": true}, "platform": "Nintendo", "price": 88, "quantity": 14, "region": "2cxchV4J", "returnUrl": "pUs7v3Pl", "sandbox": false, "sectionId": "0zVFoG3Q"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op AdminCreateUserOrder \
     --namespace $AB_NAMESPACE \
-    --userId 'S8or5OCm' \
+    --userId '5E62DZ56' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 311 'AdminCreateUserOrder' test.out
@@ -3330,8 +3330,8 @@ $CLI_EXE \
     --sn platform \
     --op CountOfPurchasedItem \
     --namespace $AB_NAMESPACE \
-    --userId 'CE1CkO5d' \
-    --itemId 'PuN5ld8t' \
+    --userId 'lqmswX3W' \
+    --itemId 'w36fZObp' \
     > test.out 2>&1
 eval_tap $? 312 'CountOfPurchasedItem' test.out
 
@@ -3340,20 +3340,20 @@ $CLI_EXE \
     --sn platform \
     --op GetUserOrder \
     --namespace $AB_NAMESPACE \
-    --orderNo 'Q79OFpys' \
-    --userId '4RiwE72Z' \
+    --orderNo 'AAeFF4Io' \
+    --userId 'eFDSpgyz' \
     > test.out 2>&1
 eval_tap $? 313 'GetUserOrder' test.out
 
 #- 314 UpdateUserOrderStatus
 # body param: body
-echo '{"status": "REFUND_FAILED", "statusReason": "Jeo9nICe"}' > $TEMP_JSON_INPUT
+echo '{"status": "REFUND_FAILED", "statusReason": "hLyGwXuV"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateUserOrderStatus \
     --namespace $AB_NAMESPACE \
-    --orderNo 'AzLsiuoZ' \
-    --userId 'yq3MZOrI' \
+    --orderNo '7iQPT62c' \
+    --userId 'SJnDE4Z7' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 314 'UpdateUserOrderStatus' test.out
@@ -3363,8 +3363,8 @@ $CLI_EXE \
     --sn platform \
     --op FulfillUserOrder \
     --namespace $AB_NAMESPACE \
-    --orderNo 'yPqGTluP' \
-    --userId 'jAWqK8Rr' \
+    --orderNo 'YfetOUdn' \
+    --userId '1E8lS3hk' \
     > test.out 2>&1
 eval_tap $? 315 'FulfillUserOrder' test.out
 
@@ -3376,20 +3376,20 @@ $CLI_EXE \
     --sn platform \
     --op GetUserOrderHistories \
     --namespace $AB_NAMESPACE \
-    --orderNo 'HSy2HECw' \
-    --userId 'c83vKvpB' \
+    --orderNo 'kmQDfaPb' \
+    --userId 'AjsrP9MN' \
     > test.out 2>&1
 eval_tap $? 317 'GetUserOrderHistories' test.out
 
 #- 318 ProcessUserOrderNotification
 # body param: body
-echo '{"additionalData": {"cardSummary": "9e0M5LH7"}, "authorisedTime": "1980-03-13T00:00:00Z", "chargebackReversedTime": "1986-05-04T00:00:00Z", "chargebackTime": "1989-02-26T00:00:00Z", "chargedTime": "1991-04-11T00:00:00Z", "createdTime": "1977-01-14T00:00:00Z", "currency": {"currencyCode": "C3xr8LHp", "currencySymbol": "AYXWKAnz", "currencyType": "REAL", "decimals": 78, "namespace": "YT6VRC1X"}, "customParameters": {"oF3GJfcb": {}, "11HFssU5": {}, "ZzkvOJUP": {}}, "extOrderNo": "SZAyiR7l", "extTxId": "HIuiAJV6", "extUserId": "3xAjvJ0o", "issuedAt": "1989-05-30T00:00:00Z", "metadata": {"CfWeG23b": "qYJm5ynY", "1VTZvr2w": "AxXm7t7T", "Wd4MpCY8": "3yu3wObh"}, "namespace": "wguJPG5f", "nonceStr": "0p6TL9A7", "paymentData": {"discountAmount": 99, "discountCode": "ItiijBpc", "subtotalPrice": 49, "tax": 48, "totalPrice": 47}, "paymentMethod": "1wEEFkzg", "paymentMethodFee": 62, "paymentOrderNo": "dpQVBBP7", "paymentProvider": "WALLET", "paymentProviderFee": 66, "paymentStationUrl": "ycQKdVz3", "price": 24, "refundedTime": "1999-09-05T00:00:00Z", "salesTax": 47, "sandbox": true, "sku": "QsY2DuDQ", "status": "REFUNDING", "statusReason": "E7MqxXLW", "subscriptionId": "tE0d8lgR", "subtotalPrice": 81, "targetNamespace": "1SNlmg6b", "targetUserId": "LF7GimYe", "tax": 66, "totalPrice": 77, "totalTax": 80, "txEndTime": "1982-03-21T00:00:00Z", "type": "8wBLPXeY", "userId": "LDeFUy0U", "vat": 74}' > $TEMP_JSON_INPUT
+echo '{"additionalData": {"cardSummary": "xwj2cgXB"}, "authorisedTime": "1984-12-10T00:00:00Z", "chargebackReversedTime": "1984-08-21T00:00:00Z", "chargebackTime": "1992-12-14T00:00:00Z", "chargedTime": "1998-01-05T00:00:00Z", "createdTime": "1982-08-05T00:00:00Z", "currency": {"currencyCode": "hocvhUOR", "currencySymbol": "lbiXMUo6", "currencyType": "REAL", "decimals": 34, "namespace": "7kijCIGB"}, "customParameters": {"0mWGfavS": {}, "xFO2xYSC": {}, "t1lz0MYH": {}}, "extOrderNo": "QmiFwxb5", "extTxId": "4w4SNeOF", "extUserId": "ctLQNEnz", "issuedAt": "1993-06-27T00:00:00Z", "metadata": {"0Ho8rhgP": "Ap1mniKk", "F6KjE4ul": "GfZf2TBQ", "qQw7sRzK": "d9JT823Y"}, "namespace": "XKo3xhu2", "nonceStr": "oqSXXegm", "paymentData": {"discountAmount": 73, "discountCode": "sjadnU69", "subtotalPrice": 30, "tax": 24, "totalPrice": 17}, "paymentMethod": "3T2IKNqm", "paymentMethodFee": 32, "paymentOrderNo": "XGWt4rXI", "paymentProvider": "XSOLLA", "paymentProviderFee": 17, "paymentStationUrl": "IzAVbgoR", "price": 23, "refundedTime": "1994-12-31T00:00:00Z", "salesTax": 52, "sandbox": true, "sku": "e1LMT044", "status": "CHARGEBACK_REVERSED", "statusReason": "A6P2Gdjz", "subscriptionId": "V1yoco9b", "subtotalPrice": 75, "targetNamespace": "EWJb3Nwu", "targetUserId": "i1T3KfKi", "tax": 47, "totalPrice": 51, "totalTax": 54, "txEndTime": "1974-01-19T00:00:00Z", "type": "ijc32WTN", "userId": "cHtxNN8I", "vat": 18}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op ProcessUserOrderNotification \
     --namespace $AB_NAMESPACE \
-    --orderNo 'rkH8j2J4' \
-    --userId '103aX1i2' \
+    --orderNo '0I2YDUTk' \
+    --userId 'ACExptuE' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 318 'ProcessUserOrderNotification' test.out
@@ -3399,32 +3399,32 @@ $CLI_EXE \
     --sn platform \
     --op DownloadUserOrderReceipt \
     --namespace $AB_NAMESPACE \
-    --orderNo 'dUT66qvV' \
-    --userId 'zBwshIXj' \
+    --orderNo 'IZnXWBaP' \
+    --userId 'RBA5qYkp' \
     > test.out 2>&1
 eval_tap $? 319 'DownloadUserOrderReceipt' test.out
 
 #- 320 CreateUserPaymentOrder
 # body param: body
-echo '{"currencyCode": "n1wmlrE1", "currencyNamespace": "7hOoRWZI", "customParameters": {"En3PX623": {}, "1RUyiW0N": {}, "cyoBOm8V": {}}, "description": "dkgwHgLv", "extOrderNo": "jFUGy3k8", "extUserId": "VwF6Vcuq", "itemType": "EXTENSION", "language": "IWkp-DrZW_053", "metadata": {"tWmUDJDh": "dybcRxcW", "HD4Kal3Y": "56onxQ4U", "xr3soxOg": "1QFRbLWn"}, "notifyUrl": "c8oGrP2Y", "omitNotification": false, "platform": "6x5s0pms", "price": 49, "recurringPaymentOrderNo": "gs8Ewbji", "region": "cnS4YbMv", "returnUrl": "sp6wW7l8", "sandbox": false, "sku": "pn6xObeN", "subscriptionId": "ZCjQgIJX", "title": "ZYscYSs0"}' > $TEMP_JSON_INPUT
+echo '{"currencyCode": "sWf6WCQj", "currencyNamespace": "nrcUpboA", "customParameters": {"LwHjg5dC": {}, "iCETc1EV": {}, "cBo4U7LL": {}}, "description": "SDjl2xdq", "extOrderNo": "8rMD0nHI", "extUserId": "aIhg4Dk2", "itemType": "SEASON", "language": "YKz_nhnu-795", "metadata": {"OLTTZu8U": "X4m7G6y2", "IUsPgJJK": "7QeeUES0", "oimdScqh": "PakM2QK3"}, "notifyUrl": "6idTpDwk", "omitNotification": true, "platform": "jH6wXEUq", "price": 86, "recurringPaymentOrderNo": "AjucZ4ke", "region": "8xNPHRwa", "returnUrl": "er0KO4G7", "sandbox": false, "sku": "pIsfgiUR", "subscriptionId": "ikGa3Eii", "title": "BFMKWVb9"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CreateUserPaymentOrder \
     --namespace $AB_NAMESPACE \
-    --userId 'crCG8zeR' \
+    --userId 'cdWayYNV' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 320 'CreateUserPaymentOrder' test.out
 
 #- 321 RefundUserPaymentOrder
 # body param: body
-echo '{"description": "WYT8Zppo"}' > $TEMP_JSON_INPUT
+echo '{"description": "sussTTEF"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op RefundUserPaymentOrder \
     --namespace $AB_NAMESPACE \
-    --paymentOrderNo 'erloGEta' \
-    --userId 't6J0GSqT' \
+    --paymentOrderNo 's9yIyEej' \
+    --userId 'P2d6iRaM' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 321 'RefundUserPaymentOrder' test.out
@@ -3434,42 +3434,42 @@ $CLI_EXE \
     --sn platform \
     --op GetUserPlatformAccountClosureHistories \
     --namespace $AB_NAMESPACE \
-    --userId '7ihNJPAI' \
+    --userId '9Cceh8pp' \
     > test.out 2>&1
 eval_tap $? 322 'GetUserPlatformAccountClosureHistories' test.out
 
 #- 323 ApplyUserRedemption
 # body param: body
-echo '{"code": "ZsUejZKM", "orderNo": "qST3S3rB"}' > $TEMP_JSON_INPUT
+echo '{"code": "KpHXK42J", "orderNo": "8W7w0OaT"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op ApplyUserRedemption \
     --namespace $AB_NAMESPACE \
-    --userId 'SBPehsDX' \
+    --userId 'xJ12ETiG' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 323 'ApplyUserRedemption' test.out
 
 #- 324 DoRevocation
 # body param: body
-echo '{"meta": {"Ws0ZszoI": {}, "Q97AC8SD": {}, "MVD4tB3R": {}}, "reason": "P6qNnRJZ", "requestId": "lObGBDeG", "revokeEntries": [{"currency": {"balanceOrigin": "Nintendo", "currencyCode": "hNlfBk1U", "namespace": "2PeC4KqH"}, "entitlement": {"entitlementId": "JkLv72nl"}, "item": {"entitlementOrigin": "Playstation", "itemIdentity": "COXWVxVn", "itemIdentityType": "ITEM_ID", "origin": "System"}, "quantity": 13, "type": "ENTITLEMENT"}, {"currency": {"balanceOrigin": "Steam", "currencyCode": "wnOvZpKH", "namespace": "qtRkKgXo"}, "entitlement": {"entitlementId": "0dOYpuw9"}, "item": {"entitlementOrigin": "System", "itemIdentity": "hQqdg2z0", "itemIdentityType": "ITEM_ID", "origin": "Oculus"}, "quantity": 76, "type": "ENTITLEMENT"}, {"currency": {"balanceOrigin": "Playstation", "currencyCode": "fMLicoTS", "namespace": "8YlhiwgL"}, "entitlement": {"entitlementId": "mgU38yPk"}, "item": {"entitlementOrigin": "Oculus", "itemIdentity": "vPtOwQ8K", "itemIdentityType": "ITEM_ID", "origin": "Other"}, "quantity": 0, "type": "ITEM"}], "source": "ORDER", "transactionId": "uYCzF9kh"}' > $TEMP_JSON_INPUT
+echo '{"meta": {"HAuec1Nw": {}, "7AhJjIh7": {}, "Qglgjn5v": {}}, "reason": "ElL4ipjB", "requestId": "9SPjSORN", "revokeEntries": [{"currency": {"balanceOrigin": "Playstation", "currencyCode": "KY4Zho7p", "namespace": "wZ5yqB7U"}, "entitlement": {"entitlementId": "mewlgyD4"}, "item": {"entitlementOrigin": "GooglePlay", "itemIdentity": "n6wOgMHL", "itemIdentityType": "ITEM_SKU", "origin": "Other"}, "quantity": 69, "type": "ITEM"}, {"currency": {"balanceOrigin": "GooglePlay", "currencyCode": "VdLZbrnM", "namespace": "j0s3XYzh"}, "entitlement": {"entitlementId": "6FljPZvi"}, "item": {"entitlementOrigin": "Oculus", "itemIdentity": "7UM56iXW", "itemIdentityType": "ITEM_ID", "origin": "Oculus"}, "quantity": 39, "type": "ITEM"}, {"currency": {"balanceOrigin": "IOS", "currencyCode": "zJLNnMBd", "namespace": "OOyeED9T"}, "entitlement": {"entitlementId": "3rVKNm0U"}, "item": {"entitlementOrigin": "Playstation", "itemIdentity": "ry7KNLx3", "itemIdentityType": "ITEM_SKU", "origin": "GooglePlay"}, "quantity": 43, "type": "ENTITLEMENT"}], "source": "ORDER", "transactionId": "37AocJR1"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op DoRevocation \
     --namespace $AB_NAMESPACE \
-    --userId 'Xibu7sIk' \
+    --userId 'uFwvKvB7' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 324 'DoRevocation' test.out
 
 #- 325 RegisterXblSessions
 # body param: body
-echo '{"gameSessionId": "ytHyzR4i", "payload": {"xK2ZThwn": {}, "rPoITl7F": {}, "aOg6J5li": {}}, "scid": "dpCY1Yjt", "sessionTemplateName": "u8Kjw4h5"}' > $TEMP_JSON_INPUT
+echo '{"gameSessionId": "AQ0U6bkk", "payload": {"myDX2nXO": {}, "q1Oq4Zeo": {}, "xL2oDQ62": {}}, "scid": "quf96iwa", "sessionTemplateName": "M7zOp0vY"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op RegisterXblSessions \
     --namespace $AB_NAMESPACE \
-    --userId '5ktOJLVN' \
+    --userId 'xyD7JQBi' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 325 'RegisterXblSessions' test.out
@@ -3479,14 +3479,14 @@ $CLI_EXE \
     --sn platform \
     --op QueryUserSubscriptions \
     --namespace $AB_NAMESPACE \
-    --userId '7Q5x8AgF' \
-    --chargeStatus 'SETUP' \
-    --itemId 'kbdt0XsH' \
-    --limit '16' \
-    --offset '12' \
-    --sku 'jhgbcUYB' \
-    --status 'ACTIVE' \
-    --subscribedBy 'USER' \
+    --userId 'gWoyTjWW' \
+    --chargeStatus 'RECURRING_CHARGING' \
+    --itemId 'vWIoit7W' \
+    --limit '9' \
+    --offset '91' \
+    --sku 'pgdOu179' \
+    --status 'EXPIRED' \
+    --subscribedBy 'PLATFORM' \
     > test.out 2>&1
 eval_tap $? 326 'QueryUserSubscriptions' test.out
 
@@ -3495,22 +3495,22 @@ $CLI_EXE \
     --sn platform \
     --op GetUserSubscriptionActivities \
     --namespace $AB_NAMESPACE \
-    --userId 'q4CIrVur' \
+    --userId 'SwNzC8bn' \
     --excludeSystem 'true' \
-    --limit '73' \
-    --offset '14' \
-    --subscriptionId '7slzrUUu' \
+    --limit '14' \
+    --offset '32' \
+    --subscriptionId 'GHfYaQbP' \
     > test.out 2>&1
 eval_tap $? 327 'GetUserSubscriptionActivities' test.out
 
 #- 328 PlatformSubscribeSubscription
 # body param: body
-echo '{"grantDays": 47, "itemId": "7yUj3mAM", "language": "F9nubC9j", "reason": "p4pWUnC9", "region": "FpNS1IRl", "source": "ER1zUZ23"}' > $TEMP_JSON_INPUT
+echo '{"grantDays": 31, "itemId": "mgoVqgEF", "language": "gGzUGvAn", "reason": "HLVUQopQ", "region": "CA96n7GR", "source": "KiqdOM3x"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PlatformSubscribeSubscription \
     --namespace $AB_NAMESPACE \
-    --userId 'u6WL5DSC' \
+    --userId 'IkUcN5ma' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 328 'PlatformSubscribeSubscription' test.out
@@ -3520,8 +3520,8 @@ $CLI_EXE \
     --sn platform \
     --op CheckUserSubscriptionSubscribableByItemId \
     --namespace $AB_NAMESPACE \
-    --userId '3uGVESaU' \
-    --itemId 'ZbtYztdk' \
+    --userId 'urYMpyrC' \
+    --itemId 'qIRxGCyB' \
     > test.out 2>&1
 eval_tap $? 329 'CheckUserSubscriptionSubscribableByItemId' test.out
 
@@ -3530,8 +3530,8 @@ $CLI_EXE \
     --sn platform \
     --op GetUserSubscription \
     --namespace $AB_NAMESPACE \
-    --subscriptionId 'PtBwJGp7' \
-    --userId 'fW0wllvR' \
+    --subscriptionId 'rS6eywFs' \
+    --userId 'LTPRLJvU' \
     > test.out 2>&1
 eval_tap $? 330 'GetUserSubscription' test.out
 
@@ -3540,20 +3540,20 @@ $CLI_EXE \
     --sn platform \
     --op DeleteUserSubscription \
     --namespace $AB_NAMESPACE \
-    --subscriptionId '0dRzcAan' \
-    --userId 'sLHNndbl' \
+    --subscriptionId '07sHZQAV' \
+    --userId 'NwHx8p33' \
     > test.out 2>&1
 eval_tap $? 331 'DeleteUserSubscription' test.out
 
 #- 332 CancelSubscription
 # body param: body
-echo '{"immediate": true, "reason": "5Cy6y1Cb"}' > $TEMP_JSON_INPUT
+echo '{"immediate": true, "reason": "hOD5sb9W"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CancelSubscription \
     --namespace $AB_NAMESPACE \
-    --subscriptionId 'OgguaS8O' \
-    --userId 'eYPkVBOk' \
+    --subscriptionId 'M7DBiU9v' \
+    --userId '0QqVYuOb' \
     --force 'false' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -3561,13 +3561,13 @@ eval_tap $? 332 'CancelSubscription' test.out
 
 #- 333 GrantDaysToSubscription
 # body param: body
-echo '{"grantDays": 87, "reason": "zq4P32QM"}' > $TEMP_JSON_INPUT
+echo '{"grantDays": 19, "reason": "oOneYkuN"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op GrantDaysToSubscription \
     --namespace $AB_NAMESPACE \
-    --subscriptionId 'PcAWIbmx' \
-    --userId 'u7kT6KDH' \
+    --subscriptionId '3iteFhZ2' \
+    --userId 'nm3BNcuc' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 333 'GrantDaysToSubscription' test.out
@@ -3577,36 +3577,36 @@ $CLI_EXE \
     --sn platform \
     --op GetUserSubscriptionBillingHistories \
     --namespace $AB_NAMESPACE \
-    --subscriptionId 'ily1F9po' \
-    --userId 'rLtjJ1q6' \
+    --subscriptionId 'XlMebryg' \
+    --userId 'AIv3dGg7' \
     --excludeFree 'false' \
-    --limit '85' \
-    --offset '49' \
+    --limit '93' \
+    --offset '37' \
     > test.out 2>&1
 eval_tap $? 334 'GetUserSubscriptionBillingHistories' test.out
 
 #- 335 ProcessUserSubscriptionNotification
 # body param: body
-echo '{"additionalData": {"cardSummary": "zffduxQk"}, "authorisedTime": "1980-11-01T00:00:00Z", "chargebackReversedTime": "1976-06-01T00:00:00Z", "chargebackTime": "1984-10-22T00:00:00Z", "chargedTime": "1998-12-02T00:00:00Z", "createdTime": "1984-04-18T00:00:00Z", "currency": {"currencyCode": "69z1y3Yi", "currencySymbol": "4FluWWpC", "currencyType": "VIRTUAL", "decimals": 56, "namespace": "4Nr4HVd4"}, "customParameters": {"2dfBjDJk": {}, "n1p0frTg": {}, "V1iYuYDV": {}}, "extOrderNo": "2eg8toZv", "extTxId": "rxdJYMyh", "extUserId": "AaZPIBec", "issuedAt": "1989-12-10T00:00:00Z", "metadata": {"X1JvusgF": "GlxrxoVE", "S4BUft3M": "eGufjhCf", "8KtJttDT": "H935rmN1"}, "namespace": "wmEBJ6Yk", "nonceStr": "mmAOXIae", "paymentData": {"discountAmount": 61, "discountCode": "etNlz3R3", "subtotalPrice": 3, "tax": 78, "totalPrice": 53}, "paymentMethod": "LlOlEGen", "paymentMethodFee": 64, "paymentOrderNo": "rl4uDBPB", "paymentProvider": "NEONPAY", "paymentProviderFee": 48, "paymentStationUrl": "IJ9u3Erx", "price": 9, "refundedTime": "1972-03-30T00:00:00Z", "salesTax": 33, "sandbox": false, "sku": "NQP3CruZ", "status": "REQUEST_FOR_INFORMATION", "statusReason": "OjIYINrm", "subscriptionId": "QftkdLTs", "subtotalPrice": 13, "targetNamespace": "Y6ldac8y", "targetUserId": "J74fqOKz", "tax": 96, "totalPrice": 62, "totalTax": 23, "txEndTime": "1982-05-30T00:00:00Z", "type": "vcinKs6q", "userId": "eiZwFBnT", "vat": 24}' > $TEMP_JSON_INPUT
+echo '{"additionalData": {"cardSummary": "rEPo2TMD"}, "authorisedTime": "1986-01-18T00:00:00Z", "chargebackReversedTime": "1976-08-25T00:00:00Z", "chargebackTime": "1990-07-16T00:00:00Z", "chargedTime": "1975-07-09T00:00:00Z", "createdTime": "1994-04-18T00:00:00Z", "currency": {"currencyCode": "xpvlqYTW", "currencySymbol": "t5zwgzJs", "currencyType": "REAL", "decimals": 92, "namespace": "4iUo2biy"}, "customParameters": {"ilmtKLKa": {}, "fIeR5XCf": {}, "wAyswlSq": {}}, "extOrderNo": "z00pqwjj", "extTxId": "xs8mvXHW", "extUserId": "YH7LHySI", "issuedAt": "1971-11-01T00:00:00Z", "metadata": {"wq7k43Be": "V64B9n5e", "4yobcENc": "fn7hIHqs", "fElPi7gm": "kgsjXnSz"}, "namespace": "sYvgkd7d", "nonceStr": "j9GGFNQd", "paymentData": {"discountAmount": 1, "discountCode": "GCa0iDm6", "subtotalPrice": 41, "tax": 51, "totalPrice": 98}, "paymentMethod": "1sy74ZDF", "paymentMethodFee": 67, "paymentOrderNo": "jwJrKEvP", "paymentProvider": "CHECKOUT", "paymentProviderFee": 3, "paymentStationUrl": "YDvA6iOp", "price": 48, "refundedTime": "1971-02-11T00:00:00Z", "salesTax": 34, "sandbox": false, "sku": "6nw7vFA1", "status": "REFUNDED", "statusReason": "a6zcbDSz", "subscriptionId": "6Kj9R3Tn", "subtotalPrice": 81, "targetNamespace": "J0GyHSm2", "targetUserId": "y7LskmUM", "tax": 23, "totalPrice": 47, "totalTax": 93, "txEndTime": "1976-03-02T00:00:00Z", "type": "ZQcHGGr7", "userId": "NaRXriAC", "vat": 24}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op ProcessUserSubscriptionNotification \
     --namespace $AB_NAMESPACE \
-    --subscriptionId 'mdqusJXq' \
-    --userId 'jKpIzQzi' \
+    --subscriptionId 'xhqC9PLn' \
+    --userId 'p4AQF4mW' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 335 'ProcessUserSubscriptionNotification' test.out
 
 #- 336 AcquireUserTicket
 # body param: body
-echo '{"count": 71, "orderNo": "9fqXbo3p"}' > $TEMP_JSON_INPUT
+echo '{"count": 23, "orderNo": "HvkwH9eQ"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op AcquireUserTicket \
-    --boothName 'WyIHrjZ0' \
+    --boothName '8bkNI1Nv' \
     --namespace $AB_NAMESPACE \
-    --userId 's0incvSi' \
+    --userId 'eScKBTUX' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 336 'AcquireUserTicket' test.out
@@ -3616,19 +3616,19 @@ $CLI_EXE \
     --sn platform \
     --op QueryUserCurrencyWallets \
     --namespace $AB_NAMESPACE \
-    --userId '5RGJb6sP' \
+    --userId 'mZOSVFCQ' \
     > test.out 2>&1
 eval_tap $? 337 'QueryUserCurrencyWallets' test.out
 
 #- 338 DebitUserWalletByCurrencyCode
 # body param: body
-echo '{"allowOverdraft": true, "amount": 70, "balanceOrigin": "Xbox", "balanceSource": "TRADE", "metadata": {"S2iXM42M": {}, "h4HI0CtT": {}, "MOWDC1EK": {}}, "reason": "fr52HXbb"}' > $TEMP_JSON_INPUT
+echo '{"allowOverdraft": false, "amount": 43, "balanceOrigin": "System", "balanceSource": "TRADE", "metadata": {"qsy9fbMD": {}, "sjNToTNQ": {}, "ILjldYQR": {}}, "reason": "pf5MfOY1"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op DebitUserWalletByCurrencyCode \
-    --currencyCode 'nI4xpa0M' \
+    --currencyCode 'VwqNzhdW' \
     --namespace $AB_NAMESPACE \
-    --userId '5B3pCP4Y' \
+    --userId 'ga5P8AbX' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 338 'DebitUserWalletByCurrencyCode' test.out
@@ -3637,23 +3637,23 @@ eval_tap $? 338 'DebitUserWalletByCurrencyCode' test.out
 $CLI_EXE \
     --sn platform \
     --op ListUserCurrencyTransactions \
-    --currencyCode '1DaC7sYn' \
+    --currencyCode 'G8F2Xs0V' \
     --namespace $AB_NAMESPACE \
-    --userId 'ybEuYyla' \
-    --limit '31' \
-    --offset '97' \
+    --userId 'N2G6tRgm' \
+    --limit '30' \
+    --offset '100' \
     > test.out 2>&1
 eval_tap $? 339 'ListUserCurrencyTransactions' test.out
 
 #- 340 CheckBalance
 # body param: request
-echo '{"amount": 93, "debitBalanceSource": "TRADE", "metadata": {"ZQ9QJ9XX": {}, "y2WGJGYz": {}, "vWLO4fpo": {}}, "reason": "4qCKAVl4", "walletPlatform": "Other"}' > $TEMP_JSON_INPUT
+echo '{"amount": 20, "debitBalanceSource": "IAP_REVOCATION", "metadata": {"iwBMBByt": {}, "pwQURXr0": {}, "e2mVLxqM": {}}, "reason": "qopSJmEZ", "walletPlatform": "Nintendo"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CheckBalance \
-    --currencyCode 'Joz1OM6v' \
+    --currencyCode 'HM2TJKuh' \
     --namespace $AB_NAMESPACE \
-    --userId 'oYVGjLqv' \
+    --userId 'hQPVFGjU' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 340 'CheckBalance' test.out
@@ -3663,39 +3663,39 @@ eval_tap 0 341 'CheckWallet # SKIP deprecated' test.out
 
 #- 342 CreditUserWallet
 # body param: body
-echo '{"amount": 34, "expireAt": "1979-08-06T00:00:00Z", "metadata": {"18K6S9rH": {}, "hHSqimxE": {}, "utaSiJYS": {}}, "origin": "Epic", "reason": "lW2lriCt", "source": "REDEEM_CODE"}' > $TEMP_JSON_INPUT
+echo '{"amount": 22, "expireAt": "1977-09-08T00:00:00Z", "metadata": {"uDqKBT2W": {}, "DnCd7ksO": {}, "j9nSpPqP": {}}, "origin": "Steam", "reason": "iA6EMb5K", "source": "DLC"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CreditUserWallet \
-    --currencyCode 'EEvfdIw4' \
+    --currencyCode 'qTkxbI9I' \
     --namespace $AB_NAMESPACE \
-    --userId 'v8MH4ecb' \
+    --userId 'CEglCscX' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 342 'CreditUserWallet' test.out
 
 #- 343 DebitByWalletPlatform
 # body param: request
-echo '{"amount": 1, "debitBalanceSource": "TRADE", "metadata": {"8ncYCan4": {}, "Y5GsRcXX": {}, "JpeU53ZI": {}}, "reason": "fRfo0xxX", "walletPlatform": "Other"}' > $TEMP_JSON_INPUT
+echo '{"amount": 84, "debitBalanceSource": "EXPIRATION", "metadata": {"yrrukuJj": {}, "edWVlqhs": {}, "bNW9hxCA": {}}, "reason": "9D5uCAZQ", "walletPlatform": "Steam"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op DebitByWalletPlatform \
-    --currencyCode 'GsEkFyfC' \
+    --currencyCode 'EVukq3pv' \
     --namespace $AB_NAMESPACE \
-    --userId '509QduuM' \
+    --userId 'LloTdAG3' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 343 'DebitByWalletPlatform' test.out
 
 #- 344 PayWithUserWallet
 # body param: body
-echo '{"amount": 56, "metadata": {"9loZVAaJ": {}, "uFuZUX9D": {}, "JejuHYAk": {}}, "walletPlatform": "Playstation"}' > $TEMP_JSON_INPUT
+echo '{"amount": 7, "metadata": {"2wQ4hQZq": {}, "VUXPa2m9": {}, "YO7V90lD": {}}, "walletPlatform": "Xbox"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PayWithUserWallet \
-    --currencyCode 'QMwWdLwE' \
+    --currencyCode 'cFMWzamX' \
     --namespace $AB_NAMESPACE \
-    --userId 'Kss4ewwP' \
+    --userId 'tfAZCyXd' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 344 'PayWithUserWallet' test.out
@@ -3720,18 +3720,18 @@ $CLI_EXE \
     --sn platform \
     --op ListViews \
     --namespace $AB_NAMESPACE \
-    --storeId '9NFObTTc' \
+    --storeId 'hVTZTQOU' \
     > test.out 2>&1
 eval_tap $? 350 'ListViews' test.out
 
 #- 351 CreateView
 # body param: body
-echo '{"displayOrder": 100, "localizations": {"TaG3fnqu": {"description": "6sotiyr4", "localExt": {"0KazymQw": {}, "0JFyzsTK": {}, "K1KSwSYk": {}}, "longDescription": "CO9laA5d", "title": "QJjxAWf1"}, "lchsajAL": {"description": "SPthEqtZ", "localExt": {"ZVEPJb48": {}, "LmGnZ1RD": {}, "aFKG7hO4": {}}, "longDescription": "gq3S14em", "title": "fDMhtSwK"}, "Epr0hmU9": {"description": "cac6oY7l", "localExt": {"dS7njpHm": {}, "Rnx1ngJV": {}, "kEXn7Z07": {}}, "longDescription": "FzuP7duI", "title": "tLhjGVzu"}}, "name": "HezQ6wAp"}' > $TEMP_JSON_INPUT
+echo '{"displayOrder": 72, "localizations": {"oD8Ihoip": {"description": "a8hqORBQ", "localExt": {"7oapBNKo": {}, "KpOHDL2Q": {}, "wt0HpxoA": {}}, "longDescription": "AwmQzrVu", "title": "W5ejKAW5"}, "DgbriTmN": {"description": "hZRjQkt6", "localExt": {"0TbpwEBC": {}, "T4LevIoz": {}, "OOQuq62g": {}}, "longDescription": "mxv8LJ3q", "title": "HWB70icA"}, "bRTqabkt": {"description": "rr1Ni7bq", "localExt": {"QAtByInl": {}, "iTVZE0zN": {}, "91wk11Ky": {}}, "longDescription": "7lSFe0Be", "title": "8mP0vpfS"}}, "name": "QOjvI5cB"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CreateView \
     --namespace $AB_NAMESPACE \
-    --storeId 'ULY9AuAg' \
+    --storeId 'ef2yGfqn' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 351 'CreateView' test.out
@@ -3741,20 +3741,20 @@ $CLI_EXE \
     --sn platform \
     --op GetView \
     --namespace $AB_NAMESPACE \
-    --viewId 'tyTq59gz' \
-    --storeId 'mwG2srR7' \
+    --viewId '989IP5hv' \
+    --storeId '1aWAdGxi' \
     > test.out 2>&1
 eval_tap $? 352 'GetView' test.out
 
 #- 353 UpdateView
 # body param: body
-echo '{"displayOrder": 79, "localizations": {"h5K6UvW4": {"description": "Y2OucE0A", "localExt": {"X6ztyavI": {}, "dx8QITiP": {}, "aWbj32nU": {}}, "longDescription": "T1JleWZl", "title": "0aD9TpPG"}, "7HTO92c4": {"description": "YaIQdqRY", "localExt": {"IyV3mUDm": {}, "JZTZNFt1": {}, "lhOpzZHo": {}}, "longDescription": "Bd40J6wC", "title": "uSRUblCR"}, "HTucajop": {"description": "LSalmGbM", "localExt": {"ywqeCUq8": {}, "aeHuLtyc": {}, "D9dUgvcH": {}}, "longDescription": "QZoNvGAE", "title": "qOydBUn5"}}, "name": "WZPtl73N"}' > $TEMP_JSON_INPUT
+echo '{"displayOrder": 44, "localizations": {"m71IRySY": {"description": "cGsggyMm", "localExt": {"i3Fi3tLY": {}, "AIXFP46z": {}, "9reHtRmv": {}}, "longDescription": "JGRScoyV", "title": "1d8rvv9U"}, "Ecdux25S": {"description": "9FA1YrZn", "localExt": {"U9YYrvnl": {}, "oUXOSj3O": {}, "r8Dx2gJB": {}}, "longDescription": "LDhZKo4j", "title": "zlpx4Faj"}, "mYfndvdZ": {"description": "dIrhNtIq", "localExt": {"TwbJRSRl": {}, "QiO1Tj4T": {}, "FAzEzjMk": {}}, "longDescription": "mK1wqfEe", "title": "WUfComNE"}}, "name": "oPJkSPYZ"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateView \
     --namespace $AB_NAMESPACE \
-    --viewId 'raAijFFT' \
-    --storeId 'cds2dGbi' \
+    --viewId 'BgeEEwhB' \
+    --storeId 'Wrkls2Lp' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 353 'UpdateView' test.out
@@ -3764,8 +3764,8 @@ $CLI_EXE \
     --sn platform \
     --op DeleteView \
     --namespace $AB_NAMESPACE \
-    --viewId 'z5isp9U3' \
-    --storeId 'fhuqn5UT' \
+    --viewId 'nXqkaKxh' \
+    --storeId '2tJl83I8' \
     > test.out 2>&1
 eval_tap $? 354 'DeleteView' test.out
 
@@ -3779,7 +3779,7 @@ eval_tap $? 355 'GetWalletConfig' test.out
 
 #- 356 UpdateWalletConfig
 # body param: body
-echo '{"enablePaidForVCExpiration": true}' > $TEMP_JSON_INPUT
+echo '{"enablePaidForVCExpiration": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateWalletConfig \
@@ -3793,7 +3793,7 @@ eval_tap 0 357 'QueryWallets # SKIP deprecated' test.out
 
 #- 358 BulkCredit
 # body param: body
-echo '[{"creditRequest": {"amount": 58, "expireAt": "1985-06-08T00:00:00Z", "metadata": {"uzmPs1gz": {}, "C8HU23yR": {}, "jV4tfNEc": {}}, "origin": "IOS", "reason": "DxS63UO3", "source": "DLC"}, "currencyCode": "ED861nF3", "userIds": ["Yxd3kKKb", "bSxKlzn2", "7s6aDVGs"]}, {"creditRequest": {"amount": 54, "expireAt": "1989-02-10T00:00:00Z", "metadata": {"ZQXZf6fh": {}, "qFkiNN0Y": {}, "0FDCQw1M": {}}, "origin": "GooglePlay", "reason": "McuhCiAc", "source": "GIFT"}, "currencyCode": "ec52cUX5", "userIds": ["amLElQsQ", "Y6el3Rul", "QxHI24pm"]}, {"creditRequest": {"amount": 18, "expireAt": "1988-09-28T00:00:00Z", "metadata": {"6YzXvp26": {}, "O4N38RZZ": {}, "FunZVnB3": {}}, "origin": "Oculus", "reason": "76IFDrsC", "source": "IAP_CHARGEBACK_REVERSED"}, "currencyCode": "YoSTEgt4", "userIds": ["Sdh4yQym", "huoywQJy", "WO5Xau6h"]}]' > $TEMP_JSON_INPUT
+echo '[{"creditRequest": {"amount": 48, "expireAt": "1998-09-03T00:00:00Z", "metadata": {"v5vgBLa1": {}, "VmJxi4zQ": {}, "tLTx0yT9": {}}, "origin": "Oculus", "reason": "liu35ICN", "source": "REFERRAL_BONUS"}, "currencyCode": "b9FQCd8A", "userIds": ["q3sY52zO", "gbzTNMoK", "YkeBsMMd"]}, {"creditRequest": {"amount": 26, "expireAt": "1975-08-09T00:00:00Z", "metadata": {"X8Wn1jZL": {}, "cAZFf6VM": {}, "IJxVpIAt": {}}, "origin": "Other", "reason": "3GqxUdHh", "source": "REDEEM_CODE"}, "currencyCode": "m2rs9YVK", "userIds": ["k4v6uF5A", "j1CTDchH", "4fF6xwWK"]}, {"creditRequest": {"amount": 35, "expireAt": "1997-03-05T00:00:00Z", "metadata": {"45xCla8J": {}, "qcFRp0eT": {}, "VzbJnWsp": {}}, "origin": "Nintendo", "reason": "2YJWx1BE", "source": "OTHER"}, "currencyCode": "XmcoqlqO", "userIds": ["YxU5oehh", "CefuVwtO", "PUnREzSe"]}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op BulkCredit \
@@ -3804,7 +3804,7 @@ eval_tap $? 358 'BulkCredit' test.out
 
 #- 359 BulkDebit
 # body param: body
-echo '[{"currencyCode": "oKC0mloG", "request": {"allowOverdraft": true, "amount": 46, "balanceOrigin": "Other", "balanceSource": "IAP_REVOCATION", "metadata": {"cZGzGXx0": {}, "EIQzYask": {}, "rdgLcBFY": {}}, "reason": "TgxxoE5A"}, "userIds": ["aikOUxKH", "1G7uVHBD", "ANbeeNao"]}, {"currencyCode": "GEXxgBM9", "request": {"allowOverdraft": false, "amount": 78, "balanceOrigin": "System", "balanceSource": "PAYMENT", "metadata": {"F8j4SrmY": {}, "U6nhF29s": {}, "p2vgc42V": {}}, "reason": "zKauv0lU"}, "userIds": ["MHZ3oaxT", "1U1r8IY6", "abS1EnjU"]}, {"currencyCode": "CycHME4v", "request": {"allowOverdraft": true, "amount": 99, "balanceOrigin": "Playstation", "balanceSource": "DLC_REVOCATION", "metadata": {"L2kwmV65": {}, "D056Z0Ra": {}, "FR7y397C": {}}, "reason": "GDaEdHpV"}, "userIds": ["uTUeGgIE", "HjwyE4qr", "YZm27CgS"]}]' > $TEMP_JSON_INPUT
+echo '[{"currencyCode": "YntPfOJN", "request": {"allowOverdraft": true, "amount": 57, "balanceOrigin": "Other", "balanceSource": "TRADE", "metadata": {"qI7zUiVv": {}, "0yKW7D29": {}, "BGOu5wzk": {}}, "reason": "0REBGoMg"}, "userIds": ["9VHdzGR0", "rGeiH2Do", "slWLrDRl"]}, {"currencyCode": "tsVwJWUz", "request": {"allowOverdraft": false, "amount": 12, "balanceOrigin": "IOS", "balanceSource": "TRADE", "metadata": {"7gyW0gIk": {}, "FTdiRgqo": {}, "VNeVt4oW": {}}, "reason": "TVeDPFOB"}, "userIds": ["sv0aQHgp", "qMEp7CQk", "zQv22dUl"]}, {"currencyCode": "nf4jlS6n", "request": {"allowOverdraft": false, "amount": 26, "balanceOrigin": "Epic", "balanceSource": "TRADE", "metadata": {"syHABBxJ": {}, "B3ZbauUc": {}, "wfdHfwyw": {}}, "reason": "X9QOiJ8d"}, "userIds": ["FjSiSMCE", "aBtd4Mzc", "bTPmCIQr"]}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op BulkDebit \
@@ -3820,15 +3820,15 @@ eval_tap 0 360 'GetWallet # SKIP deprecated' test.out
 $CLI_EXE \
     --sn platform \
     --op SyncOrders \
-    --nextEvaluatedKey 'y2aEIBet' \
-    --end 'X7SWteN5' \
-    --start 'swOsQ8BJ' \
+    --nextEvaluatedKey 'YzcVizZG' \
+    --end 'iMkyDSE3' \
+    --start 'iXXWqyQk' \
     > test.out 2>&1
 eval_tap $? 361 'SyncOrders' test.out
 
 #- 362 TestAdyenConfig
 # body param: body
-echo '{"allowedPaymentMethods": ["IRy1YnKV", "6oMd8UnV", "uGj5ktJc"], "apiKey": "1tTBbhBz", "authoriseAsCapture": false, "blockedPaymentMethods": ["QbQhVCwj", "s1Pz5qHz", "sHctHZ3d"], "clientKey": "but8W9Rd", "dropInSettings": "p4z8rrIz", "liveEndpointUrlPrefix": "EczgZdPN", "merchantAccount": "QaGWcMe6", "notificationHmacKey": "j5F2shNc", "notificationPassword": "FqB5Uz4V", "notificationUsername": "s51D2xAJ", "returnUrl": "1dvBe9Qr", "settings": "aYJPagqm"}' > $TEMP_JSON_INPUT
+echo '{"allowedPaymentMethods": ["mhUWMJZu", "8oRveJ1P", "gQ8Z18Kj"], "apiKey": "dFdcNokN", "authoriseAsCapture": false, "blockedPaymentMethods": ["FYExzA8p", "0tuVDObp", "wq4qP9Sk"], "clientKey": "pFYmK9tB", "dropInSettings": "hZHAzduv", "liveEndpointUrlPrefix": "ZhTyo6bg", "merchantAccount": "kdpq2awo", "notificationHmacKey": "kU1rPTsj", "notificationPassword": "OkHXM1PM", "notificationUsername": "ZAmWWrg9", "returnUrl": "rMSEkzfh", "settings": "nE0TW3zy"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op TestAdyenConfig \
@@ -3839,18 +3839,18 @@ eval_tap $? 362 'TestAdyenConfig' test.out
 
 #- 363 TestAliPayConfig
 # body param: body
-echo '{"appId": "Dlnre5N7", "privateKey": "xZN6S4aV", "publicKey": "L1AB0l10", "returnUrl": "WWjtmbU4"}' > $TEMP_JSON_INPUT
+echo '{"appId": "oeBCOVAN", "privateKey": "ca80nO1p", "publicKey": "yB6U5oVR", "returnUrl": "1mIoDkq9"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op TestAliPayConfig \
-    --sandbox 'true' \
+    --sandbox 'false' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 363 'TestAliPayConfig' test.out
 
 #- 364 TestCheckoutConfig
 # body param: body
-echo '{"publicKey": "JHKcXPfR", "secretKey": "IsDxMobb"}' > $TEMP_JSON_INPUT
+echo '{"publicKey": "1ZkFHA7Z", "secretKey": "Fn62BsFK"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op TestCheckoutConfig \
@@ -3863,25 +3863,25 @@ eval_tap $? 364 'TestCheckoutConfig' test.out
 $CLI_EXE \
     --sn platform \
     --op DebugMatchedPaymentMerchantConfig \
-    --namespace_ 'I0ohXQ55' \
-    --region 'KwoNuZJa' \
+    --namespace_ 'zMR6mr0c' \
+    --region 'BkhFqguI' \
     > test.out 2>&1
 eval_tap $? 365 'DebugMatchedPaymentMerchantConfig' test.out
 
 #- 366 TestNeonPayConfig
 # body param: body
-echo '{"apiKey": "5K7xaHex", "webhookSecretKey": "PqgQYECP"}' > $TEMP_JSON_INPUT
+echo '{"apiKey": "HudMUTmL", "webhookSecretKey": "ahRuv99C"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op TestNeonPayConfig \
-    --sandbox 'false' \
+    --sandbox 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 366 'TestNeonPayConfig' test.out
 
 #- 367 TestPayPalConfig
 # body param: body
-echo '{"clientID": "zrnqmqR1", "clientSecret": "LTQHbHsP", "returnUrl": "GA0QYvuy", "webHookId": "b457Kqwy"}' > $TEMP_JSON_INPUT
+echo '{"clientID": "XwSy7Msf", "clientSecret": "FVZNjD4v", "returnUrl": "86Xy9ojU", "webHookId": "tX9An6D4"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op TestPayPalConfig \
@@ -3892,7 +3892,7 @@ eval_tap $? 367 'TestPayPalConfig' test.out
 
 #- 368 TestStripeConfig
 # body param: body
-echo '{"allowedPaymentMethodTypes": ["9bpdnPTt", "EfYITx2S", "5XxvYQdu"], "publishableKey": "KQjzNvNT", "secretKey": "tzSqwwVD", "webhookSecret": "pFIWoByZ"}' > $TEMP_JSON_INPUT
+echo '{"allowedPaymentMethodTypes": ["OQEMnLum", "cw0Q2Xwy", "cByW09xJ"], "publishableKey": "xRCcLaEh", "secretKey": "URW3fZ0D", "webhookSecret": "FspMcKpw"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op TestStripeConfig \
@@ -3903,7 +3903,7 @@ eval_tap $? 368 'TestStripeConfig' test.out
 
 #- 369 TestWxPayConfig
 # body param: body
-echo '{"appId": "6szz7GNf", "key": "9ssdT79z", "mchid": "alGg4jHU", "returnUrl": "YhPGujEy"}' > $TEMP_JSON_INPUT
+echo '{"appId": "LIvxpCFW", "key": "Jotpbtyr", "mchid": "vHlff6C9", "returnUrl": "P7nFuGee"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op TestWxPayConfig \
@@ -3913,7 +3913,7 @@ eval_tap $? 369 'TestWxPayConfig' test.out
 
 #- 370 TestXsollaConfig
 # body param: body
-echo '{"apiKey": "0uddxeDt", "flowCompletionUrl": "KZq5MHBR", "merchantId": 74, "projectId": 25, "projectSecretKey": "K2GPJLvJ"}' > $TEMP_JSON_INPUT
+echo '{"apiKey": "4t0E4TfW", "flowCompletionUrl": "I6dsOxzn", "merchantId": 92, "projectId": 90, "projectSecretKey": "sCPhkffo"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op TestXsollaConfig \
@@ -3925,17 +3925,17 @@ eval_tap $? 370 'TestXsollaConfig' test.out
 $CLI_EXE \
     --sn platform \
     --op GetPaymentMerchantConfig1 \
-    --id 'KZoRj77u' \
+    --id 'WdECkeU0' \
     > test.out 2>&1
 eval_tap $? 371 'GetPaymentMerchantConfig1' test.out
 
 #- 372 UpdateAdyenConfig
 # body param: body
-echo '{"allowedPaymentMethods": ["18AMCeFN", "dAyM1Or0", "VH1dlrw3"], "apiKey": "Itabi1mf", "authoriseAsCapture": true, "blockedPaymentMethods": ["SbTTBsIq", "OlQkJLZB", "qVTabKSE"], "clientKey": "DHZpg8jb", "dropInSettings": "2YIWtEhs", "liveEndpointUrlPrefix": "72dDDjzi", "merchantAccount": "0iIknSBP", "notificationHmacKey": "XLDPQAGh", "notificationPassword": "NckPLMYE", "notificationUsername": "gqBSxXK0", "returnUrl": "K19SfKTM", "settings": "dj9fXHXg"}' > $TEMP_JSON_INPUT
+echo '{"allowedPaymentMethods": ["RCN0SPsn", "jv3BPfUw", "7qn5dsUi"], "apiKey": "pn81Izml", "authoriseAsCapture": false, "blockedPaymentMethods": ["4hSfM2Dw", "Smy61uar", "5XEoq22P"], "clientKey": "WPiS0MVG", "dropInSettings": "jk0K2Z3e", "liveEndpointUrlPrefix": "W5G2K7Ix", "merchantAccount": "z9kkN79D", "notificationHmacKey": "7PpFZIkz", "notificationPassword": "fnkKor5D", "notificationUsername": "aaGNqeXM", "returnUrl": "xjyG0txC", "settings": "DGTY1CF1"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateAdyenConfig \
-    --id 'NiI0V3Xd' \
+    --id 'rJ24Ia3l' \
     --sandbox 'true' \
     --validate 'false' \
     --reqfile $TEMP_JSON_INPUT \
@@ -3946,20 +3946,20 @@ eval_tap $? 372 'UpdateAdyenConfig' test.out
 $CLI_EXE \
     --sn platform \
     --op TestAdyenConfigById \
-    --id 'MFlLg7C3' \
-    --sandbox 'true' \
+    --id 'C9G1GYph' \
+    --sandbox 'false' \
     > test.out 2>&1
 eval_tap $? 373 'TestAdyenConfigById' test.out
 
 #- 374 UpdateAliPayConfig
 # body param: body
-echo '{"appId": "tus4YofC", "privateKey": "8VlYhd4o", "publicKey": "SneOy8l9", "returnUrl": "JE6wJJfH"}' > $TEMP_JSON_INPUT
+echo '{"appId": "GeMzbPkW", "privateKey": "fMPT8ccO", "publicKey": "6EfmV95D", "returnUrl": "i4lAcdv5"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateAliPayConfig \
-    --id 'ZonIteXJ' \
+    --id 'H1mfquI6' \
     --sandbox 'false' \
-    --validate 'true' \
+    --validate 'false' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 374 'UpdateAliPayConfig' test.out
@@ -3968,19 +3968,19 @@ eval_tap $? 374 'UpdateAliPayConfig' test.out
 $CLI_EXE \
     --sn platform \
     --op TestAliPayConfigById \
-    --id 'Dw0Vyqci' \
+    --id 'MwWRN4KR' \
     --sandbox 'true' \
     > test.out 2>&1
 eval_tap $? 375 'TestAliPayConfigById' test.out
 
 #- 376 UpdateCheckoutConfig
 # body param: body
-echo '{"publicKey": "yIIfglUR", "secretKey": "ItnLCdhX"}' > $TEMP_JSON_INPUT
+echo '{"publicKey": "6ZuK2ITY", "secretKey": "AlT7BRlS"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateCheckoutConfig \
-    --id '5DQ7B3MU' \
-    --sandbox 'false' \
+    --id 'gUuv3rcu' \
+    --sandbox 'true' \
     --validate 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -3990,20 +3990,20 @@ eval_tap $? 376 'UpdateCheckoutConfig' test.out
 $CLI_EXE \
     --sn platform \
     --op TestCheckoutConfigById \
-    --id 'pqU6iBHJ' \
-    --sandbox 'false' \
+    --id 'M4Fj9MLx' \
+    --sandbox 'true' \
     > test.out 2>&1
 eval_tap $? 377 'TestCheckoutConfigById' test.out
 
 #- 378 UpdateNeonPayConfig
 # body param: body
-echo '{"apiKey": "yWgrtB1p", "webhookSecretKey": "tkyxkh6F"}' > $TEMP_JSON_INPUT
+echo '{"apiKey": "73D5lcdC", "webhookSecretKey": "hIlXeeoP"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateNeonPayConfig \
-    --id 'eTSCbogR' \
+    --id 'kz1uwNNF' \
     --sandbox 'false' \
-    --validate 'false' \
+    --validate 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 378 'UpdateNeonPayConfig' test.out
@@ -4012,20 +4012,20 @@ eval_tap $? 378 'UpdateNeonPayConfig' test.out
 $CLI_EXE \
     --sn platform \
     --op TestNeonPayConfigById \
-    --id 'DCRYM1Wr' \
+    --id 'cIU8wblb' \
     --sandbox 'false' \
     > test.out 2>&1
 eval_tap $? 379 'TestNeonPayConfigById' test.out
 
 #- 380 UpdatePayPalConfig
 # body param: body
-echo '{"clientID": "jj7dd2Zi", "clientSecret": "OeUcVlPo", "returnUrl": "qKYIRj7P", "webHookId": "QgZlLAdI"}' > $TEMP_JSON_INPUT
+echo '{"clientID": "vQRVva4y", "clientSecret": "vJC8r4aH", "returnUrl": "xNZMX9iK", "webHookId": "uI9vE0LP"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdatePayPalConfig \
-    --id 'MDhdU8iU' \
-    --sandbox 'false' \
-    --validate 'false' \
+    --id 'XBTYXWFs' \
+    --sandbox 'true' \
+    --validate 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 380 'UpdatePayPalConfig' test.out
@@ -4034,19 +4034,19 @@ eval_tap $? 380 'UpdatePayPalConfig' test.out
 $CLI_EXE \
     --sn platform \
     --op TestPayPalConfigById \
-    --id 'g9qGGgZE' \
+    --id 'EUVXHXZw' \
     --sandbox 'false' \
     > test.out 2>&1
 eval_tap $? 381 'TestPayPalConfigById' test.out
 
 #- 382 UpdateStripeConfig
 # body param: body
-echo '{"allowedPaymentMethodTypes": ["k68IDDLE", "tBn4aMYL", "qXtvSBVz"], "publishableKey": "dX7h0KXp", "secretKey": "He5LxsCg", "webhookSecret": "bDgE0KSO"}' > $TEMP_JSON_INPUT
+echo '{"allowedPaymentMethodTypes": ["YxtisI3y", "tC48HOP1", "Prt2cO7b"], "publishableKey": "3hDIs903", "secretKey": "VQA0FcBo", "webhookSecret": "mAcuYAL2"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateStripeConfig \
-    --id 'Y4vfNY6q' \
-    --sandbox 'true' \
+    --id '8hgpZm8d' \
+    --sandbox 'false' \
     --validate 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -4056,18 +4056,18 @@ eval_tap $? 382 'UpdateStripeConfig' test.out
 $CLI_EXE \
     --sn platform \
     --op TestStripeConfigById \
-    --id 'XsQAbGne' \
+    --id 'lxW0jZHH' \
     --sandbox 'true' \
     > test.out 2>&1
 eval_tap $? 383 'TestStripeConfigById' test.out
 
 #- 384 UpdateWxPayConfig
 # body param: body
-echo '{"appId": "AkQCSi9P", "key": "b2lhkbjZ", "mchid": "vDoqowsN", "returnUrl": "EBraYYEi"}' > $TEMP_JSON_INPUT
+echo '{"appId": "g6WggIdf", "key": "8WVsPaor", "mchid": "3MShEtLH", "returnUrl": "nIW40iQF"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateWxPayConfig \
-    --id 'ixBDXEcn' \
+    --id '294Wkb8d' \
     --validate 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -4079,7 +4079,7 @@ echo 'tmp.dat' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --sn platform \
     --op UpdateWxPayConfigCert \
-    --id 'I2rbKXxg' \
+    --id 'ddlwpi61' \
     --upload file $TEMP_FILE_UPLOAD \
     > test.out 2>&1
 eval_tap $? 385 'UpdateWxPayConfigCert' test.out
@@ -4088,17 +4088,17 @@ eval_tap $? 385 'UpdateWxPayConfigCert' test.out
 $CLI_EXE \
     --sn platform \
     --op TestWxPayConfigById \
-    --id 'FJfhEyna' \
+    --id 'eIZmRyeK' \
     > test.out 2>&1
 eval_tap $? 386 'TestWxPayConfigById' test.out
 
 #- 387 UpdateXsollaConfig
 # body param: body
-echo '{"apiKey": "jyf6xINt", "flowCompletionUrl": "cKYRVqP4", "merchantId": 68, "projectId": 82, "projectSecretKey": "NPCbtIZl"}' > $TEMP_JSON_INPUT
+echo '{"apiKey": "BCZkGSgZ", "flowCompletionUrl": "GG1nmjcw", "merchantId": 71, "projectId": 94, "projectSecretKey": "gkhhBNP2"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateXsollaConfig \
-    --id '0hqjvkWx' \
+    --id 'ZDYEBwXZ' \
     --validate 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -4108,17 +4108,17 @@ eval_tap $? 387 'UpdateXsollaConfig' test.out
 $CLI_EXE \
     --sn platform \
     --op TestXsollaConfigById \
-    --id 'kd2bN9Qa' \
+    --id 'hBCYjrJR' \
     > test.out 2>&1
 eval_tap $? 388 'TestXsollaConfigById' test.out
 
 #- 389 UpdateXsollaUIConfig
 # body param: body
-echo '{"device": "DESKTOP", "showCloseButton": false, "size": "SMALL", "theme": "DEFAULT"}' > $TEMP_JSON_INPUT
+echo '{"device": "DESKTOP", "showCloseButton": true, "size": "MEDIUM", "theme": "DEFAULT"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdateXsollaUIConfig \
-    --id 'LNFWjFTh' \
+    --id 'q6ZL83vR' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 389 'UpdateXsollaUIConfig' test.out
@@ -4127,16 +4127,16 @@ eval_tap $? 389 'UpdateXsollaUIConfig' test.out
 $CLI_EXE \
     --sn platform \
     --op QueryPaymentProviderConfig \
-    --limit '32' \
-    --namespace_ 'LxmaNC1F' \
-    --offset '54' \
-    --region 'WkPEZeWE' \
+    --limit '74' \
+    --namespace_ 'sgcnLM8Y' \
+    --offset '85' \
+    --region 'OAjhrCcE' \
     > test.out 2>&1
 eval_tap $? 390 'QueryPaymentProviderConfig' test.out
 
 #- 391 CreatePaymentProviderConfig
 # body param: body
-echo '{"aggregate": "XSOLLA", "namespace": "pqUkJThu", "region": "NlJD04EW", "sandboxTaxJarApiToken": "ngUltQ4P", "specials": ["WALLET", "ALIPAY", "ALIPAY"], "taxJarApiToken": "sLnc6J55", "taxJarEnabled": false, "useGlobalTaxJarApiToken": false}' > $TEMP_JSON_INPUT
+echo '{"aggregate": "NEONPAY", "namespace": "9CZsLS0A", "region": "HIcIN9iZ", "sandboxTaxJarApiToken": "ToO4UPAV", "specials": ["PAYPAL", "ADYEN", "ALIPAY"], "taxJarApiToken": "RDB2UFw9", "taxJarEnabled": true, "useGlobalTaxJarApiToken": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op CreatePaymentProviderConfig \
@@ -4155,8 +4155,8 @@ eval_tap $? 392 'GetAggregatePaymentProviders' test.out
 $CLI_EXE \
     --sn platform \
     --op DebugMatchedPaymentProviderConfig \
-    --namespace_ 'O7Dyzk5u' \
-    --region 'atUiFMqL' \
+    --namespace_ 'OBZePKqg' \
+    --region 'fWYRFD8P' \
     > test.out 2>&1
 eval_tap $? 393 'DebugMatchedPaymentProviderConfig' test.out
 
@@ -4169,11 +4169,11 @@ eval_tap $? 394 'GetSpecialPaymentProviders' test.out
 
 #- 395 UpdatePaymentProviderConfig
 # body param: body
-echo '{"aggregate": "ADYEN", "namespace": "UYXPmX2T", "region": "wiNKWKwz", "sandboxTaxJarApiToken": "0mUqEKNw", "specials": ["XSOLLA", "WXPAY", "ADYEN"], "taxJarApiToken": "b4Z4Lhsh", "taxJarEnabled": true, "useGlobalTaxJarApiToken": true}' > $TEMP_JSON_INPUT
+echo '{"aggregate": "CHECKOUT", "namespace": "Tki7Wp1f", "region": "UBFl6KRa", "sandboxTaxJarApiToken": "6jNNhyza", "specials": ["ALIPAY", "ALIPAY", "ADYEN"], "taxJarApiToken": "4v8V3uAV", "taxJarEnabled": true, "useGlobalTaxJarApiToken": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdatePaymentProviderConfig \
-    --id 'd1TdA1US' \
+    --id 'QXeRHEyp' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 395 'UpdatePaymentProviderConfig' test.out
@@ -4182,7 +4182,7 @@ eval_tap $? 395 'UpdatePaymentProviderConfig' test.out
 $CLI_EXE \
     --sn platform \
     --op DeletePaymentProviderConfig \
-    --id 'WYVC16Ac' \
+    --id 'Wdps1E6b' \
     > test.out 2>&1
 eval_tap $? 396 'DeletePaymentProviderConfig' test.out
 
@@ -4195,7 +4195,7 @@ eval_tap $? 397 'GetPaymentTaxConfig' test.out
 
 #- 398 UpdatePaymentTaxConfig
 # body param: body
-echo '{"sandboxTaxJarApiToken": "By8If9uf", "taxJarApiToken": "17i0Fjsl", "taxJarEnabled": true, "taxJarProductCodesMapping": {"qzyrqtGk": "Tes6z8z6", "Vyq8dS4Q": "relksfiw", "tD5zbxhh": "AjNwfEmZ"}}' > $TEMP_JSON_INPUT
+echo '{"sandboxTaxJarApiToken": "Gav0eGwJ", "taxJarApiToken": "YJTVDmSf", "taxJarEnabled": true, "taxJarProductCodesMapping": {"EnxfmAgM": "voMd7Lx1", "oVogVZOy": "eHBdF4GN", "6hc4WP0z": "slSpAQbY"}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op UpdatePaymentTaxConfig \
@@ -4207,9 +4207,9 @@ eval_tap $? 398 'UpdatePaymentTaxConfig' test.out
 $CLI_EXE \
     --sn platform \
     --op SyncPaymentOrders \
-    --nextEvaluatedKey '9oeZ3o4s' \
-    --end 'b43WCpiH' \
-    --start 'jmMece1U' \
+    --nextEvaluatedKey '8bdeaZQT' \
+    --end '5fEBdCQ8' \
+    --start 'vWvl0p2o' \
     > test.out 2>&1
 eval_tap $? 399 'SyncPaymentOrders' test.out
 
@@ -4218,8 +4218,8 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetRootCategories \
     --namespace $AB_NAMESPACE \
-    --language 'X7RwlYfQ' \
-    --storeId 'YW1yztbf' \
+    --language '3mTNhLUQ' \
+    --storeId 'YDnq7NLS' \
     > test.out 2>&1
 eval_tap $? 400 'PublicGetRootCategories' test.out
 
@@ -4228,8 +4228,8 @@ $CLI_EXE \
     --sn platform \
     --op DownloadCategories \
     --namespace $AB_NAMESPACE \
-    --language 'Vhb0BnsD' \
-    --storeId 'AxKn4Ed6' \
+    --language 'GkZYE0N6' \
+    --storeId '9hliNvUa' \
     > test.out 2>&1
 eval_tap $? 401 'DownloadCategories' test.out
 
@@ -4237,10 +4237,10 @@ eval_tap $? 401 'DownloadCategories' test.out
 $CLI_EXE \
     --sn platform \
     --op PublicGetCategory \
-    --categoryPath 'JpR5mlou' \
+    --categoryPath 'IlTXFa4E' \
     --namespace $AB_NAMESPACE \
-    --language '4jCIt2AN' \
-    --storeId 'ZCB0PK8A' \
+    --language 'BWu6rE0v' \
+    --storeId 'nN96XcXQ' \
     > test.out 2>&1
 eval_tap $? 402 'PublicGetCategory' test.out
 
@@ -4248,10 +4248,10 @@ eval_tap $? 402 'PublicGetCategory' test.out
 $CLI_EXE \
     --sn platform \
     --op PublicGetChildCategories \
-    --categoryPath '0pQWsfp0' \
+    --categoryPath 'UX8h5y92' \
     --namespace $AB_NAMESPACE \
-    --language 'Zav8ZXYs' \
-    --storeId 'ZptR4Imj' \
+    --language 'JBZGneiV' \
+    --storeId 'WggKd4d8' \
     > test.out 2>&1
 eval_tap $? 403 'PublicGetChildCategories' test.out
 
@@ -4259,10 +4259,10 @@ eval_tap $? 403 'PublicGetChildCategories' test.out
 $CLI_EXE \
     --sn platform \
     --op PublicGetDescendantCategories \
-    --categoryPath 'xf2CvBal' \
+    --categoryPath 'cFToC9tF' \
     --namespace $AB_NAMESPACE \
-    --language 'wnHsu5Y0' \
-    --storeId 'OsBtL0NF' \
+    --language '2WTriHRW' \
+    --storeId 'x1pXxSMn' \
     > test.out 2>&1
 eval_tap $? 404 'PublicGetDescendantCategories' test.out
 
@@ -4280,7 +4280,7 @@ $CLI_EXE \
     --sn platform \
     --op GeDLCDurableRewardShortMap \
     --namespace $AB_NAMESPACE \
-    --dlcType 'OCULUS' \
+    --dlcType 'EPICGAMES' \
     > test.out 2>&1
 eval_tap $? 406 'GeDLCDurableRewardShortMap' test.out
 
@@ -4306,10 +4306,10 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetItemByAppId \
     --namespace $AB_NAMESPACE \
-    --language 'czkLhiXq' \
-    --region 'Z4dwUnib' \
-    --storeId 'kjA2M74a' \
-    --appId '5PCyDMJC' \
+    --language 'IqY7SDRE' \
+    --region 'j9q8p0PI' \
+    --storeId 'sfTPDsf8' \
+    --appId 'zOK5nHSQ' \
     > test.out 2>&1
 eval_tap $? 409 'PublicGetItemByAppId' test.out
 
@@ -4318,20 +4318,20 @@ $CLI_EXE \
     --sn platform \
     --op PublicQueryItems \
     --namespace $AB_NAMESPACE \
-    --appType 'GAME' \
+    --appType 'SOFTWARE' \
     --autoCalcEstimatedPrice 'true' \
-    --baseAppId 'DS9oE3eO' \
-    --categoryPath 'M5yI4FNa' \
-    --features 'DweIzx0D' \
+    --baseAppId '5NWW22kg' \
+    --categoryPath 'eg7Fpwfm' \
+    --features 'Ceudgwrd' \
     --includeSubCategoryItem 'false' \
-    --itemType 'APP' \
-    --language 'ngnDi2mO' \
-    --limit '68' \
-    --offset '63' \
-    --region 'uM6KUbAb' \
-    --sortBy '["createdAt:asc", "createdAt", "updatedAt"]' \
-    --storeId 'cd2GWgNB' \
-    --tags 'DP9kbwfI' \
+    --itemType 'LOOTBOX' \
+    --language '1rKPUCHD' \
+    --limit '2' \
+    --offset '55' \
+    --region 'KZh1LoR5' \
+    --sortBy '["displayOrder:desc", "updatedAt", "updatedAt:asc"]' \
+    --storeId 'SpVLIwW9' \
+    --tags 'EIEnbBJS' \
     > test.out 2>&1
 eval_tap $? 410 'PublicQueryItems' test.out
 
@@ -4340,11 +4340,11 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetItemBySku \
     --namespace $AB_NAMESPACE \
-    --autoCalcEstimatedPrice 'true' \
-    --language 'SFnHa2UR' \
-    --region 'BIgpVCey' \
-    --storeId 'DG1cJ0zq' \
-    --sku '5WnxbNSk' \
+    --autoCalcEstimatedPrice 'false' \
+    --language '0jpvto51' \
+    --region 'SMV4vccd' \
+    --storeId 'ogcJmivu' \
+    --sku 'GohEzKz0' \
     > test.out 2>&1
 eval_tap $? 411 'PublicGetItemBySku' test.out
 
@@ -4353,9 +4353,9 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetEstimatedPrice \
     --namespace $AB_NAMESPACE \
-    --region 'Usc1eMIv' \
-    --storeId 'FJfaGeg6' \
-    --itemIds 'YlNt4FBy' \
+    --region 'Q9JzyBpC' \
+    --storeId '806Wf3Ir' \
+    --itemIds 'qtyIEMSO' \
     > test.out 2>&1
 eval_tap $? 412 'PublicGetEstimatedPrice' test.out
 
@@ -4364,17 +4364,17 @@ $CLI_EXE \
     --sn platform \
     --op PublicBulkGetItems \
     --namespace $AB_NAMESPACE \
-    --autoCalcEstimatedPrice 'true' \
-    --language 'ir4PCPOL' \
-    --region '8oKn9TcY' \
-    --storeId 'SCTZWPyH' \
-    --itemIds 'PpWYrwkV' \
+    --autoCalcEstimatedPrice 'false' \
+    --language 'UyIC0NUB' \
+    --region 'ekgz1xIC' \
+    --storeId 'SHgCdNVl' \
+    --itemIds 'RmjLbO4z' \
     > test.out 2>&1
 eval_tap $? 413 'PublicBulkGetItems' test.out
 
 #- 414 PublicValidateItemPurchaseCondition
 # body param: body
-echo '{"itemIds": ["RlTXmxcV", "Kfc0m0hv", "c15p8M23"]}' > $TEMP_JSON_INPUT
+echo '{"itemIds": ["tpCni7az", "lQDJQfgO", "mIQkPJzn"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PublicValidateItemPurchaseCondition \
@@ -4388,14 +4388,14 @@ $CLI_EXE \
     --sn platform \
     --op PublicSearchItems \
     --namespace $AB_NAMESPACE \
-    --autoCalcEstimatedPrice 'false' \
-    --itemType 'OPTIONBOX' \
-    --limit '93' \
-    --offset '29' \
-    --region 'sNgEDZ69' \
-    --storeId 'H53tJq3S' \
-    --keyword '5EwMR3Zk' \
-    --language '3rfSM41C' \
+    --autoCalcEstimatedPrice 'true' \
+    --itemType 'EXTENSION' \
+    --limit '92' \
+    --offset '55' \
+    --region 'ZRU99Quo' \
+    --storeId 'm6ezRdfL' \
+    --keyword 'EMOjziqw' \
+    --language 'b1PY4Cbv' \
     > test.out 2>&1
 eval_tap $? 415 'PublicSearchItems' test.out
 
@@ -4403,11 +4403,11 @@ eval_tap $? 415 'PublicSearchItems' test.out
 $CLI_EXE \
     --sn platform \
     --op PublicGetApp \
-    --itemId 'V3P1zuto' \
+    --itemId 'WnwHstnD' \
     --namespace $AB_NAMESPACE \
-    --language 'JjYeWtC8' \
-    --region 'tWsSE3Wv' \
-    --storeId 'P3bw50FX' \
+    --language 'gwVS8yoQ' \
+    --region 'PhPqZ72D' \
+    --storeId 'galYBVih' \
     > test.out 2>&1
 eval_tap $? 416 'PublicGetApp' test.out
 
@@ -4415,7 +4415,7 @@ eval_tap $? 416 'PublicGetApp' test.out
 $CLI_EXE \
     --sn platform \
     --op PublicGetItemDynamicData \
-    --itemId 'eyX43ZdK' \
+    --itemId 'gZowNsGI' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 417 'PublicGetItemDynamicData' test.out
@@ -4424,13 +4424,13 @@ eval_tap $? 417 'PublicGetItemDynamicData' test.out
 $CLI_EXE \
     --sn platform \
     --op PublicGetItem \
-    --itemId 'AzFA4ToE' \
+    --itemId 'IoPCBhpz' \
     --namespace $AB_NAMESPACE \
-    --autoCalcEstimatedPrice 'true' \
-    --language 'R5DrZSbX' \
-    --populateBundle 'false' \
-    --region 'Ng7dDVEq' \
-    --storeId '3zS46Vu7' \
+    --autoCalcEstimatedPrice 'false' \
+    --language 'WHnhLPbe' \
+    --populateBundle 'true' \
+    --region 'lmoexZsv' \
+    --storeId 'bOezh0NO' \
     > test.out 2>&1
 eval_tap $? 418 'PublicGetItem' test.out
 
@@ -4439,7 +4439,7 @@ eval_tap 0 419 'GetPaymentCustomization # SKIP deprecated' test.out
 
 #- 420 PublicGetPaymentUrl
 # body param: body
-echo '{"neonPayConfig": {"cancelUrl": "On1nYBcO", "successUrl": "QzACrm79"}, "paymentOrderNo": "5P2aALsW", "paymentProvider": "ALIPAY", "returnUrl": "PVxYwOtw", "ui": "ZV76pmXB", "zipCode": "L1IvTtVf"}' > $TEMP_JSON_INPUT
+echo '{"neonPayConfig": {"cancelUrl": "PkcybhWT", "successUrl": "PJm4NehT"}, "paymentOrderNo": "RSdXOYfn", "paymentProvider": "XSOLLA", "returnUrl": "qSPcunMB", "ui": "1OqL2Ot9", "zipCode": "imNamrfQ"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PublicGetPaymentUrl \
@@ -4453,7 +4453,7 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetPaymentMethods \
     --namespace $AB_NAMESPACE \
-    --paymentOrderNo '1DbugDPS' \
+    --paymentOrderNo 'qhZjj3LG' \
     > test.out 2>&1
 eval_tap $? 421 'PublicGetPaymentMethods' test.out
 
@@ -4462,20 +4462,20 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetUnpaidPaymentOrder \
     --namespace $AB_NAMESPACE \
-    --paymentOrderNo 'dP36IHdT' \
+    --paymentOrderNo 'I6bu2x3N' \
     > test.out 2>&1
 eval_tap $? 422 'PublicGetUnpaidPaymentOrder' test.out
 
 #- 423 Pay
 # body param: body
-echo '{"token": "FiT3BbnI"}' > $TEMP_JSON_INPUT
+echo '{"token": "cmGeNG6p"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op Pay \
     --namespace $AB_NAMESPACE \
-    --paymentOrderNo 'b209iVfW' \
-    --paymentProvider 'WXPAY' \
-    --zipCode 'BXo4LPSG' \
+    --paymentOrderNo 'meVQO9TL' \
+    --paymentProvider 'NEONPAY' \
+    --zipCode 'BtDd0Jil' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 423 'Pay' test.out
@@ -4485,7 +4485,7 @@ $CLI_EXE \
     --sn platform \
     --op PublicCheckPaymentOrderPaidStatus \
     --namespace $AB_NAMESPACE \
-    --paymentOrderNo '4fF5KXAR' \
+    --paymentOrderNo 'RXR7wODT' \
     > test.out 2>&1
 eval_tap $? 424 'PublicCheckPaymentOrderPaidStatus' test.out
 
@@ -4495,8 +4495,8 @@ $CLI_EXE \
     --op GetPaymentPublicConfig \
     --namespace $AB_NAMESPACE \
     --sandbox 'false' \
-    --paymentProvider 'NEONPAY' \
-    --region 'VmWDlaJP' \
+    --paymentProvider 'WXPAY' \
+    --region 'BDoEQgoH' \
     > test.out 2>&1
 eval_tap $? 425 'GetPaymentPublicConfig' test.out
 
@@ -4505,7 +4505,7 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetQRCode \
     --namespace $AB_NAMESPACE \
-    --code '6j446BcR' \
+    --code 'JycnJ05X' \
     > test.out 2>&1
 eval_tap $? 426 'PublicGetQRCode' test.out
 
@@ -4514,21 +4514,21 @@ $CLI_EXE \
     --sn platform \
     --op PublicNormalizePaymentReturnUrl \
     --namespace $AB_NAMESPACE \
-    --payerID '9CfHoaaw' \
-    --foreinginvoice 'hsWIDmA3' \
-    --invoiceId 'HmRjsnvm' \
-    --payload 'Hwn633dr' \
-    --redirectResult 'vk6kvSgH' \
-    --resultCode 'Rq4nBHVK' \
-    --sessionId 'MfchOTkz' \
-    --status 'Gvs1wjR5' \
-    --token 'ibmSWftV' \
-    --type 'WtVNU6N2' \
-    --userId 'daT6QPAE' \
-    --orderNo 'QZIHuEuZ' \
-    --paymentOrderNo 'Y5aTu1KD' \
-    --paymentProvider 'ADYEN' \
-    --returnUrl 'kaqFyzFc' \
+    --payerID 'dc6FNNmO' \
+    --foreinginvoice '5AnZ9wdq' \
+    --invoiceId 'lkJxLNgf' \
+    --payload 'd1Eg8fna' \
+    --redirectResult 'CtKrMCX7' \
+    --resultCode 'Xe8BycUg' \
+    --sessionId 'ORZM9tiw' \
+    --status 'PGKk7PXd' \
+    --token 'EBIieljQ' \
+    --type 'aZ1ItK2X' \
+    --userId 'Q62xJbEa' \
+    --orderNo 'ibV6LAi6' \
+    --paymentOrderNo 'F7SesqJk' \
+    --paymentProvider 'CHECKOUT' \
+    --returnUrl 'uT0ZgKFo' \
     > test.out 2>&1
 eval_tap $? 427 'PublicNormalizePaymentReturnUrl' test.out
 
@@ -4537,9 +4537,9 @@ $CLI_EXE \
     --sn platform \
     --op GetPaymentTaxValue \
     --namespace $AB_NAMESPACE \
-    --zipCode 'MQljm6PS' \
-    --paymentOrderNo 'phRlzH1U' \
-    --paymentProvider 'STRIPE' \
+    --zipCode 'DuDXxuR6' \
+    --paymentOrderNo 'K4YXCeno' \
+    --paymentProvider 'WXPAY' \
     > test.out 2>&1
 eval_tap $? 428 'GetPaymentTaxValue' test.out
 
@@ -4548,7 +4548,7 @@ $CLI_EXE \
     --sn platform \
     --op GetRewardByCode \
     --namespace $AB_NAMESPACE \
-    --rewardCode 'gEla7dZq' \
+    --rewardCode 'mgYnqvhW' \
     > test.out 2>&1
 eval_tap $? 429 'GetRewardByCode' test.out
 
@@ -4557,10 +4557,10 @@ $CLI_EXE \
     --sn platform \
     --op QueryRewards1 \
     --namespace $AB_NAMESPACE \
-    --eventTopic 'Yw3nWexd' \
-    --limit '92' \
-    --offset '8' \
-    --sortBy '["namespace:asc", "rewardCode"]' \
+    --eventTopic 'AzsW5PC6' \
+    --limit '48' \
+    --offset '16' \
+    --sortBy '["rewardCode", "namespace:asc"]' \
     > test.out 2>&1
 eval_tap $? 430 'QueryRewards1' test.out
 
@@ -4569,7 +4569,7 @@ $CLI_EXE \
     --sn platform \
     --op GetReward1 \
     --namespace $AB_NAMESPACE \
-    --rewardId 'CG7SWry1' \
+    --rewardId 'YElD6rOb' \
     > test.out 2>&1
 eval_tap $? 431 'GetReward1' test.out
 
@@ -4586,9 +4586,9 @@ $CLI_EXE \
     --sn platform \
     --op PublicExistsAnyMyActiveEntitlement \
     --namespace $AB_NAMESPACE \
-    --appIds '["AiGUb3g7", "z86Ufsl8", "JEBJ3Fom"]' \
-    --itemIds '["aZbRrsGr", "dIrb2vpI", "eKWFs6tk"]' \
-    --skus '["WzL3dP9i", "aYAvFpAk", "iV6QcoYV"]' \
+    --appIds '["0CjrOoiy", "zVw1QEnu", "dH9fGnGb"]' \
+    --itemIds '["djeIrl1k", "24Dgwn9L", "dRUs6YCg"]' \
+    --skus '["pqrj0xrY", "rdFnWZAO", "bKxbZgnt"]' \
     > test.out 2>&1
 eval_tap $? 433 'PublicExistsAnyMyActiveEntitlement' test.out
 
@@ -4597,7 +4597,7 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetMyAppEntitlementOwnershipByAppId \
     --namespace $AB_NAMESPACE \
-    --appId 'X5A3AoUP' \
+    --appId 'dH9z41YZ' \
     > test.out 2>&1
 eval_tap $? 434 'PublicGetMyAppEntitlementOwnershipByAppId' test.out
 
@@ -4606,8 +4606,8 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetMyEntitlementOwnershipByItemId \
     --namespace $AB_NAMESPACE \
-    --entitlementClazz 'APP' \
-    --itemId '4sukdoaB' \
+    --entitlementClazz 'ENTITLEMENT' \
+    --itemId '1WhcnMiQ' \
     > test.out 2>&1
 eval_tap $? 435 'PublicGetMyEntitlementOwnershipByItemId' test.out
 
@@ -4616,8 +4616,8 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetMyEntitlementOwnershipBySku \
     --namespace $AB_NAMESPACE \
-    --entitlementClazz 'LOOTBOX' \
-    --sku 'Mmth5meQ' \
+    --entitlementClazz 'CODE' \
+    --sku 'IRq4201I' \
     > test.out 2>&1
 eval_tap $? 436 'PublicGetMyEntitlementOwnershipBySku' test.out
 
@@ -4626,15 +4626,15 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetEntitlementOwnershipToken \
     --namespace $AB_NAMESPACE \
-    --appIds '["3odAYigq", "8EvcB8Mw", "K2YiCtcG"]' \
-    --itemIds '["OgV8G9Dl", "1B98CqRK", "yoyRPWJc"]' \
-    --skus '["kBAWGKqQ", "uSdHUP7i", "kNfZxzoj"]' \
+    --appIds '["23mmz6uj", "cT8kcqmk", "NV63bpvT"]' \
+    --itemIds '["UPdtNEwV", "NMfy7ZZT", "UAFrxCuq"]' \
+    --skus '["KP1sjCtY", "y3yv6CHF", "EovJ42If"]' \
     > test.out 2>&1
 eval_tap $? 437 'PublicGetEntitlementOwnershipToken' test.out
 
 #- 438 SyncTwitchDropsEntitlement
 # body param: body
-echo '{"gameId": "kRoFlIFH", "language": "HlXm-wzKh", "region": "FrzO4LS7"}' > $TEMP_JSON_INPUT
+echo '{"gameId": "ZYGoiqsB", "language": "Rj-JUor", "region": "ig6kaVcj"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op SyncTwitchDropsEntitlement \
@@ -4647,19 +4647,19 @@ eval_tap $? 438 'SyncTwitchDropsEntitlement' test.out
 $CLI_EXE \
     --sn platform \
     --op PublicGetMyWallet \
-    --currencyCode 'JB257WPS' \
+    --currencyCode 'bL9gxZrH' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 439 'PublicGetMyWallet' test.out
 
 #- 440 SyncEpicGameDLC
 # body param: body
-echo '{"epicGamesJwtToken": "2PUryarY"}' > $TEMP_JSON_INPUT
+echo '{"epicGamesJwtToken": "iRnQGFT5"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op SyncEpicGameDLC \
     --namespace $AB_NAMESPACE \
-    --userId 'nomUPW5u' \
+    --userId 'UEV2jnrS' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 440 'SyncEpicGameDLC' test.out
@@ -4669,54 +4669,54 @@ $CLI_EXE \
     --sn platform \
     --op SyncOculusDLC \
     --namespace $AB_NAMESPACE \
-    --userId 'Da8Uqg9P' \
+    --userId 'OgULiVJJ' \
     > test.out 2>&1
 eval_tap $? 441 'SyncOculusDLC' test.out
 
 #- 442 PublicSyncPsnDlcInventory
 # body param: body
-echo '{"serviceLabel": 32}' > $TEMP_JSON_INPUT
+echo '{"serviceLabel": 59}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PublicSyncPsnDlcInventory \
     --namespace $AB_NAMESPACE \
-    --userId 'ghyDH77M' \
+    --userId 'HDdQddqz' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 442 'PublicSyncPsnDlcInventory' test.out
 
 #- 443 PublicSyncPsnDlcInventoryWithMultipleServiceLabels
 # body param: body
-echo '{"serviceLabels": [40, 74, 3]}' > $TEMP_JSON_INPUT
+echo '{"serviceLabels": [89, 2, 45]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PublicSyncPsnDlcInventoryWithMultipleServiceLabels \
     --namespace $AB_NAMESPACE \
-    --userId 'V8LhXfv3' \
+    --userId '8EkKcuHP' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 443 'PublicSyncPsnDlcInventoryWithMultipleServiceLabels' test.out
 
 #- 444 SyncSteamDLC
 # body param: body
-echo '{"appId": "OwGbJ8Wc", "steamId": "urwPa99b"}' > $TEMP_JSON_INPUT
+echo '{"appId": "EgOl68To", "steamId": "Mx3bgNwF"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op SyncSteamDLC \
     --namespace $AB_NAMESPACE \
-    --userId 'lvc0K02J' \
+    --userId 'UGieZkIv' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 444 'SyncSteamDLC' test.out
 
 #- 445 SyncXboxDLC
 # body param: body
-echo '{"xstsToken": "FlKg9DDh"}' > $TEMP_JSON_INPUT
+echo '{"xstsToken": "ntR3MmyT"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op SyncXboxDLC \
     --namespace $AB_NAMESPACE \
-    --userId 'SIJJ4eLr' \
+    --userId 'Y7hQbsCz' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 445 'SyncXboxDLC' test.out
@@ -4726,14 +4726,14 @@ $CLI_EXE \
     --sn platform \
     --op PublicQueryUserEntitlements \
     --namespace $AB_NAMESPACE \
-    --userId 'pT2sV1XS' \
-    --appType 'GAME' \
-    --entitlementClazz 'SUBSCRIPTION' \
-    --entitlementName 'QpUnng3d' \
-    --features '["v0g9UmuR", "fg2uPMQb", "cTzWrU6o"]' \
-    --itemId '["AnJRmXy6", "gQOWqbkI", "HnUuXCH7"]' \
-    --limit '86' \
-    --offset '10' \
+    --userId '8deWzGw4' \
+    --appType 'DEMO' \
+    --entitlementClazz 'APP' \
+    --entitlementName 'RpYHev7D' \
+    --features '["u5ALUFom", "U7vt4SLy", "nnIEjueU"]' \
+    --itemId '["jwInVLFG", "3PqiIge5", "mQ6RIzCx"]' \
+    --limit '40' \
+    --offset '89' \
     > test.out 2>&1
 eval_tap $? 446 'PublicQueryUserEntitlements' test.out
 
@@ -4742,8 +4742,8 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetUserAppEntitlementByAppId \
     --namespace $AB_NAMESPACE \
-    --userId 'JsxnpwIi' \
-    --appId 'b0FaY0Ey' \
+    --userId 'WvTB41JG' \
+    --appId 'dXCwP00s' \
     > test.out 2>&1
 eval_tap $? 447 'PublicGetUserAppEntitlementByAppId' test.out
 
@@ -4752,10 +4752,10 @@ $CLI_EXE \
     --sn platform \
     --op PublicQueryUserEntitlementsByAppType \
     --namespace $AB_NAMESPACE \
-    --userId 'xWhxkcWH' \
-    --limit '100' \
-    --offset '58' \
-    --appType 'SOFTWARE' \
+    --userId '2Ee5rvZS' \
+    --limit '5' \
+    --offset '68' \
+    --appType 'DLC' \
     > test.out 2>&1
 eval_tap $? 448 'PublicQueryUserEntitlementsByAppType' test.out
 
@@ -4764,9 +4764,9 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetUserEntitlementsByIds \
     --namespace $AB_NAMESPACE \
-    --userId 'fyfPKqYE' \
+    --userId 'jZzVfu4Z' \
     --availablePlatformOnly 'true' \
-    --ids '["sxS2aMi1", "ViIIbY3C", "BrVfietZ"]' \
+    --ids '["MIhVYTlm", "AvUt7IYT", "osLuBhNn"]' \
     > test.out 2>&1
 eval_tap $? 449 'PublicGetUserEntitlementsByIds' test.out
 
@@ -4781,12 +4781,12 @@ $CLI_EXE \
     --sn platform \
     --op PublicUserEntitlementHistory \
     --namespace $AB_NAMESPACE \
-    --userId 'LvbqUleH' \
-    --endDate 'nNlRjExn' \
-    --entitlementClazz 'APP' \
-    --limit '64' \
-    --offset '68' \
-    --startDate 'CsNqFaWS' \
+    --userId 'Lo69ddGQ' \
+    --endDate '8tPZDVsR' \
+    --entitlementClazz 'OPTIONBOX' \
+    --limit '12' \
+    --offset '1' \
+    --startDate 'pXBCR3FA' \
     > test.out 2>&1
 eval_tap $? 452 'PublicUserEntitlementHistory' test.out
 
@@ -4795,10 +4795,10 @@ $CLI_EXE \
     --sn platform \
     --op PublicExistsAnyUserActiveEntitlement \
     --namespace $AB_NAMESPACE \
-    --userId '02ZlLdy0' \
-    --appIds '["YWpjUTLL", "ETEaZNYk", "kp3SH3xV"]' \
-    --itemIds '["Fg1HCtDg", "wW8OGoGn", "viLaZGEk"]' \
-    --skus '["whCu93vp", "2Qon8tZi", "X8INfLH3"]' \
+    --userId 'yA30m6fb' \
+    --appIds '["rAxT5iQ4", "kG0QUqk4", "gaRCyQpI"]' \
+    --itemIds '["RjaxhdOB", "QPNqfLiI", "p9Pzcvvd"]' \
+    --skus '["StWmt2uL", "1ThaK5I5", "MbjCz3rA"]' \
     > test.out 2>&1
 eval_tap $? 453 'PublicExistsAnyUserActiveEntitlement' test.out
 
@@ -4807,8 +4807,8 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetUserAppEntitlementOwnershipByAppId \
     --namespace $AB_NAMESPACE \
-    --userId 'VqAtO6tB' \
-    --appId 'PANHl4f9' \
+    --userId 'bgk3Y5OD' \
+    --appId 'CBILZzp4' \
     > test.out 2>&1
 eval_tap $? 454 'PublicGetUserAppEntitlementOwnershipByAppId' test.out
 
@@ -4817,9 +4817,9 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetUserEntitlementOwnershipByItemId \
     --namespace $AB_NAMESPACE \
-    --userId 'dccTwH5O' \
-    --entitlementClazz 'APP' \
-    --itemId 'SOiIMsQ2' \
+    --userId 'LYkW3Lxa' \
+    --entitlementClazz 'MEDIA' \
+    --itemId 'hTOZQGVA' \
     > test.out 2>&1
 eval_tap $? 455 'PublicGetUserEntitlementOwnershipByItemId' test.out
 
@@ -4828,8 +4828,8 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetUserEntitlementOwnershipByItemIds \
     --namespace $AB_NAMESPACE \
-    --userId 'EaxyUz2c' \
-    --ids '["R9fxfq3T", "GRFSiDwg", "NeVOwB7s"]' \
+    --userId 'NulOzw2a' \
+    --ids '["hOMJwpyY", "og3ppMij", "87ruN0aS"]' \
     > test.out 2>&1
 eval_tap $? 456 'PublicGetUserEntitlementOwnershipByItemIds' test.out
 
@@ -4838,9 +4838,9 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetUserEntitlementOwnershipBySku \
     --namespace $AB_NAMESPACE \
-    --userId 'yf83z8T7' \
-    --entitlementClazz 'MEDIA' \
-    --sku 'JYBxjY95' \
+    --userId 'o0s3Jojh' \
+    --entitlementClazz 'ENTITLEMENT' \
+    --sku 'BfKWNPpz' \
     > test.out 2>&1
 eval_tap $? 457 'PublicGetUserEntitlementOwnershipBySku' test.out
 
@@ -4848,120 +4848,120 @@ eval_tap $? 457 'PublicGetUserEntitlementOwnershipBySku' test.out
 $CLI_EXE \
     --sn platform \
     --op PublicGetUserEntitlement \
-    --entitlementId 'Pe5WcbRi' \
+    --entitlementId 'HR6CJNjx' \
     --namespace $AB_NAMESPACE \
-    --userId 'C7L2Sz1j' \
+    --userId 'L74JEkaq' \
     > test.out 2>&1
 eval_tap $? 458 'PublicGetUserEntitlement' test.out
 
 #- 459 PublicConsumeUserEntitlement
 # body param: body
-echo '{"metadata": {"operationSource": "INVENTORY"}, "options": ["qg80SzHl", "5ej4xrta", "BxRFkJeY"], "requestId": "OGUCbiAz", "useCount": 77}' > $TEMP_JSON_INPUT
+echo '{"metadata": {"operationSource": "INVENTORY"}, "options": ["g1hqITc9", "tt5hbUdf", "KbBHzROn"], "requestId": "6qQYsEJb", "useCount": 17}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PublicConsumeUserEntitlement \
-    --entitlementId 'q7hNGTjV' \
+    --entitlementId 'hO1s3JCC' \
     --namespace $AB_NAMESPACE \
-    --userId '7DIczaMQ' \
+    --userId 'tnmCBsa9' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 459 'PublicConsumeUserEntitlement' test.out
 
 #- 460 PublicSellUserEntitlement
 # body param: body
-echo '{"requestId": "H2biabWW", "useCount": 51}' > $TEMP_JSON_INPUT
+echo '{"requestId": "tC0XUXrZ", "useCount": 98}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PublicSellUserEntitlement \
-    --entitlementId 'O45vVGK1' \
+    --entitlementId '05aQ21ou' \
     --namespace $AB_NAMESPACE \
-    --userId 'Y6ObZEAu' \
+    --userId '3yda9NZg' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 460 'PublicSellUserEntitlement' test.out
 
 #- 461 PublicSplitUserEntitlement
 # body param: body
-echo '{"metadata": {"operationSource": "INVENTORY"}, "useCount": 75}' > $TEMP_JSON_INPUT
+echo '{"metadata": {"operationSource": "INVENTORY"}, "useCount": 35}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PublicSplitUserEntitlement \
-    --entitlementId 'DurR5AnK' \
+    --entitlementId 'mScPD7X8' \
     --namespace $AB_NAMESPACE \
-    --userId 'HZ7ykuid' \
+    --userId 'fbGKX4ww' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 461 'PublicSplitUserEntitlement' test.out
 
 #- 462 PublicTransferUserEntitlement
 # body param: body
-echo '{"entitlementId": "vS07L5pI", "metadata": {"operationSource": "INVENTORY"}, "useCount": 59}' > $TEMP_JSON_INPUT
+echo '{"entitlementId": "kJp1bNo4", "metadata": {"operationSource": "INVENTORY"}, "useCount": 57}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PublicTransferUserEntitlement \
-    --entitlementId '363xqVLd' \
+    --entitlementId 'dFCWdh8I' \
     --namespace $AB_NAMESPACE \
-    --userId 'rigzet2b' \
+    --userId 'inPdtySf' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 462 'PublicTransferUserEntitlement' test.out
 
 #- 463 PublicRedeemCode
 # body param: body
-echo '{"code": "pwcWgAwG", "language": "ZSdX", "region": "vNbOYG6A"}' > $TEMP_JSON_INPUT
+echo '{"code": "fByBikSN", "language": "Xk", "region": "8FsYPAZW"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PublicRedeemCode \
     --namespace $AB_NAMESPACE \
-    --userId 'u4bSZgEx' \
+    --userId 'aufuo6Th' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 463 'PublicRedeemCode' test.out
 
 #- 464 PublicFulfillAppleIAPItem
 # body param: body
-echo '{"excludeOldTransactions": false, "language": "aTib-mwfJ_732", "productId": "rh5dTwJA", "receiptData": "8KTS0cfX", "region": "dTZBPuJY", "transactionId": "iY7mulmt"}' > $TEMP_JSON_INPUT
+echo '{"excludeOldTransactions": true, "language": "qAec_cHgR", "productId": "Ze99F6O7", "receiptData": "61kT2az9", "region": "Zkr7vS3x", "transactionId": "vmNWcoyI"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PublicFulfillAppleIAPItem \
     --namespace $AB_NAMESPACE \
-    --userId 'Z35vNpAn' \
+    --userId 'RMpnXPkN' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 464 'PublicFulfillAppleIAPItem' test.out
 
 #- 465 SyncEpicGamesInventory
 # body param: body
-echo '{"epicGamesJwtToken": "hiRu62Kp"}' > $TEMP_JSON_INPUT
+echo '{"epicGamesJwtToken": "wnQGIPKw"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op SyncEpicGamesInventory \
     --namespace $AB_NAMESPACE \
-    --userId 'nsqyGw6c' \
+    --userId '3Yk9lPmh' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 465 'SyncEpicGamesInventory' test.out
 
 #- 466 PublicFulfillGoogleIAPItem
 # body param: body
-echo '{"autoAck": true, "autoConsume": true, "language": "gB_WrJQ", "orderId": "mhkunfdt", "packageName": "iiGPKcsz", "productId": "Ni9KDVg1", "purchaseTime": 45, "purchaseToken": "lcQIP0ZE", "region": "c27oUe5L", "subscriptionPurchase": true}' > $TEMP_JSON_INPUT
+echo '{"autoAck": false, "autoConsume": false, "language": "XEvp_zVOJ_883", "orderId": "zf79u2EC", "packageName": "WLbBcNws", "productId": "qSLU7SKU", "purchaseTime": 16, "purchaseToken": "izZr743I", "region": "FdssZirH", "subscriptionPurchase": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PublicFulfillGoogleIAPItem \
     --namespace $AB_NAMESPACE \
-    --userId 'kJzHEZeV' \
+    --userId 'jHukC3LK' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 466 'PublicFulfillGoogleIAPItem' test.out
 
 #- 467 SyncOculusSubscriptions
 # body param: body
-echo '{"skus": ["bQ6cZ6mp", "0EeIzAA4", "7CD0TWf6"]}' > $TEMP_JSON_INPUT
+echo '{"skus": ["S9jLwSQM", "PCKEwA33", "T9LnCItO"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op SyncOculusSubscriptions \
     --namespace $AB_NAMESPACE \
-    --userId 'kb29Pxa8' \
+    --userId 'rayccLdN' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 467 'SyncOculusSubscriptions' test.out
@@ -4971,42 +4971,42 @@ $CLI_EXE \
     --sn platform \
     --op SyncOculusConsumableEntitlements \
     --namespace $AB_NAMESPACE \
-    --userId 'I783OyFk' \
+    --userId 'NrFpyCEC' \
     > test.out 2>&1
 eval_tap $? 468 'SyncOculusConsumableEntitlements' test.out
 
 #- 469 PublicReconcilePlayStationStore
 # body param: body
-echo '{"currencyCode": "Sn85em2y", "price": 0.21194739626657977, "productId": "RV92csX6", "serviceLabel": 20}' > $TEMP_JSON_INPUT
+echo '{"currencyCode": "pgwKkHaV", "price": 0.15858781546241052, "productId": "RjQSfchG", "serviceLabel": 23}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PublicReconcilePlayStationStore \
     --namespace $AB_NAMESPACE \
-    --userId 'zE3FtqKO' \
+    --userId 'DsXr5axl' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 469 'PublicReconcilePlayStationStore' test.out
 
 #- 470 PublicReconcilePlayStationStoreWithMultipleServiceLabels
 # body param: body
-echo '{"currencyCode": "PMlhpvep", "price": 0.1043847572480795, "productId": "jKnnpIhJ", "serviceLabels": [33, 4, 95]}' > $TEMP_JSON_INPUT
+echo '{"currencyCode": "P0kRlpIo", "price": 0.3091519429591092, "productId": "DIS094JS", "serviceLabels": [88, 73, 45]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PublicReconcilePlayStationStoreWithMultipleServiceLabels \
     --namespace $AB_NAMESPACE \
-    --userId 'WmtBzr78' \
+    --userId 'd9TTTiy0' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 470 'PublicReconcilePlayStationStoreWithMultipleServiceLabels' test.out
 
 #- 471 SyncSteamInventory
 # body param: body
-echo '{"appId": "5FilIinJ", "currencyCode": "ioL61lrZ", "language": "bV-Yu", "price": 0.4799348770976325, "productId": "BaRU4Xhs", "region": "sf2601bb", "steamId": "Sx0TslYA"}' > $TEMP_JSON_INPUT
+echo '{"appId": "CaeC7bIr", "currencyCode": "9u5YqIDZ", "language": "zT-aq", "price": 0.648426638759786, "productId": "UDEqLePT", "region": "Et09Zkaz", "steamId": "RHRn1ryb"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op SyncSteamInventory \
     --namespace $AB_NAMESPACE \
-    --userId 'uNuY3OqL' \
+    --userId 'aLNgkmT2' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 471 'SyncSteamInventory' test.out
@@ -5016,18 +5016,18 @@ $CLI_EXE \
     --sn platform \
     --op SyncSteamAbnormalTransaction \
     --namespace $AB_NAMESPACE \
-    --userId '4ph84cZM' \
+    --userId 'u1dUOsWT' \
     > test.out 2>&1
 eval_tap $? 472 'SyncSteamAbnormalTransaction' test.out
 
 #- 473 SyncSteamIAPByTransaction
 # body param: body
-echo '{"orderId": "XjUSMD9L"}' > $TEMP_JSON_INPUT
+echo '{"orderId": "lcMgw6ZV"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op SyncSteamIAPByTransaction \
     --namespace $AB_NAMESPACE \
-    --userId 'IvqQmuFG' \
+    --userId '3cvyUUnv' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 473 'SyncSteamIAPByTransaction' test.out
@@ -5037,36 +5037,36 @@ $CLI_EXE \
     --sn platform \
     --op PublicQueryUserThirdPartySubscription \
     --namespace $AB_NAMESPACE \
-    --platform 'EPICGAMES' \
-    --userId 'edGFjezI' \
-    --activeOnly 'true' \
-    --groupId 'YEFO51qB' \
-    --limit '18' \
+    --platform 'GOOGLE' \
+    --userId 'E1iMEJ1N' \
+    --activeOnly 'false' \
+    --groupId 'KMPObOSY' \
+    --limit '25' \
     --offset '84' \
-    --productId 'sD8D3yJo' \
+    --productId 'Ud3dXggh' \
     > test.out 2>&1
 eval_tap $? 474 'PublicQueryUserThirdPartySubscription' test.out
 
 #- 475 SyncTwitchDropsEntitlement1
 # body param: body
-echo '{"gameId": "KJVOTfVS", "language": "VHM-445", "region": "cCuUaNzN"}' > $TEMP_JSON_INPUT
+echo '{"gameId": "0jLl6Rkz", "language": "Vsy", "region": "MFGeLWR9"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op SyncTwitchDropsEntitlement1 \
     --namespace $AB_NAMESPACE \
-    --userId '3LPd1Xeh' \
+    --userId '4MMpZOJz' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 475 'SyncTwitchDropsEntitlement1' test.out
 
 #- 476 SyncXboxInventory
 # body param: body
-echo '{"currencyCode": "ZQ3OsEPQ", "price": 0.20327547243380828, "productId": "2mxNFJwf", "xstsToken": "znNQUnY4"}' > $TEMP_JSON_INPUT
+echo '{"currencyCode": "CB02aA0M", "price": 0.9247460286572953, "productId": "b6LhtJhe", "xstsToken": "UR8wtxRt"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op SyncXboxInventory \
     --namespace $AB_NAMESPACE \
-    --userId 'zfQA63Dy' \
+    --userId 'qN6IRwrv' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 476 'SyncXboxInventory' test.out
@@ -5076,35 +5076,35 @@ $CLI_EXE \
     --sn platform \
     --op PublicQueryUserOrders \
     --namespace $AB_NAMESPACE \
-    --userId 'pkbHfMLh' \
+    --userId 'W09U1Scu' \
     --discounted 'true' \
-    --itemId '8n6lVTj3' \
-    --limit '68' \
-    --offset '84' \
-    --status 'CLOSED' \
+    --itemId 'SrcZ80Kh' \
+    --limit '69' \
+    --offset '60' \
+    --status 'INIT' \
     > test.out 2>&1
 eval_tap $? 477 'PublicQueryUserOrders' test.out
 
 #- 478 PublicCreateUserOrder
 # body param: body
-echo '{"currencyCode": "jWrvbXP9", "discountCodes": ["pT1ht20L", "vkvHxg7E", "ouO4wkmc"], "discountedPrice": 5, "ext": {"qmnbDJND": {}, "962ri9oR": {}, "jvFMtUwX": {}}, "itemId": "u4XtH0U7", "language": "yIQ_hHYH", "price": 16, "quantity": 92, "region": "v24kvThm", "returnUrl": "vOjuhMxO", "sectionId": "eZmnE5Mq"}' > $TEMP_JSON_INPUT
+echo '{"currencyCode": "1BhkAtpl", "discountCodes": ["iVl67Zhm", "PztGyAnZ", "WXKZb7ib"], "discountedPrice": 21, "ext": {"ReGrF0Wn": {}, "ryOD9wlX": {}, "S8hUX1pT": {}}, "itemId": "HUjv6MqX", "language": "PJXO_pbtJ", "price": 14, "quantity": 21, "region": "Pv4kc6Hd", "returnUrl": "DLzr16X2", "sectionId": "Jpqf9G7X"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PublicCreateUserOrder \
     --namespace $AB_NAMESPACE \
-    --userId 'ObQDSBxJ' \
+    --userId 'dElEQz0o' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 478 'PublicCreateUserOrder' test.out
 
 #- 479 PublicPreviewOrderPrice
 # body param: body
-echo '{"currencyCode": "3AciikP3", "discountCodes": ["RDrhEEL9", "Pp6LY1I3", "aNVJoAvE"], "discountedPrice": 16, "itemId": "elkCTLVB", "price": 92, "quantity": 33}' > $TEMP_JSON_INPUT
+echo '{"currencyCode": "aapakUcq", "discountCodes": ["KDq364xo", "E6mjdqkT", "IsCSDmHA"], "discountedPrice": 93, "itemId": "YuM7v71E", "price": 51, "quantity": 88}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PublicPreviewOrderPrice \
     --namespace $AB_NAMESPACE \
-    --userId 'fKr2sSSk' \
+    --userId 'CTEVzkS9' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 479 'PublicPreviewOrderPrice' test.out
@@ -5114,8 +5114,8 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetUserOrder \
     --namespace $AB_NAMESPACE \
-    --orderNo '1dZGMK1g' \
-    --userId 'GfPKlurW' \
+    --orderNo '9H8Pjkg1' \
+    --userId 'mXnmxjfD' \
     > test.out 2>&1
 eval_tap $? 480 'PublicGetUserOrder' test.out
 
@@ -5124,8 +5124,8 @@ $CLI_EXE \
     --sn platform \
     --op PublicCancelUserOrder \
     --namespace $AB_NAMESPACE \
-    --orderNo 'ol7psvuK' \
-    --userId 'radV4fIz' \
+    --orderNo 'vs3PtU5l' \
+    --userId 'Qk8PIl3K' \
     > test.out 2>&1
 eval_tap $? 481 'PublicCancelUserOrder' test.out
 
@@ -5134,8 +5134,8 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetUserOrderHistories \
     --namespace $AB_NAMESPACE \
-    --orderNo 'DEw05rEv' \
-    --userId 'i7NoSpen' \
+    --orderNo 'g2bwLWEL' \
+    --userId 'VBBPPQ3s' \
     > test.out 2>&1
 eval_tap $? 482 'PublicGetUserOrderHistories' test.out
 
@@ -5144,8 +5144,8 @@ $CLI_EXE \
     --sn platform \
     --op PublicDownloadUserOrderReceipt \
     --namespace $AB_NAMESPACE \
-    --orderNo 'rKXJSx3b' \
-    --userId 'rBWZbcaW' \
+    --orderNo 'toDz91Pl' \
+    --userId 'RXy5xiEG' \
     > test.out 2>&1
 eval_tap $? 483 'PublicDownloadUserOrderReceipt' test.out
 
@@ -5154,7 +5154,7 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetPaymentAccounts \
     --namespace $AB_NAMESPACE \
-    --userId 'FD4gCX89' \
+    --userId 'U1lnBurn' \
     > test.out 2>&1
 eval_tap $? 484 'PublicGetPaymentAccounts' test.out
 
@@ -5162,10 +5162,10 @@ eval_tap $? 484 'PublicGetPaymentAccounts' test.out
 $CLI_EXE \
     --sn platform \
     --op PublicDeletePaymentAccount \
-    --id 'O3Ij1EQE' \
+    --id 'kUluUjjl' \
     --namespace $AB_NAMESPACE \
-    --type 'paypal' \
-    --userId 'H5ZPxII7' \
+    --type 'card' \
+    --userId 'znuuVS9l' \
     > test.out 2>&1
 eval_tap $? 485 'PublicDeletePaymentAccount' test.out
 
@@ -5174,12 +5174,12 @@ $CLI_EXE \
     --sn platform \
     --op PublicListActiveSections \
     --namespace $AB_NAMESPACE \
-    --userId 'JbRhjJo8' \
+    --userId '5RHWqGJp' \
     --autoCalcEstimatedPrice 'false' \
-    --language 'o0Ip1qLl' \
-    --region '0lrCPKru' \
-    --storeId 'QipReApt' \
-    --viewId 'LvV8qvfj' \
+    --language 'wMyoLdfz' \
+    --region 'dtZBt7eJ' \
+    --storeId 'xYzrVQCo' \
+    --viewId 'vomtJEbr' \
     > test.out 2>&1
 eval_tap $? 486 'PublicListActiveSections' test.out
 
@@ -5188,25 +5188,25 @@ $CLI_EXE \
     --sn platform \
     --op PublicQueryUserSubscriptions \
     --namespace $AB_NAMESPACE \
-    --userId 'INGhcHME' \
+    --userId '2JrqvCL2' \
     --chargeStatus 'NEVER' \
-    --itemId 'I3pnv8dC' \
-    --limit '6' \
-    --offset '71' \
-    --sku 'uZ5oZIDp' \
-    --status 'CANCELLED' \
-    --subscribedBy 'PLATFORM' \
+    --itemId 'txIpsfKY' \
+    --limit '97' \
+    --offset '94' \
+    --sku 'leAAR4eO' \
+    --status 'ACTIVE' \
+    --subscribedBy 'USER' \
     > test.out 2>&1
 eval_tap $? 487 'PublicQueryUserSubscriptions' test.out
 
 #- 488 PublicSubscribeSubscription
 # body param: body
-echo '{"currencyCode": "vhSKPSl2", "itemId": "vvs5aIqc", "language": "uR-zCng_Mk", "region": "fk06qDeE", "returnUrl": "sUEOj3f4", "source": "ThTHW4kU"}' > $TEMP_JSON_INPUT
+echo '{"currencyCode": "yEXkhpoU", "itemId": "zIeNdhN4", "language": "Ea-aYdw_cO", "region": "Qk9oeLYu", "returnUrl": "QXsPwCJO", "source": "pvgHXU0H"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PublicSubscribeSubscription \
     --namespace $AB_NAMESPACE \
-    --userId 'CwY9mY5e' \
+    --userId 'UJrzQFtO' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 488 'PublicSubscribeSubscription' test.out
@@ -5216,8 +5216,8 @@ $CLI_EXE \
     --sn platform \
     --op PublicCheckUserSubscriptionSubscribableByItemId \
     --namespace $AB_NAMESPACE \
-    --userId '1B7XUTdL' \
-    --itemId 'vrSPUmvR' \
+    --userId '7yQVNw7g' \
+    --itemId 'wU7Wmc0V' \
     > test.out 2>&1
 eval_tap $? 489 'PublicCheckUserSubscriptionSubscribableByItemId' test.out
 
@@ -5226,8 +5226,8 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetUserSubscription \
     --namespace $AB_NAMESPACE \
-    --subscriptionId 'KXSOGpHi' \
-    --userId 'nsCoQRv7' \
+    --subscriptionId 'u1H91fCB' \
+    --userId 'YCTpdsLg' \
     > test.out 2>&1
 eval_tap $? 490 'PublicGetUserSubscription' test.out
 
@@ -5236,20 +5236,20 @@ $CLI_EXE \
     --sn platform \
     --op PublicChangeSubscriptionBillingAccount \
     --namespace $AB_NAMESPACE \
-    --subscriptionId 'ankBNFyG' \
-    --userId 'oz2SuxMw' \
+    --subscriptionId 'ko6Diof1' \
+    --userId 'PzOKqSQh' \
     > test.out 2>&1
 eval_tap $? 491 'PublicChangeSubscriptionBillingAccount' test.out
 
 #- 492 PublicCancelSubscription
 # body param: body
-echo '{"immediate": false, "reason": "FYphXz3e"}' > $TEMP_JSON_INPUT
+echo '{"immediate": true, "reason": "xzUnvx3M"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op PublicCancelSubscription \
     --namespace $AB_NAMESPACE \
-    --subscriptionId 'zhATKLQt' \
-    --userId '5mojkUoZ' \
+    --subscriptionId 'if2CIJpa' \
+    --userId 'QtBcPABK' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 492 'PublicCancelSubscription' test.out
@@ -5259,11 +5259,11 @@ $CLI_EXE \
     --sn platform \
     --op PublicGetUserSubscriptionBillingHistories \
     --namespace $AB_NAMESPACE \
-    --subscriptionId 'PFA0uHAI' \
-    --userId 'HBn0cHSV' \
+    --subscriptionId 'FHAdczlr' \
+    --userId 'xOh0hX2P' \
     --excludeFree 'true' \
-    --limit '25' \
-    --offset '81' \
+    --limit '83' \
+    --offset '45' \
     > test.out 2>&1
 eval_tap $? 493 'PublicGetUserSubscriptionBillingHistories' test.out
 
@@ -5272,9 +5272,9 @@ $CLI_EXE \
     --sn platform \
     --op PublicListViews \
     --namespace $AB_NAMESPACE \
-    --userId 'sLfbz34B' \
-    --language 'RXjzgtfu' \
-    --storeId 'wjZ5YP1S' \
+    --userId 'Bn6ZRQKd' \
+    --language 'mwIs4KZK' \
+    --storeId '0cHwiuay' \
     > test.out 2>&1
 eval_tap $? 494 'PublicListViews' test.out
 
@@ -5282,9 +5282,9 @@ eval_tap $? 494 'PublicListViews' test.out
 $CLI_EXE \
     --sn platform \
     --op PublicGetWallet \
-    --currencyCode 'ym9zxyDd' \
+    --currencyCode 'Py6jrYCV' \
     --namespace $AB_NAMESPACE \
-    --userId 'yLiazDOB' \
+    --userId 'zmkq25rJ' \
     > test.out 2>&1
 eval_tap $? 495 'PublicGetWallet' test.out
 
@@ -5292,11 +5292,11 @@ eval_tap $? 495 'PublicGetWallet' test.out
 $CLI_EXE \
     --sn platform \
     --op PublicListUserWalletTransactions \
-    --currencyCode 'msv7YmxR' \
+    --currencyCode 'SUO7e4jK' \
     --namespace $AB_NAMESPACE \
-    --userId 'ylrFrLUz' \
-    --limit '6' \
-    --offset '72' \
+    --userId 'EzYTweQB' \
+    --limit '44' \
+    --offset '0' \
     > test.out 2>&1
 eval_tap $? 496 'PublicListUserWalletTransactions' test.out
 
@@ -5304,7 +5304,7 @@ eval_tap $? 496 'PublicListUserWalletTransactions' test.out
 $CLI_EXE \
     --sn platform \
     --op PublicGetMyDLCContent \
-    --includeAllNamespaces 'true' \
+    --includeAllNamespaces 'false' \
     --type 'OCULUS' \
     > test.out 2>&1
 eval_tap $? 497 'PublicGetMyDLCContent' test.out
@@ -5314,13 +5314,13 @@ $CLI_EXE \
     --sn platform \
     --op QueryFulfillments \
     --namespace $AB_NAMESPACE \
-    --endTime 'wqdXShgY' \
-    --limit '1' \
-    --offset '89' \
-    --startTime 'scqqbELh' \
+    --endTime 'pIWpXXnE' \
+    --limit '78' \
+    --offset '18' \
+    --startTime 'NVXtHdq7' \
     --state 'FULFILLED' \
-    --transactionId 'T3hpoIuS' \
-    --userId 'jXKyQCg5' \
+    --transactionId 'TVIKRXG7' \
+    --userId 'lzoy7rzs' \
     > test.out 2>&1
 eval_tap $? 498 'QueryFulfillments' test.out
 
@@ -5330,23 +5330,23 @@ $CLI_EXE \
     --op QueryItemsV2 \
     --namespace $AB_NAMESPACE \
     --appType 'DEMO' \
-    --availableDate 'qUkGNtf3' \
-    --baseAppId 'pB0sJIl6' \
-    --categoryPath '2Uw1Tu3E' \
-    --features 'MWdDkTZg' \
-    --includeSubCategoryItem 'true' \
-    --itemName 'JEP1wV7b' \
+    --availableDate 'c5OnHo5X' \
+    --baseAppId 'JZuMFEpP' \
+    --categoryPath '49QxH4Mw' \
+    --features 'mD6QFFsP' \
+    --includeSubCategoryItem 'false' \
+    --itemName 'w6PSIBkp' \
     --itemStatus 'INACTIVE' \
-    --itemType '["BUNDLE", "MEDIA", "LOOTBOX"]' \
-    --limit '2' \
-    --offset '74' \
-    --region 'Mn69eBZp' \
-    --sectionExclusive 'false' \
-    --sortBy '["updatedAt:asc", "name:asc", "name:desc"]' \
-    --storeId 'CSkLcbId' \
-    --tags 'VEx9qZS0' \
-    --targetNamespace 'ZZ4iZfQf' \
-    --withTotal 'true' \
+    --itemType '["OPTIONBOX", "EXTENSION", "COINS"]' \
+    --limit '79' \
+    --offset '10' \
+    --region 'cAbMIbqY' \
+    --sectionExclusive 'true' \
+    --sortBy '["createdAt:desc", "updatedAt", "createdAt"]' \
+    --storeId 'GjzVdZaX' \
+    --tags 'dr7R3Y2r' \
+    --targetNamespace 'mUUk24M5' \
+    --withTotal 'false' \
     > test.out 2>&1
 eval_tap $? 499 'QueryItemsV2' test.out
 
@@ -5357,32 +5357,32 @@ $CLI_EXE \
     --sn platform \
     --op ImportStore1 \
     --namespace $AB_NAMESPACE \
-    --storeId 'CJJOJdPe' \
-    --strictMode 'false' \
+    --storeId '5bYWuXGB' \
+    --strictMode 'true' \
     --upload file $TEMP_FILE_UPLOAD \
     > test.out 2>&1
 eval_tap $? 500 'ImportStore1' test.out
 
 #- 501 ExportStore1
 # body param: body
-echo '{"itemIds": ["HYZMuOC7", "RUig5W8h", "nCBOfHkz"]}' > $TEMP_JSON_INPUT
+echo '{"itemIds": ["unwL4xsk", "Iw4pJDcJ", "XwFAdDJU"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op ExportStore1 \
     --namespace $AB_NAMESPACE \
-    --storeId '9R4kOWe3' \
+    --storeId 'BOUWKZkr' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 501 'ExportStore1' test.out
 
 #- 502 FulfillRewardsV2
 # body param: body
-echo '{"entitlementCollectionId": "SycXUwbU", "entitlementOrigin": "Epic", "metadata": {"gJ7hwEPz": {}, "Px51wfwP": {}, "pOAW3vSH": {}}, "origin": "Twitch", "rewards": [{"currency": {"currencyCode": "wErPYPZ2", "namespace": "rcwcCLiI"}, "item": {"itemId": "KxWJlJh7", "itemName": "Hm6e6RIu", "itemSku": "gcj7wwP2", "itemType": "FTplliZT"}, "quantity": 63, "type": "ITEM"}, {"currency": {"currencyCode": "aFve52fS", "namespace": "80tvtgsk"}, "item": {"itemId": "JMRuUn4y", "itemName": "ctikGfeZ", "itemSku": "285nAQ8H", "itemType": "JOOV2BAM"}, "quantity": 97, "type": "ITEM"}, {"currency": {"currencyCode": "d4ddTrzi", "namespace": "nHljYqbN"}, "item": {"itemId": "VIX1HxIV", "itemName": "Q8Hdzy4z", "itemSku": "0thjVcYo", "itemType": "lgZyf2vL"}, "quantity": 6, "type": "ITEM"}], "source": "OTHER", "transactionId": "jMKAWUdf"}' > $TEMP_JSON_INPUT
+echo '{"entitlementCollectionId": "PCqkllgh", "entitlementOrigin": "Playstation", "metadata": {"3ZYa570A": {}, "eFqdN5fZ": {}, "q71EU9Bt": {}}, "origin": "Nintendo", "rewards": [{"currency": {"currencyCode": "qjFWme6u", "namespace": "eSmhrflB"}, "item": {"itemId": "Q5qyK2ea", "itemName": "mL1orSbP", "itemSku": "TFibs6Ho", "itemType": "PUcsgyHJ"}, "quantity": 55, "type": "ITEM"}, {"currency": {"currencyCode": "9ljhDMLI", "namespace": "tAfVXiHp"}, "item": {"itemId": "vSSwLP2x", "itemName": "BbcZNBXC", "itemSku": "zlhCpwtd", "itemType": "zc6hSav2"}, "quantity": 9, "type": "CURRENCY"}, {"currency": {"currencyCode": "hT3QNFRk", "namespace": "LxCRZmDe"}, "item": {"itemId": "8KSmoJNs", "itemName": "GCYs49UG", "itemSku": "Xv22XHOH", "itemType": "nPf1ata8"}, "quantity": 77, "type": "CURRENCY"}], "source": "SELL_BACK", "transactionId": "8vjBVRyI"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op FulfillRewardsV2 \
     --namespace $AB_NAMESPACE \
-    --userId 'oBpuhA58' \
+    --userId '2PARENMT' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 502 'FulfillRewardsV2' test.out
@@ -5398,37 +5398,37 @@ eval_tap 0 505 'RevokeItems # SKIP deprecated' test.out
 
 #- 506 V2PublicFulfillAppleIAPItem
 # body param: body
-echo '{"transactionId": "NIdT21W8"}' > $TEMP_JSON_INPUT
+echo '{"transactionId": "4URr8mMW"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op V2PublicFulfillAppleIAPItem \
     --namespace $AB_NAMESPACE \
-    --userId 'Os2b0zdJ' \
+    --userId 'WFEa1SEM' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 506 'V2PublicFulfillAppleIAPItem' test.out
 
 #- 507 BulkFulfillItemsV3
 # body param: body
-echo '[{"items": [{"duration": 41, "endDate": "1976-05-05T00:00:00Z", "entitlementCollectionId": "TvWcBZCh", "entitlementOrigin": "System", "itemId": "1t8AT5d5", "itemSku": "iDWgCveS", "language": "AtTOJEfD", "metadata": {"0Nl5m73M": {}, "iY0i6OUG": {}, "SP6fiJNu": {}}, "orderNo": "xrGApOmx", "origin": "Twitch", "quantity": 97, "region": "ukGFzoUv", "source": "PURCHASE", "startDate": "1975-04-17T00:00:00Z", "storeId": "zu6SidtU"}, {"duration": 40, "endDate": "1987-01-30T00:00:00Z", "entitlementCollectionId": "leVlMUvq", "entitlementOrigin": "Epic", "itemId": "q9apiWpy", "itemSku": "VQFyRfj0", "language": "GjKnq5M4", "metadata": {"yDRRnNsP": {}, "8ysGtRkx": {}, "YAVbgiBS": {}}, "orderNo": "DnCp7Eee", "origin": "Other", "quantity": 2, "region": "CZRLs4Oj", "source": "CONSUME_ENTITLEMENT", "startDate": "1973-12-19T00:00:00Z", "storeId": "S518MqQs"}, {"duration": 25, "endDate": "1995-12-13T00:00:00Z", "entitlementCollectionId": "ka9jkVVP", "entitlementOrigin": "Xbox", "itemId": "3kZMVsQi", "itemSku": "A0Vd3mfE", "language": "ZouyKtE0", "metadata": {"v9ce6nok": {}, "eu2WrveU": {}, "4J6yWt8e": {}}, "orderNo": "1yTIr4bW", "origin": "IOS", "quantity": 4, "region": "mCS2SKew", "source": "REWARD", "startDate": "1987-05-11T00:00:00Z", "storeId": "opViQGpj"}], "transactionId": "7qDMOjN2"}, {"items": [{"duration": 24, "endDate": "1971-01-24T00:00:00Z", "entitlementCollectionId": "mhbarPBt", "entitlementOrigin": "Twitch", "itemId": "6lqPerOF", "itemSku": "vg3TacbZ", "language": "bvkkCLzm", "metadata": {"or4cikz4": {}, "fPgMU4my": {}, "9fsUmEZU": {}}, "orderNo": "jQTWhDNk", "origin": "IOS", "quantity": 73, "region": "950VHOSW", "source": "DLC", "startDate": "1977-02-27T00:00:00Z", "storeId": "UE5ir3QW"}, {"duration": 77, "endDate": "1995-07-27T00:00:00Z", "entitlementCollectionId": "l2HpmkK8", "entitlementOrigin": "Nintendo", "itemId": "DUaaGJCg", "itemSku": "7rbImawg", "language": "Cd9uyiDH", "metadata": {"xS5VvPMp": {}, "XLivZktZ": {}, "fwGZOqEO": {}}, "orderNo": "QmLBRdfv", "origin": "IOS", "quantity": 80, "region": "LhifyBuH", "source": "SELL_BACK", "startDate": "1978-08-17T00:00:00Z", "storeId": "GemhAweh"}, {"duration": 53, "endDate": "1986-08-11T00:00:00Z", "entitlementCollectionId": "OYrVYvg9", "entitlementOrigin": "Other", "itemId": "21KLwbNb", "itemSku": "FFfSuiF9", "language": "7Z848Ljq", "metadata": {"0tgjLiok": {}, "h4nb5bBW": {}, "hTtHyW4q": {}}, "orderNo": "0bS8x7g8", "origin": "System", "quantity": 67, "region": "QKzDftrZ", "source": "REDEEM_CODE", "startDate": "1979-10-02T00:00:00Z", "storeId": "Ih9z5oIX"}], "transactionId": "hnkaPNL7"}, {"items": [{"duration": 68, "endDate": "1971-10-12T00:00:00Z", "entitlementCollectionId": "aVIAeQmr", "entitlementOrigin": "System", "itemId": "YC71hYdF", "itemSku": "uHCB062C", "language": "ZjInbrGb", "metadata": {"DEdDFOpi": {}, "u2r0c8Zr": {}, "mDIQ6KV4": {}}, "orderNo": "xePccYxJ", "origin": "IOS", "quantity": 76, "region": "a5hOpW7N", "source": "REDEEM_CODE", "startDate": "1972-12-15T00:00:00Z", "storeId": "BW0KnlHb"}, {"duration": 65, "endDate": "1992-06-20T00:00:00Z", "entitlementCollectionId": "buKwTRWi", "entitlementOrigin": "Steam", "itemId": "kbr7qSSG", "itemSku": "h0mfriNI", "language": "MiRl66kB", "metadata": {"op0YlRHb": {}, "9YZTNELj": {}, "Psc83ovi": {}}, "orderNo": "tSlPGQX0", "origin": "System", "quantity": 71, "region": "5gcxSRIw", "source": "REDEEM_CODE", "startDate": "1975-02-11T00:00:00Z", "storeId": "nwfxfrlj"}, {"duration": 14, "endDate": "1975-05-31T00:00:00Z", "entitlementCollectionId": "Biue1eRD", "entitlementOrigin": "Other", "itemId": "ZQIfuGHr", "itemSku": "L2X2hk0u", "language": "blMRFOyd", "metadata": {"QdFZjyOC": {}, "E9d58Ysz": {}, "hwuXF5lD": {}}, "orderNo": "YbSapJYI", "origin": "Playstation", "quantity": 100, "region": "vHL7Fp5W", "source": "OTHER", "startDate": "1995-05-22T00:00:00Z", "storeId": "nCfVxpqb"}], "transactionId": "wyNZjH5X"}]' > $TEMP_JSON_INPUT
+echo '[{"items": [{"duration": 43, "endDate": "1987-10-30T00:00:00Z", "entitlementCollectionId": "NP8uANSa", "entitlementOrigin": "Playstation", "itemId": "vKnFyWFS", "itemSku": "i8UwAKTK", "language": "hJgkte4z", "metadata": {"RGi2fn5y": {}, "y9jkVwtL": {}, "BKDv4gZh": {}}, "orderNo": "2007r0A7", "origin": "Xbox", "quantity": 71, "region": "l0PMvqBq", "source": "PROMOTION", "startDate": "1990-01-24T00:00:00Z", "storeId": "9eGsVuNo"}, {"duration": 81, "endDate": "1987-12-18T00:00:00Z", "entitlementCollectionId": "LDhHvlTY", "entitlementOrigin": "Xbox", "itemId": "Xhd0icmJ", "itemSku": "uVgFJiDy", "language": "eVadSf8J", "metadata": {"w0gEv9xg": {}, "bCTWdm9r": {}, "gwWSJ4sf": {}}, "orderNo": "SZ3iDdV8", "origin": "Playstation", "quantity": 48, "region": "0zlDRNgX", "source": "DLC", "startDate": "1991-07-11T00:00:00Z", "storeId": "XQMPIOHe"}, {"duration": 60, "endDate": "1987-08-12T00:00:00Z", "entitlementCollectionId": "xAu86Npn", "entitlementOrigin": "Twitch", "itemId": "A5aWDrF7", "itemSku": "MTdFPYmi", "language": "GAyI2Jkw", "metadata": {"DHwlwSk6": {}, "TBXisAnu": {}, "W1GddDX8": {}}, "orderNo": "pTgKms42", "origin": "IOS", "quantity": 62, "region": "tjgs5DvR", "source": "PROMOTION", "startDate": "1991-02-22T00:00:00Z", "storeId": "6GCt6F2o"}], "transactionId": "tlJSfrBG"}, {"items": [{"duration": 6, "endDate": "1971-03-19T00:00:00Z", "entitlementCollectionId": "dZKHy3Zg", "entitlementOrigin": "Other", "itemId": "uUn4UZ2M", "itemSku": "uEIzaZuM", "language": "E31S2d62", "metadata": {"cdQzLroe": {}, "Z5bXE5DN": {}, "sgjKMxh7": {}}, "orderNo": "ZtrCSmtJ", "origin": "Xbox", "quantity": 30, "region": "AhMVSwQN", "source": "OTHER", "startDate": "1985-09-13T00:00:00Z", "storeId": "0MnQASQr"}, {"duration": 48, "endDate": "1985-02-05T00:00:00Z", "entitlementCollectionId": "QjEIA9jQ", "entitlementOrigin": "Playstation", "itemId": "NtTMLfaT", "itemSku": "arvd7tTR", "language": "gopYPPg8", "metadata": {"8po4Iyny": {}, "XV40ZgVk": {}, "QYUSOlzx": {}}, "orderNo": "latFykiw", "origin": "Other", "quantity": 59, "region": "Mx522AdQ", "source": "PAYMENT", "startDate": "1992-05-21T00:00:00Z", "storeId": "ZJjwp4es"}, {"duration": 76, "endDate": "1989-10-15T00:00:00Z", "entitlementCollectionId": "c6qZOCnV", "entitlementOrigin": "Nintendo", "itemId": "yaOjUwlq", "itemSku": "iJ027qOe", "language": "Lani4JHQ", "metadata": {"8Z41a4M4": {}, "ewmRoFtQ": {}, "B1AVySzU": {}}, "orderNo": "fPl78fG0", "origin": "Xbox", "quantity": 73, "region": "jKGSM2ZE", "source": "PROMOTION", "startDate": "1998-03-08T00:00:00Z", "storeId": "Z9NrbMwN"}], "transactionId": "STbA8UOf"}, {"items": [{"duration": 37, "endDate": "1986-11-28T00:00:00Z", "entitlementCollectionId": "eHi1hi76", "entitlementOrigin": "System", "itemId": "rpkYiemZ", "itemSku": "p7s6nrBF", "language": "PBUDQgAj", "metadata": {"ReQv62ho": {}, "uVaNKrmj": {}, "QQUtVRUs": {}}, "orderNo": "ammGnDUb", "origin": "System", "quantity": 43, "region": "oAv9gKNc", "source": "PURCHASE", "startDate": "1978-11-29T00:00:00Z", "storeId": "7rqNvHHL"}, {"duration": 40, "endDate": "1983-05-04T00:00:00Z", "entitlementCollectionId": "lwaCblna", "entitlementOrigin": "Epic", "itemId": "f4s9ttBU", "itemSku": "z9LqzAXO", "language": "zmfwm88y", "metadata": {"glVEiDT9": {}, "v5F8VlMq": {}, "cdFRmFkb": {}}, "orderNo": "KjVVrKjt", "origin": "Xbox", "quantity": 10, "region": "LbTWCBc2", "source": "ACHIEVEMENT", "startDate": "1974-07-16T00:00:00Z", "storeId": "rW0dcSIo"}, {"duration": 34, "endDate": "1994-08-23T00:00:00Z", "entitlementCollectionId": "3anbRItq", "entitlementOrigin": "System", "itemId": "EPy4Rixw", "itemSku": "NixmxOhP", "language": "o1u3SuaC", "metadata": {"RjzYBhVK": {}, "vwAftfh2": {}, "NZjQ982E": {}}, "orderNo": "NW2QHQwX", "origin": "Steam", "quantity": 30, "region": "IikwhNxq", "source": "ORDER_REVOCATION", "startDate": "1984-05-08T00:00:00Z", "storeId": "5qXaU6U8"}], "transactionId": "vVFyMa7Q"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op BulkFulfillItemsV3 \
     --namespace $AB_NAMESPACE \
-    --userId '3TBwgkTU' \
+    --userId 'x6wpKU4G' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 507 'BulkFulfillItemsV3' test.out
 
 #- 508 FulfillItemsV3
 # body param: body
-echo '{"items": [{"duration": 67, "endDate": "1989-01-12T00:00:00Z", "entitlementCollectionId": "H6VOG9Po", "entitlementOrigin": "Oculus", "itemId": "xwfrgDoo", "itemSku": "nkYXOFo6", "language": "F3i60IGN", "metadata": {"aFThwmRz": {}, "l2F6sjaJ": {}, "T1kxsoZw": {}}, "orderNo": "OS1v733G", "origin": "Epic", "quantity": 73, "region": "YfRnfnOj", "source": "SELL_BACK", "startDate": "1990-09-18T00:00:00Z", "storeId": "UGlkptjz"}, {"duration": 48, "endDate": "1999-10-20T00:00:00Z", "entitlementCollectionId": "EdxudyIL", "entitlementOrigin": "System", "itemId": "l7Y383Nb", "itemSku": "wtW0H8jd", "language": "EdbcoK3g", "metadata": {"k8HKD9xE": {}, "W3cLyOn6": {}, "otdzcdep": {}}, "orderNo": "zuae8rYd", "origin": "Nintendo", "quantity": 86, "region": "O4ZJlIZc", "source": "GIFT", "startDate": "1997-06-01T00:00:00Z", "storeId": "dLNzdoJO"}, {"duration": 20, "endDate": "1992-02-02T00:00:00Z", "entitlementCollectionId": "QacqKgzQ", "entitlementOrigin": "Oculus", "itemId": "CrDtxflg", "itemSku": "w3CRiuIy", "language": "TFEv1kIx", "metadata": {"ageIZFAR": {}, "sph4Bv42": {}, "ese6cuDN": {}}, "orderNo": "cHdjKNnp", "origin": "Oculus", "quantity": 40, "region": "kJbW4GjE", "source": "IAP", "startDate": "1973-02-20T00:00:00Z", "storeId": "Z4AtZx8m"}]}' > $TEMP_JSON_INPUT
+echo '{"items": [{"duration": 58, "endDate": "1992-02-15T00:00:00Z", "entitlementCollectionId": "2jJKJaWj", "entitlementOrigin": "Xbox", "itemId": "Vk2eGXzd", "itemSku": "b5oFqEFc", "language": "2TCPYTE0", "metadata": {"SyN55yrc": {}, "K1gHoJ55": {}, "kDNEOHD7": {}}, "orderNo": "QjUD7U01", "origin": "GooglePlay", "quantity": 73, "region": "SL6Mqnvy", "source": "PURCHASE", "startDate": "1980-04-26T00:00:00Z", "storeId": "rMH56AbI"}, {"duration": 72, "endDate": "1978-04-11T00:00:00Z", "entitlementCollectionId": "6lvXFHsA", "entitlementOrigin": "Oculus", "itemId": "rBECxjVk", "itemSku": "BXyTfcwJ", "language": "oJBKrVAg", "metadata": {"bOyXemr8": {}, "MkBKgjSM": {}, "ItrrXpK2": {}}, "orderNo": "kvxPF7IQ", "origin": "IOS", "quantity": 77, "region": "Umy7AipX", "source": "CONSUME_ENTITLEMENT", "startDate": "1972-06-13T00:00:00Z", "storeId": "vAzJ8frJ"}, {"duration": 100, "endDate": "1988-07-07T00:00:00Z", "entitlementCollectionId": "Veb4valx", "entitlementOrigin": "Oculus", "itemId": "w850DFTX", "itemSku": "jWWAQLvx", "language": "lA0tY7Sl", "metadata": {"xFK3RjMk": {}, "2HrrFCo5": {}, "sNAoDjBX": {}}, "orderNo": "UbzBdz4m", "origin": "Oculus", "quantity": 21, "region": "g4l2Uoc2", "source": "PAYMENT", "startDate": "1977-12-04T00:00:00Z", "storeId": "Gjzko3Qf"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn platform \
     --op FulfillItemsV3 \
     --namespace $AB_NAMESPACE \
-    --transactionId 'EEAfKfg8' \
-    --userId 't2Ua1JRr' \
+    --transactionId 'kqY5BjFJ' \
+    --userId 'WwM3PnUs' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 508 'FulfillItemsV3' test.out
@@ -5438,8 +5438,8 @@ $CLI_EXE \
     --sn platform \
     --op RetryFulfillItemsV3 \
     --namespace $AB_NAMESPACE \
-    --transactionId 'Deorbl3f' \
-    --userId 'mK4F29PM' \
+    --transactionId '2NMvVm2M' \
+    --userId 'oQPnfFXN' \
     > test.out 2>&1
 eval_tap $? 509 'RetryFulfillItemsV3' test.out
 
@@ -5448,8 +5448,8 @@ $CLI_EXE \
     --sn platform \
     --op RevokeItemsV3 \
     --namespace $AB_NAMESPACE \
-    --transactionId 'fcE7Kwf9' \
-    --userId 'KpLTDHZt' \
+    --transactionId 'z4QRXuq8' \
+    --userId 'HPNHwEwk' \
     > test.out 2>&1
 eval_tap $? 510 'RevokeItemsV3' test.out
 

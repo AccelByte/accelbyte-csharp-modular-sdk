@@ -187,6 +187,8 @@ namespace AccelByte.Sdk.Api.Ams.Operation
 
             public ResponseErrorResponse? Error404 { get; set; } = null;
 
+            public ResponseErrorResponse? Error409 { get; set; } = null;
+
             public ResponseErrorResponse? Error500 { get; set; } = null;
 
 
@@ -258,6 +260,12 @@ namespace AccelByte.Sdk.Api.Ams.Operation
                 response.Payload = payload.ReadToString();
                 response.Error404 = JsonSerializer.Deserialize<ResponseErrorResponse>(response.Payload, ResponseJsonOptions);
                 response.Error = response.Error404!.TranslateToApiError();
+            }
+            else if (code == (HttpStatusCode)409)
+            {
+                response.Payload = payload.ReadToString();
+                response.Error409 = JsonSerializer.Deserialize<ResponseErrorResponse>(response.Payload, ResponseJsonOptions);
+                response.Error = response.Error409!.TranslateToApiError();
             }
             else if (code == (HttpStatusCode)500)
             {

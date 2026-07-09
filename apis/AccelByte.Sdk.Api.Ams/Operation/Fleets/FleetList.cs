@@ -37,6 +37,8 @@ namespace AccelByte.Sdk.Api.Ams.Operation
 
             long? Count { get; }
 
+            bool? IncludeInactiveRegions { get; }
+
             string? Name { get; }
 
             long? Offset { get; }
@@ -61,6 +63,8 @@ namespace AccelByte.Sdk.Api.Ams.Operation
             public bool? Active { get; set; }
 
             public long? Count { get; set; }
+
+            public bool? IncludeInactiveRegions { get; set; }
 
             public string? Name { get; set; }
 
@@ -93,6 +97,12 @@ namespace AccelByte.Sdk.Api.Ams.Operation
             public TImpl SetCount(long _count)
             {
                 Count = _count;
+                return (TImpl)this;
+            }
+
+            public TImpl SetIncludeInactiveRegions(bool _includeInactiveRegions)
+            {
+                IncludeInactiveRegions = _includeInactiveRegions;
                 return (TImpl)this;
             }
 
@@ -211,6 +221,7 @@ namespace AccelByte.Sdk.Api.Ams.Operation
 
             if (builder.Active != null) QueryParams["active"] = Convert.ToString(builder.Active)!;
             if (builder.Count != null) QueryParams["count"] = Convert.ToString(builder.Count)!;
+            if (builder.IncludeInactiveRegions != null) QueryParams["includeInactiveRegions"] = Convert.ToString(builder.IncludeInactiveRegions)!;
             if (builder.Name is not null) QueryParams["name"] = builder.Name;
             if (builder.Offset != null) QueryParams["offset"] = Convert.ToString(builder.Offset)!;
             if (builder.Region is not null) QueryParams["region"] = builder.Region;
@@ -242,6 +253,7 @@ namespace AccelByte.Sdk.Api.Ams.Operation
             string namespace_,
             bool? active,
             long? count,
+            bool? includeInactiveRegions,
             string? name,
             long? offset,
             string? region,
@@ -253,6 +265,7 @@ namespace AccelByte.Sdk.Api.Ams.Operation
 
             if (active != null) QueryParams["active"] = Convert.ToString(active)!;
             if (count != null) QueryParams["count"] = Convert.ToString(count)!;
+            if (includeInactiveRegions != null) QueryParams["includeInactiveRegions"] = Convert.ToString(includeInactiveRegions)!;
             if (name is not null) QueryParams["name"] = name;
             if (offset != null) QueryParams["offset"] = Convert.ToString(offset)!;
             if (region is not null) QueryParams["region"] = region;

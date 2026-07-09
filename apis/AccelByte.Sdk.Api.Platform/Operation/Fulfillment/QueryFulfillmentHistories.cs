@@ -42,8 +42,6 @@ namespace AccelByte.Sdk.Api.Platform.Operation
 
             QueryFulfillmentHistoriesStatus? Status { get; }
 
-            string? UserId { get; }
-
 
 
 
@@ -60,8 +58,6 @@ namespace AccelByte.Sdk.Api.Platform.Operation
             public int? Offset { get; set; }
 
             public QueryFulfillmentHistoriesStatus? Status { get; set; }
-
-            public string? UserId { get; set; }
 
 
 
@@ -93,22 +89,18 @@ namespace AccelByte.Sdk.Api.Platform.Operation
                 return (TImpl)this;
             }
 
-            public TImpl SetUserId(string _userId)
-            {
-                UserId = _userId;
-                return (TImpl)this;
-            }
-
 
 
 
 
             public QueryFulfillmentHistories Build(
-                string namespace_
+                string namespace_,
+                string userId
             )
             {
                 QueryFulfillmentHistories op = new QueryFulfillmentHistories(this,
-                    namespace_
+                    namespace_,
+                    userId
                 );
 
                 op.SetBaseFields<TImpl>(this);
@@ -116,11 +108,13 @@ namespace AccelByte.Sdk.Api.Platform.Operation
             }
 
             protected QueryFulfillmentHistories.Response InternalExecute(
-                string namespace_
+                string namespace_,
+                string userId
             )
             {
                 QueryFulfillmentHistories op = Build(
-                    namespace_
+                    namespace_,
+                    userId
                 );
 
                 if (_Sdk == null)
@@ -133,11 +127,13 @@ namespace AccelByte.Sdk.Api.Platform.Operation
                     response.Payload);
             }
             protected async Task<QueryFulfillmentHistories.Response> InternalExecuteAsync(
-                string namespace_
+                string namespace_,
+                string userId
             )
             {
                 QueryFulfillmentHistories op = Build(
-                    namespace_
+                    namespace_,
+                    userId
                 );
 
                 if (_Sdk == null)
@@ -158,26 +154,31 @@ namespace AccelByte.Sdk.Api.Platform.Operation
             public QueryFulfillmentHistoriesBuilder(IAccelByteSdk sdk) : base(sdk) { }
 
             public QueryFulfillmentHistories.Response Execute(
-                string namespace_
+                string namespace_,
+                string userId
             )
             {
                 return InternalExecute(
-                    namespace_
+                    namespace_,
+                    userId
                 );
             }
             public async Task<QueryFulfillmentHistories.Response> ExecuteAsync(
-                string namespace_
+                string namespace_,
+                string userId
             )
             {
                 return await InternalExecuteAsync(
-                    namespace_
+                    namespace_,
+                    userId
                 );
             }
         }
 
 
         public QueryFulfillmentHistories(IQueryFulfillmentHistoriesBuilder builder,
-            string namespace_
+            string namespace_,
+            string userId
         )
         {
             PathParams["namespace"] = namespace_;
@@ -185,7 +186,7 @@ namespace AccelByte.Sdk.Api.Platform.Operation
             if (builder.Limit != null) QueryParams["limit"] = Convert.ToString(builder.Limit)!;
             if (builder.Offset != null) QueryParams["offset"] = Convert.ToString(builder.Offset)!;
             if (builder.Status is not null) QueryParams["status"] = builder.Status.Value;
-            if (builder.UserId is not null) QueryParams["userId"] = builder.UserId;
+            if (userId is not null) QueryParams["userId"] = userId;
 
 
 
@@ -211,7 +212,7 @@ namespace AccelByte.Sdk.Api.Platform.Operation
             int? limit,
             int? offset,
             QueryFulfillmentHistoriesStatus? status,
-            string? userId
+            string userId
         )
         {
             PathParams["namespace"] = namespace_;

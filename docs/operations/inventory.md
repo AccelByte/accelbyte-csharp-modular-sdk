@@ -174,6 +174,7 @@
 | `apimodels.CreateTagResp` | [ApimodelsCreateTagResp](../../apis/AccelByte.Sdk.Api.Inventory/Model/ApimodelsCreateTagResp.cs) |
 | `apimodels.DeleteInventoryReq` | [ApimodelsDeleteInventoryReq](../../apis/AccelByte.Sdk.Api.Inventory/Model/ApimodelsDeleteInventoryReq.cs) |
 | `apimodels.ErrorResponse` | [ApimodelsErrorResponse](../../apis/AccelByte.Sdk.Api.Inventory/Model/ApimodelsErrorResponse.cs) |
+| `apimodels.IntegrationConfigurationReq` | [ApimodelsIntegrationConfigurationReq](../../apis/AccelByte.Sdk.Api.Inventory/Model/ApimodelsIntegrationConfigurationReq.cs) |
 | `apimodels.IntegrationConfigurationResp` | [ApimodelsIntegrationConfigurationResp](../../apis/AccelByte.Sdk.Api.Inventory/Model/ApimodelsIntegrationConfigurationResp.cs) |
 | `apimodels.InventoryConfig` | [ApimodelsInventoryConfig](../../apis/AccelByte.Sdk.Api.Inventory/Model/ApimodelsInventoryConfig.cs) |
 | `apimodels.InventoryConfigurationReq` | [ApimodelsInventoryConfigurationReq](../../apis/AccelByte.Sdk.Api.Inventory/Model/ApimodelsInventoryConfigurationReq.cs) |

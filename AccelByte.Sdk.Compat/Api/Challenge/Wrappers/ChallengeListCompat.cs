@@ -27,11 +27,11 @@ namespace AccelByte.Sdk.Api.Challenge.Wrapper
 
         #region Compat Operation Builders
 
-        public class GetChallengesBuilderCompat : GetChallenges.GetChallengesAbstractBuilder<GetChallengesBuilderCompat>
+        public class PublicGetChallengesBuilderCompat : PublicGetChallenges.PublicGetChallengesAbstractBuilder<PublicGetChallengesBuilderCompat>
         {
-            internal GetChallengesBuilderCompat() : base() { }
+            internal PublicGetChallengesBuilderCompat() : base() { }
 
-            internal GetChallengesBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+            internal PublicGetChallengesBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
             public AccelByte.Sdk.Api.Challenge.Model.ModelListChallengeResponse? Execute(
                 string namespace_
@@ -89,11 +89,11 @@ namespace AccelByte.Sdk.Api.Challenge.Wrapper
         #endregion
 
         #region Operation Builders
-        public GetChallengesBuilderCompat GetChallengesOp
+        public PublicGetChallengesBuilderCompat PublicGetChallengesOp
         {
             get
             {
-                var opBuilder = new GetChallengesBuilderCompat(_sdk);
+                var opBuilder = new PublicGetChallengesBuilderCompat(_sdk);
                 return opBuilder;
             }
         }

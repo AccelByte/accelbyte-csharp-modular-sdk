@@ -34,21 +34,25 @@ namespace AccelByte.Sdk.Api.Platform.Wrapper
             internal QueryFulfillmentHistoriesBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
             public AccelByte.Sdk.Api.Platform.Model.FulfillmentHistoryPagingSlicedResult? Execute(
-                string namespace_
+                string namespace_,
+                string userId
             )
             {
                 var response = InternalExecute(
-                    namespace_
+                    namespace_,
+                    userId
                 );
                 response.ThrowHttpExceptionIfError();
                 return response.Data;
             }
             public async Task<AccelByte.Sdk.Api.Platform.Model.FulfillmentHistoryPagingSlicedResult?> ExecuteAsync(
-                string namespace_
+                string namespace_,
+                string userId
             )
             {
                 var response = await InternalExecuteAsync(
-                    namespace_
+                    namespace_,
+                    userId
                 );
                 response.ThrowHttpExceptionIfError();
                 return response.Data;

@@ -56,14 +56,14 @@ $CLI_EXE \
     --sn group \
     --op ListGroupConfigurationAdminV1 \
     --namespace $AB_NAMESPACE \
-    --limit '17' \
-    --offset '21' \
+    --limit '81' \
+    --offset '69' \
     > test.out 2>&1
 eval_tap $? 2 'ListGroupConfigurationAdminV1' test.out
 
 #- 3 CreateGroupConfigurationAdminV1
 # body param: body
-echo '{"allowMultiple": true, "configurationCode": "Fn58jVce", "description": "GZPqRHvd", "globalRules": [{"allowedAction": "createGroup", "ruleDetail": [{"ruleAttribute": "7PrAvgbP", "ruleCriteria": "EQUAL", "ruleValue": 0.5379147021884392}, {"ruleAttribute": "HWKfXcJR", "ruleCriteria": "MAXIMUM", "ruleValue": 0.44235379364313654}, {"ruleAttribute": "9XHCuW7H", "ruleCriteria": "MAXIMUM", "ruleValue": 0.6543650886332499}]}, {"allowedAction": "createGroup", "ruleDetail": [{"ruleAttribute": "o1n95dP3", "ruleCriteria": "EQUAL", "ruleValue": 0.08786138636815866}, {"ruleAttribute": "TqDXm11v", "ruleCriteria": "MINIMUM", "ruleValue": 0.8314249321421046}, {"ruleAttribute": "u0mIWsWd", "ruleCriteria": "MINIMUM", "ruleValue": 0.6256194289159615}]}, {"allowedAction": "joinGroup", "ruleDetail": [{"ruleAttribute": "t7AuRxcZ", "ruleCriteria": "MINIMUM", "ruleValue": 0.8553890687656007}, {"ruleAttribute": "TZdwebRI", "ruleCriteria": "EQUAL", "ruleValue": 0.7196669158880515}, {"ruleAttribute": "gHrw9Tgz", "ruleCriteria": "EQUAL", "ruleValue": 0.42627784319788}]}], "groupAdminRoleId": "GEGm0qNV", "groupMaxMember": 93, "groupMemberRoleId": "W3CkjvjR", "name": "6Jja4nVo"}' > $TEMP_JSON_INPUT
+echo '{"allowMultiple": true, "configurationCode": "jONvfPKG", "description": "gkayNVfN", "globalRules": [{"allowedAction": "joinGroup", "ruleDetail": [{"ruleAttribute": "um7GDTTP", "ruleCriteria": "MINIMUM", "ruleValue": 0.0013821156302115112}, {"ruleAttribute": "iUMJESB2", "ruleCriteria": "EQUAL", "ruleValue": 0.03390318303389028}, {"ruleAttribute": "ZOk5C9u1", "ruleCriteria": "MAXIMUM", "ruleValue": 0.46119468832541044}]}, {"allowedAction": "createGroup", "ruleDetail": [{"ruleAttribute": "m3Lj4LeJ", "ruleCriteria": "MINIMUM", "ruleValue": 0.46452623900991974}, {"ruleAttribute": "nAuctGJi", "ruleCriteria": "MINIMUM", "ruleValue": 0.2663146024566392}, {"ruleAttribute": "K95USFzE", "ruleCriteria": "MAXIMUM", "ruleValue": 0.11282669173581461}]}, {"allowedAction": "joinGroup", "ruleDetail": [{"ruleAttribute": "aJf7F3FY", "ruleCriteria": "MINIMUM", "ruleValue": 0.29066517671715697}, {"ruleAttribute": "nj7i5N35", "ruleCriteria": "EQUAL", "ruleValue": 0.6910448729970805}, {"ruleAttribute": "nDaz42Kg", "ruleCriteria": "EQUAL", "ruleValue": 0.4659082570398321}]}], "groupAdminRoleId": "ooEgLqDW", "groupMaxMember": 25, "groupMemberRoleId": "WNiEFom4", "name": "Nl4HcZGN"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op CreateGroupConfigurationAdminV1 \
@@ -84,7 +84,7 @@ eval_tap $? 4 'InitiateGroupConfigurationAdminV1' test.out
 $CLI_EXE \
     --sn group \
     --op GetGroupConfigurationAdminV1 \
-    --configurationCode '8q0JEYz3' \
+    --configurationCode 'CT5LbfxT' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 5 'GetGroupConfigurationAdminV1' test.out
@@ -93,18 +93,18 @@ eval_tap $? 5 'GetGroupConfigurationAdminV1' test.out
 $CLI_EXE \
     --sn group \
     --op DeleteGroupConfigurationV1 \
-    --configurationCode 'Fg7oJFLN' \
+    --configurationCode '6KJGGAaa' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 6 'DeleteGroupConfigurationV1' test.out
 
 #- 7 UpdateGroupConfigurationAdminV1
 # body param: body
-echo '{"description": "P70VLfqM", "groupMaxMember": 96, "name": "A4W158OJ"}' > $TEMP_JSON_INPUT
+echo '{"description": "8R6MGi3c", "groupMaxMember": 86, "name": "wrtAYsoa"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op UpdateGroupConfigurationAdminV1 \
-    --configurationCode 'mLriLICR' \
+    --configurationCode 'fPGtq4Zx' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -112,12 +112,12 @@ eval_tap $? 7 'UpdateGroupConfigurationAdminV1' test.out
 
 #- 8 UpdateGroupConfigurationGlobalRuleAdminV1
 # body param: body
-echo '{"ruleDetail": [{"ruleAttribute": "F6xXyzNi", "ruleCriteria": "EQUAL", "ruleValue": 0.7327212031514635}, {"ruleAttribute": "YHQMm9S6", "ruleCriteria": "MAXIMUM", "ruleValue": 0.9457614579291554}, {"ruleAttribute": "QOEc8lH9", "ruleCriteria": "MINIMUM", "ruleValue": 0.3925683873160698}]}' > $TEMP_JSON_INPUT
+echo '{"ruleDetail": [{"ruleAttribute": "LRD0Xfmo", "ruleCriteria": "EQUAL", "ruleValue": 0.0028265250517094387}, {"ruleAttribute": "bzs6JGFF", "ruleCriteria": "EQUAL", "ruleValue": 0.9127240206965765}, {"ruleAttribute": "nd2CTINK", "ruleCriteria": "EQUAL", "ruleValue": 0.5534330605367247}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op UpdateGroupConfigurationGlobalRuleAdminV1 \
-    --allowedAction '1hLUcXeb' \
-    --configurationCode 'FvyNF3rU' \
+    --allowedAction 'jySRJ85Z' \
+    --configurationCode '0gXuEzJ8' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -127,8 +127,8 @@ eval_tap $? 8 'UpdateGroupConfigurationGlobalRuleAdminV1' test.out
 $CLI_EXE \
     --sn group \
     --op DeleteGroupConfigurationGlobalRuleAdminV1 \
-    --allowedAction 'RC0U2U9j' \
-    --configurationCode 'yzo65pM8' \
+    --allowedAction 'mShKRMBQ' \
+    --configurationCode '0Y8e2Uxe' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 9 'DeleteGroupConfigurationGlobalRuleAdminV1' test.out
@@ -138,11 +138,11 @@ $CLI_EXE \
     --sn group \
     --op GetGroupListAdminV1 \
     --namespace $AB_NAMESPACE \
-    --configurationCode 'OwutbLNH' \
-    --groupName 'VHWj6TFR' \
-    --groupRegion 'KBWEpBFP' \
-    --limit '86' \
-    --offset '87' \
+    --configurationCode 'DIDYfsHk' \
+    --groupName 'NJ9jw94m' \
+    --groupRegion 'FVtFQPtn' \
+    --limit '26' \
+    --offset '21' \
     > test.out 2>&1
 eval_tap $? 10 'GetGroupListAdminV1' test.out
 
@@ -150,7 +150,7 @@ eval_tap $? 10 'GetGroupListAdminV1' test.out
 $CLI_EXE \
     --sn group \
     --op GetSingleGroupAdminV1 \
-    --groupId '90u81sbF' \
+    --groupId 'G7UUh13l' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 11 'GetSingleGroupAdminV1' test.out
@@ -159,7 +159,7 @@ eval_tap $? 11 'GetSingleGroupAdminV1' test.out
 $CLI_EXE \
     --sn group \
     --op DeleteGroupAdminV1 \
-    --groupId 'v7QE3BDb' \
+    --groupId 'MwnUlpPs' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 12 'DeleteGroupAdminV1' test.out
@@ -168,11 +168,11 @@ eval_tap $? 12 'DeleteGroupAdminV1' test.out
 $CLI_EXE \
     --sn group \
     --op GetGroupMembersListAdminV1 \
-    --groupId 'w0ilr2Jx' \
+    --groupId 'N8DI1s0a' \
     --namespace $AB_NAMESPACE \
-    --limit '47' \
-    --offset '41' \
-    --order '8USVxoVd' \
+    --limit '41' \
+    --offset '77' \
+    --order 'gi7gkCKa' \
     > test.out 2>&1
 eval_tap $? 13 'GetGroupMembersListAdminV1' test.out
 
@@ -181,14 +181,14 @@ $CLI_EXE \
     --sn group \
     --op GetMemberRolesListAdminV1 \
     --namespace $AB_NAMESPACE \
-    --limit '95' \
-    --offset '3' \
+    --limit '1' \
+    --offset '58' \
     > test.out 2>&1
 eval_tap $? 14 'GetMemberRolesListAdminV1' test.out
 
 #- 15 CreateMemberRoleAdminV1
 # body param: body
-echo '{"memberRoleName": "CLtYks6q", "memberRolePermissions": [{"action": 59, "resourceName": "2a4xaxkU"}, {"action": 76, "resourceName": "C2IjJz5s"}, {"action": 3, "resourceName": "wngnhoyX"}]}' > $TEMP_JSON_INPUT
+echo '{"memberRoleName": "Glx2PKI5", "memberRolePermissions": [{"action": 70, "resourceName": "s4Ynqhb0"}, {"action": 9, "resourceName": "85ALMlUi"}, {"action": 46, "resourceName": "XfzfEU3W"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op CreateMemberRoleAdminV1 \
@@ -201,7 +201,7 @@ eval_tap $? 15 'CreateMemberRoleAdminV1' test.out
 $CLI_EXE \
     --sn group \
     --op GetSingleMemberRoleAdminV1 \
-    --memberRoleId 'OVX1Itte' \
+    --memberRoleId 'oJmhJSGh' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 16 'GetSingleMemberRoleAdminV1' test.out
@@ -210,18 +210,18 @@ eval_tap $? 16 'GetSingleMemberRoleAdminV1' test.out
 $CLI_EXE \
     --sn group \
     --op DeleteMemberRoleAdminV1 \
-    --memberRoleId 'qW1kX1hf' \
+    --memberRoleId 'MU6YSdfu' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 17 'DeleteMemberRoleAdminV1' test.out
 
 #- 18 UpdateMemberRoleAdminV1
 # body param: body
-echo '{"memberRoleName": "oQp2nkgW"}' > $TEMP_JSON_INPUT
+echo '{"memberRoleName": "rQCljIq4"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op UpdateMemberRoleAdminV1 \
-    --memberRoleId 'foljjblm' \
+    --memberRoleId 'SC4s8yxx' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -229,11 +229,11 @@ eval_tap $? 18 'UpdateMemberRoleAdminV1' test.out
 
 #- 19 UpdateMemberRolePermissionAdminV1
 # body param: body
-echo '{"memberRolePermissions": [{"action": 100, "resourceName": "QRtwrmw6"}, {"action": 24, "resourceName": "Uj7qvSdD"}, {"action": 8, "resourceName": "GoedQDf0"}]}' > $TEMP_JSON_INPUT
+echo '{"memberRolePermissions": [{"action": 57, "resourceName": "Htaxscr3"}, {"action": 24, "resourceName": "1NFjSouy"}, {"action": 71, "resourceName": "kJUuxdaJ"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op UpdateMemberRolePermissionAdminV1 \
-    --memberRoleId '3IJ89geQ' \
+    --memberRoleId 'Zjntwc8A' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -244,16 +244,16 @@ $CLI_EXE \
     --sn group \
     --op GetGroupListPublicV1 \
     --namespace $AB_NAMESPACE \
-    --groupName 'IAPa0CPw' \
-    --groupRegion 'kffNzDFR' \
-    --limit '48' \
-    --offset '83' \
+    --groupName 'vZPrqCdk' \
+    --groupRegion 'XxzMOoLp' \
+    --limit '17' \
+    --offset '41' \
     > test.out 2>&1
 eval_tap $? 20 'GetGroupListPublicV1' test.out
 
 #- 21 CreateNewGroupPublicV1
 # body param: body
-echo '{"configurationCode": "Vtyw4ODi", "customAttributes": {"xjGvxqg4": {}, "vPDx37dW": {}, "XA6milRe": {}}, "groupDescription": "HVRjKkbo", "groupIcon": "lwaZvCIB", "groupMaxMember": 25, "groupName": "Aqk9XolL", "groupRegion": "8npqLgQQ", "groupRules": {"groupCustomRule": {}, "groupPredefinedRules": [{"allowedAction": "createGroup", "ruleDetail": [{"ruleAttribute": "imnthifU", "ruleCriteria": "MINIMUM", "ruleValue": 0.5290152467010761}, {"ruleAttribute": "PK3hkhkN", "ruleCriteria": "EQUAL", "ruleValue": 0.1926900050698882}, {"ruleAttribute": "pwqcF4lD", "ruleCriteria": "EQUAL", "ruleValue": 0.24812406131719844}]}, {"allowedAction": "joinGroup", "ruleDetail": [{"ruleAttribute": "Rqhos2rF", "ruleCriteria": "EQUAL", "ruleValue": 0.5031685640955588}, {"ruleAttribute": "NGAfctxQ", "ruleCriteria": "MAXIMUM", "ruleValue": 0.2335891001540218}, {"ruleAttribute": "sAiKgTGw", "ruleCriteria": "MAXIMUM", "ruleValue": 0.7662785703376176}]}, {"allowedAction": "joinGroup", "ruleDetail": [{"ruleAttribute": "PPx8vCWR", "ruleCriteria": "MINIMUM", "ruleValue": 0.6888090871204018}, {"ruleAttribute": "s2KQvdJN", "ruleCriteria": "MINIMUM", "ruleValue": 0.6010249151823585}, {"ruleAttribute": "C0NLxxAM", "ruleCriteria": "MAXIMUM", "ruleValue": 0.4973556595991325}]}]}, "groupType": "PRIVATE"}' > $TEMP_JSON_INPUT
+echo '{"configurationCode": "rr2Maayt", "customAttributes": {"0rsfp2X9": {}, "uDvVM7U0": {}, "ZRULgR4N": {}}, "groupDescription": "pVenQZcR", "groupIcon": "Gf2uRucF", "groupMaxMember": 82, "groupName": "R2g34Fsg", "groupRegion": "ygFgWo9F", "groupRules": {"groupCustomRule": {}, "groupPredefinedRules": [{"allowedAction": "createGroup", "ruleDetail": [{"ruleAttribute": "6xbFhv9S", "ruleCriteria": "EQUAL", "ruleValue": 0.2108472801124951}, {"ruleAttribute": "xTMjw5WW", "ruleCriteria": "EQUAL", "ruleValue": 0.4594730418712172}, {"ruleAttribute": "G2rhth9d", "ruleCriteria": "MAXIMUM", "ruleValue": 0.40602483665791056}]}, {"allowedAction": "createGroup", "ruleDetail": [{"ruleAttribute": "VezabTwi", "ruleCriteria": "MINIMUM", "ruleValue": 0.8970842966569563}, {"ruleAttribute": "Z9SIGVti", "ruleCriteria": "EQUAL", "ruleValue": 0.6263747948402266}, {"ruleAttribute": "iuUMtixg", "ruleCriteria": "EQUAL", "ruleValue": 0.9236323065916886}]}, {"allowedAction": "createGroup", "ruleDetail": [{"ruleAttribute": "E56MzIID", "ruleCriteria": "MINIMUM", "ruleValue": 0.033221458307037155}, {"ruleAttribute": "ZGRQDMMR", "ruleCriteria": "EQUAL", "ruleValue": 0.8304975585857799}, {"ruleAttribute": "Wi7HBkrS", "ruleCriteria": "MINIMUM", "ruleValue": 0.26602533470401446}]}]}, "groupType": "PRIVATE"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op CreateNewGroupPublicV1 \
@@ -266,18 +266,18 @@ eval_tap $? 21 'CreateNewGroupPublicV1' test.out
 $CLI_EXE \
     --sn group \
     --op GetSingleGroupPublicV1 \
-    --groupId '9Lmmid0G' \
+    --groupId 'nDYIMJN2' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 22 'GetSingleGroupPublicV1' test.out
 
 #- 23 UpdateSingleGroupV1
 # body param: body
-echo '{"customAttributes": {}, "groupDescription": "2URLm2SL", "groupIcon": "AmwmlR78", "groupName": "BN1ZLdaJ", "groupRegion": "BQabf43b", "groupType": "PUBLIC"}' > $TEMP_JSON_INPUT
+echo '{"customAttributes": {}, "groupDescription": "Dboi8sqd", "groupIcon": "lbkhnnI5", "groupName": "q9hX6eOo", "groupRegion": "7C38E7YD", "groupType": "OPEN"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op UpdateSingleGroupV1 \
-    --groupId 'V8Dk7QMk' \
+    --groupId 'E66QfZQ0' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -287,18 +287,18 @@ eval_tap $? 23 'UpdateSingleGroupV1' test.out
 $CLI_EXE \
     --sn group \
     --op DeleteGroupPublicV1 \
-    --groupId 'nhetBfp5' \
+    --groupId 'yQs9caXh' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 24 'DeleteGroupPublicV1' test.out
 
 #- 25 UpdatePatchSingleGroupPublicV1
 # body param: body
-echo '{"customAttributes": {}, "groupDescription": "wKjIBaqf", "groupIcon": "hKj2SWd3", "groupName": "ZMhSIzDi", "groupRegion": "oeHpRncs", "groupType": "PRIVATE"}' > $TEMP_JSON_INPUT
+echo '{"customAttributes": {}, "groupDescription": "yK8ZY06r", "groupIcon": "jTyf7qWo", "groupName": "yHBpWDfo", "groupRegion": "xNnpwGiR", "groupType": "OPEN"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op UpdatePatchSingleGroupPublicV1 \
-    --groupId 'KnNa2ziV' \
+    --groupId 'raAD9esm' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -306,11 +306,11 @@ eval_tap $? 25 'UpdatePatchSingleGroupPublicV1' test.out
 
 #- 26 UpdateGroupCustomAttributesPublicV1
 # body param: body
-echo '{"customAttributes": {"7lJMCze1": {}, "wsC5tGEv": {}, "h38jsfPh": {}}}' > $TEMP_JSON_INPUT
+echo '{"customAttributes": {"eCvAi6DJ": {}, "SSNMcVPV": {}, "F313wRIh": {}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op UpdateGroupCustomAttributesPublicV1 \
-    --groupId 'gZjwtse2' \
+    --groupId 'H31RhYRS' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -320,7 +320,7 @@ eval_tap $? 26 'UpdateGroupCustomAttributesPublicV1' test.out
 $CLI_EXE \
     --sn group \
     --op AcceptGroupInvitationPublicV1 \
-    --groupId 'C1yw889s' \
+    --groupId 'fbRpUPE0' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 27 'AcceptGroupInvitationPublicV1' test.out
@@ -329,7 +329,7 @@ eval_tap $? 27 'AcceptGroupInvitationPublicV1' test.out
 $CLI_EXE \
     --sn group \
     --op RejectGroupInvitationPublicV1 \
-    --groupId 'rPLeYcbQ' \
+    --groupId '6Icc6BUU' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 28 'RejectGroupInvitationPublicV1' test.out
@@ -338,7 +338,7 @@ eval_tap $? 28 'RejectGroupInvitationPublicV1' test.out
 $CLI_EXE \
     --sn group \
     --op JoinGroupV1 \
-    --groupId 'Q3qDF3Nw' \
+    --groupId 'Rf8bTnbD' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 29 'JoinGroupV1' test.out
@@ -347,7 +347,7 @@ eval_tap $? 29 'JoinGroupV1' test.out
 $CLI_EXE \
     --sn group \
     --op CancelGroupJoinRequestV1 \
-    --groupId 'jmIPa9v8' \
+    --groupId 'reTzPvQQ' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 30 'CancelGroupJoinRequestV1' test.out
@@ -356,10 +356,10 @@ eval_tap $? 30 'CancelGroupJoinRequestV1' test.out
 $CLI_EXE \
     --sn group \
     --op GetGroupJoinRequestPublicV1 \
-    --groupId 'KApIquzM' \
+    --groupId 'hheDTS3U' \
     --namespace $AB_NAMESPACE \
-    --limit '87' \
-    --offset '99' \
+    --limit '40' \
+    --offset '23' \
     > test.out 2>&1
 eval_tap $? 31 'GetGroupJoinRequestPublicV1' test.out
 
@@ -367,21 +367,21 @@ eval_tap $? 31 'GetGroupJoinRequestPublicV1' test.out
 $CLI_EXE \
     --sn group \
     --op GetGroupMembersListPublicV1 \
-    --groupId 'LH4wrVpV' \
+    --groupId 'WEJCSAnt' \
     --namespace $AB_NAMESPACE \
-    --limit '3' \
-    --offset '81' \
-    --order 'SlTB6HIZ' \
+    --limit '29' \
+    --offset '84' \
+    --order 'kyROfJYo' \
     > test.out 2>&1
 eval_tap $? 32 'GetGroupMembersListPublicV1' test.out
 
 #- 33 UpdateGroupCustomRulePublicV1
 # body param: body
-echo '{"groupCustomRule": {"5KlCU0pH": {}, "A1jjgJPa": {}, "9zaF7pp4": {}}}' > $TEMP_JSON_INPUT
+echo '{"groupCustomRule": {"K6SSoBYm": {}, "W1wp2VDU": {}, "eyWme6S2": {}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op UpdateGroupCustomRulePublicV1 \
-    --groupId '6h0uj1zf' \
+    --groupId 'sMmUGMlU' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -389,12 +389,12 @@ eval_tap $? 33 'UpdateGroupCustomRulePublicV1' test.out
 
 #- 34 UpdateGroupPredefinedRulePublicV1
 # body param: body
-echo '{"ruleDetail": [{"ruleAttribute": "e2A8DaMj", "ruleCriteria": "MAXIMUM", "ruleValue": 0.07166711045858021}, {"ruleAttribute": "FlBIJDWF", "ruleCriteria": "EQUAL", "ruleValue": 0.9949716190236539}, {"ruleAttribute": "7mLiN76o", "ruleCriteria": "MAXIMUM", "ruleValue": 0.2513251730731657}]}' > $TEMP_JSON_INPUT
+echo '{"ruleDetail": [{"ruleAttribute": "2JBpZHKG", "ruleCriteria": "MINIMUM", "ruleValue": 0.048166203831669585}, {"ruleAttribute": "MbcYDOVi", "ruleCriteria": "MAXIMUM", "ruleValue": 0.7557899357429044}, {"ruleAttribute": "xkik0hr7", "ruleCriteria": "EQUAL", "ruleValue": 0.3194362861308261}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op UpdateGroupPredefinedRulePublicV1 \
-    --allowedAction '9Yx04W5s' \
-    --groupId 'uj0Ohvju' \
+    --allowedAction 'pTFx5lN4' \
+    --groupId 'OkM0iGFL' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -404,8 +404,8 @@ eval_tap $? 34 'UpdateGroupPredefinedRulePublicV1' test.out
 $CLI_EXE \
     --sn group \
     --op DeleteGroupPredefinedRulePublicV1 \
-    --allowedAction 'kZG7HqlE' \
-    --groupId 'bRkg87Ge' \
+    --allowedAction 'C94Wcp1w' \
+    --groupId 'EEVSUut0' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 35 'DeleteGroupPredefinedRulePublicV1' test.out
@@ -423,18 +423,18 @@ $CLI_EXE \
     --sn group \
     --op GetMemberRolesListPublicV1 \
     --namespace $AB_NAMESPACE \
-    --limit '80' \
-    --offset '51' \
+    --limit '4' \
+    --offset '85' \
     > test.out 2>&1
 eval_tap $? 37 'GetMemberRolesListPublicV1' test.out
 
 #- 38 UpdateMemberRolePublicV1
 # body param: body
-echo '{"userId": "bysxUs9V"}' > $TEMP_JSON_INPUT
+echo '{"userId": "gvILfpjb"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op UpdateMemberRolePublicV1 \
-    --memberRoleId 'F7Qam0Ot' \
+    --memberRoleId 'bQNjmCYV' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -442,11 +442,11 @@ eval_tap $? 38 'UpdateMemberRolePublicV1' test.out
 
 #- 39 DeleteMemberRolePublicV1
 # body param: body
-echo '{"userId": "MPjygeRq"}' > $TEMP_JSON_INPUT
+echo '{"userId": "86fBB95K"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op DeleteMemberRolePublicV1 \
-    --memberRoleId 'lMmYzOeT' \
+    --memberRoleId 'mTEjdZc6' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -457,8 +457,8 @@ $CLI_EXE \
     --sn group \
     --op GetGroupInvitationRequestPublicV1 \
     --namespace $AB_NAMESPACE \
-    --limit '99' \
-    --offset '63' \
+    --limit '12' \
+    --offset '4' \
     > test.out 2>&1
 eval_tap $? 40 'GetGroupInvitationRequestPublicV1' test.out
 
@@ -467,7 +467,7 @@ $CLI_EXE \
     --sn group \
     --op GetUserGroupInformationPublicV1 \
     --namespace $AB_NAMESPACE \
-    --userId '5W4muWXA' \
+    --userId '2IaePY3T' \
     > test.out 2>&1
 eval_tap $? 41 'GetUserGroupInformationPublicV1' test.out
 
@@ -476,7 +476,7 @@ $CLI_EXE \
     --sn group \
     --op InviteGroupPublicV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'vz9L2qkr' \
+    --userId '7G78OunN' \
     > test.out 2>&1
 eval_tap $? 42 'InviteGroupPublicV1' test.out
 
@@ -485,7 +485,7 @@ $CLI_EXE \
     --sn group \
     --op AcceptGroupJoinRequestPublicV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'jA1uS9zs' \
+    --userId 'PzfHYCOi' \
     > test.out 2>&1
 eval_tap $? 43 'AcceptGroupJoinRequestPublicV1' test.out
 
@@ -494,7 +494,7 @@ $CLI_EXE \
     --sn group \
     --op RejectGroupJoinRequestPublicV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'Zybs2ZVs' \
+    --userId 'unezMArk' \
     > test.out 2>&1
 eval_tap $? 44 'RejectGroupJoinRequestPublicV1' test.out
 
@@ -503,13 +503,13 @@ $CLI_EXE \
     --sn group \
     --op KickGroupMemberPublicV1 \
     --namespace $AB_NAMESPACE \
-    --userId '8aSWqo4I' \
+    --userId 'scgRvs2g' \
     > test.out 2>&1
 eval_tap $? 45 'KickGroupMemberPublicV1' test.out
 
 #- 46 GetListGroupByIDsAdminV2
 # body param: body
-echo '{"groupIDs": ["fdbjaqiC", "35oVdTfE", "7vMPNyaK"]}' > $TEMP_JSON_INPUT
+echo '{"groupIDs": ["6BQ1GO2L", "bZDaLgXO", "QR0okH0l"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op GetListGroupByIDsAdminV2 \
@@ -523,9 +523,9 @@ $CLI_EXE \
     --sn group \
     --op GetUserJoinedGroupInformationPublicV2 \
     --namespace $AB_NAMESPACE \
-    --userId 'xrvU4Qs5' \
-    --limit '30' \
-    --offset '60' \
+    --userId 'du4Go0tQ' \
+    --limit '53' \
+    --offset '35' \
     > test.out 2>&1
 eval_tap $? 47 'GetUserJoinedGroupInformationPublicV2' test.out
 
@@ -533,15 +533,15 @@ eval_tap $? 47 'GetUserJoinedGroupInformationPublicV2' test.out
 $CLI_EXE \
     --sn group \
     --op AdminGetUserGroupStatusInformationV2 \
-    --groupId 'UmgWnkCL' \
+    --groupId '1BAzz7lq' \
     --namespace $AB_NAMESPACE \
-    --userId 'vx4OOIUH' \
+    --userId 'OhFdu24A' \
     > test.out 2>&1
 eval_tap $? 48 'AdminGetUserGroupStatusInformationV2' test.out
 
 #- 49 CreateNewGroupPublicV2
 # body param: body
-echo '{"configurationCode": "8J29iO9Y", "customAttributes": {"3PvPWJlB": {}, "0QLFBpMn": {}, "eRLUm2Vv": {}}, "groupDescription": "UWzImkcN", "groupIcon": "R1Ni9kzG", "groupMaxMember": 20, "groupName": "pHgSO5W2", "groupRegion": "Iqz0WHA2", "groupRules": {"groupCustomRule": {}, "groupPredefinedRules": [{"allowedAction": "createGroup", "ruleDetail": [{"ruleAttribute": "PW8gm440", "ruleCriteria": "MAXIMUM", "ruleValue": 0.32959545528304224}, {"ruleAttribute": "YI2iaMS2", "ruleCriteria": "MAXIMUM", "ruleValue": 0.15532173548262695}, {"ruleAttribute": "npViZnTB", "ruleCriteria": "MAXIMUM", "ruleValue": 0.7530912726002675}]}, {"allowedAction": "joinGroup", "ruleDetail": [{"ruleAttribute": "Vl2fcUdr", "ruleCriteria": "MINIMUM", "ruleValue": 0.9478861445590037}, {"ruleAttribute": "2Z4hFjyj", "ruleCriteria": "MINIMUM", "ruleValue": 0.17088222701732703}, {"ruleAttribute": "y9qlPvb9", "ruleCriteria": "MINIMUM", "ruleValue": 0.6823554653288951}]}, {"allowedAction": "createGroup", "ruleDetail": [{"ruleAttribute": "q8QJYgJD", "ruleCriteria": "EQUAL", "ruleValue": 0.803471339643156}, {"ruleAttribute": "nKhywWYB", "ruleCriteria": "MINIMUM", "ruleValue": 0.3110291877074153}, {"ruleAttribute": "VVUWHJEX", "ruleCriteria": "EQUAL", "ruleValue": 0.23088774700290804}]}]}, "groupType": "PUBLIC"}' > $TEMP_JSON_INPUT
+echo '{"configurationCode": "PRoEbUF4", "customAttributes": {"4gHpUTvx": {}, "KbhX1DFW": {}, "tLQuGeY1": {}}, "groupDescription": "fzWDjcZY", "groupIcon": "KphNRkXU", "groupMaxMember": 57, "groupName": "hK4HYjiP", "groupRegion": "jNwr7A8B", "groupRules": {"groupCustomRule": {}, "groupPredefinedRules": [{"allowedAction": "createGroup", "ruleDetail": [{"ruleAttribute": "ZllaUJxL", "ruleCriteria": "MAXIMUM", "ruleValue": 0.7205132568374135}, {"ruleAttribute": "EpEGPkoo", "ruleCriteria": "MAXIMUM", "ruleValue": 0.5239464475551563}, {"ruleAttribute": "EIcycc07", "ruleCriteria": "MINIMUM", "ruleValue": 0.3431549362254773}]}, {"allowedAction": "createGroup", "ruleDetail": [{"ruleAttribute": "NMqA7W2K", "ruleCriteria": "EQUAL", "ruleValue": 0.13587528724909004}, {"ruleAttribute": "LLfvUFar", "ruleCriteria": "MINIMUM", "ruleValue": 0.434164486561916}, {"ruleAttribute": "V304LWVL", "ruleCriteria": "MINIMUM", "ruleValue": 0.6752541206566055}]}, {"allowedAction": "joinGroup", "ruleDetail": [{"ruleAttribute": "6fefN8Ja", "ruleCriteria": "MAXIMUM", "ruleValue": 0.9258313819909216}, {"ruleAttribute": "EU64kvxs", "ruleCriteria": "EQUAL", "ruleValue": 0.019506747705046346}, {"ruleAttribute": "yNOf8Yjd", "ruleCriteria": "EQUAL", "ruleValue": 0.730757962027452}]}]}, "groupType": "OPEN"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op CreateNewGroupPublicV2 \
@@ -552,7 +552,7 @@ eval_tap $? 49 'CreateNewGroupPublicV2' test.out
 
 #- 50 GetListGroupByIDsV2
 # body param: body
-echo '{"groupIDs": ["pOrfEVKO", "VhKcUivD", "NQsavifR"]}' > $TEMP_JSON_INPUT
+echo '{"groupIDs": ["trkzeVfN", "GWa8HvFq", "SpjCirbd"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op GetListGroupByIDsV2 \
@@ -563,11 +563,11 @@ eval_tap $? 50 'GetListGroupByIDsV2' test.out
 
 #- 51 UpdatePutSingleGroupPublicV2
 # body param: body
-echo '{"customAttributes": {}, "groupDescription": "wIL6GGvy", "groupIcon": "hWGxW4y7", "groupName": "Dqk5TB5X", "groupRegion": "HPtOapEs", "groupType": "PUBLIC"}' > $TEMP_JSON_INPUT
+echo '{"customAttributes": {}, "groupDescription": "xD7NFwsX", "groupIcon": "R9sHvNPT", "groupName": "ef3YRusp", "groupRegion": "Y6ck3CiK", "groupType": "PRIVATE"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op UpdatePutSingleGroupPublicV2 \
-    --groupId 'NpcgFLTG' \
+    --groupId 'Aklw1FAG' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -577,18 +577,18 @@ eval_tap $? 51 'UpdatePutSingleGroupPublicV2' test.out
 $CLI_EXE \
     --sn group \
     --op DeleteGroupPublicV2 \
-    --groupId 'pCVvzDbS' \
+    --groupId 'cPDFHMu6' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 52 'DeleteGroupPublicV2' test.out
 
 #- 53 UpdatePatchSingleGroupPublicV2
 # body param: body
-echo '{"customAttributes": {}, "groupDescription": "Fld7oPw8", "groupIcon": "RAP5v1aS", "groupName": "iaKFHWCR", "groupRegion": "kORfZBPI", "groupType": "PUBLIC"}' > $TEMP_JSON_INPUT
+echo '{"customAttributes": {}, "groupDescription": "c5KD8rO5", "groupIcon": "Lsk0MTF9", "groupName": "wGqq6S1U", "groupRegion": "JsxEEkcB", "groupType": "PUBLIC"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op UpdatePatchSingleGroupPublicV2 \
-    --groupId 'T0rIIVHo' \
+    --groupId 'o2Wfcon8' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -596,11 +596,11 @@ eval_tap $? 53 'UpdatePatchSingleGroupPublicV2' test.out
 
 #- 54 UpdateGroupCustomAttributesPublicV2
 # body param: body
-echo '{"customAttributes": {"oGOh1uwp": {}, "FsgO9rYR": {}, "O1DeXxD5": {}}}' > $TEMP_JSON_INPUT
+echo '{"customAttributes": {"kS14TALT": {}, "KbBIiEE0": {}, "JK7XkTZV": {}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op UpdateGroupCustomAttributesPublicV2 \
-    --groupId 'wiLk3Yox' \
+    --groupId 'rBPsIs6I' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -610,7 +610,7 @@ eval_tap $? 54 'UpdateGroupCustomAttributesPublicV2' test.out
 $CLI_EXE \
     --sn group \
     --op AcceptGroupInvitationPublicV2 \
-    --groupId 'nn8YxQxd' \
+    --groupId 'TTQPTJ7h' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 55 'AcceptGroupInvitationPublicV2' test.out
@@ -619,7 +619,7 @@ eval_tap $? 55 'AcceptGroupInvitationPublicV2' test.out
 $CLI_EXE \
     --sn group \
     --op RejectGroupInvitationPublicV2 \
-    --groupId 'duPhmAws' \
+    --groupId 'sBdA0AfU' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 56 'RejectGroupInvitationPublicV2' test.out
@@ -628,10 +628,10 @@ eval_tap $? 56 'RejectGroupInvitationPublicV2' test.out
 $CLI_EXE \
     --sn group \
     --op GetGroupInviteRequestPublicV2 \
-    --groupId 'kQlcEuSW' \
+    --groupId 'lnH6VjDx' \
     --namespace $AB_NAMESPACE \
-    --limit '24' \
-    --offset '41' \
+    --limit '41' \
+    --offset '72' \
     > test.out 2>&1
 eval_tap $? 57 'GetGroupInviteRequestPublicV2' test.out
 
@@ -639,7 +639,7 @@ eval_tap $? 57 'GetGroupInviteRequestPublicV2' test.out
 $CLI_EXE \
     --sn group \
     --op JoinGroupV2 \
-    --groupId 'IzPrNQan' \
+    --groupId 'Ii9o9Vhp' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 58 'JoinGroupV2' test.out
@@ -648,10 +648,10 @@ eval_tap $? 58 'JoinGroupV2' test.out
 $CLI_EXE \
     --sn group \
     --op GetGroupJoinRequestPublicV2 \
-    --groupId 'pxIsBKR2' \
+    --groupId 'AJWpPcSg' \
     --namespace $AB_NAMESPACE \
-    --limit '20' \
-    --offset '77' \
+    --limit '3' \
+    --offset '42' \
     > test.out 2>&1
 eval_tap $? 59 'GetGroupJoinRequestPublicV2' test.out
 
@@ -659,18 +659,18 @@ eval_tap $? 59 'GetGroupJoinRequestPublicV2' test.out
 $CLI_EXE \
     --sn group \
     --op LeaveGroupPublicV2 \
-    --groupId 'oOCNF3oO' \
+    --groupId 'T6sOEG3n' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 60 'LeaveGroupPublicV2' test.out
 
 #- 61 UpdateGroupCustomRulePublicV2
 # body param: body
-echo '{"groupCustomRule": {"FxubNS2l": {}, "jTPcIDNq": {}, "y66Y0lDo": {}}}' > $TEMP_JSON_INPUT
+echo '{"groupCustomRule": {"Bl8fIWJF": {}, "2RbpJ4hG": {}, "ZxPpSDNG": {}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op UpdateGroupCustomRulePublicV2 \
-    --groupId 'NZbn6sGG' \
+    --groupId 'wlg6zNGC' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -678,12 +678,12 @@ eval_tap $? 61 'UpdateGroupCustomRulePublicV2' test.out
 
 #- 62 UpdateGroupPredefinedRulePublicV2
 # body param: body
-echo '{"ruleDetail": [{"ruleAttribute": "PrLbAyBq", "ruleCriteria": "MAXIMUM", "ruleValue": 0.02480572380014212}, {"ruleAttribute": "64taSiA1", "ruleCriteria": "EQUAL", "ruleValue": 0.07862748505631445}, {"ruleAttribute": "mTRFbuZX", "ruleCriteria": "EQUAL", "ruleValue": 0.15089443794597013}]}' > $TEMP_JSON_INPUT
+echo '{"ruleDetail": [{"ruleAttribute": "RoBecGqP", "ruleCriteria": "MINIMUM", "ruleValue": 0.4195672590398538}, {"ruleAttribute": "zJKN3hr3", "ruleCriteria": "MAXIMUM", "ruleValue": 0.7584102124050591}, {"ruleAttribute": "ZdFEb9TB", "ruleCriteria": "MAXIMUM", "ruleValue": 0.8931094900867447}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op UpdateGroupPredefinedRulePublicV2 \
-    --allowedAction 'nuZqE21r' \
-    --groupId 'XYqdhq1q' \
+    --allowedAction 'aU7qLkIe' \
+    --groupId 'tuE7xAG5' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -693,8 +693,8 @@ eval_tap $? 62 'UpdateGroupPredefinedRulePublicV2' test.out
 $CLI_EXE \
     --sn group \
     --op DeleteGroupPredefinedRulePublicV2 \
-    --allowedAction 'I5xlsGqS' \
-    --groupId 'zlstSkjj' \
+    --allowedAction 'ZWmmyD1Q' \
+    --groupId 'i5ujReCE' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 63 'DeleteGroupPredefinedRulePublicV2' test.out
@@ -704,19 +704,19 @@ $CLI_EXE \
     --sn group \
     --op GetMemberRolesListPublicV2 \
     --namespace $AB_NAMESPACE \
-    --limit '87' \
-    --offset '74' \
+    --limit '16' \
+    --offset '83' \
     > test.out 2>&1
 eval_tap $? 64 'GetMemberRolesListPublicV2' test.out
 
 #- 65 UpdateMemberRolePublicV2
 # body param: body
-echo '{"userId": "nZsJUaAW"}' > $TEMP_JSON_INPUT
+echo '{"userId": "O7IvpyN7"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op UpdateMemberRolePublicV2 \
-    --groupId 'faFCACgf' \
-    --memberRoleId 'gMoL5FCg' \
+    --groupId 'BWCm7rwn' \
+    --memberRoleId 'gVC94KAI' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -724,12 +724,12 @@ eval_tap $? 65 'UpdateMemberRolePublicV2' test.out
 
 #- 66 DeleteMemberRolePublicV2
 # body param: body
-echo '{"userId": "9ZZljf3q"}' > $TEMP_JSON_INPUT
+echo '{"userId": "hnHLRoau"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn group \
     --op DeleteMemberRolePublicV2 \
-    --groupId 'SSvi1nJE' \
-    --memberRoleId 'bHOatGvn' \
+    --groupId 'MWykdu6F' \
+    --memberRoleId 'UFKvndTq' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -740,8 +740,8 @@ $CLI_EXE \
     --sn group \
     --op GetUserGroupInformationPublicV2 \
     --namespace $AB_NAMESPACE \
-    --limit '100' \
-    --offset '72' \
+    --limit '9' \
+    --offset '62' \
     > test.out 2>&1
 eval_tap $? 67 'GetUserGroupInformationPublicV2' test.out
 
@@ -750,8 +750,8 @@ $CLI_EXE \
     --sn group \
     --op GetMyGroupJoinRequestV2 \
     --namespace $AB_NAMESPACE \
-    --limit '48' \
-    --offset '78' \
+    --limit '2' \
+    --offset '96' \
     > test.out 2>&1
 eval_tap $? 68 'GetMyGroupJoinRequestV2' test.out
 
@@ -759,9 +759,9 @@ eval_tap $? 68 'GetMyGroupJoinRequestV2' test.out
 $CLI_EXE \
     --sn group \
     --op InviteGroupPublicV2 \
-    --groupId 'Z8H2BdJQ' \
+    --groupId 'OibXTOag' \
     --namespace $AB_NAMESPACE \
-    --userId 'hsTvOKlx' \
+    --userId '3IN0FdhV' \
     > test.out 2>&1
 eval_tap $? 69 'InviteGroupPublicV2' test.out
 
@@ -769,9 +769,9 @@ eval_tap $? 69 'InviteGroupPublicV2' test.out
 $CLI_EXE \
     --sn group \
     --op CancelInvitationGroupMemberV2 \
-    --groupId 'fEAn9x4I' \
+    --groupId 'KZJAfLji' \
     --namespace $AB_NAMESPACE \
-    --userId 'A0dDcOzY' \
+    --userId 'aqIC3qai' \
     > test.out 2>&1
 eval_tap $? 70 'CancelInvitationGroupMemberV2' test.out
 
@@ -779,9 +779,9 @@ eval_tap $? 70 'CancelInvitationGroupMemberV2' test.out
 $CLI_EXE \
     --sn group \
     --op AcceptGroupJoinRequestPublicV2 \
-    --groupId 'ACiA1gKT' \
+    --groupId 'CH04DViT' \
     --namespace $AB_NAMESPACE \
-    --userId 'B9IOMOTG' \
+    --userId 'Cxdwc8wL' \
     > test.out 2>&1
 eval_tap $? 71 'AcceptGroupJoinRequestPublicV2' test.out
 
@@ -789,9 +789,9 @@ eval_tap $? 71 'AcceptGroupJoinRequestPublicV2' test.out
 $CLI_EXE \
     --sn group \
     --op RejectGroupJoinRequestPublicV2 \
-    --groupId 'NCTARoL9' \
+    --groupId 'COmqJtor' \
     --namespace $AB_NAMESPACE \
-    --userId '2RIqiYw7' \
+    --userId 'M2p5EYbX' \
     > test.out 2>&1
 eval_tap $? 72 'RejectGroupJoinRequestPublicV2' test.out
 
@@ -799,9 +799,9 @@ eval_tap $? 72 'RejectGroupJoinRequestPublicV2' test.out
 $CLI_EXE \
     --sn group \
     --op KickGroupMemberPublicV2 \
-    --groupId 'nGdRmbVM' \
+    --groupId 'nHxAGM5W' \
     --namespace $AB_NAMESPACE \
-    --userId 'SegDvIxU' \
+    --userId '4loBJsFA' \
     > test.out 2>&1
 eval_tap $? 73 'KickGroupMemberPublicV2' test.out
 
@@ -809,9 +809,9 @@ eval_tap $? 73 'KickGroupMemberPublicV2' test.out
 $CLI_EXE \
     --sn group \
     --op GetUserGroupStatusInformationV2 \
-    --groupId 'wHGqQn4R' \
+    --groupId '4fIbY6w7' \
     --namespace $AB_NAMESPACE \
-    --userId '6PSWK1oq' \
+    --userId 'NfO3EgD9' \
     > test.out 2>&1
 eval_tap $? 74 'GetUserGroupStatusInformationV2' test.out
 

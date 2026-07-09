@@ -57,16 +57,16 @@ $CLI_EXE \
     --op AdminListAchievements \
     --namespace $AB_NAMESPACE \
     --global 'false' \
-    --limit '49' \
-    --offset '78' \
-    --sortBy 'listOrder' \
-    --tags '["o2VRxQm1", "jfdKnzWL", "TQJhySgO"]' \
+    --limit '78' \
+    --offset '45' \
+    --sortBy 'createdAt:asc' \
+    --tags '["M9MvCnWi", "GiGnIUXS", "eCLxDMn7"]' \
     > test.out 2>&1
 eval_tap $? 2 'AdminListAchievements' test.out
 
 #- 3 AdminCreateNewAchievement
 # body param: body
-echo '{"achievementCode": "hmDVQ8AK", "customAttributes": {"AWxsnHyo": {}, "SsNnQkgs": {}, "RGmoSzSI": {}}, "defaultLanguage": "BTGk8X3s", "description": {"FB0W14xv": "dLoQFSHk", "iCOkX84T": "8Db45r4q", "vDJqvpdR": "tHpDlUeU"}, "global": true, "goalValue": 0.07864256051348206, "hidden": false, "incremental": true, "lockedIcons": [{"slug": "s6sBAu4O", "url": "bYoWvIUe"}, {"slug": "tNLeBXzp", "url": "ZzLPrbJu"}, {"slug": "4tPpwaPo", "url": "ycAnKvJR"}], "name": {"yAhcPAIf": "Rd6qQ0bm", "1oO3x9Y1": "CeqqLAF5", "DyPDisnn": "iVzO9nmd"}, "statCode": "WeaEpVU5", "tags": ["nDxqmQbV", "oT8O1uRv", "hYemV9sh"], "unlockedIcons": [{"slug": "mc9ccVP5", "url": "OxWQ8B03"}, {"slug": "JuCD8F5g", "url": "aMzbmThb"}, {"slug": "XV3NGNOu", "url": "7DTVjFME"}]}' > $TEMP_JSON_INPUT
+echo '{"achievementCode": "r2RWeYWc", "customAttributes": {"xzYgnedy": {}, "sMu7O7YA": {}, "v6d65Kcs": {}}, "defaultLanguage": "zK12lQGq", "description": {"OH4JD6bP": "jjBr4ppa", "ZVDZI4zw": "V3KtOpAe", "H1sADlPG": "GVX2BRSV"}, "global": true, "goalValue": 0.4566343569146062, "hidden": true, "incremental": false, "lockedIcons": [{"slug": "qNT2n6wP", "url": "eHgdHBiZ"}, {"slug": "9sVyPDOE", "url": "RtUU24OL"}, {"slug": "ibwPAjRj", "url": "1u1cAT7h"}], "name": {"ByZa1yvp": "5ZmD9ILq", "XRQbfBsi": "3jac63ad", "CorVymsC": "b1B44qFn"}, "statCode": "o70oeyrD", "tags": ["K25HDx0q", "yV1Ld7YI", "nfK4XHYJ"], "unlockedIcons": [{"slug": "ZoulD6bD", "url": "1MuIIS0h"}, {"slug": "pGGuXI6w", "url": "qClQbQWh"}, {"slug": "PKbhZEtE", "url": "JBZNWgde"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn achievement \
     --op AdminCreateNewAchievement \
@@ -80,7 +80,7 @@ $CLI_EXE \
     --sn achievement \
     --op ExportAchievements \
     --namespace $AB_NAMESPACE \
-    --tags '["IpYJD2xL", "wmy994uq", "lTjDIUqb"]' \
+    --tags '["opkKuZ9v", "1zKfebbh", "IKG7ZEvg"]' \
     > test.out 2>&1
 eval_tap $? 4 'ExportAchievements' test.out
 
@@ -92,7 +92,7 @@ $CLI_EXE \
     --op ImportAchievements \
     --namespace $AB_NAMESPACE \
     --upload file $TEMP_FILE_UPLOAD \
-    --strategy 'n0T6QLOq' \
+    --strategy 'Gc7nzZrI' \
     > test.out 2>&1
 eval_tap $? 5 'ImportAchievements' test.out
 
@@ -100,18 +100,18 @@ eval_tap $? 5 'ImportAchievements' test.out
 $CLI_EXE \
     --sn achievement \
     --op AdminGetAchievement \
-    --achievementCode 'kYfpYIOX' \
+    --achievementCode 'TUj3P06U' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 6 'AdminGetAchievement' test.out
 
 #- 7 AdminUpdateAchievement
 # body param: body
-echo '{"customAttributes": {"AdBuuyyv": {}, "5ZvCdOLt": {}, "68bKtERA": {}}, "defaultLanguage": "GTr6Wj2y", "description": {"iQzwvtkC": "tkmIgJit", "OJXzTmiY": "Jx2xzZqn", "nGW3ExKC": "c351ji0U"}, "global": true, "goalValue": 0.6810373848675426, "hidden": true, "incremental": true, "lockedIcons": [{"slug": "5KciofWN", "url": "sXLjvBuu"}, {"slug": "2xvxhWWD", "url": "RguYlZPn"}, {"slug": "OF9zLPoy", "url": "FTuqftEQ"}], "name": {"1Tl8KwGX": "qcPbRh30", "a1EOcXtq": "YKqTCkbu", "FcC3Nnb1": "CA0MtvML"}, "statCode": "EEwCbSYE", "tags": ["T79vKo4V", "aSuRnn9R", "FtEk0QFM"], "unlockedIcons": [{"slug": "HHDAhDJA", "url": "vTXhc6Ay"}, {"slug": "CjKrbz6j", "url": "nIGb5fA6"}, {"slug": "gLmIqme8", "url": "t53ChlZ6"}]}' > $TEMP_JSON_INPUT
+echo '{"customAttributes": {"jJ4CSm7e": {}, "apegUyTn": {}, "W3zmBi71": {}}, "defaultLanguage": "XTefWeE7", "description": {"UMTBRzpW": "Xr7Bw7kM", "AjS0Spbr": "XCUyoFxR", "7c4d8k0d": "i8y3NR1o"}, "global": false, "goalValue": 0.6878223650445433, "hidden": false, "incremental": false, "lockedIcons": [{"slug": "I8keXNzb", "url": "m3b2A18G"}, {"slug": "I92js3aw", "url": "gRmVKjhI"}, {"slug": "57pU9SL1", "url": "n3GWEprv"}], "name": {"75TjIA78": "kLZ9DlhO", "ht3WBQ9M": "n1EoXLIr", "uRUZ2888": "0ZKOh5eL"}, "statCode": "6sVNg7uc", "tags": ["pMmF1wsR", "kkLPAjMz", "aBUdLMKN"], "unlockedIcons": [{"slug": "1NG5B2XG", "url": "lreMeIyz"}, {"slug": "uqtpDRHY", "url": "EWTn5jez"}, {"slug": "K4dLSaJ6", "url": "lfjFxWBa"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn achievement \
     --op AdminUpdateAchievement \
-    --achievementCode 'zjAiM05Q' \
+    --achievementCode 'W40l8fMp' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -121,18 +121,18 @@ eval_tap $? 7 'AdminUpdateAchievement' test.out
 $CLI_EXE \
     --sn achievement \
     --op AdminDeleteAchievement \
-    --achievementCode 'PnRywIbj' \
+    --achievementCode '9fFiiGix' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 8 'AdminDeleteAchievement' test.out
 
 #- 9 AdminUpdateAchievementListOrder
 # body param: body
-echo '{"targetOrder": 13}' > $TEMP_JSON_INPUT
+echo '{"targetOrder": 1}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn achievement \
     --op AdminUpdateAchievementListOrder \
-    --achievementCode 'FIRkZQ87' \
+    --achievementCode 'PO1dVWW7' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -143,12 +143,12 @@ $CLI_EXE \
     --sn achievement \
     --op AdminListGlobalAchievements \
     --namespace $AB_NAMESPACE \
-    --achievementCodes '4joV9JTz' \
-    --limit '27' \
-    --offset '28' \
-    --sortBy 'achievedAt:desc' \
-    --status 'QgikA5t8' \
-    --tags '["NPD8wHMe", "pkXX1Ujg", "HReDS5Tu"]' \
+    --achievementCodes 'p6GoW94J' \
+    --limit '70' \
+    --offset '1' \
+    --sortBy 'createdAt' \
+    --status 'dnhF6iOY' \
+    --tags '["lLFfT5Yk", "j7F3TEAj", "sYOuCOCO"]' \
     > test.out 2>&1
 eval_tap $? 10 'AdminListGlobalAchievements' test.out
 
@@ -156,11 +156,11 @@ eval_tap $? 10 'AdminListGlobalAchievements' test.out
 $CLI_EXE \
     --sn achievement \
     --op AdminListGlobalAchievementContributors \
-    --achievementCode 'ZzQ7yxgs' \
+    --achievementCode 'gvWZIq84' \
     --namespace $AB_NAMESPACE \
-    --limit '37' \
-    --offset '15' \
-    --sortBy 'contributedValue' \
+    --limit '35' \
+    --offset '68' \
+    --sortBy 'contributedValue:asc' \
     > test.out 2>&1
 eval_tap $? 11 'AdminListGlobalAchievementContributors' test.out
 
@@ -168,14 +168,14 @@ eval_tap $? 11 'AdminListGlobalAchievementContributors' test.out
 $CLI_EXE \
     --sn achievement \
     --op ResetGlobalAchievement \
-    --achievementCode 'qaftAu2V' \
+    --achievementCode 'uApKT4li' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 12 'ResetGlobalAchievement' test.out
 
 #- 13 BulkCreatePSNEvent
 # body param: body
-echo '{"data": [{"events": [{"dateTime": "D4TtqLUO", "eventData": {"eventName": "BFRdjj7B", "properties": {"HcOqO4Yz": {}, "aw6eLnMI": {}, "wlzLVpes": {}}}, "eventId": "yHilAwXP", "version": "xe6Q31sM"}, {"dateTime": "eHHva1jx", "eventData": {"eventName": "NT3HyRUe", "properties": {"XISGp2ej": {}, "YhH9Si29": {}, "dOXauT6X": {}}}, "eventId": "gascZxoH", "version": "rvdi6RfG"}, {"dateTime": "ia4Gv0v5", "eventData": {"eventName": "mqdZbzzG", "properties": {"FTdekac7": {}, "CUGPmGSR": {}, "HSK46Ajh": {}}}, "eventId": "ZLSTZWIv", "version": "sqKLZyKZ"}], "thirdPartyUserId": "aPGV3Kh0", "userId": "gUGvqEq9"}, {"events": [{"dateTime": "MB7PKlMk", "eventData": {"eventName": "UAwN4z0Z", "properties": {"CjLiH4r3": {}, "F7gePKGc": {}, "iJA5GCWR": {}}}, "eventId": "YlaW7UJv", "version": "RcKWjlps"}, {"dateTime": "2bD0qhDn", "eventData": {"eventName": "Jts5OXqG", "properties": {"u5I7o5tq": {}, "DaF0LPYt": {}, "iUXQG71K": {}}}, "eventId": "alpOoxSr", "version": "PXYex655"}, {"dateTime": "jFmzXhzo", "eventData": {"eventName": "FvXizDVU", "properties": {"aVPuaWp9": {}, "tPphFSph": {}, "WbqX1PaD": {}}}, "eventId": "HmU4Svo8", "version": "qeLnz6Uf"}], "thirdPartyUserId": "nzwj1Qk9", "userId": "BRFrRO7o"}, {"events": [{"dateTime": "5unPbGrT", "eventData": {"eventName": "UYXUmYb7", "properties": {"R4XJSDhM": {}, "swS2BwHB": {}, "MfbReeht": {}}}, "eventId": "0eGE1utj", "version": "HM68ZSrV"}, {"dateTime": "RwLwgOu0", "eventData": {"eventName": "nyeAVmku", "properties": {"IbmaOjSu": {}, "qrMkbJb2": {}, "zEE4y38g": {}}}, "eventId": "FqoNnzT2", "version": "f2Pt2Tig"}, {"dateTime": "Mz0qFpxe", "eventData": {"eventName": "quuxvutx", "properties": {"ZNs0Xc2j": {}, "fxXWzrWL": {}, "tFbjfzmC": {}}}, "eventId": "fxWb73XU", "version": "YUTOvFh7"}], "thirdPartyUserId": "fyfJo585", "userId": "jSUZ2Fgi"}]}' > $TEMP_JSON_INPUT
+echo '{"data": [{"events": [{"dateTime": "xl8LCtLv", "eventData": {"eventName": "RSRLD9cW", "properties": {"ptcrd7Gq": {}, "OgeQAkVF": {}, "jNdjYgDG": {}}}, "eventId": "Kw3ygzFA", "version": "NLUQ9tdr"}, {"dateTime": "TTOdKhj9", "eventData": {"eventName": "uGZtjc79", "properties": {"6piaoDR5": {}, "87vABQjN": {}, "DLymmnEE": {}}}, "eventId": "mwZGTelg", "version": "dD31ksI5"}, {"dateTime": "F5pPN0uC", "eventData": {"eventName": "Fu4uYas5", "properties": {"cggeDcXc": {}, "c4IO9a8H": {}, "4aMk7oKA": {}}}, "eventId": "J3heDSvM", "version": "1w7F98fp"}], "thirdPartyUserId": "vneSFDfq", "userId": "XXu6CJpH"}, {"events": [{"dateTime": "0tghMmP5", "eventData": {"eventName": "IBfrKdHf", "properties": {"qhnHUFFr": {}, "5qYsQ669": {}, "vepVKU2N": {}}}, "eventId": "U6DGTXaN", "version": "jGFrQWLN"}, {"dateTime": "gv2etxmN", "eventData": {"eventName": "MWKSQhY2", "properties": {"od6IoEZ3": {}, "6wfE7OZ7": {}, "8GAHNmPx": {}}}, "eventId": "Skp6UVFK", "version": "z41PEYRJ"}, {"dateTime": "vmTuweWQ", "eventData": {"eventName": "XjMywpXo", "properties": {"pQLkiaWt": {}, "IgbABUZD": {}, "I1P5UAUg": {}}}, "eventId": "mlg8e3yY", "version": "GJwNvUO1"}], "thirdPartyUserId": "A4TWfL6J", "userId": "8q1Kf7Ja"}, {"events": [{"dateTime": "5kfsZd2z", "eventData": {"eventName": "vAUS6QbY", "properties": {"0eXllqD7": {}, "JiIbtlrk": {}, "zlN6Wb1R": {}}}, "eventId": "uY44okV5", "version": "sWJ7J2et"}, {"dateTime": "hjV7jPkc", "eventData": {"eventName": "OBmbtcbL", "properties": {"OJOP6Xvt": {}, "rDiY9hDB": {}, "mA1gAFeD": {}}}, "eventId": "62UftsJA", "version": "KSn9UbIU"}, {"dateTime": "DmfHdVio", "eventData": {"eventName": "7KKpBqr7", "properties": {"roJZnLqY": {}, "I1G4N00U": {}, "yTAhFHaO": {}}}, "eventId": "PWipAUOa", "version": "KvxDOfr8"}], "thirdPartyUserId": "mHabW18f", "userId": "39tOCP6f"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn achievement \
     --op BulkCreatePSNEvent \
@@ -189,10 +189,10 @@ $CLI_EXE \
     --sn achievement \
     --op AdminListTags \
     --namespace $AB_NAMESPACE \
-    --limit '93' \
-    --name 'XLWL7bPr' \
-    --offset '87' \
-    --sortBy 'createdAt:asc' \
+    --limit '63' \
+    --name 'Rt8R7AFM' \
+    --offset '63' \
+    --sortBy 'name:asc' \
     > test.out 2>&1
 eval_tap $? 14 'AdminListTags' test.out
 
@@ -201,35 +201,35 @@ $CLI_EXE \
     --sn achievement \
     --op AdminListUserAchievements \
     --namespace $AB_NAMESPACE \
-    --userId 'Ds80hAkU' \
-    --limit '28' \
-    --offset '20' \
+    --userId 'WNIHTSKk' \
+    --limit '24' \
+    --offset '84' \
     --preferUnlocked 'true' \
-    --sortBy 'achievedAt:asc' \
-    --tags '["iTULt8zK", "8OtL3vLp", "nxNK1uhc"]' \
+    --sortBy 'achievedAt' \
+    --tags '["UYJM19gG", "EWphhIwa", "Vbcxqeqq"]' \
     > test.out 2>&1
 eval_tap $? 15 'AdminListUserAchievements' test.out
 
 #- 16 AdminBatchQueryUserAchievements
 # body param: body
-echo '{"codes": ["V5B69Oq1", "WJfLiL2p", "fWbXYaoZ"], "status": 98}' > $TEMP_JSON_INPUT
+echo '{"codes": ["YyWNyH86", "SElYeza9", "hZ7DtM2E"], "status": 94}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn achievement \
     --op AdminBatchQueryUserAchievements \
     --namespace $AB_NAMESPACE \
-    --userId 'HKUUZk4a' \
+    --userId 'oHXgZX5U' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 16 'AdminBatchQueryUserAchievements' test.out
 
 #- 17 AdminBulkUnlockAchievement
 # body param: body
-echo '{"achievementCodes": ["Rhyh3DKD", "y3Q7eCQe", "teyMm9Nt"]}' > $TEMP_JSON_INPUT
+echo '{"achievementCodes": ["DiKsJa0p", "R0qxWmkl", "VYXrqCNL"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn achievement \
     --op AdminBulkUnlockAchievement \
     --namespace $AB_NAMESPACE \
-    --userId 'f0svHMOo' \
+    --userId 'bHOrpadO' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 17 'AdminBulkUnlockAchievement' test.out
@@ -238,9 +238,9 @@ eval_tap $? 17 'AdminBulkUnlockAchievement' test.out
 $CLI_EXE \
     --sn achievement \
     --op AdminResetAchievement \
-    --achievementCode 'dW2r2kKw' \
+    --achievementCode 'YBDCCKqz' \
     --namespace $AB_NAMESPACE \
-    --userId 'rWjx1NNO' \
+    --userId 'w09KbPa2' \
     > test.out 2>&1
 eval_tap $? 18 'AdminResetAchievement' test.out
 
@@ -248,9 +248,9 @@ eval_tap $? 18 'AdminResetAchievement' test.out
 $CLI_EXE \
     --sn achievement \
     --op AdminUnlockAchievement \
-    --achievementCode 'EsatNwmt' \
+    --achievementCode 'rFo6eOZy' \
     --namespace $AB_NAMESPACE \
-    --userId 'efjrIM4P' \
+    --userId 'q2eORrX3' \
     > test.out 2>&1
 eval_tap $? 19 'AdminUnlockAchievement' test.out
 
@@ -259,7 +259,7 @@ $CLI_EXE \
     --sn achievement \
     --op AdminAnonymizeUserAchievement \
     --namespace $AB_NAMESPACE \
-    --userId 'svF35rEc' \
+    --userId 'NvRZIDIB' \
     > test.out 2>&1
 eval_tap $? 20 'AdminAnonymizeUserAchievement' test.out
 
@@ -268,12 +268,12 @@ $CLI_EXE \
     --sn achievement \
     --op AdminListUserContributions \
     --namespace $AB_NAMESPACE \
-    --userId 'haFKq5bd' \
-    --achievementCodes 'M3aKN4Lb' \
-    --limit '55' \
-    --offset '2' \
-    --sortBy 'contributedValue' \
-    --tags '["N9gqHDU7", "HdI5bEbw", "akSrurgo"]' \
+    --userId 'ftDTFstx' \
+    --achievementCodes '8GQX3wis' \
+    --limit '25' \
+    --offset '25' \
+    --sortBy 'contributedValue:desc' \
+    --tags '["2nrzAdOF", "Mr9ef7XK", "Alc1C9d7"]' \
     > test.out 2>&1
 eval_tap $? 21 'AdminListUserContributions' test.out
 
@@ -282,12 +282,12 @@ $CLI_EXE \
     --sn achievement \
     --op PublicListAchievements \
     --namespace $AB_NAMESPACE \
-    --global 'false' \
-    --limit '93' \
-    --offset '55' \
-    --sortBy 'updatedAt:desc' \
-    --tags '["Y8rGDVQm", "mzkBqtyn", "bxE93soB"]' \
-    --language 'ck7eFWep' \
+    --global 'true' \
+    --limit '65' \
+    --offset '48' \
+    --sortBy 'updatedAt' \
+    --tags '["HunpJ8kZ", "ZdDdVsKX", "xSgtAVd7"]' \
+    --language 'GQIDaj1X' \
     > test.out 2>&1
 eval_tap $? 22 'PublicListAchievements' test.out
 
@@ -295,9 +295,9 @@ eval_tap $? 22 'PublicListAchievements' test.out
 $CLI_EXE \
     --sn achievement \
     --op PublicGetAchievement \
-    --achievementCode 'vv7JpruG' \
+    --achievementCode 'RV4K0zGl' \
     --namespace $AB_NAMESPACE \
-    --language '5oxqOA5f' \
+    --language 'MeXwIp6W' \
     > test.out 2>&1
 eval_tap $? 23 'PublicGetAchievement' test.out
 
@@ -306,12 +306,12 @@ $CLI_EXE \
     --sn achievement \
     --op PublicListGlobalAchievements \
     --namespace $AB_NAMESPACE \
-    --achievementCodes 'sK9XtYgR' \
-    --limit '41' \
-    --offset '16' \
-    --sortBy 'achievedAt:asc' \
-    --status '6AawCGhn' \
-    --tags '["3MzKUZXb", "lPBowk0B", "PTEDpPCN"]' \
+    --achievementCodes 'kYQy33Jg' \
+    --limit '30' \
+    --offset '84' \
+    --sortBy 'createdAt:asc' \
+    --status 'B8K81I2A' \
+    --tags '["XGfJSym5", "ym08Qce8", "FtUrSgzN"]' \
     > test.out 2>&1
 eval_tap $? 24 'PublicListGlobalAchievements' test.out
 
@@ -319,10 +319,10 @@ eval_tap $? 24 'PublicListGlobalAchievements' test.out
 $CLI_EXE \
     --sn achievement \
     --op ListGlobalAchievementContributors \
-    --achievementCode 'Da7CNRdj' \
+    --achievementCode 'kmbAevG2' \
     --namespace $AB_NAMESPACE \
-    --limit '57' \
-    --offset '49' \
+    --limit '55' \
+    --offset '68' \
     --sortBy 'contributedValue:asc' \
     > test.out 2>&1
 eval_tap $? 25 'ListGlobalAchievementContributors' test.out
@@ -332,10 +332,10 @@ $CLI_EXE \
     --sn achievement \
     --op PublicListTags \
     --namespace $AB_NAMESPACE \
-    --limit '63' \
-    --name 'ovoM66Pc' \
-    --offset '15' \
-    --sortBy 'createdAt:asc' \
+    --limit '32' \
+    --name 'AM2xiHgQ' \
+    --offset '4' \
+    --sortBy 'createdAt:desc' \
     > test.out 2>&1
 eval_tap $? 26 'PublicListTags' test.out
 
@@ -344,23 +344,23 @@ $CLI_EXE \
     --sn achievement \
     --op PublicListUserAchievements \
     --namespace $AB_NAMESPACE \
-    --userId 'Sj4Aiybb' \
-    --limit '79' \
-    --offset '18' \
+    --userId 'Ev18350H' \
+    --limit '2' \
+    --offset '100' \
     --preferUnlocked 'false' \
-    --sortBy 'createdAt:desc' \
-    --tags '["yRixLgSF", "rY7Ykd3M", "9uzaixyA"]' \
+    --sortBy 'achievedAt:asc' \
+    --tags '["I3BPpqcH", "Nk7UlkKQ", "2Ps9QywY"]' \
     > test.out 2>&1
 eval_tap $? 27 'PublicListUserAchievements' test.out
 
 #- 28 PublicBulkUnlockAchievement
 # body param: body
-echo '{"achievementCodes": ["jiRuLOfX", "2hVXfoCR", "ukCA1Xr5"]}' > $TEMP_JSON_INPUT
+echo '{"achievementCodes": ["mPIne0Az", "pHhrlIje", "iZyQEIUB"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn achievement \
     --op PublicBulkUnlockAchievement \
     --namespace $AB_NAMESPACE \
-    --userId 'IlUcYD7K' \
+    --userId 'jlzSUyLu' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 28 'PublicBulkUnlockAchievement' test.out
@@ -369,9 +369,9 @@ eval_tap $? 28 'PublicBulkUnlockAchievement' test.out
 $CLI_EXE \
     --sn achievement \
     --op PublicUnlockAchievement \
-    --achievementCode 'oPGZxz6q' \
+    --achievementCode 'm1toayqE' \
     --namespace $AB_NAMESPACE \
-    --userId '6crvYHTR' \
+    --userId 'QlTIc7CV' \
     > test.out 2>&1
 eval_tap $? 29 'PublicUnlockAchievement' test.out
 
@@ -380,12 +380,12 @@ $CLI_EXE \
     --sn achievement \
     --op ListUserContributions \
     --namespace $AB_NAMESPACE \
-    --userId 'zJdS7MJm' \
-    --achievementCodes 'cpLmb6PJ' \
-    --limit '0' \
-    --offset '54' \
-    --sortBy 'contributedValue:desc' \
-    --tags '["kgPlhhYv", "qPYXTLIH", "5p0jN3eC"]' \
+    --userId 'S5IBdfe3' \
+    --achievementCodes '42mqWsQ6' \
+    --limit '35' \
+    --offset '55' \
+    --sortBy 'contributedValue' \
+    --tags '["tAHQ68sq", "z9X26TxB", "7Hw513XL"]' \
     > test.out 2>&1
 eval_tap $? 30 'ListUserContributions' test.out
 
@@ -393,9 +393,9 @@ eval_tap $? 30 'ListUserContributions' test.out
 $CLI_EXE \
     --sn achievement \
     --op ClaimGlobalAchievementReward \
-    --achievementCode 'FACcxzT4' \
+    --achievementCode 'xfWqnYyc' \
     --namespace $AB_NAMESPACE \
-    --userId '7a29F5c3' \
+    --userId 'EFckycax' \
     > test.out 2>&1
 eval_tap $? 31 'ClaimGlobalAchievementReward' test.out
 

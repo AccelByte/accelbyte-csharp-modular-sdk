@@ -64,15 +64,15 @@ $CLI_EXE \
     --sn seasonpass \
     --op QuerySeasons \
     --namespace $AB_NAMESPACE \
-    --limit '46' \
-    --offset '5' \
-    --status '["PUBLISHED", "DRAFT", "PUBLISHED"]' \
+    --limit '30' \
+    --offset '79' \
+    --status '["RETIRED", "PUBLISHED", "RETIRED"]' \
     > test.out 2>&1
 eval_tap $? 3 'QuerySeasons' test.out
 
 #- 4 CreateSeason
 # body param: body
-echo '{"autoClaim": false, "defaultLanguage": "ytcNYyh9", "defaultRequiredExp": 18, "draftStoreId": "9SrcBecU", "end": "1985-12-15T00:00:00Z", "excessStrategy": {"currency": "b3GUk0Pt", "method": "CURRENCY", "percentPerExp": 96}, "images": [{"as": "LSjhJL1P", "caption": "9ZSXtoSp", "height": 18, "imageUrl": "iU1rmC3p", "smallImageUrl": "3xI69dW2", "width": 51}, {"as": "mE9ovTwl", "caption": "jSZE97Ws", "height": 45, "imageUrl": "IeL6YncZ", "smallImageUrl": "O4iL2B6H", "width": 63}, {"as": "pyw76NlA", "caption": "PEn1lAdP", "height": 97, "imageUrl": "VGanYdfC", "smallImageUrl": "khOPE8PT", "width": 67}], "localizations": {"SebAT0iC": {"description": "jLKT1ov7", "title": "cbo4H40U"}, "yg7wjyem": {"description": "OqQavLci", "title": "LjNzaaWO"}, "lIn6AfpI": {"description": "fOM1iMtS", "title": "46YPqxgr"}}, "name": "DICP6RdS", "start": "1984-10-28T00:00:00Z", "tierItemId": "JAh34BVR"}' > $TEMP_JSON_INPUT
+echo '{"autoClaim": true, "defaultLanguage": "Grh5mlRk", "defaultRequiredExp": 98, "draftStoreId": "v4KDDlvA", "end": "1990-06-30T00:00:00Z", "excessStrategy": {"currency": "Vsx3nFzr", "method": "CURRENCY", "percentPerExp": 38}, "images": [{"as": "YD8M5SAe", "caption": "3OsieLji", "height": 60, "imageUrl": "NckP9GxJ", "smallImageUrl": "a0cZlniW", "width": 88}, {"as": "ouV7ok4u", "caption": "6VaDaAlK", "height": 40, "imageUrl": "yadhdgi6", "smallImageUrl": "FzuxCXFT", "width": 22}, {"as": "fwjKgJDa", "caption": "RIbuR7IG", "height": 91, "imageUrl": "JR287u36", "smallImageUrl": "gbSHGbsq", "width": 78}], "localizations": {"TychCVNy": {"description": "D5ME8V0j", "title": "kdkUV11K"}, "ts6ZtuRx": {"description": "xuexgWex", "title": "NN9WoyJp"}, "x8U6Asgb": {"description": "ylFcmr5X", "title": "j2MpzOdW"}}, "name": "5B1LZS1U", "start": "1993-05-25T00:00:00Z", "tierItemId": "NcMLYdqO"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn seasonpass \
     --op CreateSeason \
@@ -91,7 +91,7 @@ eval_tap $? 5 'GetCurrentSeason' test.out
 
 #- 6 BulkGetUserSeasonProgression
 # body param: body
-echo '{"userIds": ["pfoAJHeT", "xRhMkxRk", "LvJtuTmw"]}' > $TEMP_JSON_INPUT
+echo '{"userIds": ["c1Qox7qZ", "dmGijaJU", "4lfJEP2R"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn seasonpass \
     --op BulkGetUserSeasonProgression \
@@ -105,7 +105,7 @@ $CLI_EXE \
     --sn seasonpass \
     --op GetItemReferences \
     --namespace $AB_NAMESPACE \
-    --itemId 'ae7dcIVB' \
+    --itemId 'qHp3eilL' \
     > test.out 2>&1
 eval_tap $? 7 'GetItemReferences' test.out
 
@@ -114,7 +114,7 @@ $CLI_EXE \
     --sn seasonpass \
     --op GetSeason \
     --namespace $AB_NAMESPACE \
-    --seasonId 'Kmm6J4v2' \
+    --seasonId 'h52PKw5j' \
     > test.out 2>&1
 eval_tap $? 8 'GetSeason' test.out
 
@@ -123,30 +123,30 @@ $CLI_EXE \
     --sn seasonpass \
     --op DeleteSeason \
     --namespace $AB_NAMESPACE \
-    --seasonId 'TY4jJSae' \
+    --seasonId 'I0NhuVfn' \
     > test.out 2>&1
 eval_tap $? 9 'DeleteSeason' test.out
 
 #- 10 UpdateSeason
 # body param: body
-echo '{"autoClaim": false, "defaultLanguage": "klx0zsYj", "defaultRequiredExp": 29, "draftStoreId": "aL6xcGck", "end": "1994-03-16T00:00:00Z", "excessStrategy": {"currency": "OrSqpOKo", "method": "NONE", "percentPerExp": 28}, "images": [{"as": "yPSKIYwO", "caption": "kjT1baPu", "height": 19, "imageUrl": "eo5TCtDW", "smallImageUrl": "UW9LEVZF", "width": 32}, {"as": "0p4ZMkci", "caption": "1QxxDXLu", "height": 52, "imageUrl": "M8HAnAVZ", "smallImageUrl": "3oF9O5cE", "width": 3}, {"as": "DdfY74rU", "caption": "QAsuRxW1", "height": 15, "imageUrl": "DUJOSIf3", "smallImageUrl": "eJts2Evr", "width": 14}], "localizations": {"uMg5SNVs": {"description": "X2vv9uaJ", "title": "EfAltOGG"}, "Njd4YtMw": {"description": "vjJL2tWP", "title": "BFiNBXQs"}, "7cE6Escl": {"description": "7DkvoSWP", "title": "Dw6oQOM1"}}, "name": "X7JETL6I", "start": "1989-11-25T00:00:00Z", "tierItemId": "lbM3HCe3"}' > $TEMP_JSON_INPUT
+echo '{"autoClaim": true, "defaultLanguage": "MdsHp3Mv", "defaultRequiredExp": 81, "draftStoreId": "J7PnjySe", "end": "1999-10-18T00:00:00Z", "excessStrategy": {"currency": "iOf0kXTs", "method": "NONE", "percentPerExp": 94}, "images": [{"as": "vXxaqLMn", "caption": "OkLNuZwi", "height": 56, "imageUrl": "RClL4AQL", "smallImageUrl": "kY7gRAQS", "width": 59}, {"as": "Q3TSyr7T", "caption": "wfyBG9SO", "height": 33, "imageUrl": "YOE1C9Af", "smallImageUrl": "aZ5bmufC", "width": 45}, {"as": "l7rdZudV", "caption": "JnZSEwGF", "height": 15, "imageUrl": "btn228aZ", "smallImageUrl": "LKzSccxA", "width": 12}], "localizations": {"5fclw39x": {"description": "VEJ8myC1", "title": "p1tUOv6S"}, "vL6eotHj": {"description": "0prAZneR", "title": "kjC3JOZz"}, "GKnnc0nL": {"description": "K64nG3d6", "title": "8sdXe4eb"}}, "name": "yvUHkyMK", "start": "1978-04-19T00:00:00Z", "tierItemId": "Gage9bX6"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn seasonpass \
     --op UpdateSeason \
     --namespace $AB_NAMESPACE \
-    --seasonId 'fS737PMH' \
+    --seasonId 'sqaaUVSb' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 10 'UpdateSeason' test.out
 
 #- 11 CloneSeason
 # body param: body
-echo '{"end": "1987-07-21T00:00:00Z", "name": "LDPzcHkS", "start": "1977-04-21T00:00:00Z"}' > $TEMP_JSON_INPUT
+echo '{"end": "1990-05-05T00:00:00Z", "name": "dxlCE78O", "start": "1984-09-06T00:00:00Z"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn seasonpass \
     --op CloneSeason \
     --namespace $AB_NAMESPACE \
-    --seasonId 'lCRZnEbS' \
+    --seasonId 'WMJzwArl' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 11 'CloneSeason' test.out
@@ -156,7 +156,7 @@ $CLI_EXE \
     --sn seasonpass \
     --op GetFullSeason \
     --namespace $AB_NAMESPACE \
-    --seasonId 'Epvy3kr2' \
+    --seasonId 'V1JOHzRz' \
     > test.out 2>&1
 eval_tap $? 12 'GetFullSeason' test.out
 
@@ -165,18 +165,18 @@ $CLI_EXE \
     --sn seasonpass \
     --op QueryPasses \
     --namespace $AB_NAMESPACE \
-    --seasonId 'ph3xHecn' \
+    --seasonId 'pRkLhVF7' \
     > test.out 2>&1
 eval_tap $? 13 'QueryPasses' test.out
 
 #- 14 CreatePass
 # body param: body
-echo '{"autoEnroll": false, "code": "hidMkK3A", "displayOrder": 43, "images": [{"as": "QyBIosas", "caption": "SQCzIga3", "height": 46, "imageUrl": "OgYYO3Ty", "smallImageUrl": "lKyoIR5N", "width": 59}, {"as": "oTjBC51g", "caption": "Vbrk3042", "height": 36, "imageUrl": "oa4AsDQ0", "smallImageUrl": "xz2eroLA", "width": 0}, {"as": "QUdEAfqB", "caption": "wEiUBcNf", "height": 72, "imageUrl": "GBBnDeRB", "smallImageUrl": "HcftNycj", "width": 9}], "localizations": {"UzDUNQwA": {"description": "kMkjv5U2", "title": "hcW6yTEs"}, "dNjYFH2I": {"description": "sYdZjIfc", "title": "5tnbsoCe"}, "aUqcf6Kk": {"description": "vYRQ6FBQ", "title": "eIdqkF97"}}, "passItemId": "BHNDCYl8"}' > $TEMP_JSON_INPUT
+echo '{"autoEnroll": false, "code": "AIGmRoij", "displayOrder": 85, "images": [{"as": "jQMkz0eR", "caption": "kOxHQi2R", "height": 3, "imageUrl": "sJtoiIYj", "smallImageUrl": "P9lwTYui", "width": 75}, {"as": "Fqioytni", "caption": "CG1wNJ5H", "height": 2, "imageUrl": "XGYEg0Xu", "smallImageUrl": "ksh0inYu", "width": 5}, {"as": "Kd95298X", "caption": "9lXYPzjE", "height": 10, "imageUrl": "R1VGomGx", "smallImageUrl": "DrEKBdz5", "width": 77}], "localizations": {"FXMTZy4t": {"description": "mKt8WKR7", "title": "9Nzotcm3"}, "GImXkshE": {"description": "eWNpJEMT", "title": "rMMcxpXM"}, "6rubEzbU": {"description": "4jwaCWFn", "title": "C2h5R8AU"}}, "passItemId": "vlaOu3L5"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn seasonpass \
     --op CreatePass \
     --namespace $AB_NAMESPACE \
-    --seasonId 'oJkYFwF2' \
+    --seasonId 'YbD1jQZx' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 14 'CreatePass' test.out
@@ -185,9 +185,9 @@ eval_tap $? 14 'CreatePass' test.out
 $CLI_EXE \
     --sn seasonpass \
     --op GetPass \
-    --code 'fUnM1CYM' \
+    --code 'DtZ2bEeR' \
     --namespace $AB_NAMESPACE \
-    --seasonId '9GjlkhKk' \
+    --seasonId 'WeCEWTGw' \
     > test.out 2>&1
 eval_tap $? 15 'GetPass' test.out
 
@@ -195,21 +195,21 @@ eval_tap $? 15 'GetPass' test.out
 $CLI_EXE \
     --sn seasonpass \
     --op DeletePass \
-    --code 'b4oUD0hR' \
+    --code 'QP7FUuZF' \
     --namespace $AB_NAMESPACE \
-    --seasonId 'euyUitSW' \
+    --seasonId 'fY2yYcJ3' \
     > test.out 2>&1
 eval_tap $? 16 'DeletePass' test.out
 
 #- 17 UpdatePass
 # body param: body
-echo '{"autoEnroll": true, "displayOrder": 8, "images": [{"as": "Y1Qbtc5g", "caption": "Xm1tNqq0", "height": 93, "imageUrl": "1nHklqbs", "smallImageUrl": "GSbns9hW", "width": 96}, {"as": "nDtfgtkx", "caption": "UAY4DzRf", "height": 46, "imageUrl": "LT00PknH", "smallImageUrl": "Lc4cyQBB", "width": 86}, {"as": "8AlU0zzC", "caption": "1gdHzMig", "height": 40, "imageUrl": "g3tFlTUo", "smallImageUrl": "p9tyUrzD", "width": 64}], "localizations": {"mKZg0wkQ": {"description": "KMjkfO4m", "title": "MtGjUQL7"}, "Cbbmazxz": {"description": "GXazlA5C", "title": "8d3pWAt3"}, "fwDkmjWf": {"description": "4YkyU9Z6", "title": "5O9jCJ9E"}}, "passItemId": "oOrQn4bp"}' > $TEMP_JSON_INPUT
+echo '{"autoEnroll": true, "displayOrder": 44, "images": [{"as": "tRPn9gT5", "caption": "aXtZz2VY", "height": 82, "imageUrl": "Gqp97mbx", "smallImageUrl": "j951sqgJ", "width": 79}, {"as": "Trjv7Rwa", "caption": "KBwvNEja", "height": 82, "imageUrl": "bYfPCpxd", "smallImageUrl": "av6KthHy", "width": 28}, {"as": "WOQKAkXL", "caption": "7p3uiFDp", "height": 44, "imageUrl": "kI1FnnI9", "smallImageUrl": "4f59cEzR", "width": 36}], "localizations": {"gsiQacQ1": {"description": "tdtr8P6z", "title": "FIo3UBC9"}, "CWwjwGFF": {"description": "Eok29F8E", "title": "fL49TesR"}, "wUXSuaaK": {"description": "LLeJ1Cx2", "title": "VjtA08zu"}}, "passItemId": "dT2dwTfT"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn seasonpass \
     --op UpdatePass \
-    --code 'V8Mk61QL' \
+    --code '0RH3vskP' \
     --namespace $AB_NAMESPACE \
-    --seasonId 'aP2q8aeE' \
+    --seasonId 'HOqQoWnN' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 17 'UpdatePass' test.out
@@ -219,7 +219,7 @@ $CLI_EXE \
     --sn seasonpass \
     --op PublishSeason \
     --namespace $AB_NAMESPACE \
-    --seasonId 'vniOM1f7' \
+    --seasonId 'EbGzs3mH' \
     > test.out 2>&1
 eval_tap $? 18 'PublishSeason' test.out
 
@@ -228,7 +228,7 @@ $CLI_EXE \
     --sn seasonpass \
     --op RetireSeason \
     --namespace $AB_NAMESPACE \
-    --seasonId 'IRTQRT43' \
+    --seasonId 'rAJFSPXe' \
     --force 'true' \
     > test.out 2>&1
 eval_tap $? 19 'RetireSeason' test.out
@@ -238,19 +238,19 @@ $CLI_EXE \
     --sn seasonpass \
     --op QueryRewards \
     --namespace $AB_NAMESPACE \
-    --seasonId 'tZjYA4B4' \
-    --q 'D2oxYtkI' \
+    --seasonId 'wtFhXqRx' \
+    --q 'BaZjd0Cl' \
     > test.out 2>&1
 eval_tap $? 20 'QueryRewards' test.out
 
 #- 21 CreateReward
 # body param: body
-echo '{"code": "sIdRB0nP", "currency": {"currencyCode": "odgcYsLK", "namespace": "UMJhw2J5"}, "image": {"as": "aWga687V", "caption": "NbvARwae", "height": 77, "imageUrl": "e4Yzgnm9", "smallImageUrl": "Z2o3sRHl", "width": 3}, "itemId": "cpE8NuW9", "quantity": 16, "type": "ITEM"}' > $TEMP_JSON_INPUT
+echo '{"code": "vAu3VKzx", "currency": {"currencyCode": "WPSAoUjP", "namespace": "nAVB8kLC"}, "image": {"as": "QL0MVyzc", "caption": "ryBQeKp2", "height": 44, "imageUrl": "D0BudxG8", "smallImageUrl": "Q4XddxEt", "width": 25}, "itemId": "jczrBmvn", "quantity": 54, "type": "CURRENCY"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn seasonpass \
     --op CreateReward \
     --namespace $AB_NAMESPACE \
-    --seasonId 'Y1GyD2xX' \
+    --seasonId 'dBDFWalx' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 21 'CreateReward' test.out
@@ -259,9 +259,9 @@ eval_tap $? 21 'CreateReward' test.out
 $CLI_EXE \
     --sn seasonpass \
     --op GetReward \
-    --code 'LT2zlmdx' \
+    --code 'JOTPXtif' \
     --namespace $AB_NAMESPACE \
-    --seasonId 'AoGxmdsl' \
+    --seasonId 'su8GcWAq' \
     > test.out 2>&1
 eval_tap $? 22 'GetReward' test.out
 
@@ -269,21 +269,21 @@ eval_tap $? 22 'GetReward' test.out
 $CLI_EXE \
     --sn seasonpass \
     --op DeleteReward \
-    --code 'tQAnI4sz' \
+    --code 'qSSmBzBK' \
     --namespace $AB_NAMESPACE \
-    --seasonId 'iieUSAfP' \
+    --seasonId 'TmplZ7Yx' \
     > test.out 2>&1
 eval_tap $? 23 'DeleteReward' test.out
 
 #- 24 UpdateReward
 # body param: body
-echo '{"currency": {"currencyCode": "WRycIj1l", "namespace": "iwHpajby"}, "image": {"as": "ROS8gXUE", "caption": "ItlvTTYA", "height": 47, "imageUrl": "lf0KPKqg", "smallImageUrl": "TO9UUsF8", "width": 34}, "itemId": "PEdB24BF", "nullFields": ["vN7T1utM", "Q7bB56pM", "o2aGLhhn"], "quantity": 46, "type": "ITEM"}' > $TEMP_JSON_INPUT
+echo '{"currency": {"currencyCode": "22T8i8sF", "namespace": "XuuPbeUJ"}, "image": {"as": "hKzekydb", "caption": "hFoeC4vX", "height": 9, "imageUrl": "JlwQEmjh", "smallImageUrl": "5OqTHTxu", "width": 60}, "itemId": "M7jAeXY8", "nullFields": ["wilsJb0B", "ce8iL9WF", "p3uVLkRK"], "quantity": 46, "type": "CURRENCY"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn seasonpass \
     --op UpdateReward \
-    --code 'HnnxAbYq' \
+    --code 'vogqMG2C' \
     --namespace $AB_NAMESPACE \
-    --seasonId 'GQRFldGC' \
+    --seasonId 'ji0E3IbM' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 24 'UpdateReward' test.out
@@ -293,33 +293,33 @@ $CLI_EXE \
     --sn seasonpass \
     --op QueryTiers \
     --namespace $AB_NAMESPACE \
-    --seasonId 'uWEfw6Zo' \
-    --limit '79' \
-    --offset '66' \
+    --seasonId '8N8ewVPs' \
+    --limit '51' \
+    --offset '53' \
     > test.out 2>&1
 eval_tap $? 25 'QueryTiers' test.out
 
 #- 26 CreateTier
 # body param: body
-echo '{"index": 80, "quantity": 62, "tier": {"requiredExp": 7, "rewards": {"xQmYCKqV": ["OAIRVaSy", "Ggb2lxzY", "tcITBUKo"], "JXklzv20": ["pljyr4ot", "g5y0bgHF", "sLvWRyQi"], "c0Nl1JE7": ["7A1N0Rs7", "U4gTvxEE", "hIltkrPk"]}}}' > $TEMP_JSON_INPUT
+echo '{"index": 61, "quantity": 66, "tier": {"requiredExp": 38, "rewards": {"Lnz8FUWC": ["nC6fpPpX", "s4QdQ22i", "1eoXd62s"], "YhnK7ZzZ": ["MkaIwzxw", "1dZbMgRp", "94cSU0QO"], "Zp3FO8bA": ["OaqE9861", "BERA2Yoh", "9icomAhK"]}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn seasonpass \
     --op CreateTier \
     --namespace $AB_NAMESPACE \
-    --seasonId 'FiEQ60cg' \
+    --seasonId 'KJ88PHL1' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 26 'CreateTier' test.out
 
 #- 27 UpdateTier
 # body param: body
-echo '{"requiredExp": 26, "rewards": {"aCmRf3ao": ["7W5UjsbQ", "Tu4i6k8f", "EzacU70L"], "iGXXOfvp": ["EPJ62OYI", "UDCi5Mjs", "ju53JnM0"], "tWNdcSOB": ["h9ctFifa", "z2k4VEtO", "w9Pk2LY0"]}}' > $TEMP_JSON_INPUT
+echo '{"requiredExp": 5, "rewards": {"l8kpf15u": ["WImUkSpk", "h3qY8pZ6", "5V6lqly8"], "aglSPbXe": ["sLLVo0pG", "pp3Dx3EY", "xN5cavie"], "AzvTzjnr": ["cL8DY27T", "2NSaD0Bn", "Zagx6DlJ"]}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn seasonpass \
     --op UpdateTier \
-    --id 'CJQ0IDOk' \
+    --id '7KLx872N' \
     --namespace $AB_NAMESPACE \
-    --seasonId 'awqIapsO' \
+    --seasonId '1u9RbQcs' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 27 'UpdateTier' test.out
@@ -328,21 +328,21 @@ eval_tap $? 27 'UpdateTier' test.out
 $CLI_EXE \
     --sn seasonpass \
     --op DeleteTier \
-    --id 'r4XyJXhG' \
+    --id 'FP60fhZg' \
     --namespace $AB_NAMESPACE \
-    --seasonId 'NNmjPzW6' \
+    --seasonId '9F6JfZN2' \
     > test.out 2>&1
 eval_tap $? 28 'DeleteTier' test.out
 
 #- 29 ReorderTier
 # body param: body
-echo '{"newIndex": 73}' > $TEMP_JSON_INPUT
+echo '{"newIndex": 93}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn seasonpass \
     --op ReorderTier \
-    --id 'xKCZgr2V' \
+    --id 'Dc42NnWI' \
     --namespace $AB_NAMESPACE \
-    --seasonId '0hmEnnyl' \
+    --seasonId '9peuvHbZ' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 29 'ReorderTier' test.out
@@ -352,7 +352,7 @@ $CLI_EXE \
     --sn seasonpass \
     --op UnpublishSeason \
     --namespace $AB_NAMESPACE \
-    --seasonId 'slQIVayZ' \
+    --seasonId 'Cy3T7QHX' \
     --force 'false' \
     > test.out 2>&1
 eval_tap $? 30 'UnpublishSeason' test.out
@@ -362,32 +362,32 @@ $CLI_EXE \
     --sn seasonpass \
     --op GetUserParticipatedSeasons \
     --namespace $AB_NAMESPACE \
-    --userId 'ajWbj8NR' \
-    --limit '27' \
-    --offset '2' \
+    --userId 'YPmtBdrg' \
+    --limit '80' \
+    --offset '16' \
     > test.out 2>&1
 eval_tap $? 31 'GetUserParticipatedSeasons' test.out
 
 #- 32 GrantUserExp
 # body param: body
-echo '{"exp": 15, "source": "SWEAT", "tags": ["jxQgTV9r", "cVT8fbWZ", "KrLtWzLm"]}' > $TEMP_JSON_INPUT
+echo '{"exp": 62, "source": "PAID_FOR", "tags": ["viVgjSuU", "CuTRqIV7", "rvP0uIHo"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn seasonpass \
     --op GrantUserExp \
     --namespace $AB_NAMESPACE \
-    --userId 'r9qgGB5E' \
+    --userId 'C6lDRhoQ' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 32 'GrantUserExp' test.out
 
 #- 33 GrantUserPass
 # body param: body
-echo '{"passCode": "EF9zfKJl", "passItemId": "LBgRNRVr"}' > $TEMP_JSON_INPUT
+echo '{"passCode": "8qxav22X", "passItemId": "qqJharzj"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn seasonpass \
     --op GrantUserPass \
     --namespace $AB_NAMESPACE \
-    --userId 'ctZ1R7E1' \
+    --userId 'TXHZYvzs' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 33 'GrantUserPass' test.out
@@ -397,8 +397,8 @@ $CLI_EXE \
     --sn seasonpass \
     --op ExistsAnyPassByPassCodes \
     --namespace $AB_NAMESPACE \
-    --userId 'JbHR73Iw' \
-    --passCodes '["A6lAjGNa", "MiwP2eRq", "GLFpSuy5"]' \
+    --userId '73Is3klj' \
+    --passCodes '["ZECKK16H", "q5FP28bq", "4IKW5HvM"]' \
     > test.out 2>&1
 eval_tap $? 34 'ExistsAnyPassByPassCodes' test.out
 
@@ -407,18 +407,18 @@ $CLI_EXE \
     --sn seasonpass \
     --op GetCurrentUserSeasonProgression \
     --namespace $AB_NAMESPACE \
-    --userId 'YBtG4xuj' \
+    --userId 'tDOxEydM' \
     > test.out 2>&1
 eval_tap $? 35 'GetCurrentUserSeasonProgression' test.out
 
 #- 36 CheckSeasonPurchasable
 # body param: body
-echo '{"passItemId": "hGi4ZCk6", "tierItemCount": 22, "tierItemId": "DzaRINnc"}' > $TEMP_JSON_INPUT
+echo '{"passItemId": "cpIlUMqe", "tierItemCount": 45, "tierItemId": "ps0fAcjo"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn seasonpass \
     --op CheckSeasonPurchasable \
     --namespace $AB_NAMESPACE \
-    --userId '80viB53W' \
+    --userId 'lyMGbhfK' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 36 'CheckSeasonPurchasable' test.out
@@ -428,18 +428,18 @@ $CLI_EXE \
     --sn seasonpass \
     --op ResetUserSeason \
     --namespace $AB_NAMESPACE \
-    --userId 'eB5cB6xF' \
+    --userId 'uU5NEygu' \
     > test.out 2>&1
 eval_tap $? 37 'ResetUserSeason' test.out
 
 #- 38 GrantUserTier
 # body param: body
-echo '{"count": 16, "source": "SWEAT", "tags": ["xTV0KKu1", "J8nI18OK", "Ritb96Tg"]}' > $TEMP_JSON_INPUT
+echo '{"count": 20, "source": "SWEAT", "tags": ["Yp6VP0VI", "oqmwG7Gp", "VNXu2TnY"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn seasonpass \
     --op GrantUserTier \
     --namespace $AB_NAMESPACE \
-    --userId '2pJ1rpMb' \
+    --userId 'pQDO1hFy' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 38 'GrantUserTier' test.out
@@ -449,14 +449,14 @@ $CLI_EXE \
     --sn seasonpass \
     --op QueryUserExpGrantHistory \
     --namespace $AB_NAMESPACE \
-    --userId 'wt0k1cxZ' \
-    --from 'gCITj0cs' \
-    --limit '89' \
-    --offset '87' \
-    --seasonId 'MWdlGfFA' \
-    --source 'SWEAT' \
-    --tags '["15FS8goZ", "fGBeWqpD", "kB3q8P8w"]' \
-    --to 'aSbLpyIw' \
+    --userId 'KeCv9Nmm' \
+    --from 'deFLJXcm' \
+    --limit '85' \
+    --offset '39' \
+    --seasonId 'PQ1FjSUu' \
+    --source 'PAID_FOR' \
+    --tags '["4v5MiyCz", "he3UY3Kz", "OJ7hxMXA"]' \
+    --to 'vzfM151Y' \
     > test.out 2>&1
 eval_tap $? 39 'QueryUserExpGrantHistory' test.out
 
@@ -465,8 +465,8 @@ $CLI_EXE \
     --sn seasonpass \
     --op QueryUserExpGrantHistoryTag \
     --namespace $AB_NAMESPACE \
-    --userId 'KNHTVoBD' \
-    --seasonId 'EOiwx56e' \
+    --userId 'PIj38A4n' \
+    --seasonId 'hg6lFOel' \
     > test.out 2>&1
 eval_tap $? 40 'QueryUserExpGrantHistoryTag' test.out
 
@@ -475,8 +475,8 @@ $CLI_EXE \
     --sn seasonpass \
     --op GetUserSeason \
     --namespace $AB_NAMESPACE \
-    --seasonId 'XEWIxlYz' \
-    --userId '3VzQ35I9' \
+    --seasonId 'Ce6YpK2C' \
+    --userId '1mhjLMgZ' \
     > test.out 2>&1
 eval_tap $? 41 'GetUserSeason' test.out
 
@@ -485,7 +485,7 @@ $CLI_EXE \
     --sn seasonpass \
     --op PublicGetCurrentSeason \
     --namespace $AB_NAMESPACE \
-    --language 'L3qFLMnB' \
+    --language 'VAjF5xq0' \
     > test.out 2>&1
 eval_tap $? 42 'PublicGetCurrentSeason' test.out
 
@@ -494,18 +494,18 @@ $CLI_EXE \
     --sn seasonpass \
     --op PublicGetCurrentUserSeason \
     --namespace $AB_NAMESPACE \
-    --userId 'iGnigNEM' \
+    --userId 'vswlVlkc' \
     > test.out 2>&1
 eval_tap $? 43 'PublicGetCurrentUserSeason' test.out
 
 #- 44 PublicClaimUserReward
 # body param: body
-echo '{"passCode": "bn4mFggT", "rewardCode": "LiSkr4Zs", "tierIndex": 52}' > $TEMP_JSON_INPUT
+echo '{"passCode": "qZYESvUj", "rewardCode": "uSdlB2Dx", "tierIndex": 98}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn seasonpass \
     --op PublicClaimUserReward \
     --namespace $AB_NAMESPACE \
-    --userId '01JALXfa' \
+    --userId 'r2RvzxR9' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 44 'PublicClaimUserReward' test.out
@@ -515,7 +515,7 @@ $CLI_EXE \
     --sn seasonpass \
     --op PublicBulkClaimUserRewards \
     --namespace $AB_NAMESPACE \
-    --userId '1vt3t1RD' \
+    --userId 'aSL14dsG' \
     > test.out 2>&1
 eval_tap $? 45 'PublicBulkClaimUserRewards' test.out
 
@@ -524,8 +524,8 @@ $CLI_EXE \
     --sn seasonpass \
     --op PublicGetUserSeason \
     --namespace $AB_NAMESPACE \
-    --seasonId 'wOGRPT0f' \
-    --userId 'LilNWxO5' \
+    --seasonId 'UQO2rMcu' \
+    --userId 'dvv4uGQC' \
     > test.out 2>&1
 eval_tap $? 46 'PublicGetUserSeason' test.out
 

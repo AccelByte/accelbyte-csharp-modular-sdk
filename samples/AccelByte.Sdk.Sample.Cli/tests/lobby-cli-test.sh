@@ -56,8 +56,8 @@ $CLI_EXE \
     --sn lobby \
     --op GetUserFriendsUpdated \
     --namespace $AB_NAMESPACE \
-    --limit '5' \
-    --offset '63' \
+    --limit '75' \
+    --offset '70' \
     > test.out 2>&1
 eval_tap $? 2 'GetUserFriendsUpdated' test.out
 
@@ -66,8 +66,8 @@ $CLI_EXE \
     --sn lobby \
     --op GetUserIncomingFriends \
     --namespace $AB_NAMESPACE \
-    --limit '26' \
-    --offset '47' \
+    --limit '76' \
+    --offset '82' \
     > test.out 2>&1
 eval_tap $? 3 'GetUserIncomingFriends' test.out
 
@@ -76,8 +76,8 @@ $CLI_EXE \
     --sn lobby \
     --op GetUserIncomingFriendsWithTime \
     --namespace $AB_NAMESPACE \
-    --limit '67' \
-    --offset '18' \
+    --limit '43' \
+    --offset '99' \
     > test.out 2>&1
 eval_tap $? 4 'GetUserIncomingFriendsWithTime' test.out
 
@@ -86,8 +86,8 @@ $CLI_EXE \
     --sn lobby \
     --op GetUserOutgoingFriends \
     --namespace $AB_NAMESPACE \
-    --limit '44' \
-    --offset '91' \
+    --limit '89' \
+    --offset '16' \
     > test.out 2>&1
 eval_tap $? 5 'GetUserOutgoingFriends' test.out
 
@@ -96,8 +96,8 @@ $CLI_EXE \
     --sn lobby \
     --op GetUserOutgoingFriendsWithTime \
     --namespace $AB_NAMESPACE \
-    --limit '9' \
-    --offset '86' \
+    --limit '18' \
+    --offset '14' \
     > test.out 2>&1
 eval_tap $? 6 'GetUserOutgoingFriendsWithTime' test.out
 
@@ -106,14 +106,14 @@ $CLI_EXE \
     --sn lobby \
     --op GetUserFriendsWithPlatform \
     --namespace $AB_NAMESPACE \
-    --limit '47' \
-    --offset '65' \
+    --limit '20' \
+    --offset '57' \
     > test.out 2>&1
 eval_tap $? 7 'GetUserFriendsWithPlatform' test.out
 
 #- 8 UserRequestFriend
 # body param: body
-echo '{"friendId": "FWLunLiD", "friendPublicId": "WlXkVi7J", "metadata": {"bUEOnKy6": "4cOh0JGX", "cmf7lQmS": "ul0xsEwZ", "Dk1QFnHU": "FRb8SbDG"}}' > $TEMP_JSON_INPUT
+echo '{"friendId": "1wwJtqpk", "friendPublicId": "OpPzN1DZ", "metadata": {"9HcX8srI": "pqNbDZDw", "Qx7IsVI8": "bKXz4viH", "YclRue71": "BDXzVE5v"}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op UserRequestFriend \
@@ -124,7 +124,7 @@ eval_tap $? 8 'UserRequestFriend' test.out
 
 #- 9 UserAcceptFriendRequest
 # body param: body
-echo '{"friendId": "hCpPh7Sc"}' > $TEMP_JSON_INPUT
+echo '{"friendId": "RXfULv93"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op UserAcceptFriendRequest \
@@ -135,7 +135,7 @@ eval_tap $? 9 'UserAcceptFriendRequest' test.out
 
 #- 10 UserCancelFriendRequest
 # body param: body
-echo '{"friendId": "Kdirldvy"}' > $TEMP_JSON_INPUT
+echo '{"friendId": "d1NTLjm4"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op UserCancelFriendRequest \
@@ -146,7 +146,7 @@ eval_tap $? 10 'UserCancelFriendRequest' test.out
 
 #- 11 UserRejectFriendRequest
 # body param: body
-echo '{"friendId": "3ifLP4QP"}' > $TEMP_JSON_INPUT
+echo '{"friendId": "BiOCdxmK"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op UserRejectFriendRequest \
@@ -159,14 +159,14 @@ eval_tap $? 11 'UserRejectFriendRequest' test.out
 $CLI_EXE \
     --sn lobby \
     --op UserGetFriendshipStatus \
-    --friendId 'Wc0q922K' \
+    --friendId '1r8YIHOI' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 12 'UserGetFriendshipStatus' test.out
 
 #- 13 UserUnfriendRequest
 # body param: body
-echo '{"friendId": "GJ9q6NnV"}' > $TEMP_JSON_INPUT
+echo '{"friendId": "BDMAIEAc"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op UserUnfriendRequest \
@@ -177,31 +177,31 @@ eval_tap $? 13 'UserUnfriendRequest' test.out
 
 #- 14 AddFriendsWithoutConfirmation
 # body param: body
-echo '{"friendIds": ["73oCOJv8", "OkkQUray", "we0WuRZx"]}' > $TEMP_JSON_INPUT
+echo '{"friendIds": ["3Y2Kx0qE", "THFttuW0", "jhsEltam"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op AddFriendsWithoutConfirmation \
     --namespace $AB_NAMESPACE \
-    --userId 'MflW7nOc' \
+    --userId 'OHP9Mged' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 14 'AddFriendsWithoutConfirmation' test.out
 
 #- 15 BulkDeleteFriends
 # body param: body
-echo '{"friendIds": ["ziwaxIhd", "oDN0tEW4", "dK3Gplm0"]}' > $TEMP_JSON_INPUT
+echo '{"friendIds": ["rWpDgG8v", "hR62lnT8", "wUOYXWcX"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op BulkDeleteFriends \
     --namespace $AB_NAMESPACE \
-    --userId 'lI41jZh6' \
+    --userId 'yrMWC3b8' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 15 'BulkDeleteFriends' test.out
 
 #- 16 SyncNativeFriends
 # body param: body
-echo '[{"isLogin": false, "platformId": "Yd6OBARp", "platformToken": "Kmugg88z", "psnEnv": "y4pa8ine", "syncDeletedFriend": true}, {"isLogin": false, "platformId": "LI0plnKk", "platformToken": "EEgUUaRn", "psnEnv": "rLu5BxCN", "syncDeletedFriend": true}, {"isLogin": true, "platformId": "k2khhQe5", "platformToken": "KCJfhEV6", "psnEnv": "W01KzQ9V", "syncDeletedFriend": true}]' > $TEMP_JSON_INPUT
+echo '[{"isLogin": true, "platformId": "X7XYgA0i", "platformToken": "9f27n370", "psnEnv": "G05caVbu", "syncDeletedFriend": true}, {"isLogin": false, "platformId": "MDFyh2Ut", "platformToken": "BJzbxNlR", "psnEnv": "dsJCJLbc", "syncDeletedFriend": true}, {"isLogin": true, "platformId": "IrcSNjmI", "platformToken": "sfWObAA7", "psnEnv": "aOu1mdVk", "syncDeletedFriend": false}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op SyncNativeFriends \
@@ -212,7 +212,7 @@ eval_tap $? 16 'SyncNativeFriends' test.out
 
 #- 17 SyncNativeBlockedUser
 # body param: body
-echo '[{"platformId": "RhVq8kfv", "psnEnv": "Kc6kZ5uU"}, {"platformId": "F0vB8jX9", "psnEnv": "y616hOSm"}, {"platformId": "dKmedAab", "psnEnv": "4UBF7YKQ"}]' > $TEMP_JSON_INPUT
+echo '[{"platformId": "nGKNy8qv", "psnEnv": "SeZslldb"}, {"platformId": "k85d6ipz", "psnEnv": "wZoGL8Gy"}, {"platformId": "UR9Xibs5", "psnEnv": "MUrk8rcu"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op SyncNativeBlockedUser \
@@ -237,7 +237,7 @@ eval_tap $? 19 'AdminGetLogConfig' test.out
 
 #- 20 AdminPatchUpdateLogConfig
 # body param: body
-echo '{"logLevel": "trace", "logLevelDB": "panic", "slowQueryThreshold": 26, "socketLogEnabled": false}' > $TEMP_JSON_INPUT
+echo '{"logLevel": "trace", "logLevelDB": "warning", "slowQueryThreshold": 64, "socketLogEnabled": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op AdminPatchUpdateLogConfig \
@@ -255,7 +255,7 @@ eval_tap $? 21 'AdminGetConfigV1' test.out
 
 #- 22 AdminUpdateConfigV1
 # body param: body
-echo '{"allowInviteNonConnectedUser": true, "allowJoinPartyDuringMatchmaking": true, "autoKickOnDisconnect": true, "autoKickOnDisconnectDelay": 14, "cancelTicketOnDisconnect": false, "chatRateLimitBurst": 37, "chatRateLimitDuration": 28, "concurrentUsersLimit": 58, "disableInvitationOnJoinParty": true, "enableChat": false, "entitlementCheck": false, "entitlementItemID": "oTjtOzY8", "generalRateLimitBurst": 42, "generalRateLimitDuration": 53, "keepPresenceActivityOnDisconnect": false, "maxDSWaitTime": 28, "maxFriendsLimit": 63, "maxPartyMember": 22, "profanityFilter": false, "readyConsentTimeout": 99, "requestMetadataMaxSize": 77, "unregisterDelay": 45, "wsReadTimeout": 86}' > $TEMP_JSON_INPUT
+echo '{"allowInviteNonConnectedUser": true, "allowJoinPartyDuringMatchmaking": false, "autoKickOnDisconnect": true, "autoKickOnDisconnectDelay": 100, "cancelTicketOnDisconnect": true, "chatRateLimitBurst": 78, "chatRateLimitDuration": 16, "concurrentUsersLimit": 3, "disableInvitationOnJoinParty": false, "enableChat": false, "entitlementCheck": false, "entitlementItemID": "nkUd5vma", "generalRateLimitBurst": 64, "generalRateLimitDuration": 28, "keepPresenceActivityOnDisconnect": false, "maxDSWaitTime": 41, "maxFriendsLimit": 35, "maxPartyMember": 65, "profanityFilter": true, "readyConsentTimeout": 36, "requestMetadataMaxSize": 55, "unregisterDelay": 87, "wsReadTimeout": 81}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op AdminUpdateConfigV1 \
@@ -288,11 +288,11 @@ $CLI_EXE \
     --sn lobby \
     --op GetListOfFriends \
     --namespace $AB_NAMESPACE \
-    --userId 'XN9w10mw' \
-    --friendId 'eaZZgjV2' \
-    --friendIds '["Jd0d43zQ", "0e1yLBBb", "FfoGt6Tt"]' \
-    --limit '92' \
-    --offset '59' \
+    --userId 'vOq4PvUy' \
+    --friendId '8gYnw9Nb' \
+    --friendIds '["b3jmQAvj", "zJOqHm0t", "UGvPGUAd"]' \
+    --limit '7' \
+    --offset '19' \
     > test.out 2>&1
 eval_tap $? 25 'GetListOfFriends' test.out
 
@@ -301,10 +301,10 @@ $CLI_EXE \
     --sn lobby \
     --op GetIncomingFriendRequests \
     --namespace $AB_NAMESPACE \
-    --userId 'UMEryWUT' \
-    --friendId '5ZGp3eio' \
-    --limit '19' \
-    --offset '76' \
+    --userId 'FMOLjIh1' \
+    --friendId 'xnycep7L' \
+    --limit '18' \
+    --offset '86' \
     > test.out 2>&1
 eval_tap $? 26 'GetIncomingFriendRequests' test.out
 
@@ -313,11 +313,11 @@ $CLI_EXE \
     --sn lobby \
     --op AdminListFriendsOfFriends \
     --namespace $AB_NAMESPACE \
-    --userId 'u2PT3Tyi' \
-    --friendId 'Rzuf4tuj' \
-    --limit '29' \
+    --userId 'p1uBsYLm' \
+    --friendId 'WYTtSTks' \
+    --limit '3' \
     --nopaging 'true' \
-    --offset '78' \
+    --offset '34' \
     > test.out 2>&1
 eval_tap $? 27 'AdminListFriendsOfFriends' test.out
 
@@ -326,9 +326,9 @@ $CLI_EXE \
     --sn lobby \
     --op GetOutgoingFriendRequests \
     --namespace $AB_NAMESPACE \
-    --userId 'Elr8EZGb' \
-    --limit '93' \
-    --offset '9' \
+    --userId 'Si1xyyim' \
+    --limit '21' \
+    --offset '66' \
     > test.out 2>&1
 eval_tap $? 28 'GetOutgoingFriendRequests' test.out
 
@@ -343,7 +343,7 @@ eval_tap 0 31 'AdminDeleteGlobalConfig # SKIP deprecated' test.out
 
 #- 32 SendMultipleUsersFreeformNotificationV1Admin
 # body param: body
-echo '{"message": "HFjGTpe5", "topicName": "iJC0PoCM", "userIds": ["VUQCfEgq", "uiaLSeLO", "BVcK9AOB"]}' > $TEMP_JSON_INPUT
+echo '{"message": "58LPpU6L", "topicName": "Myxoez6L", "userIds": ["bpjC3VWJ", "noFTzJzG", "nJ5H0zly"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op SendMultipleUsersFreeformNotificationV1Admin \
@@ -354,7 +354,7 @@ eval_tap $? 32 'SendMultipleUsersFreeformNotificationV1Admin' test.out
 
 #- 33 SendUsersFreeformNotificationV1Admin
 # body param: body
-echo '{"message": "Fs4pJNqA", "topicName": "JRZ9ryb6"}' > $TEMP_JSON_INPUT
+echo '{"message": "Z3Nitcvs", "topicName": "V4YEGZlu"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op SendUsersFreeformNotificationV1Admin \
@@ -379,7 +379,7 @@ eval_tap $? 36 'GetAllNotificationTemplatesV1Admin' test.out
 
 #- 37 CreateNotificationTemplateV1Admin
 # body param: body
-echo '{"templateContent": "2VDhG3FI", "templateLanguage": "E2s7P2Cj", "templateSlug": "ePe9Mj39"}' > $TEMP_JSON_INPUT
+echo '{"templateContent": "1t4xl1hW", "templateLanguage": "0GCr6XTt", "templateSlug": "PtUgBC0Q"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op CreateNotificationTemplateV1Admin \
@@ -390,7 +390,7 @@ eval_tap $? 37 'CreateNotificationTemplateV1Admin' test.out
 
 #- 38 SendUsersTemplatedNotificationV1Admin
 # body param: body
-echo '{"templateContext": {"FeZCoedW": "z3RG74Ia", "qH74lOMU": "Hpz8dOrN", "H71X1jpz": "2gmA1nb1"}, "templateLanguage": "JwQgGoO6", "templateSlug": "NDuCIZno", "topicName": "eUgtdKyx"}' > $TEMP_JSON_INPUT
+echo '{"templateContext": {"dMHvw58e": "ryPFUcAN", "9t0Z7X5U": "QTn7cK5E", "vB8ToX9F": "rZyXjmPG"}, "templateLanguage": "f288wQy0", "templateSlug": "vYClqyeJ", "topicName": "i1RyTVPx"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op SendUsersTemplatedNotificationV1Admin \
@@ -404,10 +404,10 @@ $CLI_EXE \
     --sn lobby \
     --op GetTemplateSlugLocalizationsTemplateV1Admin \
     --namespace $AB_NAMESPACE \
-    --templateSlug 'YswsCjxA' \
-    --after 'DSC3aTSM' \
-    --before 'mI4cY287' \
-    --limit '8' \
+    --templateSlug 'cxbtZE9V' \
+    --after '55VpQby2' \
+    --before 'vszqBIVG' \
+    --limit '53' \
     > test.out 2>&1
 eval_tap $? 39 'GetTemplateSlugLocalizationsTemplateV1Admin' test.out
 
@@ -416,7 +416,7 @@ $CLI_EXE \
     --sn lobby \
     --op DeleteNotificationTemplateSlugV1Admin \
     --namespace $AB_NAMESPACE \
-    --templateSlug 'pFhLR5lY' \
+    --templateSlug 'hf4os3eh' \
     > test.out 2>&1
 eval_tap $? 40 'DeleteNotificationTemplateSlugV1Admin' test.out
 
@@ -425,20 +425,20 @@ $CLI_EXE \
     --sn lobby \
     --op GetSingleTemplateLocalizationV1Admin \
     --namespace $AB_NAMESPACE \
-    --templateLanguage 'dtbofn2q' \
-    --templateSlug 'lD4YicWV' \
+    --templateLanguage 'EqdZ9re4' \
+    --templateSlug 'pgNBwJIn' \
     > test.out 2>&1
 eval_tap $? 41 'GetSingleTemplateLocalizationV1Admin' test.out
 
 #- 42 UpdateTemplateLocalizationV1Admin
 # body param: body
-echo '{"templateContent": "9rT5l9O3"}' > $TEMP_JSON_INPUT
+echo '{"templateContent": "bTkloyjz"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op UpdateTemplateLocalizationV1Admin \
     --namespace $AB_NAMESPACE \
-    --templateLanguage 'RfZBAGXs' \
-    --templateSlug 'J36W5W9o' \
+    --templateLanguage 'oyehH9iD' \
+    --templateSlug '8M8e1tS5' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 42 'UpdateTemplateLocalizationV1Admin' test.out
@@ -448,8 +448,8 @@ $CLI_EXE \
     --sn lobby \
     --op DeleteTemplateLocalizationV1Admin \
     --namespace $AB_NAMESPACE \
-    --templateLanguage 'RWh4SfJH' \
-    --templateSlug 'w4ZwLOYI' \
+    --templateLanguage '10RNZLb6' \
+    --templateSlug '3M7Z6GaP' \
     > test.out 2>&1
 eval_tap $? 43 'DeleteTemplateLocalizationV1Admin' test.out
 
@@ -458,8 +458,8 @@ $CLI_EXE \
     --sn lobby \
     --op PublishTemplateLocalizationV1Admin \
     --namespace $AB_NAMESPACE \
-    --templateLanguage 'Tr98O3l3' \
-    --templateSlug 'gJpT1wgz' \
+    --templateLanguage 'pU388pa4' \
+    --templateSlug 'MkTyEZOU' \
     > test.out 2>&1
 eval_tap $? 44 'PublishTemplateLocalizationV1Admin' test.out
 
@@ -468,15 +468,15 @@ $CLI_EXE \
     --sn lobby \
     --op GetAllNotificationTopicsV1Admin \
     --namespace $AB_NAMESPACE \
-    --after 'hRNnp7aL' \
-    --before 'XxeED6jT' \
-    --limit '95' \
+    --after 'OEqkzbU3' \
+    --before 'JgYcsFhj' \
+    --limit '12' \
     > test.out 2>&1
 eval_tap $? 45 'GetAllNotificationTopicsV1Admin' test.out
 
 #- 46 CreateNotificationTopicV1Admin
 # body param: body
-echo '{"description": "s4D1vGH2", "topicName": "9jSTBNoz"}' > $TEMP_JSON_INPUT
+echo '{"description": "kREeIUSv", "topicName": "kh3skviI"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op CreateNotificationTopicV1Admin \
@@ -490,18 +490,18 @@ $CLI_EXE \
     --sn lobby \
     --op GetNotificationTopicV1Admin \
     --namespace $AB_NAMESPACE \
-    --topicName 'LcD63P6N' \
+    --topicName 'Jt5zbgis' \
     > test.out 2>&1
 eval_tap $? 47 'GetNotificationTopicV1Admin' test.out
 
 #- 48 UpdateNotificationTopicV1Admin
 # body param: body
-echo '{"description": "pFM1nkBH"}' > $TEMP_JSON_INPUT
+echo '{"description": "iEkvqTXq"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op UpdateNotificationTopicV1Admin \
     --namespace $AB_NAMESPACE \
-    --topicName 'pyy3CKP0' \
+    --topicName '0LsDUxvl' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 48 'UpdateNotificationTopicV1Admin' test.out
@@ -511,30 +511,30 @@ $CLI_EXE \
     --sn lobby \
     --op DeleteNotificationTopicV1Admin \
     --namespace $AB_NAMESPACE \
-    --topicName 'egM82Pqq' \
+    --topicName 'GMhEsG20' \
     > test.out 2>&1
 eval_tap $? 49 'DeleteNotificationTopicV1Admin' test.out
 
 #- 50 SendSpecificUserFreeformNotificationV1Admin
 # body param: body
-echo '{"message": "ELXKwLvc", "topicName": "hzOUFMYa"}' > $TEMP_JSON_INPUT
+echo '{"message": "yffnOaRM", "topicName": "RtItbw5d"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op SendSpecificUserFreeformNotificationV1Admin \
     --namespace $AB_NAMESPACE \
-    --userId 'ASaHWDeR' \
+    --userId 'aFan9u0e' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 50 'SendSpecificUserFreeformNotificationV1Admin' test.out
 
 #- 51 SendSpecificUserTemplatedNotificationV1Admin
 # body param: body
-echo '{"templateContext": {"hp5n8YMA": "Ma3eafRD", "Cz2XJ3kP": "Fb9JKLR5", "iscVJMFf": "3yBlb6Gq"}, "templateLanguage": "KeW8ecqm", "templateSlug": "S2italIR", "topicName": "fOe7zPYC"}' > $TEMP_JSON_INPUT
+echo '{"templateContext": {"gcrbWyV6": "TaYNCsWQ", "v4q0HFW9": "OueObDrq", "nc3wEYJZ": "oChgHwJh"}, "templateLanguage": "atvNAmVI", "templateSlug": "llHkFTxk", "topicName": "4FHXHugC"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op SendSpecificUserTemplatedNotificationV1Admin \
     --namespace $AB_NAMESPACE \
-    --userId 'Xl5y7GXz' \
+    --userId 'ri2oNU2U' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 51 'SendSpecificUserTemplatedNotificationV1Admin' test.out
@@ -561,7 +561,7 @@ eval_tap $? 56 'AdminGetLobbyCCU' test.out
 
 #- 57 AdminGetBulkPlayerBlockedPlayersV1
 # body param: body
-echo '{"listBlockedUserId": ["xIFlSy4H", "VERzUtRW", "v6jNuPDb"]}' > $TEMP_JSON_INPUT
+echo '{"listBlockedUserId": ["QyYfqSIi", "3zwUEeFW", "ck55gqz1"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op AdminGetBulkPlayerBlockedPlayersV1 \
@@ -584,7 +584,7 @@ $CLI_EXE \
     --sn lobby \
     --op AdminGetPlayerBlockedPlayersV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'mmVcQh8o' \
+    --userId 'z4NgYsar' \
     > test.out 2>&1
 eval_tap $? 61 'AdminGetPlayerBlockedPlayersV1' test.out
 
@@ -593,30 +593,30 @@ $CLI_EXE \
     --sn lobby \
     --op AdminGetPlayerBlockedByPlayersV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'IRnz5EJz' \
+    --userId 'g0hgAGUH' \
     > test.out 2>&1
 eval_tap $? 62 'AdminGetPlayerBlockedByPlayersV1' test.out
 
 #- 63 AdminBulkBlockPlayersV1
 # body param: body
-echo '{"listBlockedUserId": ["c3d0VvfK", "tImDP851", "vSw8z7EF"]}' > $TEMP_JSON_INPUT
+echo '{"listBlockedUserId": ["xto2bUMu", "p8xxlROm", "ohpoRXN9"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op AdminBulkBlockPlayersV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'Tp4HcJNo' \
+    --userId 'veVptRSX' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 63 'AdminBulkBlockPlayersV1' test.out
 
 #- 64 AdminBulkUnblockPlayersV1
 # body param: body
-echo '{"listUnblockUserId": ["SgDbJiaR", "qvhSABTs", "IX8GJxLg"]}' > $TEMP_JSON_INPUT
+echo '{"listUnblockUserId": ["RSp57q8A", "GHVtuhMk", "zxjRbASB"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op AdminBulkUnblockPlayersV1 \
     --namespace $AB_NAMESPACE \
-    --userId 'DNbGYgFv' \
+    --userId 'DfVfUWaa' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 64 'AdminBulkUnblockPlayersV1' test.out
@@ -690,7 +690,7 @@ eval_tap 0 85 'PublicSetPartyLimitV1 # SKIP deprecated' test.out
 
 #- 86 PublicPlayerBlockPlayersV1
 # body param: body
-echo '{"blockedUserId": "yZkINxqG"}' > $TEMP_JSON_INPUT
+echo '{"blockedUserId": "p1cHDaQK"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op PublicPlayerBlockPlayersV1 \
@@ -717,7 +717,7 @@ eval_tap $? 88 'PublicGetPlayerBlockedByPlayersV1' test.out
 
 #- 89 PublicUnblockPlayerV1
 # body param: body
-echo '{"userId": "Y0IwQqsh"}' > $TEMP_JSON_INPUT
+echo '{"userId": "8AvneTw3"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op PublicUnblockPlayerV1 \
@@ -732,25 +732,25 @@ $CLI_EXE \
     --op UsersPresenceHandlerV1 \
     --namespace $AB_NAMESPACE \
     --countOnly 'false' \
-    --userIds 'Pze4iYOw' \
+    --userIds 'JJ7wrVaZ' \
     > test.out 2>&1
 eval_tap $? 90 'UsersPresenceHandlerV1' test.out
 
 #- 91 UsersPresenceHandlerV2
 # body param: body
-echo '{"userIDs": ["aHhMxpP1", "OArfUvIF", "VEg5xkor"]}' > $TEMP_JSON_INPUT
+echo '{"userIDs": ["S4MUrzm0", "ew23JfRT", "IjnF0G7e"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op UsersPresenceHandlerV2 \
     --namespace $AB_NAMESPACE \
-    --countOnly 'false' \
+    --countOnly 'true' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 91 'UsersPresenceHandlerV2' test.out
 
 #- 92 FreeFormNotification
 # body param: body
-echo '{"message": "5SDgSN3p", "topic": "fAYEnOOZ"}' > $TEMP_JSON_INPUT
+echo '{"message": "BZm5DiO0", "topic": "rzRtTCI1"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op FreeFormNotification \
@@ -765,9 +765,9 @@ $CLI_EXE \
     --op GetMyNotifications \
     --namespace $AB_NAMESPACE \
     --endTime '24' \
-    --limit '44' \
-    --offset '95' \
-    --startTime '39' \
+    --limit '37' \
+    --offset '1' \
+    --startTime '4' \
     > test.out 2>&1
 eval_tap $? 93 'GetMyNotifications' test.out
 
@@ -781,7 +781,7 @@ eval_tap $? 94 'GetMyOfflineNotifications' test.out
 
 #- 95 NotificationWithTemplate
 # body param: body
-echo '{"templateContext": {"eL5ZfXRY": "r2hhvpfQ", "nmbfvkIe": "gUn7fKKF", "5R28Lrow": "hECZUR73"}, "templateLanguage": "ejzWC7Yh", "templateSlug": "Qrd91ZD2", "topic": "5ITlIxcH"}' > $TEMP_JSON_INPUT
+echo '{"templateContext": {"g1wOJIEW": "v7D0z7gW", "hYmda1Sv": "OvDZJ13j", "hAG7yEOI": "JgtCHGPK"}, "templateLanguage": "oOu07QVD", "templateSlug": "JxdM8gKv", "topic": "1XZF3hqA"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op NotificationWithTemplate \
@@ -800,7 +800,7 @@ eval_tap $? 96 'GetGameTemplate' test.out
 
 #- 97 CreateTemplate
 # body param: body
-echo '{"templateContent": "gYXoJF4n", "templateLanguage": "RZ4Wtk2K", "templateSlug": "lLJMP3Af"}' > $TEMP_JSON_INPUT
+echo '{"templateContent": "CbmHznTz", "templateLanguage": "ubCcfT4M", "templateSlug": "HkrnQIRM"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op CreateTemplate \
@@ -814,10 +814,10 @@ $CLI_EXE \
     --sn lobby \
     --op GetSlugTemplate \
     --namespace $AB_NAMESPACE \
-    --templateSlug 'gEx3fHGW' \
-    --after 'Zf73f66q' \
-    --before 'yuZbMcNb' \
-    --limit '11' \
+    --templateSlug 'WbVA8dSY' \
+    --after 'DbbVLWDq' \
+    --before 'x6tc2cCY' \
+    --limit '48' \
     > test.out 2>&1
 eval_tap $? 98 'GetSlugTemplate' test.out
 
@@ -826,7 +826,7 @@ $CLI_EXE \
     --sn lobby \
     --op DeleteTemplateSlug \
     --namespace $AB_NAMESPACE \
-    --templateSlug 'yxqp72LG' \
+    --templateSlug '1RGJRbMG' \
     > test.out 2>&1
 eval_tap $? 99 'DeleteTemplateSlug' test.out
 
@@ -835,20 +835,20 @@ $CLI_EXE \
     --sn lobby \
     --op GetLocalizationTemplate \
     --namespace $AB_NAMESPACE \
-    --templateLanguage 'Ef5OwcDP' \
-    --templateSlug 'bb98OxQq' \
+    --templateLanguage 'ByI5OC8m' \
+    --templateSlug 'DKPouuNE' \
     > test.out 2>&1
 eval_tap $? 100 'GetLocalizationTemplate' test.out
 
 #- 101 UpdateLocalizationTemplate
 # body param: body
-echo '{"templateContent": "KJLiyXd2"}' > $TEMP_JSON_INPUT
+echo '{"templateContent": "Nbgu6OmT"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op UpdateLocalizationTemplate \
     --namespace $AB_NAMESPACE \
-    --templateLanguage 'R4aP6oyQ' \
-    --templateSlug 'FY97EVW4' \
+    --templateLanguage 'qQEbu0At' \
+    --templateSlug 'ZF4cpyOj' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 101 'UpdateLocalizationTemplate' test.out
@@ -858,8 +858,8 @@ $CLI_EXE \
     --sn lobby \
     --op DeleteTemplateLocalization \
     --namespace $AB_NAMESPACE \
-    --templateLanguage 'cTratUVs' \
-    --templateSlug 'ZkLPTXJQ' \
+    --templateLanguage 'hXUMk9bL' \
+    --templateSlug 'hafDPfuT' \
     > test.out 2>&1
 eval_tap $? 102 'DeleteTemplateLocalization' test.out
 
@@ -868,8 +868,8 @@ $CLI_EXE \
     --sn lobby \
     --op PublishTemplate \
     --namespace $AB_NAMESPACE \
-    --templateLanguage 'n9CfBoeo' \
-    --templateSlug 'sM8DYF9C' \
+    --templateLanguage 'dCtvfeGV' \
+    --templateSlug 'aRuhbrk1' \
     > test.out 2>&1
 eval_tap $? 103 'PublishTemplate' test.out
 
@@ -878,15 +878,15 @@ $CLI_EXE \
     --sn lobby \
     --op GetTopicByNamespace \
     --namespace $AB_NAMESPACE \
-    --after 'eMnJP3CT' \
-    --before 'TpBGyERz' \
-    --limit '73' \
+    --after 'WKDSogwe' \
+    --before 'XvBA1ujA' \
+    --limit '51' \
     > test.out 2>&1
 eval_tap $? 104 'GetTopicByNamespace' test.out
 
 #- 105 CreateTopic
 # body param: body
-echo '{"description": "JJBEXnKZ", "topic": "MPsXAGyI"}' > $TEMP_JSON_INPUT
+echo '{"description": "SLqd11ie", "topic": "mE1yjwE4"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op CreateTopic \
@@ -900,18 +900,18 @@ $CLI_EXE \
     --sn lobby \
     --op GetTopicByTopicName \
     --namespace $AB_NAMESPACE \
-    --topic 'WAL1Nzk1' \
+    --topic 'd65i7zOX' \
     > test.out 2>&1
 eval_tap $? 106 'GetTopicByTopicName' test.out
 
 #- 107 UpdateTopicByTopicName
 # body param: body
-echo '{"description": "oHrAwuzj"}' > $TEMP_JSON_INPUT
+echo '{"description": "k43bojjb"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op UpdateTopicByTopicName \
     --namespace $AB_NAMESPACE \
-    --topic 'ZvJ9I6Fx' \
+    --topic 'mdq7SZPW' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 107 'UpdateTopicByTopicName' test.out
@@ -921,30 +921,30 @@ $CLI_EXE \
     --sn lobby \
     --op DeleteTopicByTopicName \
     --namespace $AB_NAMESPACE \
-    --topic 'rdf1kwKf' \
+    --topic 'KhVsTktb' \
     > test.out 2>&1
 eval_tap $? 108 'DeleteTopicByTopicName' test.out
 
 #- 109 FreeFormNotificationByUserID
 # body param: body
-echo '{"message": "ztPRSrrI", "topic": "6E9ZuJFT"}' > $TEMP_JSON_INPUT
+echo '{"message": "iWBaMxgJ", "topic": "hiQJ4Zv8"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op FreeFormNotificationByUserID \
     --namespace $AB_NAMESPACE \
-    --userId 'VNgmlvcD' \
+    --userId 'Okk1jpYW' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 109 'FreeFormNotificationByUserID' test.out
 
 #- 110 NotificationWithTemplateByUserID
 # body param: body
-echo '{"templateContext": {"rVdfaGmd": "d8jsGRoM", "TU4soleF": "4uLMSs4e", "gIUdeJez": "VA14g1VT"}, "templateLanguage": "0adjsPEw", "templateSlug": "TZGXJHu4", "topic": "5nPkRwXf"}' > $TEMP_JSON_INPUT
+echo '{"templateContext": {"gY7g42wl": "IwWwKnpD", "0m39zOSg": "ZR3o9rKz", "pkimp2Jd": "QFR8rMDd"}, "templateLanguage": "Z4X24cxz", "templateSlug": "ZrxFCA0E", "topic": "iKHJOI3q"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn lobby \
     --op NotificationWithTemplateByUserID \
     --namespace $AB_NAMESPACE \
-    --userId 'HNut8ASQ' \
+    --userId 'bbN4RrkW' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 110 'NotificationWithTemplateByUserID' test.out

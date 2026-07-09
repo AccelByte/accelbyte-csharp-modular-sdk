@@ -74,7 +74,7 @@ eval_tap $? 4 'AdminGetLogConfig' test.out
 
 #- 5 AdminPatchUpdateLogConfig
 # body param: body
-echo '{"logLevel": "info"}' > $TEMP_JSON_INPUT
+echo '{"logLevel": "panic"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn match2 \
     --op AdminPatchUpdateLogConfig \
@@ -92,7 +92,7 @@ eval_tap $? 6 'AdminGetPlayFeatureFlag' test.out
 
 #- 7 AdminUpsertPlayFeatureFlag
 # body param: body
-echo '{"ENABLE_AUTO_CANCEL_MATCH_USER_DISCONNECT": true, "ENABLE_AUTO_CANCEL_MATCH_USER_LEAVE": true}' > $TEMP_JSON_INPUT
+echo '{"ENABLE_AUTO_CANCEL_MATCH_USER_DISCONNECT": false, "ENABLE_AUTO_CANCEL_MATCH_USER_LEAVE": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn match2 \
     --op AdminUpsertPlayFeatureFlag \
@@ -119,7 +119,7 @@ eval_tap $? 9 'AdminGetXRayConfig' test.out
 
 #- 10 AdminUpdateXRayConfig
 # body param: body
-echo '{"whitelistedUsers": ["xO62webY", "eJZ5u5Ba", "Z7LyPpLH"]}' > $TEMP_JSON_INPUT
+echo '{"whitelistedUsers": ["M3vd4bXL", "9VBtqiQd", "1oerIqsm"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn match2 \
     --op AdminUpdateXRayConfig \
@@ -145,7 +145,7 @@ eval_tap $? 12 'AdminGetConfigV1' test.out
 
 #- 13 AdminPatchConfigV1
 # body param: body
-echo '{"crossPlatformNoCurrentPlatform": false, "extraPlatforms": ["z8QnK5uk", "HZdNfz5W", "OVaQC8NA"], "matchAnyCommon": true, "platformGroup": {"3dIt2anW": ["sMQlWRTR", "9P8u35PI", "x6K6Kq53"], "I7jMNeHg": ["plBDLJSH", "Tt52KS1r", "9c6lr204"], "mkYylQsp": ["NA7XVhMn", "NPHLKgNn", "BUewfqK1"]}, "xrayMaxWhitelistedUserCount": 71}' > $TEMP_JSON_INPUT
+echo '{"crossPlatformNoCurrentPlatform": true, "extraPlatforms": ["ReRDLJ7V", "Uurb799X", "6KMswLNw"], "matchAnyCommon": true, "platformGroup": {"DOwG1yYp": ["UZf1pduK", "WAMcPqYK", "4P1lsMbh"], "BWEMaATb": ["5geff7ZL", "RjaO8evX", "wMxg5Igl"], "qa0kruhS": ["s62fY2C4", "gFs1ANwE", "2dFp8HlM"]}, "xrayMaxWhitelistedUserCount": 52}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn match2 \
     --op AdminPatchConfigV1 \
@@ -166,21 +166,21 @@ $CLI_EXE \
     --sn match2 \
     --op AdminQueryBackfill \
     --namespace $AB_NAMESPACE \
-    --fromTime '1974-02-27T00:00:00Z' \
-    --isActive 'false' \
-    --limit '81' \
-    --matchPool '5EhpFUDD' \
-    --offset '65' \
-    --playerID 'y0rofceu' \
-    --region 'LGs6FThr' \
-    --sessionID 'G5nY5jEh' \
-    --toTime '1989-01-18T00:00:00Z' \
+    --fromTime '1985-03-21T00:00:00Z' \
+    --isActive 'true' \
+    --limit '10' \
+    --matchPool 'Y9aqU5z6' \
+    --offset '18' \
+    --playerID 'Mjelp97R' \
+    --region 'vnomcY7L' \
+    --sessionID 'a7M2ynXS' \
+    --toTime '1987-09-14T00:00:00Z' \
     > test.out 2>&1
 eval_tap $? 15 'AdminQueryBackfill' test.out
 
 #- 16 CreateBackfill
 # body param: body
-echo '{"matchPool": "rwwEByAq", "sessionId": "DlRjo9O6"}' > $TEMP_JSON_INPUT
+echo '{"matchPool": "hugHOjNB", "sessionId": "28DHdeGT"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn match2 \
     --op CreateBackfill \
@@ -194,7 +194,7 @@ $CLI_EXE \
     --sn match2 \
     --op GetBackfillProposal \
     --namespace $AB_NAMESPACE \
-    --sessionID 'CPHb6WX5' \
+    --sessionID 'ef1HTiQx' \
     > test.out 2>&1
 eval_tap $? 17 'GetBackfillProposal' test.out
 
@@ -202,7 +202,7 @@ eval_tap $? 17 'GetBackfillProposal' test.out
 $CLI_EXE \
     --sn match2 \
     --op GetBackfill \
-    --backfillID '4nEsAlwQ' \
+    --backfillID 'tQy4z9tt' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 18 'GetBackfill' test.out
@@ -211,18 +211,18 @@ eval_tap $? 18 'GetBackfill' test.out
 $CLI_EXE \
     --sn match2 \
     --op DeleteBackfill \
-    --backfillID 'PFlbN0Le' \
+    --backfillID 'XezhaOOC' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 19 'DeleteBackfill' test.out
 
 #- 20 AcceptBackfill
 # body param: body
-echo '{"acceptedTicketIds": ["HY20nT4t", "rLc59vcG", "rYlsQ1lr"], "proposalId": "Z66xZqPa", "stop": true}' > $TEMP_JSON_INPUT
+echo '{"acceptedTicketIds": ["i46x6uGI", "MuhJeh4E", "LC85xcZa"], "proposalId": "zSMJiKcK", "stop": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn match2 \
     --op AcceptBackfill \
-    --backfillID 'FCjldY2C' \
+    --backfillID '97Kv2Oup' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -230,11 +230,11 @@ eval_tap $? 20 'AcceptBackfill' test.out
 
 #- 21 RejectBackfill
 # body param: body
-echo '{"proposalId": "pqIg7CIY", "stop": false}' > $TEMP_JSON_INPUT
+echo '{"proposalId": "LMSu6MzW", "stop": true}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn match2 \
     --op RejectBackfill \
-    --backfillID 'yYzgjIrL' \
+    --backfillID 'J8Physu1' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -245,14 +245,14 @@ $CLI_EXE \
     --sn match2 \
     --op MatchFunctionList \
     --namespace $AB_NAMESPACE \
-    --limit '61' \
-    --offset '89' \
+    --limit '88' \
+    --offset '87' \
     > test.out 2>&1
 eval_tap $? 22 'MatchFunctionList' test.out
 
 #- 23 CreateMatchFunction
 # body param: body
-echo '{"match_function": "GT0w3vlO", "serviceAppName": "1JtcW0Tx", "url": "vAUCMZ2v"}' > $TEMP_JSON_INPUT
+echo '{"match_function": "SlRcs8Rk", "serviceAppName": "BVWhQD89", "url": "nxk5hj7m"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn match2 \
     --op CreateMatchFunction \
@@ -265,18 +265,18 @@ eval_tap $? 23 'CreateMatchFunction' test.out
 $CLI_EXE \
     --sn match2 \
     --op MatchFunctionGet \
-    --name 'D6T25Ngt' \
+    --name 'zYhaIoZo' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 24 'MatchFunctionGet' test.out
 
 #- 25 UpdateMatchFunction
 # body param: body
-echo '{"match_function": "6O9f5L3u", "serviceAppName": "HIZC6Kc2", "url": "dpkIkE2C"}' > $TEMP_JSON_INPUT
+echo '{"match_function": "k5yPAEhc", "serviceAppName": "a6A6L0Xd", "url": "fBmtalGr"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn match2 \
     --op UpdateMatchFunction \
-    --name 'c1k7ZTi9' \
+    --name '60rvYtTX' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -286,7 +286,7 @@ eval_tap $? 25 'UpdateMatchFunction' test.out
 $CLI_EXE \
     --sn match2 \
     --op DeleteMatchFunction \
-    --name 'NeQAhR6C' \
+    --name 'NKvsc5FZ' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 26 'DeleteMatchFunction' test.out
@@ -296,15 +296,15 @@ $CLI_EXE \
     --sn match2 \
     --op MatchPoolList \
     --namespace $AB_NAMESPACE \
-    --limit '78' \
-    --name 'nWb5ZoRq' \
-    --offset '19' \
+    --limit '93' \
+    --name 'zJlt8ZMB' \
+    --offset '88' \
     > test.out 2>&1
 eval_tap $? 27 'MatchPoolList' test.out
 
 #- 28 CreateMatchPool
 # body param: body
-echo '{"auto_accept_backfill_proposal": false, "backfill_proposal_expiration_seconds": 57, "backfill_ticket_expiration_seconds": 29, "best_latency_calculation_method": "leRbyjog", "crossplay_disabled": false, "match_function": "cNbvhIaS", "match_function_override": {"backfill_matches": "y2STHPbd", "enrichment": ["0xStTYRw", "2RjTLtnb", "TIg8GuX9"], "make_matches": "5EzuqOaj", "stat_codes": ["uAPJYQdZ", "BcU3xHZS", "NYUg0JB6"], "validation": ["JKPiWQTH", "KZMsR8GS", "DATb5cWC"]}, "name": "oMzg094I", "platform_group_enabled": false, "rule_set": "h5vo72vp", "session_template": "l0lTVRAG", "ticket_expiration_seconds": 39}' > $TEMP_JSON_INPUT
+echo '{"auto_accept_backfill_proposal": false, "backfill_proposal_expiration_seconds": 95, "backfill_ticket_expiration_seconds": 17, "best_latency_calculation_method": "oUxuulrM", "crossplay_disabled": true, "match_function": "ooPFHnar", "match_function_override": {"backfill_matches": "hJp9D05P", "enrichment": ["q1I3OhUe", "ovY7CqHw", "5csxtbH9"], "make_matches": "Ug0qk4jQ", "stat_codes": ["dCs89Tn1", "Hw8nRTOB", "ZKyQ5zi6"], "validation": ["Hm4opSOp", "94JaXp1J", "anEfdBWG"]}, "name": "Q26qEWzv", "platform_group_enabled": true, "rule_set": "zdm3Siv2", "session_template": "cPFFo4ZZ", "ticket_expiration_seconds": 3}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn match2 \
     --op CreateMatchPool \
@@ -318,18 +318,18 @@ $CLI_EXE \
     --sn match2 \
     --op MatchPoolDetails \
     --namespace $AB_NAMESPACE \
-    --pool 'g9tJv34N' \
+    --pool 't2gSWXAR' \
     > test.out 2>&1
 eval_tap $? 29 'MatchPoolDetails' test.out
 
 #- 30 UpdateMatchPool
 # body param: body
-echo '{"auto_accept_backfill_proposal": false, "backfill_proposal_expiration_seconds": 99, "backfill_ticket_expiration_seconds": 42, "best_latency_calculation_method": "vxWJNZJL", "crossplay_disabled": true, "match_function": "b85W0Ner", "match_function_override": {"backfill_matches": "Ge6lpCMD", "enrichment": ["SqplpzsR", "OlyXB4KX", "7a8QdXuF"], "make_matches": "1qEpTUoa", "stat_codes": ["QTcLhP0o", "nLt6cFjv", "AMciq40F"], "validation": ["Ff221fq9", "0v0kRj9D", "X6NJIp9C"]}, "platform_group_enabled": true, "rule_set": "rTgInIPe", "session_template": "4HEVpBlp", "ticket_expiration_seconds": 24}' > $TEMP_JSON_INPUT
+echo '{"auto_accept_backfill_proposal": true, "backfill_proposal_expiration_seconds": 32, "backfill_ticket_expiration_seconds": 9, "best_latency_calculation_method": "CO0CREYr", "crossplay_disabled": true, "match_function": "mDg1N2kq", "match_function_override": {"backfill_matches": "bXMefDKw", "enrichment": ["qigEBX5R", "MABHeuJX", "dvtsyCI5"], "make_matches": "3lSIUZdt", "stat_codes": ["f9xK5AnD", "VeUn8Dbn", "pkOvw5g5"], "validation": ["EVlEkwJR", "toA72GHS", "PL4Iij4m"]}, "platform_group_enabled": true, "rule_set": "hUgdQA1w", "session_template": "xcF0eoDx", "ticket_expiration_seconds": 50}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn match2 \
     --op UpdateMatchPool \
     --namespace $AB_NAMESPACE \
-    --pool 'V6NdsNmS' \
+    --pool 'b8QEHrtm' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 30 'UpdateMatchPool' test.out
@@ -339,7 +339,7 @@ $CLI_EXE \
     --sn match2 \
     --op DeleteMatchPool \
     --namespace $AB_NAMESPACE \
-    --pool 'c1Fd1JbE' \
+    --pool 'CXvN3fgU' \
     > test.out 2>&1
 eval_tap $? 31 'DeleteMatchPool' test.out
 
@@ -348,7 +348,7 @@ $CLI_EXE \
     --sn match2 \
     --op MatchPoolMetric \
     --namespace $AB_NAMESPACE \
-    --pool 'UAcusohu' \
+    --pool 'AtpOr8bc' \
     > test.out 2>&1
 eval_tap $? 32 'MatchPoolMetric' test.out
 
@@ -359,7 +359,7 @@ $CLI_EXE \
     --sn match2 \
     --op PostMatchErrorMetric \
     --namespace $AB_NAMESPACE \
-    --pool 'OfM5P63B' \
+    --pool 'oAbDrl1y' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 33 'PostMatchErrorMetric' test.out
@@ -369,7 +369,7 @@ $CLI_EXE \
     --sn match2 \
     --op GetPlayerMetric \
     --namespace $AB_NAMESPACE \
-    --pool '8nHqn71q' \
+    --pool 'pqMKZVti' \
     > test.out 2>&1
 eval_tap $? 34 'GetPlayerMetric' test.out
 
@@ -378,15 +378,15 @@ $CLI_EXE \
     --sn match2 \
     --op AdminGetMatchPoolTickets \
     --namespace $AB_NAMESPACE \
-    --pool 'iMAltJGM' \
-    --limit '53' \
-    --offset '66' \
+    --pool 'haCRuBtM' \
+    --limit '22' \
+    --offset '17' \
     > test.out 2>&1
 eval_tap $? 35 'AdminGetMatchPoolTickets' test.out
 
 #- 36 CreateMatchTicket
 # body param: body
-echo '{"attributes": {"ONpqVDUe": {}, "AvMvfPUV": {}, "e6VuGQJF": {}}, "excludedSessions": ["RveZeJ94", "MI5f6VeQ", "B6R228xw"], "latencies": {"ORj91AhF": 58, "DFNniPkY": 96, "RDlVOXXR": 84}, "matchPool": "0wfquKDo", "sessionID": "blQnTsLB", "storage": {"zmKjHuQH": {}, "jSx9mJ2s": {}, "watTqSRa": {}}}' > $TEMP_JSON_INPUT
+echo '{"attributes": {"xJbZMY4o": {}, "seYCH43u": {}, "f0hG9uW8": {}}, "excludedSessions": ["RAuWijcU", "oFY4A17R", "R0ITDlPA"], "latencies": {"3grObRPx": 28, "kwWY6OdV": 0, "8ibeOa37": 51}, "matchPool": "029oqwJY", "sessionID": "N5ahEsLN", "storage": {"jJtv7FZQ": {}, "n3noDzt2": {}, "2xoIREXE": {}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn match2 \
     --op CreateMatchTicket \
@@ -400,9 +400,9 @@ $CLI_EXE \
     --sn match2 \
     --op GetMyMatchTickets \
     --namespace $AB_NAMESPACE \
-    --limit '86' \
-    --matchPool 'ozB2kK8S' \
-    --offset '67' \
+    --limit '28' \
+    --matchPool '25SW5wZU' \
+    --offset '79' \
     > test.out 2>&1
 eval_tap $? 37 'GetMyMatchTickets' test.out
 
@@ -411,7 +411,7 @@ $CLI_EXE \
     --sn match2 \
     --op MatchTicketDetails \
     --namespace $AB_NAMESPACE \
-    --ticketid 'tyyo35NK' \
+    --ticketid '7rxW5ag4' \
     > test.out 2>&1
 eval_tap $? 38 'MatchTicketDetails' test.out
 
@@ -420,7 +420,7 @@ $CLI_EXE \
     --sn match2 \
     --op DeleteMatchTicket \
     --namespace $AB_NAMESPACE \
-    --ticketid 'V3B6etNV' \
+    --ticketid '47xhr9LF' \
     > test.out 2>&1
 eval_tap $? 39 'DeleteMatchTicket' test.out
 
@@ -429,15 +429,15 @@ $CLI_EXE \
     --sn match2 \
     --op RuleSetList \
     --namespace $AB_NAMESPACE \
-    --limit '77' \
-    --name 'l12vpj6Z' \
-    --offset '68' \
+    --limit '15' \
+    --name 'J8hDrUss' \
+    --offset '97' \
     > test.out 2>&1
 eval_tap $? 40 'RuleSetList' test.out
 
 #- 41 CreateRuleSet
 # body param: body
-echo '{"data": {"2C827om2": {}, "Qs8svH1A": {}, "SwR63oWz": {}}, "enable_custom_match_function": false, "name": "nM1Xhp4D"}' > $TEMP_JSON_INPUT
+echo '{"data": {"49arwIqX": {}, "UCcfaYFi": {}, "nR753CIy": {}}, "enable_custom_match_function": false, "name": "vNkh1P5P"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn match2 \
     --op CreateRuleSet \
@@ -451,18 +451,18 @@ $CLI_EXE \
     --sn match2 \
     --op RuleSetDetails \
     --namespace $AB_NAMESPACE \
-    --ruleset '7knpQVZ5' \
+    --ruleset 'CaDCgsKZ' \
     > test.out 2>&1
 eval_tap $? 42 'RuleSetDetails' test.out
 
 #- 43 UpdateRuleSet
 # body param: body
-echo '{"data": {"XdYyu1A8": {}, "NWmyqDbE": {}, "aYFPjHZp": {}}, "enable_custom_match_function": false, "name": "CrLh6q7o"}' > $TEMP_JSON_INPUT
+echo '{"data": {"gsZTfaIJ": {}, "9FhOczhU": {}, "T8P7QMQj": {}}, "enable_custom_match_function": false, "name": "mLTF3iKo"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn match2 \
     --op UpdateRuleSet \
     --namespace $AB_NAMESPACE \
-    --ruleset '6w4Ws3jx' \
+    --ruleset 'h6x8wT3O' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 43 'UpdateRuleSet' test.out
@@ -472,7 +472,7 @@ $CLI_EXE \
     --sn match2 \
     --op DeleteRuleSet \
     --namespace $AB_NAMESPACE \
-    --ruleset 'LJ155py3' \
+    --ruleset 'ERcKerkr' \
     > test.out 2>&1
 eval_tap $? 44 'DeleteRuleSet' test.out
 
@@ -481,7 +481,7 @@ $CLI_EXE \
     --sn match2 \
     --op PublicGetPlayerMetric \
     --namespace $AB_NAMESPACE \
-    --pool 'uOvhdLld' \
+    --pool 'YI3NnQdn' \
     > test.out 2>&1
 eval_tap $? 45 'PublicGetPlayerMetric' test.out
 

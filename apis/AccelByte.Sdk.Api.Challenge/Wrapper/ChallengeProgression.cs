@@ -56,11 +56,11 @@ namespace AccelByte.Sdk.Api.Challenge.Wrapper
                     return opBuilder;
             }
         }
-        public EvaluateMyProgress.EvaluateMyProgressBuilder EvaluateMyProgressOp
+        public PublicEvaluateMyProgress.PublicEvaluateMyProgressBuilder PublicEvaluateMyProgressOp
         {
             get
             {
-                var opBuilder = new Operation.EvaluateMyProgress.EvaluateMyProgressBuilder(_sdk);
+                var opBuilder = new Operation.PublicEvaluateMyProgress.PublicEvaluateMyProgressBuilder(_sdk);
                 if (_CustomBasePath != "")
                     return opBuilder.UseCustomBasePath(_CustomBasePath);
                 else
@@ -123,7 +123,7 @@ namespace AccelByte.Sdk.Api.Challenge.Wrapper
                     response.ContentType,
                     response.Payload);
         }
-        public EvaluateMyProgress.Response EvaluateMyProgress(EvaluateMyProgress input)
+        public PublicEvaluateMyProgress.Response PublicEvaluateMyProgress(PublicEvaluateMyProgress input)
         {
             var response = _sdk.RunRequest(input);
             return input.ParseResponse(
@@ -131,7 +131,7 @@ namespace AccelByte.Sdk.Api.Challenge.Wrapper
                     response.ContentType,
                     response.Payload);
         }
-        public async Task<EvaluateMyProgress.Response> EvaluateMyProgressAsync(EvaluateMyProgress input)
+        public async Task<PublicEvaluateMyProgress.Response> PublicEvaluateMyProgressAsync(PublicEvaluateMyProgress input)
         {
             var response = await _sdk.RunRequestAsync(input);
             return input.ParseResponse(

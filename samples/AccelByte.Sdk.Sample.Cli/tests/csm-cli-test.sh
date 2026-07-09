@@ -38,7 +38,7 @@ TEMP_JSON_INPUT="input_json.json"
 TEMP_FILE_UPLOAD="file_upload.bin"
 
 echo "TAP version 13"
-echo "1..104"
+echo "1..108"
 
 #- 1 Login
 $CLI_EXE --op login --lt user --user user --pass user > test.out 2>&1
@@ -56,15 +56,15 @@ $CLI_EXE \
     --sn csm \
     --op ListAppUI \
     --namespace $AB_NAMESPACE \
-    --limit '94' \
-    --name 'vSHieLMt' \
-    --offset '14' \
+    --limit '75' \
+    --name 'JbCxNUOH' \
+    --offset '66' \
     > test.out 2>&1
 eval_tap $? 2 'ListAppUI' test.out
 
 #- 3 CreateAppUI
 # body param: body
-echo '{"name": "mZwiX83A"}' > $TEMP_JSON_INPUT
+echo '{"name": "FKWOFH82"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op CreateAppUI \
@@ -77,7 +77,7 @@ eval_tap $? 3 'CreateAppUI' test.out
 $CLI_EXE \
     --sn csm \
     --op DeleteAppUI \
-    --appUiName 'chZCMWHu' \
+    --appUiName 'OFadzlHN' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 4 'DeleteAppUI' test.out
@@ -88,9 +88,9 @@ echo 'tmp.dat' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --sn csm \
     --op UploadAppUIFile \
-    --appUiName 'U9XIW9SY' \
+    --appUiName 'aqTj1Bd4' \
     --namespace $AB_NAMESPACE \
-    --version '1V3m8NtV' \
+    --version 'o47tN6nu' \
     --upload file $TEMP_FILE_UPLOAD \
     > test.out 2>&1
 eval_tap $? 5 'UploadAppUIFile' test.out
@@ -123,7 +123,7 @@ eval_tap 0 13 'DeleteAppImagesV1 # SKIP deprecated' test.out
 $CLI_EXE \
     --sn csm \
     --op GetAppReleaseV1 \
-    --app '98uepaBd' \
+    --app 'LYD5Qypc' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 14 'GetAppReleaseV1' test.out
@@ -171,7 +171,7 @@ eval_tap 0 27 'DeleteDeploymentV1 # SKIP deprecated' test.out
 $CLI_EXE \
     --sn csm \
     --op GetExtendFile \
-    --filePath 'JJCEEReS' \
+    --filePath 'gtMleHTw' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 28 'GetExtendFile' test.out
@@ -185,13 +185,13 @@ eval_tap $? 29 'PublicGetMessages' test.out
 
 #- 30 GetAppListV2
 # body param: body
-echo '{"appNames": ["R6eqVBUU", "L6hdJyyG", "AdW2ziTs"], "appStatuses": ["f9sfINHl", "DhQHCoqs", "0LvugRmi"], "fuzzyAppName": "XuxAUsRD", "scenario": "14Btr3qk"}' > $TEMP_JSON_INPUT
+echo '{"appNames": ["wMUgllVm", "zFfjdNr4", "MVeGURTd"], "appStatuses": ["9585ro7p", "SEwyNNSG", "zKsOq86P"], "fuzzyAppName": "OhkpBmEl", "scenario": "7I9MfXdX"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op GetAppListV2 \
     --namespace $AB_NAMESPACE \
-    --limit '8' \
-    --offset '100' \
+    --limit '96' \
+    --offset '28' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 30 'GetAppListV2' test.out
@@ -200,40 +200,31 @@ eval_tap $? 30 'GetAppListV2' test.out
 $CLI_EXE \
     --sn csm \
     --op GetAppV2 \
-    --app 'CNZaAlDU' \
+    --app 'TVn2fzRu' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 31 'GetAppV2' test.out
 
 #- 32 CreateAppV2
-# body param: body
-echo '{"autoscaling": {"targetCPUUtilizationPercent": 24}, "cpu": {"requestCPU": 26}, "description": "3dzFnTzc", "memory": {"requestMemory": 64}, "replica": {"maxReplica": 95, "minReplica": 86}, "scenario": "o4iUno3J", "vmSharingConfiguration": "Rdq2NMat"}' > $TEMP_JSON_INPUT
-$CLI_EXE \
-    --sn csm \
-    --op CreateAppV2 \
-    --app 'DfFmUrnV' \
-    --namespace $AB_NAMESPACE \
-    --reqfile $TEMP_JSON_INPUT \
-    > test.out 2>&1
-eval_tap $? 32 'CreateAppV2' test.out
+eval_tap 0 32 'CreateAppV2 # SKIP deprecated' test.out
 
 #- 33 DeleteAppV2
 $CLI_EXE \
     --sn csm \
     --op DeleteAppV2 \
-    --app 'BXgrT4EF' \
+    --app '76tR4Y9X' \
     --namespace $AB_NAMESPACE \
-    --forced '0Ci4NAer' \
+    --forced 'ZL6fbNRm' \
     > test.out 2>&1
 eval_tap $? 33 'DeleteAppV2' test.out
 
 #- 34 UpdateAppV2
 # body param: body
-echo '{"description": "8BSMamra"}' > $TEMP_JSON_INPUT
+echo '{"description": "z8AgxN45", "enableDebugMode": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op UpdateAppV2 \
-    --app 'P3LI2eZE' \
+    --app 'KJwBo771' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -241,11 +232,11 @@ eval_tap $? 34 'UpdateAppV2' test.out
 
 #- 35 ApplyAppConfigV2
 # body param: body
-echo '{"autoscaling": {"targetCPUUtilizationPercent": 52}, "cpu": {"requestCPU": 38}, "description": "HdwsFtmT", "memory": {"requestMemory": 26}, "permissions": [{"action": 45, "resource": "6sUnpr5a"}, {"action": 34, "resource": "PRvSpESr"}, {"action": 70, "resource": "sOZiY607"}], "replica": {"maxReplica": 40, "minReplica": 54}, "scenario": "FDfZiZVW", "secrets": [{"name": "vig9m5bf", "value": "a7KBDOlc"}, {"name": "8rCQyk3v", "value": "3hED7461"}, {"name": "2puyEQCs", "value": "tig08jpO"}], "variables": [{"name": "DKmtbqh2", "value": "zWp9qzXu"}, {"name": "BSltyM4h", "value": "2yinVDtt"}, {"name": "ymGDrL1A", "value": "cunyMANd"}], "vmSharingConfiguration": "DNJn7BG8"}' > $TEMP_JSON_INPUT
+echo '{"autoscaling": {"targetCPUUtilizationPercent": 3}, "cpu": {"requestCPU": 28}, "description": "kSsBtMcG", "memory": {"requestMemory": 22}, "permissions": [{"action": 7, "resource": "5XJaXwjq"}, {"action": 45, "resource": "6TjQ6jlj"}, {"action": 65, "resource": "7ldyioKY"}], "replica": {"maxReplica": 10, "minReplica": 88}, "scenario": "aHQo0MSc", "secrets": [{"name": "271AHXSo", "value": "1AUPmjYb"}, {"name": "IiQzwpUD", "value": "pCxqIdKq"}, {"name": "UIKzBIZU", "value": "Iap9ZzpX"}], "variables": [{"name": "ii9dKA4t", "value": "TapEsd3W"}, {"name": "pgNXPnaU", "value": "1UYqAm3d"}, {"name": "wXbSVT5k", "value": "egEigHf3"}], "vmSharingConfiguration": "mpBY3CFU"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op ApplyAppConfigV2 \
-    --app 'JuVopNOt' \
+    --app 'xjRdbtF9' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -253,11 +244,11 @@ eval_tap $? 35 'ApplyAppConfigV2' test.out
 
 #- 36 CreateSubscriptionHandler
 # body param: body
-echo '{"topicNames": ["KxwvbY50", "TRkRgvrN", "KSrBLQI8"]}' > $TEMP_JSON_INPUT
+echo '{"topicNames": ["Jf1g7C8l", "bDr1tcC6", "iAHLHJeG"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op CreateSubscriptionHandler \
-    --app 'z4ReYHOX' \
+    --app 'dqU1EIic' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -267,19 +258,19 @@ eval_tap $? 36 'CreateSubscriptionHandler' test.out
 $CLI_EXE \
     --sn csm \
     --op UnsubscribeTopicHandler \
-    --app 'JNH1OP7x' \
+    --app 'Be0BUhNo' \
     --namespace $AB_NAMESPACE \
-    --topicName 'Cw40iLis' \
+    --topicName 'HBraorOz' \
     > test.out 2>&1
 eval_tap $? 37 'UnsubscribeTopicHandler' test.out
 
 #- 38 CreateDeploymentV2
 # body param: body
-echo '{"imageTag": "0Zgbp4PF"}' > $TEMP_JSON_INPUT
+echo '{"imageTag": "05TCpYq7"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op CreateDeploymentV2 \
-    --app 'AKNvq6zY' \
+    --app 'vKzxymyd' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -289,19 +280,19 @@ eval_tap $? 38 'CreateDeploymentV2' test.out
 $CLI_EXE \
     --sn csm \
     --op GetAppImageListV2 \
-    --app 'dGoVeDOF' \
+    --app '1OUGJRjT' \
     --namespace $AB_NAMESPACE \
-    --cached 'AF2dtWL3' \
+    --cached 'X1WAEK9c' \
     > test.out 2>&1
 eval_tap $? 39 'GetAppImageListV2' test.out
 
 #- 40 DeleteAppImagesV2
 # body param: body
-echo '{"imageTags": ["Pvc9VS4U", "bLRGvb6O", "hdXf0oxN"]}' > $TEMP_JSON_INPUT
+echo '{"imageTags": ["a8mVmt0Y", "MwgLbXWY", "qgSOFHVF"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op DeleteAppImagesV2 \
-    --app 'KMCrA6Dr' \
+    --app 'dMMS0698' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -309,11 +300,11 @@ eval_tap $? 40 'DeleteAppImagesV2' test.out
 
 #- 41 CreateKeyValueCredentialV2
 # body param: body
-echo '{"password": "GpGMTwse", "username": "smylpimn"}' > $TEMP_JSON_INPUT
+echo '{"password": "qCiFX8Ga", "username": "g9pMqa5Y"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op CreateKeyValueCredentialV2 \
-    --app 'XWsP9mQq' \
+    --app 'HA561EHw' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -323,18 +314,18 @@ eval_tap $? 41 'CreateKeyValueCredentialV2' test.out
 $CLI_EXE \
     --sn csm \
     --op GetIntegrationAppKeyValueClusterV2 \
-    --app '2k3fbLT1' \
+    --app 'q2G9QP2y' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 42 'GetIntegrationAppKeyValueClusterV2' test.out
 
 #- 43 IntegrateAppKeyValueClusterV2
 # body param: body
-echo '{"acknowledgements": {"acceptKeyValueSecureCredentialHandling": false}, "password": "lRyPVQmL", "resourceId": "Tq8JSXJJ", "username": "y66lCTJe"}' > $TEMP_JSON_INPUT
+echo '{"acknowledgements": {"acceptKeyValueSecureCredentialHandling": false}, "password": "WChhj3q9", "resourceId": "8XBKcpNq", "username": "mm19OJdP"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op IntegrateAppKeyValueClusterV2 \
-    --app 'H6zzZh7R' \
+    --app '9cQP8mJb' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -344,18 +335,18 @@ eval_tap $? 43 'IntegrateAppKeyValueClusterV2' test.out
 $CLI_EXE \
     --sn csm \
     --op RemoveIntegrationAppKeyValueClusterV2 \
-    --app 'obUOpSyU' \
+    --app '6UjJ2lsC' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 44 'RemoveIntegrationAppKeyValueClusterV2' test.out
 
 #- 45 CreateNewNoSQLDatabaseCredentialV2
 # body param: body
-echo '{"acknowledgements": {"acceptNosqlSecureCredentialHandling": true}, "password": "4J3wm7Oq", "username": "TPPSQSga"}' > $TEMP_JSON_INPUT
+echo '{"acknowledgements": {"acceptNosqlSecureCredentialHandling": false}, "password": "BYNQz0tA", "username": "wh0NJCdH"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op CreateNewNoSQLDatabaseCredentialV2 \
-    --app 'GFzuicvI' \
+    --app 'FJQhE4eT' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -368,18 +359,18 @@ eval_tap 0 46 'CreateNoSQLDatabaseCredentialV2 # SKIP deprecated' test.out
 $CLI_EXE \
     --sn csm \
     --op GetNoSQLDatabaseV2 \
-    --app 'amUutIhW' \
+    --app 'u4Jfg4SC' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 47 'GetNoSQLDatabaseV2' test.out
 
 #- 48 CreateNoSQLDatabaseV2
 # body param: body
-echo '{"acknowledgements": {"acceptNosqlSecureCredentialHandling": false}, "dbName": "Ry96DvGk", "password": "l0WYMT1Z", "username": "K4LPHFch"}' > $TEMP_JSON_INPUT
+echo '{"acknowledgements": {"acceptNosqlSecureCredentialHandling": false}, "dbName": "bEaKj9zW", "password": "PlhhwGIW", "username": "qt19J255"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op CreateNoSQLDatabaseV2 \
-    --app 'nanOvnav' \
+    --app 'r44wA58d' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -389,18 +380,18 @@ eval_tap $? 48 'CreateNoSQLDatabaseV2' test.out
 $CLI_EXE \
     --sn csm \
     --op DeleteNoSQLDatabaseV2 \
-    --app 'LyBtDgC4' \
+    --app 'EDe3I5cD' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 49 'DeleteNoSQLDatabaseV2' test.out
 
 #- 50 UpdateAppResourcesV2
 # body param: body
-echo '{"autoscaling": {"targetCPUUtilizationPercent": 83}, "cpu": {"requestCPU": 17}, "memory": {"requestMemory": 2}, "replica": {"maxReplica": 14, "minReplica": 1}, "vmSharingConfiguration": "Ll76S1u6"}' > $TEMP_JSON_INPUT
+echo '{"autoscaling": {"targetCPUUtilizationPercent": 20}, "cpu": {"requestCPU": 5}, "memory": {"requestMemory": 68}, "replica": {"maxReplica": 66, "minReplica": 86}, "vmSharingConfiguration": "SqAiOnbn"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op UpdateAppResourcesV2 \
-    --app 'n2gCxq4w' \
+    --app 'eqOyJ3aA' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -408,11 +399,11 @@ eval_tap $? 50 'UpdateAppResourcesV2' test.out
 
 #- 51 UpdateAppResourcesResourceLimitFormV2
 # body param: body
-echo '{"clientEmail": "Zwmz1DNA", "preferredLimitReplica": 95, "requestReason": "6BWwaYQA"}' > $TEMP_JSON_INPUT
+echo '{"clientEmail": "PloQFtYh", "preferredLimitReplica": 86, "requestReason": "Qfg6MlKm"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op UpdateAppResourcesResourceLimitFormV2 \
-    --app '1tz2fNc2' \
+    --app 'sUfUNvlF' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -422,20 +413,20 @@ eval_tap $? 51 'UpdateAppResourcesResourceLimitFormV2' test.out
 $CLI_EXE \
     --sn csm \
     --op GetListOfSecretsV2 \
-    --app 'HXvKr1oi' \
+    --app 'fl5vP9qA' \
     --namespace $AB_NAMESPACE \
-    --limit '11' \
-    --offset '7' \
+    --limit '70' \
+    --offset '21' \
     > test.out 2>&1
 eval_tap $? 52 'GetListOfSecretsV2' test.out
 
 #- 53 SaveSecretV2
 # body param: body
-echo '{"configName": "zXSmB98N", "description": "q4HTwhZa", "source": "m3mLHxBb", "value": "X6C76Nfp"}' > $TEMP_JSON_INPUT
+echo '{"configName": "x8STFS2g", "description": "w6FKN5Dm", "source": "uf6z9o9M", "value": "i9Did7x6"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op SaveSecretV2 \
-    --app 'bmVSH7Vj' \
+    --app 'iUQ711cD' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -443,12 +434,12 @@ eval_tap $? 53 'SaveSecretV2' test.out
 
 #- 54 UpdateSecretV2
 # body param: body
-echo '{"description": "9e15RhNC", "value": "4MOuhqKa"}' > $TEMP_JSON_INPUT
+echo '{"description": "doZ2d64h", "value": "TDLghzTl"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op UpdateSecretV2 \
-    --app 'OmYLb9vR' \
-    --configId '6UuGEqGO' \
+    --app 'dZ1NH5NY' \
+    --configId 'AzPLR77A' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -458,19 +449,19 @@ eval_tap $? 54 'UpdateSecretV2' test.out
 $CLI_EXE \
     --sn csm \
     --op DeleteSecretV2 \
-    --app 'Gl5WlXFd' \
-    --configId '1doVO0cN' \
+    --app 'lECV9Vus' \
+    --configId 'OVbWHVQG' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 55 'DeleteSecretV2' test.out
 
 #- 56 CreateSQLDatabaseCredentialV2
 # body param: body
-echo '{"password": "XBs9MuTi", "username": "3qICceuS"}' > $TEMP_JSON_INPUT
+echo '{"password": "rh4gBdrg", "username": "xr8vtKDZ"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op CreateSQLDatabaseCredentialV2 \
-    --app 'mBAs9yQN' \
+    --app 'j6mGDr0r' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -480,18 +471,18 @@ eval_tap $? 56 'CreateSQLDatabaseCredentialV2' test.out
 $CLI_EXE \
     --sn csm \
     --op GetSQLDatabaseV2 \
-    --app 'AYUhftCe' \
+    --app 'jOneAKbS' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 57 'GetSQLDatabaseV2' test.out
 
 #- 58 CreateSQLDatabaseV2
 # body param: body
-echo '{"acknowledgements": {"acceptSQLSecureCredentialHandling": true}, "dbName": "AWYNxnlS", "password": "O7qB3h57", "username": "VfH1AKea"}' > $TEMP_JSON_INPUT
+echo '{"acknowledgements": {"acceptSQLSecureCredentialHandling": false}, "dbName": "vSMEBnvz", "password": "SnR0LEoF", "username": "E78EjLBL"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op CreateSQLDatabaseV2 \
-    --app 'Z4ozq2z7' \
+    --app 'qsJOFWHG' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -501,7 +492,7 @@ eval_tap $? 58 'CreateSQLDatabaseV2' test.out
 $CLI_EXE \
     --sn csm \
     --op DeleteSQLDatabaseV2 \
-    --app 'cvffaqfW' \
+    --app 'X92gOSl2' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 59 'DeleteSQLDatabaseV2' test.out
@@ -510,7 +501,7 @@ eval_tap $? 59 'DeleteSQLDatabaseV2' test.out
 $CLI_EXE \
     --sn csm \
     --op StartAppV2 \
-    --app 'QDCe8xLn' \
+    --app 'UW2nREG2' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 60 'StartAppV2' test.out
@@ -519,7 +510,7 @@ eval_tap $? 60 'StartAppV2' test.out
 $CLI_EXE \
     --sn csm \
     --op StopAppV2 \
-    --app 'adF6RIIJ' \
+    --app 'sLGzhCsy' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 61 'StopAppV2' test.out
@@ -528,19 +519,19 @@ eval_tap $? 61 'StopAppV2' test.out
 $CLI_EXE \
     --sn csm \
     --op GetNotificationSubscriberListV2 \
-    --app 'dWxuogsf' \
+    --app '3xyMM383' \
     --namespace $AB_NAMESPACE \
-    --notificationType 'grzR7uae' \
+    --notificationType 's1qPvPQJ' \
     > test.out 2>&1
 eval_tap $? 62 'GetNotificationSubscriberListV2' test.out
 
 #- 63 BulkSaveSubscriptionAppNotificationV2
 # body param: body
-echo '{"subscribers": [{"emailAddress": "0TBqsQvH", "notificationType": {"DqUKCFnP": true, "b01pDJW9": true, "AoHdAOke": true}, "userId": "GITaalhL"}, {"emailAddress": "L2EdK8aw", "notificationType": {"HmsklA4g": true, "KIZ8HaxC": true, "En6qR0gN": false}, "userId": "w0YM5p4K"}, {"emailAddress": "P3YzQAsA", "notificationType": {"bduwaVuI": true, "njMqgRSo": false, "4u7FHsTg": false}, "userId": "7zIuV3gs"}]}' > $TEMP_JSON_INPUT
+echo '{"subscribers": [{"emailAddress": "FCU4oTsJ", "notificationType": {"9UEtGlZK": false, "qXfNmq8T": true, "EHl9xB5n": true}, "userId": "wewDZfBf"}, {"emailAddress": "aHShKuDI", "notificationType": {"Pqbda6YL": true, "i9hB9sfR": true, "Doszw74f": false}, "userId": "MIhmVWCu"}, {"emailAddress": "y5uXqZDk", "notificationType": {"NVG0n5Fk": true, "3cjLTHWh": true, "Zxqj8Vyj": true}, "userId": "HxqwHmQm"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op BulkSaveSubscriptionAppNotificationV2 \
-    --app 'MHjVV8iJ' \
+    --app 'lnc4HRPo' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -548,11 +539,11 @@ eval_tap $? 63 'BulkSaveSubscriptionAppNotificationV2' test.out
 
 #- 64 SubscribeAppNotificationV2
 # body param: body
-echo '{"notificationType": "kZj9YEsv", "subscribers": [{"emailAddress": "zFZvyjPF", "userId": "iQohEgQr"}, {"emailAddress": "VOu3V1UT", "userId": "3alPUtiI"}, {"emailAddress": "6Zijz84s", "userId": "mzDIZZU0"}]}' > $TEMP_JSON_INPUT
+echo '{"notificationType": "L7pO464J", "subscribers": [{"emailAddress": "nJwJdGa4", "userId": "Lj1Nd5g3"}, {"emailAddress": "oBeiGQiB", "userId": "Qm0a5MG1"}, {"emailAddress": "kVik2Naw", "userId": "9BTJMRrJ"}]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op SubscribeAppNotificationV2 \
-    --app '96ZLTsCa' \
+    --app 'AV0Kxrgo' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -562,18 +553,18 @@ eval_tap $? 64 'SubscribeAppNotificationV2' test.out
 $CLI_EXE \
     --sn csm \
     --op GetSubscriptionV2Handler \
-    --app 'rLsELGDT' \
+    --app 'IgE0f0cx' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 65 'GetSubscriptionV2Handler' test.out
 
 #- 66 SubscribeV2Handler
 # body param: body
-echo '{"notificationType": "y9iAjvy6"}' > $TEMP_JSON_INPUT
+echo '{"notificationType": "ilwIQBK1"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op SubscribeV2Handler \
-    --app 'zzcUcLmv' \
+    --app '1rgICw3q' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -583,7 +574,7 @@ eval_tap $? 66 'SubscribeV2Handler' test.out
 $CLI_EXE \
     --sn csm \
     --op UnsubscribeV2Handler \
-    --app 'vLwFEbdh' \
+    --app 'TWjQP3HM' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 67 'UnsubscribeV2Handler' test.out
@@ -592,9 +583,9 @@ eval_tap $? 67 'UnsubscribeV2Handler' test.out
 $CLI_EXE \
     --sn csm \
     --op DeleteSubscriptionAppNotificationByUserIDV2 \
-    --app 'Ov8rYAlu' \
+    --app 'PMsLVYkD' \
     --namespace $AB_NAMESPACE \
-    --userId 'H9ZNqcrk' \
+    --userId 'ci6rkGlv' \
     > test.out 2>&1
 eval_tap $? 68 'DeleteSubscriptionAppNotificationByUserIDV2' test.out
 
@@ -605,20 +596,20 @@ eval_tap 0 69 'DeleteSubscriptionAppNotificationV2 # SKIP deprecated' test.out
 $CLI_EXE \
     --sn csm \
     --op GetListOfVariablesV2 \
-    --app '6Ha2bWF6' \
+    --app '7NHLW56F' \
     --namespace $AB_NAMESPACE \
-    --limit '83' \
-    --offset '45' \
+    --limit '55' \
+    --offset '19' \
     > test.out 2>&1
 eval_tap $? 70 'GetListOfVariablesV2' test.out
 
 #- 71 SaveVariableV2
 # body param: body
-echo '{"applyMask": true, "configName": "1XoX595R", "description": "C19ECCaR", "source": "KCI7YIOE", "value": "WJAHmNET"}' > $TEMP_JSON_INPUT
+echo '{"applyMask": true, "configName": "iscahF0k", "description": "DntqWDXm", "source": "re0b9cvL", "value": "zgip5vJf"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op SaveVariableV2 \
-    --app 'WAg42Mzs' \
+    --app 'rFZEL3gk' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -626,12 +617,12 @@ eval_tap $? 71 'SaveVariableV2' test.out
 
 #- 72 UpdateVariableV2
 # body param: body
-echo '{"applyMask": true, "description": "oKaujmxI", "value": "BEKLQh98"}' > $TEMP_JSON_INPUT
+echo '{"applyMask": true, "description": "aJ2dYuYy", "value": "qgIV2qQL"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op UpdateVariableV2 \
-    --app 'sOPQNt3K' \
-    --configId '0pZUgY6h' \
+    --app 'mhGEjtYj' \
+    --configId 'A97kTIrh' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -641,8 +632,8 @@ eval_tap $? 72 'UpdateVariableV2' test.out
 $CLI_EXE \
     --sn csm \
     --op DeleteVariableV2 \
-    --app 'Sb5f5wO2' \
-    --configId 'GbMx11vX' \
+    --app 'g7tZYn2A' \
+    --configId 'tIZknTa1' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 73 'DeleteVariableV2' test.out
@@ -652,17 +643,17 @@ $CLI_EXE \
     --sn csm \
     --op ListTopicsHandler \
     --namespace $AB_NAMESPACE \
-    --fuzzyTopicName 'm0kas2Ru' \
-    --isSubscribedByAppName 'ARePGqVd' \
-    --isUnsubscribedByAppName 'cPPSD4ZK' \
-    --limit '32' \
-    --offset '44' \
+    --fuzzyTopicName 'bucwxRJB' \
+    --isSubscribedByAppName '5BWMI6PC' \
+    --isUnsubscribedByAppName 'Vc9V7HKk' \
+    --limit '61' \
+    --offset '61' \
     > test.out 2>&1
 eval_tap $? 74 'ListTopicsHandler' test.out
 
 #- 75 CreateTopicHandler
 # body param: body
-echo '{"description": "PObiOE57", "topicName": "mUSrOqDK"}' > $TEMP_JSON_INPUT
+echo '{"description": "7G7FTgLl", "topicName": "d3kmRKRx"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op CreateTopicHandler \
@@ -676,19 +667,19 @@ $CLI_EXE \
     --sn csm \
     --op DeleteTopicHandler \
     --namespace $AB_NAMESPACE \
-    --topicName '4U0Oz1r2' \
+    --topicName 'lyEDADDH' \
     > test.out 2>&1
 eval_tap $? 76 'DeleteTopicHandler' test.out
 
 #- 77 GetListOfDeploymentV2
 # body param: body
-echo '{"appIds": ["xzHSt8aL", "y36n4sYe", "vrrdn1Or"], "deploymentIds": ["v0ooWNrC", "QKdrVJnn", "7DSKyxV4"], "statuses": ["y275W0jo", "vbydEnsn", "x8Aq8MJQ"]}' > $TEMP_JSON_INPUT
+echo '{"appIds": ["bOBMLKEb", "d6E36F02", "okV5eXXV"], "deploymentIds": ["5llJCxlU", "UFVRXhoB", "fDtgE21e"], "statuses": ["x2TUNTh3", "ml0pqlo3", "lD4PoPhf"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op GetListOfDeploymentV2 \
     --namespace $AB_NAMESPACE \
-    --limit '28' \
-    --offset '67' \
+    --limit '27' \
+    --offset '37' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 77 'GetListOfDeploymentV2' test.out
@@ -697,7 +688,7 @@ eval_tap $? 77 'GetListOfDeploymentV2' test.out
 $CLI_EXE \
     --sn csm \
     --op GetDeploymentV2 \
-    --deploymentId 'jMpIItWz' \
+    --deploymentId 'A5ygGEFr' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 78 'GetDeploymentV2' test.out
@@ -706,7 +697,7 @@ eval_tap $? 78 'GetDeploymentV2' test.out
 $CLI_EXE \
     --sn csm \
     --op DeleteDeploymentV2 \
-    --deploymentId 'ImbxSvZz' \
+    --deploymentId 'kckHZ448' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 79 'DeleteDeploymentV2' test.out
@@ -716,7 +707,7 @@ $CLI_EXE \
     --sn csm \
     --op GetKeyValueClusterV2 \
     --namespace $AB_NAMESPACE \
-    --resourceId 'O2sg5Q5q' \
+    --resourceId 'jtBWSHAZ' \
     > test.out 2>&1
 eval_tap $? 80 'GetKeyValueClusterV2' test.out
 
@@ -731,7 +722,7 @@ eval_tap $? 81 'ListKeyValueClusterV2' test.out
 
 #- 82 CreateKeyValueClusterV2
 # body param: body
-echo '{"clusterName": "AawJceVK", "maxDataStorageGB": 26, "maxECPUPerSecond": 96, "profileName": "ZMS92mbS"}' > $TEMP_JSON_INPUT
+echo '{"clusterName": "9P6NuG8O", "maxDataStorageGB": 72, "maxECPUPerSecond": 73, "profileName": "2vBF1BU2"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op CreateKeyValueClusterV2 \
@@ -750,12 +741,12 @@ eval_tap $? 83 'GetKeyValueClusterLimitConfigV2' test.out
 
 #- 84 UpdateKeyValueClusterV2
 # body param: body
-echo '{"maxDataStorageGB": 67, "maxECPUPerSecond": 21, "profileName": "1QMLOH6I"}' > $TEMP_JSON_INPUT
+echo '{"maxDataStorageGB": 7, "maxECPUPerSecond": 78, "profileName": "CQgsAUda"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op UpdateKeyValueClusterV2 \
     --namespace $AB_NAMESPACE \
-    --resourceId 'Pvu0lvaL' \
+    --resourceId 'A860JfAn' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 84 'UpdateKeyValueClusterV2' test.out
@@ -765,7 +756,7 @@ $CLI_EXE \
     --sn csm \
     --op DeleteKeyValueClusterV2 \
     --namespace $AB_NAMESPACE \
-    --resourceId '9NcnMpOa' \
+    --resourceId 'LCtaLX7Y' \
     > test.out 2>&1
 eval_tap $? 85 'DeleteKeyValueClusterV2' test.out
 
@@ -774,7 +765,7 @@ $CLI_EXE \
     --sn csm \
     --op GetListIntegratedAppKeyValueClusterV2 \
     --namespace $AB_NAMESPACE \
-    --resourceId 'TeFHDFDJ' \
+    --resourceId 'WPYULnaO' \
     > test.out 2>&1
 eval_tap $? 86 'GetListIntegratedAppKeyValueClusterV2' test.out
 
@@ -788,7 +779,7 @@ eval_tap $? 87 'GetNoSQLClusterV2' test.out
 
 #- 88 UpdateNoSQLClusterV2
 # body param: body
-echo '{"maxDCU": 0.6752688209938236, "minDCU": 0.974910876245352, "profileName": "Pnnd6Fkn"}' > $TEMP_JSON_INPUT
+echo '{"maxDCU": 0.4697407252618151, "minDCU": 0.5883355341014135, "profileName": "umB0D92U"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op UpdateNoSQLClusterV2 \
@@ -799,7 +790,7 @@ eval_tap $? 88 'UpdateNoSQLClusterV2' test.out
 
 #- 89 CreateNoSQLClusterV2
 # body param: body
-echo '{"maxDCU": 0.7920899958062684, "minDCU": 0.7796651378193058, "profileName": "BICoHCOp"}' > $TEMP_JSON_INPUT
+echo '{"maxDCU": 0.7541315626930065, "minDCU": 0.23166337784327684, "profileName": "guSA0NXC"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op CreateNoSQLClusterV2 \
@@ -858,7 +849,7 @@ eval_tap $? 95 'GetSQLClusterV2' test.out
 
 #- 96 UpdateSQLClusterV2
 # body param: body
-echo '{"maxACU": 0.6696672398021781, "minACU": 0.7314531420446496, "multiAZ": false, "profileName": "rPq8kPPP"}' > $TEMP_JSON_INPUT
+echo '{"maxACU": 0.6186071464969151, "minACU": 0.7638035893337745, "multiAZ": false, "profileName": "Kp0rXg4S"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op UpdateSQLClusterV2 \
@@ -869,7 +860,7 @@ eval_tap $? 96 'UpdateSQLClusterV2' test.out
 
 #- 97 CreateSQLClusterV2
 # body param: body
-echo '{"maxACU": 0.9992401067022811, "minACU": 0.7174486970713982, "multiAZ": true, "profileName": "9ttDa4JG"}' > $TEMP_JSON_INPUT
+echo '{"maxACU": 0.38348162164295263, "minACU": 0.08871789619620929, "multiAZ": true, "profileName": "5mp6F045"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn csm \
     --op CreateSQLClusterV2 \
@@ -907,11 +898,11 @@ $CLI_EXE \
     --sn csm \
     --op GetSQLAppListV2 \
     --namespace $AB_NAMESPACE \
-    --resourceId 'C45kDCzX' \
-    --appName 'i6rYi3kj' \
-    --gameNamespace 'UOwAEMeN' \
-    --limit '77' \
-    --offset '90' \
+    --resourceId 'u8wcen1u' \
+    --appName 'wM8zCUbh' \
+    --gameNamespace 'AEDaT4ed' \
+    --limit '85' \
+    --offset '0' \
     > test.out 2>&1
 eval_tap $? 101 'GetSQLAppListV2' test.out
 
@@ -919,12 +910,12 @@ eval_tap $? 101 'GetSQLAppListV2' test.out
 $CLI_EXE \
     --sn csm \
     --op GetNoSQLAppListV2 \
-    --resourceId 'wUWuiDeR' \
-    --studioName 'oHv77pCn' \
-    --appName 'BP8LYGz7' \
-    --limit '86' \
-    --namespace_ 'VddcvBeH' \
-    --offset '58' \
+    --resourceId '2BgCFqLl' \
+    --studioName 'G6ZcDoyR' \
+    --appName '8ng5BHB4' \
+    --gameNamespace 'RudwjEA8' \
+    --limit '100' \
+    --offset '59' \
     > test.out 2>&1
 eval_tap $? 102 'GetNoSQLAppListV2' test.out
 
@@ -932,9 +923,9 @@ eval_tap $? 102 'GetNoSQLAppListV2' test.out
 $CLI_EXE \
     --sn csm \
     --op GetNotificationSubscriberListV3 \
-    --app 'zeFwUjWg' \
+    --app '1pGwWNHP' \
     --namespace $AB_NAMESPACE \
-    --notificationType 'tdc49WNp' \
+    --notificationType 'oKRwN2Yx' \
     > test.out 2>&1
 eval_tap $? 103 'GetNotificationSubscriberListV3' test.out
 
@@ -942,12 +933,54 @@ eval_tap $? 103 'GetNotificationSubscriberListV3' test.out
 $CLI_EXE \
     --sn csm \
     --op DeleteSubscriptionAppNotificationV3 \
-    --app 'Pmm5vkEo' \
+    --app '43pqwKCu' \
     --namespace $AB_NAMESPACE \
-    --emailAddress 'RSN8Udrd' \
-    --userId 'krd71qly' \
+    --emailAddress 'SOErOUPg' \
+    --userId 'uQy2LUu1' \
     > test.out 2>&1
 eval_tap $? 104 'DeleteSubscriptionAppNotificationV3' test.out
+
+#- 105 GetAppDebugInfoV4
+$CLI_EXE \
+    --sn csm \
+    --op GetAppDebugInfoV4 \
+    --app 'lcNX0Idi' \
+    --namespace $AB_NAMESPACE \
+    > test.out 2>&1
+eval_tap $? 105 'GetAppDebugInfoV4' test.out
+
+#- 106 UpdateAppDebugModeV4
+# body param: body
+echo '{"enableDebugMode": true}' > $TEMP_JSON_INPUT
+$CLI_EXE \
+    --sn csm \
+    --op UpdateAppDebugModeV4 \
+    --app '98hhsJ15' \
+    --namespace $AB_NAMESPACE \
+    --reqfile $TEMP_JSON_INPUT \
+    > test.out 2>&1
+eval_tap $? 106 'UpdateAppDebugModeV4' test.out
+
+#- 107 GetAppStatusProgressV4
+$CLI_EXE \
+    --sn csm \
+    --op GetAppStatusProgressV4 \
+    --app 'VwJs1fKj' \
+    --namespace $AB_NAMESPACE \
+    > test.out 2>&1
+eval_tap $? 107 'GetAppStatusProgressV4' test.out
+
+#- 108 CreateAppV5
+# body param: body
+echo '{"autoscaling": {"targetCPUUtilizationPercent": 66}, "cpu": {"requestCPU": 38}, "description": "XGSCUE4c", "memory": {"requestMemory": 81}, "preferred_k8s_namespace": "hD85eAQZ", "replica": {"maxReplica": 63, "minReplica": 86}, "scenario": "YAG69BwC", "vmSharingConfiguration": "wW4TQcCj"}' > $TEMP_JSON_INPUT
+$CLI_EXE \
+    --sn csm \
+    --op CreateAppV5 \
+    --app 'gBPFXonQ' \
+    --namespace $AB_NAMESPACE \
+    --reqfile $TEMP_JSON_INPUT \
+    > test.out 2>&1
+eval_tap $? 108 'CreateAppV5' test.out
 
 
 # remove artifacts

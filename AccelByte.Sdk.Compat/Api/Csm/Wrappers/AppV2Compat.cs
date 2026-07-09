@@ -91,12 +91,14 @@ namespace AccelByte.Sdk.Api.Csm.Wrapper
             }
         }
 
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public class CreateAppV2BuilderCompat : CreateAppV2.CreateAppV2AbstractBuilder<CreateAppV2BuilderCompat>
         {
             internal CreateAppV2BuilderCompat() : base() { }
 
             internal CreateAppV2BuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public AccelByte.Sdk.Api.Csm.Model.ApimodelAppItem? Execute(
                 ApimodelCreateAppV2Request body,
                 string app,
@@ -377,6 +379,7 @@ namespace AccelByte.Sdk.Api.Csm.Wrapper
                 return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public CreateAppV2BuilderCompat CreateAppV2Op
         {
             get

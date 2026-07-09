@@ -23,14 +23,14 @@ namespace AccelByte.Sdk.Api.Csm.Operation
     /// <summary>
     /// CreateAppV2
     ///
-    /// Required permission : `ADMIN:NAMESPACE:{namespace}:EXTEND:APP [CREATE]`
+    /// [Deprecated] Please use v5 endpoint instead.
     /// 
     /// Create new extend app with name provided by {app} path parameter and specified scenario type
     /// 
     /// Available scenario:
-    /// - scenario 3: `event-handler`
     /// - scenario 1: `function-override`
     /// - scenario 2: `service-extension`
+    /// - scenario 3: `event-handler`
     /// 
     /// 
     /// Available app status:
@@ -51,6 +51,7 @@ namespace AccelByte.Sdk.Api.Csm.Operation
     /// - `app-removed`
     /// - `app-remove-timeout`
     /// </summary>
+    [Obsolete(DiagnosticId = "ab_deprecated_operation")]
     public class CreateAppV2 : AccelByte.Sdk.Core.Operation
     {
         #region Builder Part
@@ -102,6 +103,7 @@ namespace AccelByte.Sdk.Api.Csm.Operation
                 return op;
             }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             protected CreateAppV2.Response InternalExecute(
                 ApimodelCreateAppV2Request body,
                 string app,
@@ -152,6 +154,7 @@ namespace AccelByte.Sdk.Api.Csm.Operation
 
             public CreateAppV2Builder(IAccelByteSdk sdk) : base(sdk) { }
 
+            [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public CreateAppV2.Response Execute(
                 ApimodelCreateAppV2Request body,
                 string app,

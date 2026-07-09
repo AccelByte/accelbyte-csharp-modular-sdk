@@ -70,6 +70,28 @@ namespace AccelByte.Sdk.Api.Gdpr
         }
         private Wrapper.PlatformAccountClosureHistoryCompat? _PlatformAccountClosureHistoryCompat = null;
 
+        public Wrapper.DataDeletionHeadlessCompat DataDeletionHeadless
+        {
+            get
+            {
+                if (_DataDeletionHeadlessCompat == null)
+                    _DataDeletionHeadlessCompat = new Wrapper.DataDeletionHeadlessCompat(_Sdk);
+                return _DataDeletionHeadlessCompat;
+            }
+        }
+        private Wrapper.DataDeletionHeadlessCompat? _DataDeletionHeadlessCompat = null;
+
+        public Wrapper.DataRetrievalHeadlessCompat DataRetrievalHeadless
+        {
+            get
+            {
+                if (_DataRetrievalHeadlessCompat == null)
+                    _DataRetrievalHeadlessCompat = new Wrapper.DataRetrievalHeadlessCompat(_Sdk);
+                return _DataRetrievalHeadlessCompat;
+            }
+        }
+        private Wrapper.DataRetrievalHeadlessCompat? _DataRetrievalHeadlessCompat = null;
+
         public Wrapper.DataDeletionS2SCompat DataDeletionS2S
         {
             get

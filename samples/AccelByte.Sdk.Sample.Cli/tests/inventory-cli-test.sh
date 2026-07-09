@@ -59,15 +59,15 @@ $CLI_EXE \
     --sn inventory \
     --op AdminListIntegrationConfigurations \
     --namespace $AB_NAMESPACE \
-    --limit '25' \
-    --offset '1' \
+    --limit '17' \
+    --offset '70' \
     --sortBy 'createdAt:desc' \
     > test.out 2>&1
 eval_tap $? 3 'AdminListIntegrationConfigurations' test.out
 
 #- 4 AdminCreateIntegrationConfiguration
 # body param: body
-echo '{"mapItemType": ["aMUNBXu0", "v2ttAfxr", "lh2P9pT7"], "serviceName": "ZCvdz0XT", "targetInventoryCode": "RUyomezP"}' > $TEMP_JSON_INPUT
+echo '{"mapItemType": ["9cjmPKGL", "5KV6WtXO", "bPho1Q2O"], "serviceName": "DRyDksjx", "targetInventoryCode": "UDh55Jcj"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminCreateIntegrationConfiguration \
@@ -78,11 +78,11 @@ eval_tap $? 4 'AdminCreateIntegrationConfiguration' test.out
 
 #- 5 AdminUpdateIntegrationConfiguration
 # body param: body
-echo '{"mapItemType": ["BC6p0Lyp", "Or2GxE1K", "16NDgi0M"], "serviceName": "Le5foxTw", "targetInventoryCode": "19me2mXY"}' > $TEMP_JSON_INPUT
+echo '{"mapItemType": ["JVyH91dl", "2u5GT8WH", "zJj1fFVP"], "serviceName": "nGVyyaMF", "targetInventoryCode": "A90S5hh5"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminUpdateIntegrationConfiguration \
-    --integrationConfigurationId 'JR51jXCH' \
+    --integrationConfigurationId '52NDMwmu' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -94,7 +94,7 @@ echo '{"status": "TIED"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminUpdateStatusIntegrationConfiguration \
-    --integrationConfigurationId 'BvPy3rlY' \
+    --integrationConfigurationId 'N4XolUEw' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -105,17 +105,17 @@ $CLI_EXE \
     --sn inventory \
     --op AdminListInventories \
     --namespace $AB_NAMESPACE \
-    --inventoryConfigurationCode '9owVbIv0' \
-    --limit '79' \
-    --offset '11' \
-    --sortBy 'createdAt:desc' \
-    --userId 'h3m13I5O' \
+    --inventoryConfigurationCode 'ekTSNZXG' \
+    --limit '88' \
+    --offset '87' \
+    --sortBy 'updatedAt' \
+    --userId '97uoGKAb' \
     > test.out 2>&1
 eval_tap $? 7 'AdminListInventories' test.out
 
 #- 8 AdminCreateInventory
 # body param: body
-echo '{"inventoryConfigurationCode": "RslmN16e", "userId": "CH9hpLxu"}' > $TEMP_JSON_INPUT
+echo '{"inventoryConfigurationCode": "63cd0w4h", "userId": "FKL0Ry73"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminCreateInventory \
@@ -128,18 +128,18 @@ eval_tap $? 8 'AdminCreateInventory' test.out
 $CLI_EXE \
     --sn inventory \
     --op AdminGetInventory \
-    --inventoryId 'sTGWcFCC' \
+    --inventoryId 'iJWRYEKS' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 9 'AdminGetInventory' test.out
 
 #- 10 AdminUpdateInventory
 # body param: body
-echo '{"incMaxSlots": 9}' > $TEMP_JSON_INPUT
+echo '{"incMaxSlots": 36}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminUpdateInventory \
-    --inventoryId 'w5GJ4wA4' \
+    --inventoryId 'rUmOHO65' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -147,11 +147,11 @@ eval_tap $? 10 'AdminUpdateInventory' test.out
 
 #- 11 DeleteInventory
 # body param: body
-echo '{"message": "iYxjyaKE"}' > $TEMP_JSON_INPUT
+echo '{"message": "hvBBXZ9j"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op DeleteInventory \
-    --inventoryId 'iQ0ynbQo' \
+    --inventoryId 'OsIlG3nh' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -161,13 +161,13 @@ eval_tap $? 11 'DeleteInventory' test.out
 $CLI_EXE \
     --sn inventory \
     --op AdminListItems \
-    --inventoryId 'FVROJXbI' \
+    --inventoryId 'py0Wwg2F' \
     --namespace $AB_NAMESPACE \
-    --limit '53' \
-    --offset '30' \
-    --sortBy 'updatedAt:desc' \
-    --sourceItemId 'HNaYaApr' \
-    --tags 'CwsFJpPt' \
+    --limit '2' \
+    --offset '73' \
+    --sortBy 'updatedAt:asc' \
+    --sourceItemId 'i8xZqijF' \
+    --tags 'dc83ITme' \
     > test.out 2>&1
 eval_tap $? 12 'AdminListItems' test.out
 
@@ -175,10 +175,10 @@ eval_tap $? 12 'AdminListItems' test.out
 $CLI_EXE \
     --sn inventory \
     --op AdminGetInventoryItem \
-    --inventoryId 'ERy6fmav' \
+    --inventoryId 'toXt86Rj' \
     --namespace $AB_NAMESPACE \
-    --slotId '1qq0LBGE' \
-    --sourceItemId 'F2rYdRhy' \
+    --slotId 'i7NWLsED' \
+    --sourceItemId 'iN3XM6k3' \
     > test.out 2>&1
 eval_tap $? 13 'AdminGetInventoryItem' test.out
 
@@ -187,16 +187,16 @@ $CLI_EXE \
     --sn inventory \
     --op AdminListInventoryConfigurations \
     --namespace $AB_NAMESPACE \
-    --code 'fpE3ql4R' \
-    --limit '67' \
-    --offset '56' \
-    --sortBy 'code' \
+    --code '3HkuOijY' \
+    --limit '74' \
+    --offset '42' \
+    --sortBy 'createdAt' \
     > test.out 2>&1
 eval_tap $? 14 'AdminListInventoryConfigurations' test.out
 
 #- 15 AdminCreateInventoryConfiguration
 # body param: body
-echo '{"code": "0cl5b6b9", "description": "Sjr9jaSj", "initialMaxSlots": 56, "maxInstancesPerUser": 21, "maxUpgradeSlots": 6, "name": "ZAMCOQMn"}' > $TEMP_JSON_INPUT
+echo '{"code": "LlT6Ayhm", "description": "KrPIA5U8", "initialMaxSlots": 34, "maxInstancesPerUser": 59, "maxUpgradeSlots": 52, "name": "Cfeldpu1"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminCreateInventoryConfiguration \
@@ -209,18 +209,18 @@ eval_tap $? 15 'AdminCreateInventoryConfiguration' test.out
 $CLI_EXE \
     --sn inventory \
     --op AdminGetInventoryConfiguration \
-    --inventoryConfigurationId 'X3edKMIS' \
+    --inventoryConfigurationId 'BdLBYBLw' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 16 'AdminGetInventoryConfiguration' test.out
 
 #- 17 AdminUpdateInventoryConfiguration
 # body param: body
-echo '{"code": "y8nR8sYf", "description": "zfxo2DE4", "initialMaxSlots": 89, "maxInstancesPerUser": 32, "maxUpgradeSlots": 6, "name": "70QXQKHB"}' > $TEMP_JSON_INPUT
+echo '{"code": "slEqWSMy", "description": "6Z9dRzfm", "initialMaxSlots": 46, "maxInstancesPerUser": 99, "maxUpgradeSlots": 84, "name": "uIzaoNIs"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminUpdateInventoryConfiguration \
-    --inventoryConfigurationId 'w70T1t70' \
+    --inventoryConfigurationId '9xVs7uAo' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -230,7 +230,7 @@ eval_tap $? 17 'AdminUpdateInventoryConfiguration' test.out
 $CLI_EXE \
     --sn inventory \
     --op AdminDeleteInventoryConfiguration \
-    --inventoryConfigurationId 'nmZsvMed' \
+    --inventoryConfigurationId 'XXQvSgy2' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 18 'AdminDeleteInventoryConfiguration' test.out
@@ -240,15 +240,15 @@ $CLI_EXE \
     --sn inventory \
     --op AdminListItemTypes \
     --namespace $AB_NAMESPACE \
-    --limit '89' \
-    --offset '15' \
-    --sortBy 'createdAt:asc' \
+    --limit '41' \
+    --offset '11' \
+    --sortBy 'createdAt:desc' \
     > test.out 2>&1
 eval_tap $? 19 'AdminListItemTypes' test.out
 
 #- 20 AdminCreateItemType
 # body param: body
-echo '{"name": "SVnKL35B"}' > $TEMP_JSON_INPUT
+echo '{"name": "a4FKLqPH"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminCreateItemType \
@@ -261,7 +261,7 @@ eval_tap $? 20 'AdminCreateItemType' test.out
 $CLI_EXE \
     --sn inventory \
     --op AdminDeleteItemType \
-    --itemTypeName 'sym6961W' \
+    --itemTypeName 'yGcQguSo' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 21 'AdminDeleteItemType' test.out
@@ -271,16 +271,16 @@ $CLI_EXE \
     --sn inventory \
     --op AdminListTags \
     --namespace $AB_NAMESPACE \
-    --limit '56' \
-    --offset '97' \
-    --owner 'i490Uq1C' \
-    --sortBy 'createdAt:asc' \
+    --limit '20' \
+    --offset '1' \
+    --owner 'cKReDDXe' \
+    --sortBy 'name:desc' \
     > test.out 2>&1
 eval_tap $? 22 'AdminListTags' test.out
 
 #- 23 AdminCreateTag
 # body param: body
-echo '{"name": "RbbOWKll", "owner": "SERVER"}' > $TEMP_JSON_INPUT
+echo '{"name": "w7wuGpWp", "owner": "SERVER"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminCreateTag \
@@ -294,109 +294,109 @@ $CLI_EXE \
     --sn inventory \
     --op AdminDeleteTag \
     --namespace $AB_NAMESPACE \
-    --tagName 'KAMlbkcJ' \
+    --tagName 'paE0Cdjk' \
     > test.out 2>&1
 eval_tap $? 24 'AdminDeleteTag' test.out
 
 #- 25 AdminConsumeUserItem
 # body param: body
-echo '{"options": ["C2jvCxSA", "QIZelNTN", "bO9ERKgh"], "qty": 11, "slotId": "bVHng98L", "sourceItemId": "3WeELZBW"}' > $TEMP_JSON_INPUT
+echo '{"options": ["nqn5NuvP", "tTW6XEwC", "6VSmlm5t"], "qty": 90, "slotId": "ylDpKO3z", "sourceItemId": "PYRdu1dG"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminConsumeUserItem \
-    --inventoryId 'jsPUWSEv' \
+    --inventoryId 'Ayhm3dMa' \
     --namespace $AB_NAMESPACE \
-    --userId 'vNRt2QxM' \
-    --dateRangeValidation 'SSxOk8Za' \
+    --userId 'vbbPrF10' \
+    --dateRangeValidation 'Iad3AxJf' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 25 'AdminConsumeUserItem' test.out
 
 #- 26 AdminBulkUpdateMyItems
 # body param: body
-echo '[{"customAttributes": {"PESXoTX4": {}, "m5FsWoEC": {}, "oH0gcnTW": {}}, "serverCustomAttributes": {"h7cWbKVu": {}, "aq9HyscD": {}, "9VPm3B02": {}}, "slotId": "7NEZ57M5", "sourceItemId": "Ty2US6x9", "tags": ["LvL3ZyGx", "NDCQsqAx", "FnBq26Gn"], "type": "XdQiKqaf"}, {"customAttributes": {"kzsW0gG3": {}, "ePwzf2ff": {}, "KFCM4YcY": {}}, "serverCustomAttributes": {"Vf2Y54rd": {}, "uV6f83Wy": {}, "Ji8C6naZ": {}}, "slotId": "OzTmCJnK", "sourceItemId": "P2P0H84G", "tags": ["dHKEfetl", "tu9y2ICl", "eWcBt99J"], "type": "pYzEWqCM"}, {"customAttributes": {"ctn49ZHS": {}, "PRS483aj": {}, "YNciF2Ta": {}}, "serverCustomAttributes": {"GotMUmjM": {}, "RwPRRXrA": {}, "a2md4MWN": {}}, "slotId": "tglehLu7", "sourceItemId": "85RNoWGI", "tags": ["17si2OWF", "wvqhcoPG", "XaOOrBQ7"], "type": "UJrHe41e"}]' > $TEMP_JSON_INPUT
+echo '[{"customAttributes": {"eeeyet8n": {}, "xkXXjc23": {}, "aSFI8x4X": {}}, "serverCustomAttributes": {"Ua8PXxwL": {}, "Ut1sqJH6": {}, "Skxy6pY6": {}}, "slotId": "a9zKACkc", "sourceItemId": "0CcgqluQ", "tags": ["D8TZvSMb", "e1uGsv2s", "FNbUFKDk"], "type": "FTupRb99"}, {"customAttributes": {"bpRnXZce": {}, "JAvJLT18": {}, "T6FS0OHf": {}}, "serverCustomAttributes": {"za0CWvaa": {}, "bN2M5zql": {}, "x93FYclW": {}}, "slotId": "qD8cnc1L", "sourceItemId": "EEgatWJ0", "tags": ["tw3qxJBS", "YHlC8ceI", "VHks5q1A"], "type": "KMdTX7K5"}, {"customAttributes": {"HLRSxABQ": {}, "ZctKVn3s": {}, "4ZnLZj7a": {}}, "serverCustomAttributes": {"dGIu38Kg": {}, "AKj9zzos": {}, "YrnlSYJe": {}}, "slotId": "mP6w93vA", "sourceItemId": "Xs850M6Q", "tags": ["1KyubWfK", "9d402IaA", "jPTraI5r"], "type": "A9brfWlm"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminBulkUpdateMyItems \
-    --inventoryId '6RPoK8MQ' \
+    --inventoryId 'LmTnIbRQ' \
     --namespace $AB_NAMESPACE \
-    --userId 'B8wtIHjp' \
+    --userId 'WcsCHbzL' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 26 'AdminBulkUpdateMyItems' test.out
 
 #- 27 AdminSaveItemToInventory
 # body param: body
-echo '{"customAttributes": {"JVyv9F0G": {}, "PhRV5Xqq": {}, "5DHLk4AZ": {}}, "qty": 40, "serverCustomAttributes": {"EMQa9mkH": {}, "5Pnego6f": {}, "uGVMi2Z7": {}}, "slotId": "czxi5Tn3", "slotUsed": 26, "source": "ECOMMERCE", "sourceItemId": "CyRaGOl2", "tags": ["TWOIj5dt", "KsYtGETI", "JIMNhqrX"], "type": "hANojBXQ"}' > $TEMP_JSON_INPUT
+echo '{"customAttributes": {"Kj6pzHjk": {}, "LYbokvnh": {}, "4TkfMJG8": {}}, "qty": 27, "serverCustomAttributes": {"XPYUSiEo": {}, "Fu2vFBKm": {}, "MePtU48m": {}}, "slotId": "MKaiZ6tv", "slotUsed": 57, "source": "OTHER", "sourceItemId": "rmDvBFao", "tags": ["BcdA03Jo", "CBVH0sKt", "BeufadC9"], "type": "N2Y0zUqO"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminSaveItemToInventory \
-    --inventoryId 'j7LvwkeZ' \
+    --inventoryId 'DyN6JM6I' \
     --namespace $AB_NAMESPACE \
-    --userId 'FqPL6iJG' \
+    --userId '6bbqjpik' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 27 'AdminSaveItemToInventory' test.out
 
 #- 28 AdminBulkRemoveItems
 # body param: body
-echo '[{"slotId": "7g3VdPkb", "sourceItemId": "WzDMjhtG"}, {"slotId": "BTLxwFuo", "sourceItemId": "byXXGvWs"}, {"slotId": "G93MtZSN", "sourceItemId": "YJBFlsIN"}]' > $TEMP_JSON_INPUT
+echo '[{"slotId": "Nb0Uxu29", "sourceItemId": "EffTR2ky"}, {"slotId": "Rf9m64Nt", "sourceItemId": "a8kEkcR8"}, {"slotId": "4zftjnu8", "sourceItemId": "TyEbAg1e"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminBulkRemoveItems \
-    --inventoryId 'I5R4ECAi' \
+    --inventoryId 'WfUBJlat' \
     --namespace $AB_NAMESPACE \
-    --userId 'IqNpQ6ND' \
+    --userId 'RdqNp1qu' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 28 'AdminBulkRemoveItems' test.out
 
 #- 29 AdminBulkSaveItemToInventory
 # body param: body
-echo '[{"customAttributes": {"YzaiLjv6": {}, "ENBR3L1e": {}, "URseluci": {}}, "qty": 22, "serverCustomAttributes": {"SWhP6on4": {}, "yPq5COwc": {}, "SeQOusNe": {}}, "slotId": "rLzCSzT1", "slotUsed": 62, "source": "ECOMMERCE", "sourceItemId": "4x5dYJQc", "tags": ["vJA0W8p2", "N1WVFw42", "96ftFZbk"], "type": "qvwSSZ2K"}, {"customAttributes": {"0lZUW8UP": {}, "zxPzIneq": {}, "KHZTd9px": {}}, "qty": 83, "serverCustomAttributes": {"1tceyFAI": {}, "doBmhuXC": {}, "Mb5cYYhE": {}}, "slotId": "itqpZGTt", "slotUsed": 11, "source": "OTHER", "sourceItemId": "Ou0leJna", "tags": ["tdOUBfPa", "qUHrXpwf", "e3jQbA4N"], "type": "Ij37AoBX"}, {"customAttributes": {"7rzQaHwK": {}, "1E9xUVOI": {}, "xH2qeft8": {}}, "qty": 86, "serverCustomAttributes": {"owVskUWt": {}, "A0DPp7Kl": {}, "WxPVc5Uo": {}}, "slotId": "it3C2lJK", "slotUsed": 14, "source": "ECOMMERCE", "sourceItemId": "1H1maEud", "tags": ["WAobxAuW", "1LEmnlHu", "fqmt91YS"], "type": "k5ghDvDW"}]' > $TEMP_JSON_INPUT
+echo '[{"customAttributes": {"zq2dwOVX": {}, "CV1n77S2": {}, "Cgl3dZCb": {}}, "qty": 57, "serverCustomAttributes": {"WcD6R90x": {}, "ZPf0lbAB": {}, "QIdV1UWj": {}}, "slotId": "fZwgfC4R", "slotUsed": 10, "source": "OTHER", "sourceItemId": "s24vXWXA", "tags": ["4hDeMoyM", "XmxiFAwM", "kK5D8wXh"], "type": "ZvD9SnWp"}, {"customAttributes": {"95inRIOn": {}, "yk4kX14M": {}, "sCDDxH0f": {}}, "qty": 83, "serverCustomAttributes": {"FhVggA1I": {}, "hEftxzvF": {}, "XVlHfUht": {}}, "slotId": "TQSrCyBT", "slotUsed": 58, "source": "ECOMMERCE", "sourceItemId": "qkRRxcjM", "tags": ["mN2irpgK", "t110A2rP", "tlekoI0o"], "type": "fi9KqcsE"}, {"customAttributes": {"OXORj9LL": {}, "3abbyQzR": {}, "wEXQpF4q": {}}, "qty": 32, "serverCustomAttributes": {"DNEwee7o": {}, "f6IBT3Jj": {}, "2hmeYBVJ": {}}, "slotId": "XNZC4DNR", "slotUsed": 24, "source": "OTHER", "sourceItemId": "9Q9gGFpZ", "tags": ["iSUr345u", "Xze0tPgs", "7ZNuO0Rw"], "type": "gCaHnEy0"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminBulkSaveItemToInventory \
-    --inventoryId 'dL6yAu7S' \
+    --inventoryId 'OEtNt8fI' \
     --namespace $AB_NAMESPACE \
-    --userId 'gbiY4gYd' \
+    --userId 'AcuYS5Bj' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 29 'AdminBulkSaveItemToInventory' test.out
 
 #- 30 AdminUpdateUserInventoriesByInventoryCode
 # body param: body
-echo '{"incMaxSlots": 38}' > $TEMP_JSON_INPUT
+echo '{"incMaxSlots": 52}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminUpdateUserInventoriesByInventoryCode \
-    --inventoryConfigurationCode '2UGjokoH' \
+    --inventoryConfigurationCode 'LrHngAcf' \
     --namespace $AB_NAMESPACE \
-    --userId 'kH6IdMsN' \
+    --userId 'fX0LA3el' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 30 'AdminUpdateUserInventoriesByInventoryCode' test.out
 
 #- 31 AdminSaveItem
 # body param: body
-echo '{"customAttributes": {"apUGtU0v": {}, "JztHTW2r": {}, "dfhEUMhz": {}}, "inventoryConfigurationCode": "3f3gPsbv", "qty": 93, "serverCustomAttributes": {"YFbZSuTh": {}, "in7KZ4Br": {}, "QmW3jfqP": {}}, "slotId": "Y2RuXN5Q", "slotUsed": 100, "source": "ECOMMERCE", "sourceItemId": "wIntsagZ", "tags": ["Oj0rtSVK", "OxsuPQMD", "RPPTqWRt"], "type": "srHMJ7kp"}' > $TEMP_JSON_INPUT
+echo '{"customAttributes": {"hObWjuZa": {}, "Md0Y6be4": {}, "fbwXwXhk": {}}, "inventoryConfigurationCode": "MthU2gLA", "qty": 13, "serverCustomAttributes": {"fnoKYQt3": {}, "mM9VSG2S": {}, "JNCG9Krm": {}}, "slotId": "RyIevt23", "slotUsed": 19, "source": "ECOMMERCE", "sourceItemId": "90um6MZO", "tags": ["J2lz0lrY", "T6ggLnTf", "wscC0uvy"], "type": "Cbx8r0Zp"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminSaveItem \
     --namespace $AB_NAMESPACE \
-    --userId 'RRYPjU7F' \
+    --userId 'AXbv3kW4' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 31 'AdminSaveItem' test.out
 
 #- 32 AdminBulkSaveItem
 # body param: body
-echo '[{"customAttributes": {"SGAAylOb": {}, "6klYyAyc": {}, "s7mrsI91": {}}, "inventoryConfigurationCode": "u3bPFd4A", "qty": 14, "serverCustomAttributes": {"ZuKocgdg": {}, "kCO5boKh": {}, "NHrBX1Tr": {}}, "slotId": "OsJ6771j", "slotUsed": 34, "source": "ECOMMERCE", "sourceItemId": "ppHUF4oK", "tags": ["Iy1abdSR", "vwN0G9sd", "wQqyH7am"], "type": "Eqaan3BW"}, {"customAttributes": {"wZJKaQA3": {}, "1L8YAEyd": {}, "EIbzxyKM": {}}, "inventoryConfigurationCode": "iMlXFZun", "qty": 9, "serverCustomAttributes": {"L1tydYzq": {}, "qTd5g3gK": {}, "SmbJLx38": {}}, "slotId": "uXyvwvMe", "slotUsed": 27, "source": "OTHER", "sourceItemId": "vn1McP6Y", "tags": ["1WhqmAmt", "OKVwcqC1", "EuiWNKgt"], "type": "X6YSGRlY"}, {"customAttributes": {"5Bd4uRkJ": {}, "zMlKlfai": {}, "6lcEnLK6": {}}, "inventoryConfigurationCode": "CedkxVAh", "qty": 31, "serverCustomAttributes": {"nr8jiS8N": {}, "e4YgzR12": {}, "d0JJL63c": {}}, "slotId": "KYJEjCid", "slotUsed": 31, "source": "OTHER", "sourceItemId": "P6wjVwiM", "tags": ["9hwlA2i5", "LVA2lUlA", "4aFRtVfQ"], "type": "Mn1A3S2B"}]' > $TEMP_JSON_INPUT
+echo '[{"customAttributes": {"xZkGuX5L": {}, "Bg83E129": {}, "qQujqWBS": {}}, "inventoryConfigurationCode": "QHG5p1zW", "qty": 14, "serverCustomAttributes": {"HqUjBhD9": {}, "AYuDGCgP": {}, "0trqYWqk": {}}, "slotId": "7rWQIJ77", "slotUsed": 66, "source": "ECOMMERCE", "sourceItemId": "iWDVXvMi", "tags": ["QDgrMImI", "UxzJxlW9", "Ljus7IxS"], "type": "th9CUiGV"}, {"customAttributes": {"l45HrhdV": {}, "LcXypu20": {}, "jAl0jKVq": {}}, "inventoryConfigurationCode": "4J6jvedU", "qty": 7, "serverCustomAttributes": {"Kfi2G0g5": {}, "oBus6soX": {}, "bzC6JwYT": {}}, "slotId": "vhlBfWY7", "slotUsed": 4, "source": "OTHER", "sourceItemId": "E1hntk1C", "tags": ["3o832e41", "bMcPFD97", "v0r8W3Eq"], "type": "8XCLckya"}, {"customAttributes": {"cav07QF6": {}, "rc0lUi0t": {}, "DB7cscMu": {}}, "inventoryConfigurationCode": "atZsSE6R", "qty": 40, "serverCustomAttributes": {"SXV9aWUB": {}, "Zd0XxbV6": {}, "2K4UoI1A": {}}, "slotId": "QFPqltv7", "slotUsed": 84, "source": "ECOMMERCE", "sourceItemId": "V0TDgKew", "tags": ["QJOUIpAt", "uJYbmA2P", "HkXnfZsq"], "type": "Mh8ZqbuZ"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminBulkSaveItem \
     --namespace $AB_NAMESPACE \
-    --userId 'eHSbeHmF' \
+    --userId 'PdzkQ274' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 32 'AdminBulkSaveItem' test.out
@@ -406,18 +406,18 @@ $CLI_EXE \
     --sn inventory \
     --op AdminSyncUserEntitlements \
     --namespace $AB_NAMESPACE \
-    --userId 'hLbqmqiI' \
+    --userId 'vu0ZrwPj' \
     > test.out 2>&1
 eval_tap $? 33 'AdminSyncUserEntitlements' test.out
 
 #- 34 AdminPurchasable
 # body param: body
-echo '{"entitlementType": "XDsKfxEn", "inventoryConfig": {"slotUsed": 44}, "itemId": "2jYq9JeT", "itemType": "neksLiiW", "items": [{"bundledQty": 16, "entitlementType": "jRSugbuM", "inventoryConfig": {"slotUsed": 56}, "itemId": "IbNuamnB", "itemType": "j2CDT0l1", "sku": "5F28RDy0", "stackable": false, "useCount": 37}, {"bundledQty": 28, "entitlementType": "R9iHHKdP", "inventoryConfig": {"slotUsed": 47}, "itemId": "QIgT3lwp", "itemType": "98RsYLmF", "sku": "FQkNoReg", "stackable": true, "useCount": 81}, {"bundledQty": 70, "entitlementType": "8bdGTP0X", "inventoryConfig": {"slotUsed": 53}, "itemId": "ehV2qpz3", "itemType": "bsecmjlB", "sku": "dHQiVVDp", "stackable": true, "useCount": 68}], "quantity": 41, "sku": "KlHZWxt6", "stackable": true, "useCount": 4}' > $TEMP_JSON_INPUT
+echo '{"entitlementType": "5K9U8EbB", "inventoryConfig": {"slotUsed": 7}, "itemId": "s9fu8gYx", "itemType": "yNHigrk0", "items": [{"bundledQty": 93, "entitlementType": "ddHDR7iR", "inventoryConfig": {"slotUsed": 28}, "itemId": "pZu49hiK", "itemType": "Uxw1ci3P", "sku": "jf9VJ710", "stackable": true, "useCount": 95}, {"bundledQty": 86, "entitlementType": "RtyoqzF2", "inventoryConfig": {"slotUsed": 60}, "itemId": "ydTQntbt", "itemType": "T0lJhAwY", "sku": "napuLEQH", "stackable": false, "useCount": 79}, {"bundledQty": 12, "entitlementType": "sCbyVkyV", "inventoryConfig": {"slotUsed": 92}, "itemId": "ulmsdQXA", "itemType": "jHCd8QSg", "sku": "jRF9GTEc", "stackable": true, "useCount": 58}], "quantity": 17, "sku": "Sttp8piW", "stackable": true, "useCount": 88}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op AdminPurchasable \
     --namespace $AB_NAMESPACE \
-    --userId 'lie0ywBE' \
+    --userId 'Zm9rdj4O' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 34 'AdminPurchasable' test.out
@@ -427,10 +427,10 @@ $CLI_EXE \
     --sn inventory \
     --op PublicListInventoryConfigurations \
     --namespace $AB_NAMESPACE \
-    --code 'vZAm1nMI' \
-    --limit '9' \
-    --offset '46' \
-    --sortBy 'updatedAt:asc' \
+    --code 'wv8eUBy9' \
+    --limit '93' \
+    --offset '69' \
+    --sortBy 'createdAt:desc' \
     > test.out 2>&1
 eval_tap $? 35 'PublicListInventoryConfigurations' test.out
 
@@ -439,9 +439,9 @@ $CLI_EXE \
     --sn inventory \
     --op PublicListItemTypes \
     --namespace $AB_NAMESPACE \
-    --limit '53' \
-    --offset '45' \
-    --sortBy 'name' \
+    --limit '52' \
+    --offset '85' \
+    --sortBy 'createdAt' \
     > test.out 2>&1
 eval_tap $? 36 'PublicListItemTypes' test.out
 
@@ -450,8 +450,8 @@ $CLI_EXE \
     --sn inventory \
     --op PublicListTags \
     --namespace $AB_NAMESPACE \
-    --limit '79' \
-    --offset '17' \
+    --limit '0' \
+    --offset '50' \
     --sortBy 'createdAt' \
     > test.out 2>&1
 eval_tap $? 37 'PublicListTags' test.out
@@ -461,20 +461,20 @@ $CLI_EXE \
     --sn inventory \
     --op PublicListInventories \
     --namespace $AB_NAMESPACE \
-    --inventoryConfigurationCode 'h3ZI0GFx' \
-    --limit '45' \
-    --offset '11' \
-    --sortBy 'updatedAt:asc' \
+    --inventoryConfigurationCode 'HvXF8V43' \
+    --limit '2' \
+    --offset '22' \
+    --sortBy 'updatedAt' \
     > test.out 2>&1
 eval_tap $? 38 'PublicListInventories' test.out
 
 #- 39 PublicConsumeMyItem
 # body param: body
-echo '{"options": ["9hD6Goex", "xo1lOVGQ", "7B6QJoyg"], "qty": 51, "slotId": "fAmZJ36S", "sourceItemId": "CQl8wbl2"}' > $TEMP_JSON_INPUT
+echo '{"options": ["U9yHwx5Z", "w6cOllS6", "ogCOZpEb"], "qty": 22, "slotId": "dWzhE95p", "sourceItemId": "AlR6yVLc"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op PublicConsumeMyItem \
-    --inventoryId 'FSZVJtEW' \
+    --inventoryId 'le3hjf6a' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -484,23 +484,23 @@ eval_tap $? 39 'PublicConsumeMyItem' test.out
 $CLI_EXE \
     --sn inventory \
     --op PublicListItems \
-    --inventoryId 'w0Yp16i8' \
+    --inventoryId '5zqLu4Kw' \
     --namespace $AB_NAMESPACE \
-    --limit '57' \
-    --offset '63' \
+    --limit '64' \
+    --offset '75' \
     --sortBy 'updatedAt:asc' \
-    --sourceItemId 'EIkombQE' \
-    --tags 'idNAox3D' \
+    --sourceItemId 'UNhHsHZ6' \
+    --tags 'RLdjckIX' \
     > test.out 2>&1
 eval_tap $? 40 'PublicListItems' test.out
 
 #- 41 PublicBulkUpdateMyItems
 # body param: body
-echo '[{"customAttributes": {"E9fLxWGs": {}, "mY54Ruys": {}, "hy1dHfOG": {}}, "slotId": "YOziAC6P", "sourceItemId": "rOoUNxzm", "tags": ["ZHnJ1m1v", "qFvEagfG", "qiys33xO"]}, {"customAttributes": {"bTCdeebw": {}, "4jGogPrh": {}, "1WmRJPOV": {}}, "slotId": "VBHhcI20", "sourceItemId": "twk0vgaV", "tags": ["6ZL1kRO9", "JI2BnxOq", "UZerGDea"]}, {"customAttributes": {"KCESwtvL": {}, "ZyAJVjq8": {}, "nO4aMg0m": {}}, "slotId": "Pfzcm4XV", "sourceItemId": "YeFhjWaD", "tags": ["FyVd0x4B", "Wdlo26YQ", "2oirANpx"]}]' > $TEMP_JSON_INPUT
+echo '[{"customAttributes": {"CbPSDtds": {}, "nJsjt6XO": {}, "byDqBxeW": {}}, "slotId": "9F8AHlEb", "sourceItemId": "EptSn7SZ", "tags": ["PE7BwWQs", "qVdaXw25", "nGHS6qZb"]}, {"customAttributes": {"OxZ6Ksgo": {}, "Pljk5wrU": {}, "wivQE1oY": {}}, "slotId": "RjX0m1av", "sourceItemId": "6zpkDpil", "tags": ["l38LJMAY", "B2CgRhZW", "S1IFRnqz"]}, {"customAttributes": {"pnl0BzpJ": {}, "KQx08SPC": {}, "yxSaByoK": {}}, "slotId": "92NmtNUv", "sourceItemId": "BnDG7D0M", "tags": ["xGsUyq6v", "Sb4xzAw4", "i31eiDBO"]}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op PublicBulkUpdateMyItems \
-    --inventoryId 'mZwwsK8A' \
+    --inventoryId 'trbJyhrC' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -508,11 +508,11 @@ eval_tap $? 41 'PublicBulkUpdateMyItems' test.out
 
 #- 42 PublicBulkRemoveMyItems
 # body param: body
-echo '[{"slotId": "vaa0vI6O", "sourceItemId": "XDKOuzeD"}, {"slotId": "dYc6DS4V", "sourceItemId": "EwcMqS2R"}, {"slotId": "ObeU50MI", "sourceItemId": "pPpMOPg1"}]' > $TEMP_JSON_INPUT
+echo '[{"slotId": "bJ5KQxVZ", "sourceItemId": "Wv3LwrwT"}, {"slotId": "lMzPwynH", "sourceItemId": "byctdo3K"}, {"slotId": "DMMMgkDr", "sourceItemId": "BEjQYIjf"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op PublicBulkRemoveMyItems \
-    --inventoryId 'Xpg5pzCZ' \
+    --inventoryId 'g9NPwZe5' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -520,11 +520,11 @@ eval_tap $? 42 'PublicBulkRemoveMyItems' test.out
 
 #- 43 PublicMoveMyItems
 # body param: body
-echo '{"items": [{"qty": 83, "slotId": "Nf9hipYM", "sourceItemId": "cdUkbeqb"}, {"qty": 60, "slotId": "4z25E98v", "sourceItemId": "oKRbx768"}, {"qty": 43, "slotId": "N6f6T9dH", "sourceItemId": "35z9Srg2"}], "srcInventoryId": "DJOLZ2iv"}' > $TEMP_JSON_INPUT
+echo '{"items": [{"qty": 6, "slotId": "oMIz2Cgi", "sourceItemId": "BCKr1o1x"}, {"qty": 18, "slotId": "vzDYhdAb", "sourceItemId": "Rv48Cmzu"}, {"qty": 59, "slotId": "mjVzRw4X", "sourceItemId": "HbIqmaCs"}], "srcInventoryId": "pjoXZhNU"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn inventory \
     --op PublicMoveMyItems \
-    --inventoryId 'RyPCouwB' \
+    --inventoryId '3hHb85eP' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -534,10 +534,10 @@ eval_tap $? 43 'PublicMoveMyItems' test.out
 $CLI_EXE \
     --sn inventory \
     --op PublicGetItem \
-    --inventoryId 'lSZxLBdL' \
+    --inventoryId 'wUXRFjxt' \
     --namespace $AB_NAMESPACE \
-    --slotId 'dDzZHgEX' \
-    --sourceItemId 'nlQq74Bw' \
+    --slotId 'OcTkGp4z' \
+    --sourceItemId 'qTcWAZde' \
     > test.out 2>&1
 eval_tap $? 44 'PublicGetItem' test.out
 

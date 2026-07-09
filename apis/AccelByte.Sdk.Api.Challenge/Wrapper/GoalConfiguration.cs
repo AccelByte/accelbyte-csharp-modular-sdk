@@ -89,6 +89,28 @@ namespace AccelByte.Sdk.Api.Challenge.Wrapper
                     return opBuilder;
             }
         }
+        public AdminMoveGoalToSlot.AdminMoveGoalToSlotBuilder AdminMoveGoalToSlotOp
+        {
+            get
+            {
+                var opBuilder = new Operation.AdminMoveGoalToSlot.AdminMoveGoalToSlotBuilder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
+        public AdminGetChallengeSlots.AdminGetChallengeSlotsBuilder AdminGetChallengeSlotsOp
+        {
+            get
+            {
+                var opBuilder = new Operation.AdminGetChallengeSlots.AdminGetChallengeSlotsBuilder(_sdk);
+                if (_CustomBasePath != "")
+                    return opBuilder.UseCustomBasePath(_CustomBasePath);
+                else
+                    return opBuilder;
+            }
+        }
         #endregion
 
         public AdminGetGoals.Response AdminGetGoals(AdminGetGoals input)
@@ -164,6 +186,38 @@ namespace AccelByte.Sdk.Api.Challenge.Wrapper
                     response.Payload);
         }
         public async Task<AdminDeleteGoal.Response> AdminDeleteGoalAsync(AdminDeleteGoal input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public AdminMoveGoalToSlot.Response AdminMoveGoalToSlot(AdminMoveGoalToSlot input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<AdminMoveGoalToSlot.Response> AdminMoveGoalToSlotAsync(AdminMoveGoalToSlot input)
+        {
+            var response = await _sdk.RunRequestAsync(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public AdminGetChallengeSlots.Response AdminGetChallengeSlots(AdminGetChallengeSlots input)
+        {
+            var response = _sdk.RunRequest(input);
+            return input.ParseResponse(
+                    response.Code,
+                    response.ContentType,
+                    response.Payload);
+        }
+        public async Task<AdminGetChallengeSlots.Response> AdminGetChallengeSlotsAsync(AdminGetChallengeSlots input)
         {
             var response = await _sdk.RunRequestAsync(input);
             return input.ParseResponse(

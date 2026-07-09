@@ -222,7 +222,7 @@ namespace AccelByte.Sdk.Api.Iam.Operation
         #endregion
 
         #region Response Part        
-        public class Response : ApiResponse<Model.ModelLinkRequest>
+        public class Response : ApiResponse<Model.ModelReAuthRequest>
         {
 
             public RestErrorResponse? Error401 { get; set; } = null;
@@ -235,7 +235,7 @@ namespace AccelByte.Sdk.Api.Iam.Operation
             protected override string GetFullOperationId() => "Iam::Users::PublicGetAsyncStatus";
         }
 
-        public class Response<T1> : ApiResponse<Model.ModelLinkRequest<T1>>
+        public class Response<T1> : ApiResponse<Model.ModelReAuthRequest<T1>>
         {
             public RestErrorResponse? Error401 { get; set; } = null;
 
@@ -288,7 +288,7 @@ namespace AccelByte.Sdk.Api.Iam.Operation
             else if ((code == (HttpStatusCode)201) || (code == (HttpStatusCode)202) || (code == (HttpStatusCode)200))
             {
                 response.Payload = payload.ReadToString();
-                response.Data = JsonSerializer.Deserialize<Model.ModelLinkRequest>(response.Payload, ResponseJsonOptions);
+                response.Data = JsonSerializer.Deserialize<Model.ModelReAuthRequest>(response.Payload, ResponseJsonOptions);
                 response.IsSuccess = true;
             }
             else if (code == (HttpStatusCode)401)
@@ -328,7 +328,7 @@ namespace AccelByte.Sdk.Api.Iam.Operation
             else if ((code == (HttpStatusCode)201) || (code == (HttpStatusCode)202) || (code == (HttpStatusCode)200))
             {
                 response.Payload = payload.ReadToString();
-                response.Data = JsonSerializer.Deserialize<Model.ModelLinkRequest<T1>>(response.Payload, ResponseJsonOptions);
+                response.Data = JsonSerializer.Deserialize<Model.ModelReAuthRequest<T1>>(response.Payload, ResponseJsonOptions);
                 response.IsSuccess = true;
             }
             else if (code == (HttpStatusCode)401)
