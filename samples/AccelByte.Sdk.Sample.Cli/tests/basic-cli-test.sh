@@ -55,14 +55,14 @@ fi
 $CLI_EXE \
     --sn basic \
     --op GetNamespaces \
-    --activeOnly 'true' \
-    --isTesting 'true' \
+    --activeOnly 'false' \
+    --isTesting 'false' \
     > test.out 2>&1
 eval_tap $? 2 'GetNamespaces' test.out
 
 #- 3 CreateNamespace
 # body param: body
-echo '{"displayName": "CIn8jKiz", "isTesting": false, "namespace": "turo0iRB"}' > $TEMP_JSON_INPUT
+echo '{"displayName": "c8QFseJB", "isTesting": false, "namespace": "GhmcBJbA"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op CreateNamespace \
@@ -75,7 +75,7 @@ $CLI_EXE \
     --sn basic \
     --op GetNamespace \
     --namespace $AB_NAMESPACE \
-    --activeOnly 'false' \
+    --activeOnly 'true' \
     > test.out 2>&1
 eval_tap $? 4 'GetNamespace' test.out
 
@@ -89,7 +89,7 @@ eval_tap $? 5 'DeleteNamespace' test.out
 
 #- 6 UpdateNamespace
 # body param: body
-echo '{"displayName": "iwRlOoSB"}' > $TEMP_JSON_INPUT
+echo '{"displayName": "CgbkgEt6"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op UpdateNamespace \
@@ -103,13 +103,13 @@ $CLI_EXE \
     --sn basic \
     --op GetChildNamespaces \
     --namespace $AB_NAMESPACE \
-    --activeOnly 'false' \
+    --activeOnly 'true' \
     > test.out 2>&1
 eval_tap $? 7 'GetChildNamespaces' test.out
 
 #- 8 CreateConfig
 # body param: body
-echo '{"key": "5kP2saGo", "value": "yV5lqHRu"}' > $TEMP_JSON_INPUT
+echo '{"key": "lldEGgdk", "value": "oQGjdOev"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op CreateConfig \
@@ -122,7 +122,7 @@ eval_tap $? 8 'CreateConfig' test.out
 $CLI_EXE \
     --sn basic \
     --op GetConfig \
-    --configKey '3pQL9CAS' \
+    --configKey 'FEpraSWE' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 9 'GetConfig' test.out
@@ -131,18 +131,18 @@ eval_tap $? 9 'GetConfig' test.out
 $CLI_EXE \
     --sn basic \
     --op DeleteConfig \
-    --configKey '41oJW6VY' \
+    --configKey 'UHzQDOuR' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 10 'DeleteConfig' test.out
 
 #- 11 UpdateConfig
 # body param: body
-echo '{"value": "EVLylkxJ"}' > $TEMP_JSON_INPUT
+echo '{"value": "ESGBXZ8B"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op UpdateConfig \
-    --configKey 'dLnOFcLm' \
+    --configKey '19bTeUOK' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -161,9 +161,9 @@ eval_tap $? 12 'GetNamespaceContext' test.out
 $CLI_EXE \
     --sn basic \
     --op GeneratedUploadUrl \
-    --folder 'QuT24qg6' \
+    --folder 'oK478Hgj' \
     --namespace $AB_NAMESPACE \
-    --fileType 'ao88spdT' \
+    --fileType 'Eo5IWtgC' \
     > test.out 2>&1
 eval_tap $? 13 'GeneratedUploadUrl' test.out
 
@@ -172,7 +172,7 @@ $CLI_EXE \
     --sn basic \
     --op GetGameNamespaces \
     --namespace $AB_NAMESPACE \
-    --activeOnly 'true' \
+    --activeOnly 'false' \
     > test.out 2>&1
 eval_tap $? 14 'GetGameNamespaces' test.out
 
@@ -184,13 +184,13 @@ $CLI_EXE \
     --sn basic \
     --op GetCountryGroups \
     --namespace $AB_NAMESPACE \
-    --groupCode 'QsxL4lOT' \
+    --groupCode '13cQjsPS' \
     > test.out 2>&1
 eval_tap $? 16 'GetCountryGroups' test.out
 
 #- 17 AddCountryGroup
 # body param: body
-echo '{"countries": [{"code": "LNgryx4D", "name": "RTq9i5pW"}, {"code": "M5F6klMc", "name": "OKtRSumR"}, {"code": "B1Z5SPCT", "name": "XtnbcXYX"}], "countryGroupCode": "wh2cx6hp", "countryGroupName": "pYVifJlE"}' > $TEMP_JSON_INPUT
+echo '{"countries": [{"code": "KtR4xGF5", "name": "wQsb38KG"}, {"code": "INLbdOR4", "name": "PQs4vInG"}, {"code": "AO6FRedG", "name": "SHKiuUbi"}], "countryGroupCode": "usUF3eZa", "countryGroupName": "m9AgZSxD"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op AddCountryGroup \
@@ -201,11 +201,11 @@ eval_tap $? 17 'AddCountryGroup' test.out
 
 #- 18 UpdateCountryGroup
 # body param: body
-echo '{"countries": [{"code": "OQXpERQb", "name": "He9VQRo1"}, {"code": "IvNkeLy5", "name": "0kVaT7Vv"}, {"code": "4UqPsdQb", "name": "xADLgIaP"}], "countryGroupName": "P9dkkvs5"}' > $TEMP_JSON_INPUT
+echo '{"countries": [{"code": "kNILXEI7", "name": "IKexmuwK"}, {"code": "4vVqKc05", "name": "eLT8DLi4"}, {"code": "oZdljXgK", "name": "HhfiXuPe"}], "countryGroupName": "1GsTUDuA"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op UpdateCountryGroup \
-    --countryGroupCode '1ph84gPG' \
+    --countryGroupCode 'HaDgp0vB' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -215,7 +215,7 @@ eval_tap $? 18 'UpdateCountryGroup' test.out
 $CLI_EXE \
     --sn basic \
     --op DeleteCountryGroup \
-    --countryGroupCode 'VEJzrfHt' \
+    --countryGroupCode 'dQNKKg6o' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 19 'DeleteCountryGroup' test.out
@@ -241,13 +241,13 @@ $CLI_EXE \
     --sn basic \
     --op GetUserProfileInfoByPublicId \
     --namespace $AB_NAMESPACE \
-    --publicId 'BVM4Xbge' \
+    --publicId 'GQurNqUM' \
     > test.out 2>&1
 eval_tap $? 22 'GetUserProfileInfoByPublicId' test.out
 
 #- 23 AdminGetUserProfilePublicInfoByIds
 # body param: body
-echo '{"userIds": ["d2em29H5", "5HE2Gzym", "6Ji3f44k"]}' > $TEMP_JSON_INPUT
+echo '{"userIds": ["XhDxsxlM", "EkBwFgoH", "VJHygHCk"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op AdminGetUserProfilePublicInfoByIds \
@@ -268,14 +268,14 @@ eval_tap $? 24 'GetNamespacePublisher' test.out
 $CLI_EXE \
     --sn basic \
     --op GetPublisherConfig \
-    --configKey 'SYbwUtFm' \
+    --configKey 'bUgdbJvJ' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 25 'GetPublisherConfig' test.out
 
 #- 26 ChangeNamespaceStatus
 # body param: body
-echo '{"status": "ACTIVE"}' > $TEMP_JSON_INPUT
+echo '{"status": "INACTIVE"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op ChangeNamespaceStatus \
@@ -300,7 +300,7 @@ $CLI_EXE \
     --sn basic \
     --op AnonymizeUserProfile \
     --namespace $AB_NAMESPACE \
-    --userId 'CQtL7sfr' \
+    --userId 'Lg7UQvBX' \
     > test.out 2>&1
 eval_tap $? 28 'AnonymizeUserProfile' test.out
 
@@ -309,9 +309,9 @@ $CLI_EXE \
     --sn basic \
     --op GeneratedUserUploadContentUrl \
     --namespace $AB_NAMESPACE \
-    --userId 'B1gsdv5o' \
-    --category '3C2cm9FP' \
-    --fileType '5IJPQnq9' \
+    --userId '7CqjBo7I' \
+    --category '97HkadVJ' \
+    --fileType 'NEyOhRM8' \
     > test.out 2>&1
 eval_tap $? 29 'GeneratedUserUploadContentUrl' test.out
 
@@ -320,18 +320,18 @@ $CLI_EXE \
     --sn basic \
     --op GetUserProfileInfo \
     --namespace $AB_NAMESPACE \
-    --userId 'TLH3u6ti' \
+    --userId 'PYKiuHPH' \
     > test.out 2>&1
 eval_tap $? 30 'GetUserProfileInfo' test.out
 
 #- 31 UpdateUserProfile
 # body param: body
-echo '{"avatarLargeUrl": "pOx3TJIa", "avatarSmallUrl": "gXp805T1", "avatarUrl": "BreCN4dy", "customAttributes": {"wwfsAL2B": {}, "p6D0KKro": {}, "8ywVL1df": {}}, "dateOfBirth": "1987-10-22", "firstName": "vmBFzZ27", "language": "lhId", "lastName": "zxjW9O6Z", "privateCustomAttributes": {"CQBUh9sa": {}, "y73oKjGa": {}, "Zl3I47DV": {}}, "status": "ACTIVE", "timeZone": "OZkByJaj", "zipCode": "TxpI0Hm9"}' > $TEMP_JSON_INPUT
+echo '{"avatarLargeUrl": "dDUDlZ71", "avatarSmallUrl": "82RZJ5Ab", "avatarUrl": "WLZGzDGB", "customAttributes": {"3Q1EMHWo": {}, "llugG7Fm": {}, "CbK413AR": {}}, "dateOfBirth": "1980-09-12", "firstName": "SfcClmP0", "language": "skeW-Ghbg_958", "lastName": "YlUkijOj", "privateCustomAttributes": {"FXzNWiQi": {}, "yX2C4pN1": {}, "Z3bLYdN3": {}}, "status": "ACTIVE", "timeZone": "GnFIbqFJ", "zipCode": "RsSUKAZB"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op UpdateUserProfile \
     --namespace $AB_NAMESPACE \
-    --userId 'DMqG7srJ' \
+    --userId 'q5Nb0BKp' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 31 'UpdateUserProfile' test.out
@@ -341,7 +341,7 @@ $CLI_EXE \
     --sn basic \
     --op DeleteUserProfile \
     --namespace $AB_NAMESPACE \
-    --userId '9rX3L2Pp' \
+    --userId 'sMN3kwpm' \
     > test.out 2>&1
 eval_tap $? 32 'DeleteUserProfile' test.out
 
@@ -350,18 +350,18 @@ $CLI_EXE \
     --sn basic \
     --op GetCustomAttributesInfo \
     --namespace $AB_NAMESPACE \
-    --userId 'ViiWfAHf' \
+    --userId 'RYpggtCq' \
     > test.out 2>&1
 eval_tap $? 33 'GetCustomAttributesInfo' test.out
 
 #- 34 UpdateCustomAttributesPartially
 # body param: body
-echo '{"Z1lc6Uz7": {}, "ollLNRcU": {}, "5DcMrnVS": {}}' > $TEMP_JSON_INPUT
+echo '{"OK2tmtKh": {}, "Djs3ZLMN": {}, "i3hoR6pU": {}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op UpdateCustomAttributesPartially \
     --namespace $AB_NAMESPACE \
-    --userId 'dRvy1L9w' \
+    --userId 'rhmtrDqg' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 34 'UpdateCustomAttributesPartially' test.out
@@ -371,18 +371,18 @@ $CLI_EXE \
     --sn basic \
     --op GetPrivateCustomAttributesInfo \
     --namespace $AB_NAMESPACE \
-    --userId 'J3rUdkyL' \
+    --userId 'CQrfaRMV' \
     > test.out 2>&1
 eval_tap $? 35 'GetPrivateCustomAttributesInfo' test.out
 
 #- 36 UpdatePrivateCustomAttributesPartially
 # body param: body
-echo '{"SVqPRih9": {}, "CmAzWPt8": {}, "O2zX43Hp": {}}' > $TEMP_JSON_INPUT
+echo '{"Zx91vnK9": {}, "sACEwe7Y": {}, "iTtZSzLx": {}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op UpdatePrivateCustomAttributesPartially \
     --namespace $AB_NAMESPACE \
-    --userId 'SWfONsFT' \
+    --userId 'u1X7T13l' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 36 'UpdatePrivateCustomAttributesPartially' test.out
@@ -394,7 +394,7 @@ $CLI_EXE \
     --sn basic \
     --op UpdateUserProfileStatus \
     --namespace $AB_NAMESPACE \
-    --userId 'zW3h7fS5' \
+    --userId 'wg6HZbbv' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 37 'UpdateUserProfileStatus' test.out
@@ -426,9 +426,9 @@ eval_tap $? 40 'GetNamespace1' test.out
 $CLI_EXE \
     --sn basic \
     --op PublicGeneratedUploadUrl \
-    --folder 'Y6MjGkjM' \
+    --folder 'u2YsEIH8' \
     --namespace $AB_NAMESPACE \
-    --fileType 'GNZYJwIo' \
+    --fileType 'sAEpQhGA' \
     > test.out 2>&1
 eval_tap $? 41 'PublicGeneratedUploadUrl' test.out
 
@@ -456,13 +456,13 @@ $CLI_EXE \
     --sn basic \
     --op PublicGetUserProfilePublicInfoByIds \
     --namespace $AB_NAMESPACE \
-    --userIds 'WYw4hzqT' \
+    --userIds 'b8y53Lmq' \
     > test.out 2>&1
 eval_tap $? 45 'PublicGetUserProfilePublicInfoByIds' test.out
 
 #- 46 PublicBulkGetUserProfilePublicInfo
 # body param: body
-echo '{"userIds": ["qCksPo0H", "VN35ZR6q", "5ISSH9wQ"]}' > $TEMP_JSON_INPUT
+echo '{"userIds": ["Uyzkg5hp", "xVqFurOO", "91mWsQE1"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op PublicBulkGetUserProfilePublicInfo \
@@ -476,7 +476,7 @@ $CLI_EXE \
     --sn basic \
     --op PublicGetUserProfileInfoByPublicId \
     --namespace $AB_NAMESPACE \
-    --publicId 'cDiUqqpG' \
+    --publicId 'lDVCuDAV' \
     > test.out 2>&1
 eval_tap $? 47 'PublicGetUserProfileInfoByPublicId' test.out
 
@@ -498,7 +498,7 @@ eval_tap $? 49 'GetMyProfileInfo' test.out
 
 #- 50 UpdateMyProfile
 # body param: body
-echo '{"avatarLargeUrl": "vfd8FP3k", "avatarSmallUrl": "OcmOHSYf", "avatarUrl": "KRP16Os9", "customAttributes": {"JnOqjg4h": {}, "aQOBtgXU": {}, "zndaPGdp": {}}, "dateOfBirth": "1984-08-18", "firstName": "JZu51gS3", "language": "ydnd-HYaT-Rs", "lastName": "5gFz7RfG", "privateCustomAttributes": {"mHmE5anP": {}, "8gUFsitf": {}, "LbPh8tBD": {}}, "timeZone": "4kIZPNmw", "zipCode": "RKK6Hi4i"}' > $TEMP_JSON_INPUT
+echo '{"avatarLargeUrl": "qwTXwar3", "avatarSmallUrl": "tOP4P9ln", "avatarUrl": "1idkmdxv", "customAttributes": {"hNUiiy0v": {}, "vtNgNXiQ": {}, "xW2RwLTQ": {}}, "dateOfBirth": "1991-11-16", "firstName": "P0BgCljM", "language": "Wv-zigs", "lastName": "ScDDn3AZ", "privateCustomAttributes": {"OH1Z3MG1": {}, "Y2m1FL7J": {}, "8QiXoDj9": {}}, "timeZone": "P9jxWeoL", "zipCode": "IZa9fuxa"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op UpdateMyProfile \
@@ -509,7 +509,7 @@ eval_tap $? 50 'UpdateMyProfile' test.out
 
 #- 51 CreateMyProfile
 # body param: body
-echo '{"avatarLargeUrl": "piYuX6Kc", "avatarSmallUrl": "ZeLicw67", "avatarUrl": "Me5M1X3S", "customAttributes": {"06sPtupd": {}, "SMw2WGG1": {}, "M3BARYYM": {}}, "dateOfBirth": "1979-10-21", "firstName": "ndmhizKI", "language": "hVa-wh", "lastName": "rXE7fyFW", "privateCustomAttributes": {"f1UmQdOY": {}, "hdkseEyH": {}, "DhwyxAt3": {}}, "timeZone": "6nAK4OZM"}' > $TEMP_JSON_INPUT
+echo '{"avatarLargeUrl": "xpgVdPbL", "avatarSmallUrl": "td2QwpDE", "avatarUrl": "0VitHlr8", "customAttributes": {"Gxf7P0uS": {}, "oJeUQdVM": {}, "yoxtO2yY": {}}, "dateOfBirth": "1982-10-01", "firstName": "OOpD2Edk", "language": "IjLl-dbiH", "lastName": "cOYfZJ13", "privateCustomAttributes": {"WT9CCUzu": {}, "iLVLuJmx": {}, "Nlew0cUk": {}}, "timeZone": "lqOXxHC8"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op CreateMyProfile \
@@ -528,7 +528,7 @@ eval_tap $? 52 'GetMyPrivateCustomAttributesInfo' test.out
 
 #- 53 UpdateMyPrivateCustomAttributesPartially
 # body param: body
-echo '{"Xh5gkPqm": {}, "dhWooq4c": {}, "CFBKrFs3": {}}' > $TEMP_JSON_INPUT
+echo '{"ycEGBLYi": {}, "97a0Feft": {}, "y1bbcvDt": {}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op UpdateMyPrivateCustomAttributesPartially \
@@ -547,7 +547,7 @@ eval_tap $? 54 'GetMyZipCode' test.out
 
 #- 55 UpdateMyZipCode
 # body param: userZipCodeUpdate
-echo '{"zipCode": "4GUrRe94"}' > $TEMP_JSON_INPUT
+echo '{"zipCode": "ZkwC3ndT"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op UpdateMyZipCode \
@@ -561,9 +561,9 @@ $CLI_EXE \
     --sn basic \
     --op PublicGeneratedUserUploadContentUrl \
     --namespace $AB_NAMESPACE \
-    --userId 'BHBRVqHq' \
-    --category 'NZbfqGrR' \
-    --fileType '7VpjfJqQ' \
+    --userId 'IRhkXJh4' \
+    --category '5XDEH4T5' \
+    --fileType 'f15abePM' \
     > test.out 2>&1
 eval_tap $? 56 'PublicGeneratedUserUploadContentUrl' test.out
 
@@ -572,30 +572,30 @@ $CLI_EXE \
     --sn basic \
     --op PublicGetUserProfileInfo \
     --namespace $AB_NAMESPACE \
-    --userId 'NPcgiLcv' \
+    --userId 'GvhTJ9Xf' \
     > test.out 2>&1
 eval_tap $? 57 'PublicGetUserProfileInfo' test.out
 
 #- 58 PublicUpdateUserProfile
 # body param: body
-echo '{"avatarLargeUrl": "aPCaxaIA", "avatarSmallUrl": "pkDY44oO", "avatarUrl": "iteXVlRR", "customAttributes": {"PbVd7zQj": {}, "CVOvzd9k": {}, "8v8mAw3v": {}}, "dateOfBirth": "1977-03-07", "firstName": "KMNplfHv", "language": "FK", "lastName": "Mfyhn4Jm", "privateCustomAttributes": {"33mczI9a": {}, "DZU5pBAe": {}, "g3vZLeIJ": {}}, "timeZone": "dLkdqh0g", "zipCode": "myWdD9iT"}' > $TEMP_JSON_INPUT
+echo '{"avatarLargeUrl": "JvvtEGmd", "avatarSmallUrl": "ftUTkKK6", "avatarUrl": "YtvzfaQT", "customAttributes": {"qrnoRNcI": {}, "owfxYwf3": {}, "K0UGmNxR": {}}, "dateOfBirth": "1992-02-16", "firstName": "6xpJgDkE", "language": "sKuH", "lastName": "3uAdYbPq", "privateCustomAttributes": {"aFAfJbV8": {}, "c7rKuaDP": {}, "wouU21NC": {}}, "timeZone": "C4tmkJbb", "zipCode": "DlEDrqDX"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op PublicUpdateUserProfile \
     --namespace $AB_NAMESPACE \
-    --userId 'XKssRnTk' \
+    --userId 'arz5lfYu' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 58 'PublicUpdateUserProfile' test.out
 
 #- 59 PublicCreateUserProfile
 # body param: body
-echo '{"avatarLargeUrl": "7WRtKe16", "avatarSmallUrl": "NZYspCIM", "avatarUrl": "pbCSTqcy", "customAttributes": {"vOkEybcp": {}, "Ns5ciBhW": {}, "oPObI6I3": {}}, "dateOfBirth": "1999-11-23", "firstName": "iJdGn3kX", "language": "ze", "lastName": "P7CnFL3a", "timeZone": "G5cx6QKF"}' > $TEMP_JSON_INPUT
+echo '{"avatarLargeUrl": "opmWWhgH", "avatarSmallUrl": "df96zlj7", "avatarUrl": "0GrTRE4H", "customAttributes": {"IbzqArQy": {}, "6RXSxqEH": {}, "bHia6BWy": {}}, "dateOfBirth": "1977-07-08", "firstName": "oZtj2kjc", "language": "Duz-vYmG_mq", "lastName": "yCzUnlZO", "timeZone": "jtkl0V8t"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op PublicCreateUserProfile \
     --namespace $AB_NAMESPACE \
-    --userId 'SWQ08FXI' \
+    --userId 'gNlsGMcX' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 59 'PublicCreateUserProfile' test.out
@@ -605,18 +605,18 @@ $CLI_EXE \
     --sn basic \
     --op PublicGetCustomAttributesInfo \
     --namespace $AB_NAMESPACE \
-    --userId '8RIb2mqp' \
+    --userId 'PVm4U1sn' \
     > test.out 2>&1
 eval_tap $? 60 'PublicGetCustomAttributesInfo' test.out
 
 #- 61 PublicUpdateCustomAttributesPartially
 # body param: body
-echo '{"1FaP5Naf": {}, "qXRgwPAJ": {}, "JnCVYiJa": {}}' > $TEMP_JSON_INPUT
+echo '{"8ad7pcDT": {}, "xRx4vsgB": {}, "WQ0kjDxq": {}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op PublicUpdateCustomAttributesPartially \
     --namespace $AB_NAMESPACE \
-    --userId 'WBM2qYZc' \
+    --userId 'gFpV7Ndj' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 61 'PublicUpdateCustomAttributesPartially' test.out
@@ -626,18 +626,18 @@ $CLI_EXE \
     --sn basic \
     --op PublicGetUserProfilePublicInfo \
     --namespace $AB_NAMESPACE \
-    --userId 'GLTEZg3t' \
+    --userId 'uP7kwMh2' \
     > test.out 2>&1
 eval_tap $? 62 'PublicGetUserProfilePublicInfo' test.out
 
 #- 63 PublicUpdateUserProfileStatus
 # body param: body
-echo '{"status": "ACTIVE"}' > $TEMP_JSON_INPUT
+echo '{"status": "INACTIVE"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn basic \
     --op PublicUpdateUserProfileStatus \
     --namespace $AB_NAMESPACE \
-    --userId '9EHjEyXJ' \
+    --userId 'NSZJTjox' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 63 'PublicUpdateUserProfileStatus' test.out

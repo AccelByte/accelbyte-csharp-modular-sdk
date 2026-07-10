@@ -74,7 +74,7 @@ eval_tap $? 4 'AdminGetLogConfig' test.out
 
 #- 5 AdminPatchUpdateLogConfig
 # body param: body
-echo '{"logLevel": "info"}' > $TEMP_JSON_INPUT
+echo '{"logLevel": "error"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op AdminPatchUpdateLogConfig \
@@ -101,7 +101,7 @@ eval_tap $? 8 'AdminListGlobalConfiguration' test.out
 
 #- 9 AdminUpdateGlobalConfiguration
 # body param: body
-echo '{"metricExcludedNamespaces": ["jacDjZLy", "kY0rY78b", "RrdQQB9C"], "regionRetryMapping": {"xC3lO04r": ["GwZwWa7P", "GT7aJYjz", "YxNQhD7s"], "1qr8jW0E": ["khT9iPfN", "FwGWlHQm", "aBVWulEi"], "3Y9LYV96": ["aFHhezIS", "iivegpJM", "Jmn4tMfO"]}, "regionURLMapping": ["QDlBxCuB", "wN3id17T", "gOa4vZJA"], "testGameMode": "Ub4wHIzI", "testRegionURLMapping": ["ja1Old3L", "Kt2Fd3aU", "IFd88yC8"], "testTargetUserIDs": ["6pnrbYJs", "91GquAQW", "VLlXyZpo"]}' > $TEMP_JSON_INPUT
+echo '{"metricExcludedNamespaces": ["jQJGE7Cd", "EADFD0aN", "HoShazN4"], "regionRetryMapping": {"3PFxTODM": ["rGWMMxOV", "J5rrCwVt", "BNdwzKhs"], "xeKNbR0T": ["eSgHpT4T", "m0pNSKHU", "HcGlgr0Q"], "98au0VyE": ["mT1DKuDZ", "Bp4pTSYP", "k7JjZ8or"]}, "regionURLMapping": ["tM4SVH3S", "c7uwMAP3", "27rhJ4ws"], "testGameMode": "OuzFUkVA", "testRegionURLMapping": ["3txaiJvi", "SMS6Swlw", "DkJeL7KR"], "testTargetUserIDs": ["HKaZ6QJK", "GUj3Xmdy", "fWwQtDQs"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op AdminUpdateGlobalConfiguration \
@@ -126,7 +126,7 @@ eval_tap $? 11 'AdminGetConfigurationAlertV1' test.out
 
 #- 12 AdminUpdateConfigurationAlertV1
 # body param: body
-echo '{"durationDays": 6}' > $TEMP_JSON_INPUT
+echo '{"durationDays": 78}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op AdminUpdateConfigurationAlertV1 \
@@ -137,7 +137,7 @@ eval_tap $? 12 'AdminUpdateConfigurationAlertV1' test.out
 
 #- 13 AdminCreateConfigurationAlertV1
 # body param: body
-echo '{"durationDays": 62}' > $TEMP_JSON_INPUT
+echo '{"durationDays": 41}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op AdminCreateConfigurationAlertV1 \
@@ -159,7 +159,7 @@ eval_tap 0 15 'AdminUploadXBoxCertificate # SKIP deprecated' test.out
 
 #- 16 AdminCreateConfigurationTemplateV1
 # body param: body
-echo '{"NativeSessionSetting": {"PSNDisableSystemUIMenu": ["UPDATE_INVITABLE_USER_TYPE", "PROMOTE_TO_LEADER", "UPDATE_INVITABLE_USER_TYPE"], "PSNServiceLabel": 15, "PSNSupportedPlatforms": ["K5GbWgwm", "sl6SiXdd", "BjRv42PW"], "SessionTitle": "SWe9ntMB", "ShouldSync": true, "XboxAllowCrossPlatform": false, "XboxSandboxID": "2ccJ9sZ6", "XboxServiceConfigID": "BrITj60a", "XboxSessionTemplateName": "sNbH531e", "XboxTitleID": "GovV4YEf", "activePlatforms": ["VCLtNV0S", "F0apo3Y2", "QNxsjnCp"], "localizedSessionName": {"l6F1M2EL": {}, "OrAiBvg4": {}, "UqYKo52P": {}}}, "PSNBaseUrl": "4c7pzmYa", "amsClaimTimeoutMinutes": 75, "appName": "BweSeswi", "asyncProcessDSRequest": {"async": true, "timeout": 86}, "attributes": {"z9ldpf1z": {}, "c9HPTnfe": {}, "GHv51MZ9": {}}, "autoJoin": false, "autoLeaveSession": true, "clientVersion": "1SbYrJrr", "customURLGRPC": "jobLsAf9", "deployment": "O321Gxwz", "disableCodeGeneration": true, "disableResendInvite": false, "dsManualSetReady": true, "dsSource": "g6nOZNEe", "enableSecret": true, "fallbackClaimKeys": ["fi4h6ZEr", "jpNDyErt", "YFSrL7SN"], "grpcSessionConfig": {"appName": "aAWXOeET", "customURL": "DPGD4RjB", "functionFlag": 58}, "immutableStorage": true, "inactiveTimeout": 51, "inviteTimeout": 19, "joinability": "OPEN", "leaderElectionGracePeriod": 36, "manualRejoin": true, "maxActiveSessions": 45, "maxPlayers": 28, "minPlayers": 87, "name": "P6JLmRqb", "partyCodeGeneratorString": "ZTp8w0EO", "partyCodeLength": 65, "persistent": true, "preferredClaimKeys": ["rSuCb7Ac", "BFVgSykX", "OfQMlJx6"], "requestedRegions": ["hvujpcPb", "FdfATDTV", "YIqc4INC"], "textChat": true, "textChatMode": "TEAM", "tieTeamsSessionLifetime": true, "ttlHours": 28, "type": "DS"}' > $TEMP_JSON_INPUT
+echo '{"NativeSessionSetting": {"PSNDisableSystemUIMenu": ["UPDATE_INVITABLE_USER_TYPE", "PROMOTE_TO_LEADER", "UPDATE_INVITABLE_USER_TYPE"], "PSNServiceLabel": 28, "PSNSupportedPlatforms": ["ixcFxMyt", "sQlqcsw0", "Qs4ivunB"], "SessionTitle": "ofRqnkpY", "ShouldSync": false, "XboxAllowCrossPlatform": true, "XboxSandboxID": "AkOYwZQC", "XboxServiceConfigID": "QZMEyO1i", "XboxSessionTemplateName": "9XGsDttD", "XboxTitleID": "1g9Arq0f", "activePlatforms": ["47iyu4Ec", "auJHD2qU", "WoQHCgTO"], "localizedSessionName": {"ICSDwZzc": {}, "3KCH1phm": {}, "OD8Qfww5": {}}}, "PSNBaseUrl": "EPM1FRGM", "amsClaimTimeoutMinutes": 52, "appName": "UUMNiFVI", "asyncProcessDSRequest": {"async": false, "timeout": 83}, "attributes": {"9IKIn3zL": {}, "szZkRakW": {}, "u8K3oX55": {}}, "autoJoin": true, "autoLeaveSession": true, "clientVersion": "5qt1TdXk", "customURLGRPC": "LEW3LjDC", "deployment": "qqnocqnQ", "disableCodeGeneration": true, "disableResendInvite": true, "dsManualSetReady": false, "dsSource": "BoafjWw4", "enableSecret": true, "fallbackClaimKeys": ["D1Nq3NJY", "R6xHyN2v", "GxjLqoga"], "grpcSessionConfig": {"appName": "RO51wHJl", "customURL": "yOD0t7Vn", "functionFlag": 6}, "immutableStorage": true, "inactiveTimeout": 33, "inviteTimeout": 73, "joinability": "FRIENDS_OF_LEADER", "leaderElectionGracePeriod": 32, "manualRejoin": true, "maxActiveSessions": 90, "maxPlayers": 15, "minPlayers": 0, "name": "lHl0U4zM", "partyCodeGeneratorString": "ocer8Ksf", "partyCodeLength": 1, "persistent": true, "preferredClaimKeys": ["9F9y2IZp", "bu0jo4Eb", "gIIVgaDf"], "requestedRegions": ["c7SQoNns", "LHt8mwhy", "CzKHDkRI"], "textChat": true, "textChatMode": "NONE", "tieTeamsSessionLifetime": false, "ttlHours": 29, "type": "P2P"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op AdminCreateConfigurationTemplateV1 \
@@ -173,11 +173,11 @@ $CLI_EXE \
     --sn session \
     --op AdminGetAllConfigurationTemplatesV1 \
     --namespace $AB_NAMESPACE \
-    --limit '4' \
-    --name 'srvPy3B7' \
-    --offset '27' \
-    --order 'nlQmwzhF' \
-    --orderBy 'jjJRMxrt' \
+    --limit '66' \
+    --name 'uvWWDkNj' \
+    --offset '44' \
+    --order 'B4fyEtWx' \
+    --orderBy 'xcjOb2Ou' \
     > test.out 2>&1
 eval_tap $? 17 'AdminGetAllConfigurationTemplatesV1' test.out
 
@@ -185,18 +185,18 @@ eval_tap $? 17 'AdminGetAllConfigurationTemplatesV1' test.out
 $CLI_EXE \
     --sn session \
     --op AdminGetConfigurationTemplateV1 \
-    --name 'GFgp58DL' \
+    --name '2oCpI7wV' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 18 'AdminGetConfigurationTemplateV1' test.out
 
 #- 19 AdminUpdateConfigurationTemplateV1
 # body param: body
-echo '{"NativeSessionSetting": {"PSNDisableSystemUIMenu": ["UPDATE_INVITABLE_USER_TYPE", "KICK", "PROMOTE_TO_LEADER"], "PSNServiceLabel": 3, "PSNSupportedPlatforms": ["rsBjFfOc", "vYtxdLkG", "JxDPbIYX"], "SessionTitle": "luaJbfWb", "ShouldSync": false, "XboxAllowCrossPlatform": false, "XboxSandboxID": "sW72qpa2", "XboxServiceConfigID": "fSkdiZKF", "XboxSessionTemplateName": "UskEUovX", "XboxTitleID": "rRw07n2l", "activePlatforms": ["jZeS3XML", "WiMJ1WTt", "yC8PyQTY"], "localizedSessionName": {"xaV2DFhx": {}, "FXc69l1T": {}, "w0Jt0OdC": {}}}, "PSNBaseUrl": "nT9OIbKd", "amsClaimTimeoutMinutes": 20, "appName": "LnJ8jyjd", "asyncProcessDSRequest": {"async": false, "timeout": 22}, "attributes": {"3rTc5bF4": {}, "AsCaXcL3": {}, "tF25HEkD": {}}, "autoJoin": true, "autoLeaveSession": false, "clientVersion": "sYaCQHrt", "customURLGRPC": "A6yI17fR", "deployment": "iqZ7ua79", "disableCodeGeneration": true, "disableResendInvite": true, "dsManualSetReady": true, "dsSource": "ent4zoW9", "enableSecret": false, "fallbackClaimKeys": ["g1SUJPzK", "kFJIpbND", "qs57sIsj"], "grpcSessionConfig": {"appName": "xsRqGZtm", "customURL": "cster0Zg", "functionFlag": 36}, "immutableStorage": true, "inactiveTimeout": 65, "inviteTimeout": 80, "joinability": "CLOSED", "leaderElectionGracePeriod": 23, "manualRejoin": true, "maxActiveSessions": 39, "maxPlayers": 74, "minPlayers": 9, "name": "JsxXf3jK", "partyCodeGeneratorString": "hPyummV4", "partyCodeLength": 87, "persistent": true, "preferredClaimKeys": ["wAkqQwHp", "vrGmAGYF", "IRhet4vL"], "requestedRegions": ["T2KTwwgi", "gYjEeNNB", "dCi7s168"], "textChat": true, "textChatMode": "GAME_AND_TEAM", "tieTeamsSessionLifetime": true, "ttlHours": 72, "type": "NONE"}' > $TEMP_JSON_INPUT
+echo '{"NativeSessionSetting": {"PSNDisableSystemUIMenu": ["UPDATE_INVITABLE_USER_TYPE", "UPDATE_INVITABLE_USER_TYPE", "PROMOTE_TO_LEADER"], "PSNServiceLabel": 59, "PSNSupportedPlatforms": ["bJ9CMBPi", "jX4O64Sc", "rkkXMybn"], "SessionTitle": "7eWGgaz9", "ShouldSync": true, "XboxAllowCrossPlatform": false, "XboxSandboxID": "t51QhQH9", "XboxServiceConfigID": "ngCCQWbl", "XboxSessionTemplateName": "NyMHYzM3", "XboxTitleID": "uCDSXNRP", "activePlatforms": ["KrXzocWS", "QPvh9k4g", "kbohoGmb"], "localizedSessionName": {"1w2dyqax": {}, "uCXHRJON": {}, "QchKGhwa": {}}}, "PSNBaseUrl": "WUxPmBhU", "amsClaimTimeoutMinutes": 47, "appName": "p6R7dgAH", "asyncProcessDSRequest": {"async": true, "timeout": 27}, "attributes": {"NldjVDbV": {}, "mdojrzTl": {}, "I6HWNnvM": {}}, "autoJoin": true, "autoLeaveSession": true, "clientVersion": "t5rvaDv7", "customURLGRPC": "IuhOrK4b", "deployment": "16dPzH9H", "disableCodeGeneration": false, "disableResendInvite": false, "dsManualSetReady": false, "dsSource": "tBbVAm2z", "enableSecret": false, "fallbackClaimKeys": ["j4PTD2J0", "m7zhRkfH", "T9W0aja1"], "grpcSessionConfig": {"appName": "3bbm5Ypg", "customURL": "PSBLDi9C", "functionFlag": 76}, "immutableStorage": false, "inactiveTimeout": 66, "inviteTimeout": 13, "joinability": "OPEN", "leaderElectionGracePeriod": 50, "manualRejoin": true, "maxActiveSessions": 98, "maxPlayers": 52, "minPlayers": 27, "name": "meBR1udf", "partyCodeGeneratorString": "m0ALU65W", "partyCodeLength": 60, "persistent": false, "preferredClaimKeys": ["xemn8wGd", "HLOhLLQJ", "aqsrCpCO"], "requestedRegions": ["TsG0WSkp", "LtZsgJdh", "0XfYsNWs"], "textChat": true, "textChatMode": "TEAM", "tieTeamsSessionLifetime": true, "ttlHours": 30, "type": "NONE"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op AdminUpdateConfigurationTemplateV1 \
-    --name 'nT7f1VFG' \
+    --name 'ki6P77XK' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -206,7 +206,7 @@ eval_tap $? 19 'AdminUpdateConfigurationTemplateV1' test.out
 $CLI_EXE \
     --sn session \
     --op AdminDeleteConfigurationTemplateV1 \
-    --name 'fmtHOb9M' \
+    --name 'fm8qLj1Y' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 20 'AdminDeleteConfigurationTemplateV1' test.out
@@ -215,19 +215,19 @@ eval_tap $? 20 'AdminDeleteConfigurationTemplateV1' test.out
 $CLI_EXE \
     --sn session \
     --op AdminGetMemberActiveSession \
-    --name 'rpyYgnCC' \
+    --name 'zHZgMg9G' \
     --namespace $AB_NAMESPACE \
-    --userId 'UMFLFInV' \
+    --userId 'v8TMIYki' \
     > test.out 2>&1
 eval_tap $? 21 'AdminGetMemberActiveSession' test.out
 
 #- 22 AdminReconcileMaxActiveSession
 # body param: body
-echo '{"userID": "AKp2RfnG"}' > $TEMP_JSON_INPUT
+echo '{"userID": "AkKXcVUv"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op AdminReconcileMaxActiveSession \
-    --name '6V4U1q0N' \
+    --name '9rjW2sDO' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -244,29 +244,29 @@ $CLI_EXE \
     --sn session \
     --op AdminQueryGameSessions \
     --namespace $AB_NAMESPACE \
-    --configurationName 'sUu5bw7j' \
-    --dsPodName 'DoA3T1cc' \
-    --fromTime 'N81KSSlD' \
-    --gameMode 'BLXAqFS3' \
-    --isPersistent '1EwIPajX' \
-    --isSoftDeleted 'lImq21NL' \
-    --joinability 'INVITE_ONLY' \
-    --limit '60' \
-    --matchPool 'FtgCXemc' \
-    --memberID 'oX44hj5c' \
-    --offset '55' \
-    --order 'JY8mwOAO' \
-    --orderBy 'ZCra5iuX' \
-    --sessionID 'YEmg7Qmy' \
-    --status 'REQUESTED' \
-    --statusV2 'PREPARING' \
-    --toTime '03UKf23R' \
+    --configurationName 'fkWGfrax' \
+    --dsPodName 'wzAr1VwQ' \
+    --fromTime 'k6KQOz07' \
+    --gameMode 'ZZCiVEQA' \
+    --isPersistent '5sPLAhNF' \
+    --isSoftDeleted 'ahhUeNwa' \
+    --joinability 'CLOSED' \
+    --limit '61' \
+    --matchPool 'JTilugpF' \
+    --memberID 'bsJkoCbr' \
+    --offset '9' \
+    --order 'LnLBbx9E' \
+    --orderBy 'jWXJlO7I' \
+    --sessionID 'DBK2yX1J' \
+    --status 'PREPARING' \
+    --statusV2 'AVAILABLE' \
+    --toTime '3qJjlxd8' \
     > test.out 2>&1
 eval_tap $? 25 'AdminQueryGameSessions' test.out
 
 #- 26 AdminQueryGameSessionsByAttributes
 # body param: body
-echo '{"EyTs8g8I": {}, "uqXbEeW9": {}, "r8RDzoR3": {}}' > $TEMP_JSON_INPUT
+echo '{"TaCaITuQ": {}, "7THyh4rW": {}, "TnEbrO7R": {}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op AdminQueryGameSessionsByAttributes \
@@ -277,7 +277,7 @@ eval_tap $? 26 'AdminQueryGameSessionsByAttributes' test.out
 
 #- 27 AdminDeleteBulkGameSessions
 # body param: body
-echo '{"ids": ["tFxfFOal", "EclEgCde", "Fo5XyyGz"]}' > $TEMP_JSON_INPUT
+echo '{"ids": ["VSQEhwSe", "KRA8IbHa", "lt4nnnAb"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op AdminDeleteBulkGameSessions \
@@ -288,24 +288,24 @@ eval_tap $? 27 'AdminDeleteBulkGameSessions' test.out
 
 #- 28 AdminSetDSReady
 # body param: body
-echo '{"ready": true}' > $TEMP_JSON_INPUT
+echo '{"ready": false}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op AdminSetDSReady \
     --namespace $AB_NAMESPACE \
-    --sessionId 'xlUue0Bm' \
+    --sessionId 'E1aor74M' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 28 'AdminSetDSReady' test.out
 
 #- 29 AdminUpdateDSInformation
 # body param: body
-echo '{"createdRegion": "zhICC4wX", "deployment": "U25Ui1B9", "description": "hzSCvjbx", "ip": "tr1cchGU", "port": 59, "region": "bkoz33cV", "serverId": "aT38jNYw", "source": "YJatpWE1", "status": "DS_ERROR"}' > $TEMP_JSON_INPUT
+echo '{"createdRegion": "WE1jVy1B", "deployment": "7OYloOjW", "description": "hcGhQuqF", "ip": "xus8F4PN", "port": 57, "region": "2p0VODij", "serverId": "Rulg2fEb", "source": "lYejhJH5", "status": "DS_ERROR"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op AdminUpdateDSInformation \
     --namespace $AB_NAMESPACE \
-    --sessionId 'eL0K4giz' \
+    --sessionId 'Qisze8jw' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 29 'AdminUpdateDSInformation' test.out
@@ -314,9 +314,9 @@ eval_tap $? 29 'AdminUpdateDSInformation' test.out
 $CLI_EXE \
     --sn session \
     --op AdminKickGameSessionMember \
-    --memberId 'q7XvfT6c' \
+    --memberId 'yrb9or6P' \
     --namespace $AB_NAMESPACE \
-    --sessionId 'cPK7jPtz' \
+    --sessionId '2WI9kDvm' \
     > test.out 2>&1
 eval_tap $? 30 'AdminKickGameSessionMember' test.out
 
@@ -324,10 +324,10 @@ eval_tap $? 30 'AdminKickGameSessionMember' test.out
 $CLI_EXE \
     --sn session \
     --op AdminUpdateGameSessionMember \
-    --memberId '7FFEiClx' \
+    --memberId 'gPfF0Gd3' \
     --namespace $AB_NAMESPACE \
-    --sessionId 'i7HW7GI0' \
-    --statusType 'MBB1UPay' \
+    --sessionId 'jLu69DOX' \
+    --statusType 'i9wfIQkl' \
     > test.out 2>&1
 eval_tap $? 31 'AdminUpdateGameSessionMember' test.out
 
@@ -336,9 +336,9 @@ $CLI_EXE \
     --sn session \
     --op AdminGetListNativeSession \
     --namespace $AB_NAMESPACE \
-    --limit '67' \
-    --offset '8' \
-    --order 'gDYv4Tzs' \
+    --limit '33' \
+    --offset '58' \
+    --order 'wa9ET5ix' \
     > test.out 2>&1
 eval_tap $? 32 'AdminGetListNativeSession' test.out
 
@@ -347,27 +347,27 @@ $CLI_EXE \
     --sn session \
     --op AdminQueryParties \
     --namespace $AB_NAMESPACE \
-    --configurationName 'KKBResD0' \
-    --fromTime 'YuGCFmTL' \
-    --isSoftDeleted 'E7InNYQp' \
+    --configurationName '6kaaGLSn' \
+    --fromTime 'Fm5iqdDx' \
+    --isSoftDeleted '6MjoXJdc' \
     --joinability 'CLOSED' \
-    --key 'acgMTiEF' \
-    --leaderID 'cy1MZHcy' \
-    --limit '69' \
-    --memberID 'oBxCyylQ' \
-    --memberStatus 'KICKED' \
-    --offset '12' \
-    --order 'hJbHO9fY' \
-    --orderBy 'UHWx7UPj' \
-    --partyID 'GkQ2Vhtq' \
-    --toTime '2xs0U89x' \
-    --value 'wlhpXw5N' \
+    --key 'GspMEv1v' \
+    --leaderID 'tbzdH3uA' \
+    --limit '57' \
+    --memberID '47eqQhkP' \
+    --memberStatus 'DISCONNECTED' \
+    --offset '58' \
+    --order '2yyUON0I' \
+    --orderBy 'NmEaMwVg' \
+    --partyID 'nll8Mqst' \
+    --toTime 'XAwG8I0e' \
+    --value 't0GOhZL6' \
     > test.out 2>&1
 eval_tap $? 33 'AdminQueryParties' test.out
 
 #- 34 AdminDeleteBulkParties
 # body param: body
-echo '{"ids": ["g5H5GunE", "cV4wFbBy", "oVwoDlhK"]}' > $TEMP_JSON_INPUT
+echo '{"ids": ["k85HmAAJ", "6GjWePA5", "w2xkfZrT"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op AdminDeleteBulkParties \
@@ -381,7 +381,7 @@ $CLI_EXE \
     --sn session \
     --op AdminReadPartySessionStorage \
     --namespace $AB_NAMESPACE \
-    --partyId 'w7c9R4C8' \
+    --partyId 'v3Qogmvt' \
     > test.out 2>&1
 eval_tap $? 35 'AdminReadPartySessionStorage' test.out
 
@@ -395,7 +395,7 @@ eval_tap $? 36 'AdminGetPlatformCredentials' test.out
 
 #- 37 AdminUpdatePlatformCredentials
 # body param: body
-echo '{"psn": {"clientId": "ZlNnlO5A", "clientSecret": "0wdjUroG", "scope": "LJBiEdOa"}}' > $TEMP_JSON_INPUT
+echo '{"psn": {"clientId": "asHsIbog", "clientSecret": "K1oV2k3u", "scope": "Y2lY8Vva"}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op AdminUpdatePlatformCredentials \
@@ -417,7 +417,7 @@ $CLI_EXE \
     --sn session \
     --op AdminDeletePlatformCredentialsByPlatformId \
     --namespace $AB_NAMESPACE \
-    --platformId 'PSN' \
+    --platformId 'XBOX' \
     > test.out 2>&1
 eval_tap $? 39 'AdminDeletePlatformCredentialsByPlatformId' test.out
 
@@ -438,9 +438,9 @@ $CLI_EXE \
     --op AdminUploadPlatformCredentials \
     --namespace $AB_NAMESPACE \
     --platformId 'XBOX' \
-    --description 'n9nLv90t' \
+    --description 'yVLWmnNH' \
     --upload file $TEMP_FILE_UPLOAD \
-    --password '3nwAIkid' \
+    --password 'w9kH9ElX' \
     > test.out 2>&1
 eval_tap $? 41 'AdminUploadPlatformCredentials' test.out
 
@@ -449,8 +449,8 @@ $CLI_EXE \
     --sn session \
     --op AdminGetRecentPlayer \
     --namespace $AB_NAMESPACE \
-    --limit '50' \
-    --userId '5xB0FIHm' \
+    --limit '11' \
+    --userId '3lel4cie' \
     > test.out 2>&1
 eval_tap $? 42 'AdminGetRecentPlayer' test.out
 
@@ -459,8 +459,8 @@ $CLI_EXE \
     --sn session \
     --op AdminGetRecentTeamPlayer \
     --namespace $AB_NAMESPACE \
-    --limit '29' \
-    --userId 'WBKPncJy' \
+    --limit '74' \
+    --userId '4ujNAEMh' \
     > test.out 2>&1
 eval_tap $? 43 'AdminGetRecentTeamPlayer' test.out
 
@@ -469,7 +469,7 @@ $CLI_EXE \
     --sn session \
     --op AdminReadSessionStorage \
     --namespace $AB_NAMESPACE \
-    --sessionId '9fdeNC48' \
+    --sessionId 'KnS7vUGI' \
     > test.out 2>&1
 eval_tap $? 44 'AdminReadSessionStorage' test.out
 
@@ -478,7 +478,7 @@ $CLI_EXE \
     --sn session \
     --op AdminDeleteUserSessionStorage \
     --namespace $AB_NAMESPACE \
-    --sessionId 'eDHhWxst' \
+    --sessionId 'Psmc1Qqm' \
     > test.out 2>&1
 eval_tap $? 45 'AdminDeleteUserSessionStorage' test.out
 
@@ -487,8 +487,8 @@ $CLI_EXE \
     --sn session \
     --op AdminReadUserSessionStorage \
     --namespace $AB_NAMESPACE \
-    --sessionId 'oiWgJYb5' \
-    --userId 'DOeDRuPM' \
+    --sessionId '2FvND8Cm' \
+    --userId 'NEnjkLNa' \
     > test.out 2>&1
 eval_tap $? 46 'AdminReadUserSessionStorage' test.out
 
@@ -497,7 +497,7 @@ $CLI_EXE \
     --sn session \
     --op AdminQueryPlayerAttributes \
     --namespace $AB_NAMESPACE \
-    --users 'r4iFlshU' \
+    --users 'zxz6WZx8' \
     > test.out 2>&1
 eval_tap $? 47 'AdminQueryPlayerAttributes' test.out
 
@@ -506,7 +506,7 @@ $CLI_EXE \
     --sn session \
     --op AdminGetPlayerAttributes \
     --namespace $AB_NAMESPACE \
-    --userId 'pREgkko3' \
+    --userId 'yn6UI1B3' \
     > test.out 2>&1
 eval_tap $? 48 'AdminGetPlayerAttributes' test.out
 
@@ -515,13 +515,13 @@ $CLI_EXE \
     --sn session \
     --op AdminSyncNativeSession \
     --namespace $AB_NAMESPACE \
-    --userId '0an9eSMy' \
+    --userId 'ecejAjDu' \
     > test.out 2>&1
 eval_tap $? 49 'AdminSyncNativeSession' test.out
 
 #- 50 CreateGameSession
 # body param: body
-echo '{"appName": "8Kecaqvh", "attributes": {"70gqKm8q": {}, "MJbELWaS": {}, "IeT1s188": {}}, "autoJoin": true, "backfillTicketID": "2gfNWwtZ", "clientVersion": "hPOor3cg", "configurationName": "I32wTJQR", "customURLGRPC": "QqJtTcQD", "deployment": "RUEhyfJW", "dsSource": "s2ZbHr0p", "fallbackClaimKeys": ["E9T4XOCF", "XOIJlaah", "cgxcT0hZ"], "inactiveTimeout": 42, "inviteTimeout": 36, "joinability": "FRIENDS_OF_MEMBERS", "matchPool": "WpKoMGlV", "maxPlayers": 20, "minPlayers": 31, "password": "KGAqmla1", "preferredClaimKeys": ["AkFzdB4m", "7Liyqw3P", "VMwgqU9g"], "requestedRegions": ["DNVoCU3y", "MGfEUUXt", "g0PTI6zB"], "serverName": "e477lntK", "storage": {"leader": {"Af5aAjOr": {}, "0Y7zJTP3": {}, "PxQsH6Sk": {}}}, "teams": [{"parties": [{"partyID": "1aBtFbR4", "userIDs": ["pOfdA1cV", "CStuUBRa", "UU3lrafx"]}, {"partyID": "JeT0ZooR", "userIDs": ["3r0RDykn", "NN84ZIEN", "TC4WUQki"]}, {"partyID": "xV5wL5hd", "userIDs": ["dCxSWvD4", "R1bo7gE4", "7SaB0gJm"]}], "teamID": "c0ZF5ZZH", "userIDs": ["8629bGeI", "tDCMUe3R", "ajjkEEkG"]}, {"parties": [{"partyID": "e3l2un2a", "userIDs": ["8uz7ogg6", "1rCRd8Ga", "jChcYyG0"]}, {"partyID": "akC2Eg0N", "userIDs": ["qeiLzkQA", "keH09Ntr", "6jBV7Ffa"]}, {"partyID": "BHlOTEpg", "userIDs": ["xqvl6hPv", "Wa5VrII7", "lKzWM8Hn"]}], "teamID": "lgoDSJOK", "userIDs": ["N8qlLtB0", "am88EDEG", "uvSh4B5u"]}, {"parties": [{"partyID": "uSvpXdyh", "userIDs": ["DphKX71b", "EMw9hW6T", "X78xjmrL"]}, {"partyID": "SOHtadb0", "userIDs": ["E0YHrFG7", "JV7JSaQm", "yDltJzYo"]}, {"partyID": "Jxk3BKMV", "userIDs": ["Vyjo5WW3", "BcUbVIaN", "cdFAUieq"]}], "teamID": "5KaC0XPF", "userIDs": ["SK2vokTr", "7I0gwk0x", "rLeX0D7r"]}], "textChat": false, "textChatMode": "TEAM", "ticketIDs": ["7FvQuvJZ", "ggfe9Bu7", "uKQ1ifmS"], "tieTeamsSessionLifetime": false, "type": "P2P"}' > $TEMP_JSON_INPUT
+echo '{"appName": "QVKQJYMp", "attributes": {"9PZZnC4A": {}, "0cHErqm4": {}, "8FxszjiK": {}}, "autoJoin": true, "backfillTicketID": "sVxzADCg", "clientVersion": "bG4Uj9nk", "configurationName": "kBCqUjLO", "customURLGRPC": "ztZJHkhI", "deployment": "LTjdC8kj", "dsSource": "5SMF8iqQ", "fallbackClaimKeys": ["a7kHHvTG", "xEwBJck0", "KtPtd5XR"], "inactiveTimeout": 69, "inviteTimeout": 73, "joinability": "INVITE_ONLY", "matchPool": "QJrPDiMe", "maxPlayers": 94, "minPlayers": 46, "password": "fI4u9Oh2", "preferredClaimKeys": ["ZxRcZSih", "sCZmGy1h", "ghOSebIV"], "requestedRegions": ["hr6frHyS", "nyr7oyF2", "IixY5OvH"], "serverName": "2locyOKq", "storage": {"leader": {"IlNBdpX8": {}, "CwqVdm4u": {}, "O4mFxJTw": {}}}, "teams": [{"parties": [{"partyID": "fFuRyE5q", "userIDs": ["dSx2E9Nk", "rBQX9jLh", "6H8ZjC82"]}, {"partyID": "bkHWjeCq", "userIDs": ["Rmo7aKee", "my4Pxhb1", "WS5soISU"]}, {"partyID": "D1ty2n9z", "userIDs": ["4JxToHJf", "7CbemXFW", "xcvbrOc0"]}], "teamID": "KLTfCWZa", "userIDs": ["jlULuWLw", "MB74ZYv1", "LSoLRzBL"]}, {"parties": [{"partyID": "hDQjKyxF", "userIDs": ["vhmzxnhd", "L4qZMHT7", "QF2B78Dk"]}, {"partyID": "2WNK9hsS", "userIDs": ["16ERwu2d", "wSzkL85g", "rzSOFeez"]}, {"partyID": "uHWheu3i", "userIDs": ["8usUrQSz", "EDE4GfA3", "FSrdbENj"]}], "teamID": "Z9Sr5NDn", "userIDs": ["efQKiie4", "vg0S1EJM", "aUrTbMut"]}, {"parties": [{"partyID": "qspxq9df", "userIDs": ["zT359bmj", "Tpjo7BV3", "3HaXlnJ8"]}, {"partyID": "GhvigIal", "userIDs": ["WweAlteE", "cvBGxONS", "4eNnfYaG"]}, {"partyID": "nMQr0567", "userIDs": ["JkdDIcum", "g4tQ6soh", "64edTp6u"]}], "teamID": "Py6xA4An", "userIDs": ["BG880H4f", "L92JRpqY", "ldltFgE5"]}], "textChat": false, "textChatMode": "NONE", "ticketIDs": ["rFoOud5m", "H1AfJGWt", "yFzNJEuq"], "tieTeamsSessionLifetime": true, "type": "NONE"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op CreateGameSession \
@@ -533,7 +533,7 @@ eval_tap $? 50 'CreateGameSession' test.out
 
 #- 51 PublicQueryGameSessionsByAttributes
 # body param: body
-echo '{"Xef1tsjW": {}, "s4LVKqjJ": {}, "RLEoPEVO": {}}' > $TEMP_JSON_INPUT
+echo '{"IE8c9C6d": {}, "oXBpNuWs": {}, "IXB9o3Vt": {}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicQueryGameSessionsByAttributes \
@@ -544,7 +544,7 @@ eval_tap $? 51 'PublicQueryGameSessionsByAttributes' test.out
 
 #- 52 PublicSessionJoinCode
 # body param: body
-echo '{"code": "vlMtbqZM"}' > $TEMP_JSON_INPUT
+echo '{"code": "W0Lq35PP"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicSessionJoinCode \
@@ -558,7 +558,7 @@ $CLI_EXE \
     --sn session \
     --op GetGameSessionByPodName \
     --namespace $AB_NAMESPACE \
-    --podName '2bYGyzI1' \
+    --podName 'UxaHeMZs' \
     > test.out 2>&1
 eval_tap $? 53 'GetGameSessionByPodName' test.out
 
@@ -567,18 +567,18 @@ $CLI_EXE \
     --sn session \
     --op GetGameSession \
     --namespace $AB_NAMESPACE \
-    --sessionId 'GBJg5ddV' \
+    --sessionId 'XZvVTVxF' \
     > test.out 2>&1
 eval_tap $? 54 'GetGameSession' test.out
 
 #- 55 UpdateGameSession
 # body param: body
-echo '{"attributes": {"0F4HYRzG": {}, "aU5vcAPm": {}, "gbhyNymv": {}}, "backfillTicketID": "7WC4JgX6", "clientVersion": "0UU1O5q6", "deployment": "jwQIkugg", "fallbackClaimKeys": ["mWTkB8iy", "nup2yOBf", "IaGyEAN4"], "inactiveTimeout": 4, "inviteTimeout": 58, "joinability": "PASSWORD_PROTECTED", "matchPool": "3dy00vDM", "maxPlayers": 48, "minPlayers": 78, "password": "iZ1tPnSc", "preferredClaimKeys": ["pDZ9Bvbq", "GmiXqon1", "OVh5zCHE"], "requestedRegions": ["4sKsqe2m", "axzScsZm", "zTi8YVFq"], "teams": [{"parties": [{"partyID": "cLWMPpM6", "userIDs": ["Lan9IUbI", "LtSO7YFN", "7rSqocT4"]}, {"partyID": "ggEaN0ri", "userIDs": ["fXZGAPnO", "aUnaT20H", "Uf8oFGrX"]}, {"partyID": "WWtbWmx9", "userIDs": ["wKq5Uj1j", "LuahNhnk", "RzSmdqtP"]}], "teamID": "aHCIDTPG", "userIDs": ["dHLUNcK7", "S0Cz4v8A", "b2w2KmtJ"]}, {"parties": [{"partyID": "zi0AGrzi", "userIDs": ["902vHftF", "7M8BI8sA", "NxgfS3iZ"]}, {"partyID": "q0pwsJMv", "userIDs": ["EpNqVONl", "FS1tMOP4", "BIIA8oLW"]}, {"partyID": "HnktffRT", "userIDs": ["Jy4bdi7L", "zA7iGkbs", "Rh1K0Ntz"]}], "teamID": "BFdZfB0d", "userIDs": ["QqP8CF1f", "lKiULBzo", "LIj62ibs"]}, {"parties": [{"partyID": "HDPiVmcx", "userIDs": ["tPfGKYCq", "rJDt2kVw", "IxDFAQYs"]}, {"partyID": "68LcJSKx", "userIDs": ["WWCaCWjC", "rp6vQY8J", "ILKPQSur"]}, {"partyID": "uF4iBdXJ", "userIDs": ["gkiWzkQP", "YqdfxHtk", "iaLWkfaJ"]}], "teamID": "SZsCJoRV", "userIDs": ["DHnduK9w", "Mj6wPzxf", "89IVLDHf"]}], "ticketIDs": ["3grJ7Xy1", "LjtDzvbJ", "nKRwSTRC"], "tieTeamsSessionLifetime": false, "type": "DS", "version": 84}' > $TEMP_JSON_INPUT
+echo '{"attributes": {"wT2jds9Q": {}, "fzCOhQkZ": {}, "tRFGcnke": {}}, "backfillTicketID": "x2mP3VPG", "clientVersion": "qcFRyHeP", "deployment": "AaxEWgR3", "fallbackClaimKeys": ["gOCH8THe", "Yo5ovGCe", "Bz8pff9O"], "inactiveTimeout": 30, "inviteTimeout": 53, "joinability": "FRIENDS_OF_LEADER", "matchPool": "wtzx7Q0n", "maxPlayers": 14, "minPlayers": 38, "password": "k3s4pouP", "preferredClaimKeys": ["LEPiL41s", "cxMNbNym", "4gyVTLDi"], "requestedRegions": ["NOOPovyw", "HvIatKE4", "Z4TFfD80"], "teams": [{"parties": [{"partyID": "Apje9xpG", "userIDs": ["kTZtMpIx", "1uIr79B5", "eAyCP4qA"]}, {"partyID": "kXxfpUCM", "userIDs": ["eIOdmKbW", "cfT6l8LT", "A1BKAlxW"]}, {"partyID": "UzkWcIkM", "userIDs": ["s5tDbvVd", "W9eBzeYj", "JBrW5SaB"]}], "teamID": "K3F6kVKN", "userIDs": ["r5mPdlCA", "7fEsc9e1", "YMeMcStE"]}, {"parties": [{"partyID": "IvZs1BGz", "userIDs": ["fEKnKLku", "bJ483xWR", "cztS6L2l"]}, {"partyID": "LuvOz85f", "userIDs": ["FueKBCJQ", "0Mjk8L4k", "pRpcBl0J"]}, {"partyID": "LHlNq8xx", "userIDs": ["DOLrZKdx", "i4Rr5FD2", "gRiju9Zo"]}], "teamID": "mJy1tfuj", "userIDs": ["qxP0Q7hy", "pnSAX121", "TGHTQSke"]}, {"parties": [{"partyID": "aoD4G2NK", "userIDs": ["vhH9XO0S", "UkvEjI6o", "RFAhnBsN"]}, {"partyID": "OMDzZGvg", "userIDs": ["I7mIwnam", "aOb0PfEc", "8cCePpSE"]}, {"partyID": "FgsIbHqF", "userIDs": ["nL90wqbr", "k0PRkMxQ", "MODhYhS0"]}], "teamID": "XIpjC9y4", "userIDs": ["3Lk7YAQJ", "DIUEjjNH", "FUPmvRwG"]}], "ticketIDs": ["jr48Tf05", "IyPFi39p", "lztf432b"], "tieTeamsSessionLifetime": true, "type": "P2P", "version": 25}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op UpdateGameSession \
     --namespace $AB_NAMESPACE \
-    --sessionId '4vHSbCT8' \
+    --sessionId 'Pf86qjZ6' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 55 'UpdateGameSession' test.out
@@ -588,30 +588,30 @@ $CLI_EXE \
     --sn session \
     --op DeleteGameSession \
     --namespace $AB_NAMESPACE \
-    --sessionId 'VWIDevSi' \
+    --sessionId '7fbDowXp' \
     > test.out 2>&1
 eval_tap $? 56 'DeleteGameSession' test.out
 
 #- 57 PatchUpdateGameSession
 # body param: body
-echo '{"attributes": {"bK2PYi9d": {}, "tOHPOb5l": {}, "308pJYD3": {}}, "backfillTicketID": "otFFLOhM", "clientVersion": "qgR36FPI", "deployment": "Owc7pryE", "fallbackClaimKeys": ["1YRERmY3", "fuNO2fXj", "hXLshmLC"], "inactiveTimeout": 96, "inviteTimeout": 90, "joinability": "FRIENDS_OF_LEADER", "matchPool": "A4z5suRG", "maxPlayers": 79, "minPlayers": 92, "password": "AfauA9lk", "preferredClaimKeys": ["jZkWiaKj", "k7pcJyC1", "eaffQcno"], "requestedRegions": ["gETB4Xnk", "nKpf15Hy", "zRQXaWep"], "teams": [{"parties": [{"partyID": "raTXY1hg", "userIDs": ["xbHEmn7B", "JO5UJRiK", "yecWadJv"]}, {"partyID": "mjiEdfVC", "userIDs": ["SKlq9wK7", "eClDYzDw", "HyYv75cM"]}, {"partyID": "TFr197sU", "userIDs": ["agPCOfLW", "jB50kiBs", "eTlGuYhD"]}], "teamID": "l7flA918", "userIDs": ["HF5zqXuP", "wrqtvtcd", "lSVlwnAS"]}, {"parties": [{"partyID": "bGTyJXJT", "userIDs": ["vYchIOx5", "iadfD0lL", "djIEVOVY"]}, {"partyID": "49H96K6s", "userIDs": ["7zM3ruen", "OPGJLjre", "cUYwYF8s"]}, {"partyID": "u92dj3x0", "userIDs": ["GCMVZpc4", "k2MnYaCv", "6XNJelVZ"]}], "teamID": "pIaWKCFK", "userIDs": ["x1QIOE95", "QAT428Jn", "cRiLsoDL"]}, {"parties": [{"partyID": "AiLDv0MT", "userIDs": ["aOvukg4M", "fscJhjox", "JRHbJhjp"]}, {"partyID": "1EpKpAbs", "userIDs": ["ACESO7tl", "bDlomGzI", "hm93SKmV"]}, {"partyID": "l0lVoqX9", "userIDs": ["NYKiybzB", "kWINerlE", "HfNPjbvN"]}], "teamID": "JA6DO7Ad", "userIDs": ["BR8iXxEq", "PZxUS3m7", "4uVa8Xee"]}], "ticketIDs": ["bufOVMAD", "DTTvBg4h", "iNCyRg0u"], "tieTeamsSessionLifetime": false, "type": "NONE", "version": 88}' > $TEMP_JSON_INPUT
+echo '{"attributes": {"0cGb9GLE": {}, "s1CiY1cK": {}, "bNVCPT5X": {}}, "backfillTicketID": "r7pVPCb4", "clientVersion": "OUmEw49B", "deployment": "t1g5q1f8", "fallbackClaimKeys": ["4oiWua9U", "unAgQutu", "SxKxyz8l"], "inactiveTimeout": 23, "inviteTimeout": 49, "joinability": "OPEN", "matchPool": "rCofUjrH", "maxPlayers": 55, "minPlayers": 40, "password": "OkLxpgET", "preferredClaimKeys": ["C7ULI0f9", "Y0NxmPXZ", "CdZUHDr6"], "requestedRegions": ["CAMXuKzK", "ffVOQtZS", "mbQhsOim"], "teams": [{"parties": [{"partyID": "8XSN7X4e", "userIDs": ["AtLkuxGZ", "3G4RqmNh", "fR3Rc7YU"]}, {"partyID": "3Cnq5IYs", "userIDs": ["NXbXTSLX", "E3vZDzRF", "HbHIGchb"]}, {"partyID": "8Mvk4Hnw", "userIDs": ["8BwVEigM", "J956ACHa", "kC3hzTfN"]}], "teamID": "kCrHXggd", "userIDs": ["c7MypzKV", "KGncxq0l", "xgSxa4Fj"]}, {"parties": [{"partyID": "678E4uWU", "userIDs": ["IW1m0c7m", "EPb6xDez", "59tXrpnF"]}, {"partyID": "eulFG931", "userIDs": ["hSaF5a67", "ooDEIXaV", "eN9Oh5Uv"]}, {"partyID": "PN8jcYTp", "userIDs": ["8h0A7vvt", "fpKgxzuH", "17L0tUig"]}], "teamID": "17zwzbuO", "userIDs": ["yqLo7E0q", "t1qSqelU", "Pyr03bhD"]}, {"parties": [{"partyID": "TLyTezOd", "userIDs": ["csKevR8B", "7T6kbert", "0REOsG0S"]}, {"partyID": "EJoN4d88", "userIDs": ["jW1Vw7R0", "ULNNlks6", "b6S7082e"]}, {"partyID": "Sqk7KXXE", "userIDs": ["gXJSXAuP", "dEniLqBf", "MVzxvbMX"]}], "teamID": "jwFAmomU", "userIDs": ["8H0TfCVY", "gfZPw3if", "4eDpSiyw"]}], "ticketIDs": ["Jin53p7K", "eMN00gmc", "dtNObTzu"], "tieTeamsSessionLifetime": true, "type": "NONE", "version": 70}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PatchUpdateGameSession \
     --namespace $AB_NAMESPACE \
-    --sessionId 'WmNAY55M' \
+    --sessionId 'FUkcLRcD' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 57 'PatchUpdateGameSession' test.out
 
 #- 58 UpdateGameSessionBackfillTicketID
 # body param: body
-echo '{"backfillTicketID": "fUvJKnL5"}' > $TEMP_JSON_INPUT
+echo '{"backfillTicketID": "VVQeZTVT"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op UpdateGameSessionBackfillTicketID \
     --namespace $AB_NAMESPACE \
-    --sessionId 'IUkTTlCW' \
+    --sessionId 'muw7ww4t' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 58 'UpdateGameSessionBackfillTicketID' test.out
@@ -621,7 +621,7 @@ $CLI_EXE \
     --sn session \
     --op GameSessionGenerateCode \
     --namespace $AB_NAMESPACE \
-    --sessionId 'QxT3m9Vi' \
+    --sessionId '4kSAAlX8' \
     > test.out 2>&1
 eval_tap $? 59 'GameSessionGenerateCode' test.out
 
@@ -630,42 +630,42 @@ $CLI_EXE \
     --sn session \
     --op PublicRevokeGameSessionCode \
     --namespace $AB_NAMESPACE \
-    --sessionId 'UqrwaoDC' \
+    --sessionId 'xbRC2pWU' \
     > test.out 2>&1
 eval_tap $? 60 'PublicRevokeGameSessionCode' test.out
 
 #- 61 PublicGameSessionInvite
 # body param: body
-echo '{"metadata": {"Vhe7f9Yy": "lvVrc2CA", "ha7MiLCI": "hsc9Qdu9", "PtsRN2Dz": "5EklBI5z"}, "platformID": "FARg4d5s", "userID": "9nQfriVx"}' > $TEMP_JSON_INPUT
+echo '{"metadata": {"4oBokfzt": "giXeoEWo", "Ojn5qSgD": "cNF1jAyE", "z1QAmdOD": "WWPw6mEx"}, "platformID": "EOxJu6x5", "userID": "EcpDgd0P"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicGameSessionInvite \
     --namespace $AB_NAMESPACE \
-    --sessionId 'LQFVtBia' \
+    --sessionId 'oL8G8OJ3' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 61 'PublicGameSessionInvite' test.out
 
 #- 62 JoinGameSession
 # body param: body
-echo '{"password": "xoSqNuDT"}' > $TEMP_JSON_INPUT
+echo '{"password": "TrnjW6YY"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op JoinGameSession \
     --namespace $AB_NAMESPACE \
-    --sessionId 'qtBqhXJK' \
+    --sessionId 'f8PW6qKS' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 62 'JoinGameSession' test.out
 
 #- 63 PublicPromoteGameSessionLeader
 # body param: body
-echo '{"leaderID": "DMSdRzXL"}' > $TEMP_JSON_INPUT
+echo '{"leaderID": "t3ynUBA2"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicPromoteGameSessionLeader \
     --namespace $AB_NAMESPACE \
-    --sessionId 'fEqPC9dK' \
+    --sessionId 'VnRAnl4T' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 63 'PublicPromoteGameSessionLeader' test.out
@@ -675,7 +675,7 @@ $CLI_EXE \
     --sn session \
     --op LeaveGameSession \
     --namespace $AB_NAMESPACE \
-    --sessionId 'HbdWIBe5' \
+    --sessionId 'IlHRouug' \
     > test.out 2>&1
 eval_tap $? 64 'LeaveGameSession' test.out
 
@@ -683,9 +683,9 @@ eval_tap $? 64 'LeaveGameSession' test.out
 $CLI_EXE \
     --sn session \
     --op PublicKickGameSessionMember \
-    --memberId '1yWbLgoQ' \
+    --memberId 'QvrIpCuC' \
     --namespace $AB_NAMESPACE \
-    --sessionId 'DHhoKvyC' \
+    --sessionId 'w1vd0QJm' \
     > test.out 2>&1
 eval_tap $? 65 'PublicKickGameSessionMember' test.out
 
@@ -694,18 +694,18 @@ $CLI_EXE \
     --sn session \
     --op PublicGetGameSessionPassword \
     --namespace $AB_NAMESPACE \
-    --sessionId 'E9rxSi3E' \
+    --sessionId '0Jq4huvF' \
     > test.out 2>&1
 eval_tap $? 66 'PublicGetGameSessionPassword' test.out
 
 #- 67 PublicUpdateGameSessionPassword
 # body param: body
-echo '{"newPassword": "xCSbVewA"}' > $TEMP_JSON_INPUT
+echo '{"newPassword": "Th8ZjUMX"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicUpdateGameSessionPassword \
     --namespace $AB_NAMESPACE \
-    --sessionId '2QGbyfFO' \
+    --sessionId 'd7uC1xPS' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 67 'PublicUpdateGameSessionPassword' test.out
@@ -715,7 +715,7 @@ $CLI_EXE \
     --sn session \
     --op PublicGameSessionReject \
     --namespace $AB_NAMESPACE \
-    --sessionId 'NXfiuqmo' \
+    --sessionId 'vqqSFERH' \
     > test.out 2>&1
 eval_tap $? 68 'PublicGameSessionReject' test.out
 
@@ -724,7 +724,7 @@ $CLI_EXE \
     --sn session \
     --op GetSessionServerSecret \
     --namespace $AB_NAMESPACE \
-    --sessionId 'EoLbIg83' \
+    --sessionId 'FrHG3bjU' \
     > test.out 2>&1
 eval_tap $? 69 'GetSessionServerSecret' test.out
 
@@ -736,14 +736,14 @@ $CLI_EXE \
     --sn session \
     --op PublicGameSessionCancel \
     --namespace $AB_NAMESPACE \
-    --sessionId 'vK3cs5QM' \
-    --userId 'nEOvO6VR' \
+    --sessionId 'PswCf8hb' \
+    --userId 'KzVIeUW4' \
     > test.out 2>&1
 eval_tap $? 71 'PublicGameSessionCancel' test.out
 
 #- 72 PublicPartyJoinCode
 # body param: body
-echo '{"code": "rTkFfkmw"}' > $TEMP_JSON_INPUT
+echo '{"code": "zKxwBpYg"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicPartyJoinCode \
@@ -757,30 +757,30 @@ $CLI_EXE \
     --sn session \
     --op PublicGetParty \
     --namespace $AB_NAMESPACE \
-    --partyId 'pHFQYz4M' \
+    --partyId 'cZuMUdAY' \
     > test.out 2>&1
 eval_tap $? 73 'PublicGetParty' test.out
 
 #- 74 PublicUpdateParty
 # body param: body
-echo '{"attributes": {"f7hCrdyv": {}, "39l7afMB": {}, "6b7vxqwF": {}}, "inactiveTimeout": 62, "inviteTimeout": 67, "joinability": "PASSWORD_PROTECTED", "maxPlayers": 4, "minPlayers": 68, "password": "T1IftwiM", "type": "P2P", "version": 48}' > $TEMP_JSON_INPUT
+echo '{"attributes": {"W7pAyRWW": {}, "b5TXtrnI": {}, "3asnKXsb": {}}, "inactiveTimeout": 47, "inviteTimeout": 18, "joinability": "FRIENDS_OF_FRIENDS", "maxPlayers": 12, "minPlayers": 28, "password": "amIbXrpd", "type": "NONE", "version": 70}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicUpdateParty \
     --namespace $AB_NAMESPACE \
-    --partyId '1fHXzDS6' \
+    --partyId 'C073bu7s' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 74 'PublicUpdateParty' test.out
 
 #- 75 PublicPatchUpdateParty
 # body param: body
-echo '{"attributes": {"iHOT2EBj": {}, "jq102Oi1": {}, "b2JK5jgD": {}}, "inactiveTimeout": 84, "inviteTimeout": 45, "joinability": "PASSWORD_PROTECTED", "maxPlayers": 31, "minPlayers": 62, "password": "S4r1PYfD", "type": "DS", "version": 49}' > $TEMP_JSON_INPUT
+echo '{"attributes": {"TSmqPuPX": {}, "L38zNpeq": {}, "OpqI0bCY": {}}, "inactiveTimeout": 79, "inviteTimeout": 54, "joinability": "CLOSED", "maxPlayers": 53, "minPlayers": 62, "password": "jmEIMKTk", "type": "NONE", "version": 71}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicPatchUpdateParty \
     --namespace $AB_NAMESPACE \
-    --partyId 'dgZkJKCO' \
+    --partyId 'kxlNHWjd' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 75 'PublicPatchUpdateParty' test.out
@@ -790,7 +790,7 @@ $CLI_EXE \
     --sn session \
     --op PublicGeneratePartyCode \
     --namespace $AB_NAMESPACE \
-    --partyId 'GOS0ctkH' \
+    --partyId 'pl7hiLFl' \
     > test.out 2>&1
 eval_tap $? 76 'PublicGeneratePartyCode' test.out
 
@@ -799,30 +799,30 @@ $CLI_EXE \
     --sn session \
     --op PublicRevokePartyCode \
     --namespace $AB_NAMESPACE \
-    --partyId '6i5H5Zsw' \
+    --partyId 'b1nwtVTR' \
     > test.out 2>&1
 eval_tap $? 77 'PublicRevokePartyCode' test.out
 
 #- 78 PublicPartyInvite
 # body param: body
-echo '{"metadata": {"Akp0itvl": "LX798pIy", "UCNB0rWE": "V2QgiFqO", "4K6r6N0u": "okdzY45F"}, "platformID": "mHKsApG0", "userID": "eEgd0k51"}' > $TEMP_JSON_INPUT
+echo '{"metadata": {"wHpcHFjg": "vLV7YN2j", "jDyTSzNb": "qkGJBUp5", "ZDVc1mcy": "Ztl5aNX4"}, "platformID": "DK36gUmt", "userID": "k1IY6Fy6"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicPartyInvite \
     --namespace $AB_NAMESPACE \
-    --partyId 'sxAccp97' \
+    --partyId 'idScIz0f' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 78 'PublicPartyInvite' test.out
 
 #- 79 PublicPromotePartyLeader
 # body param: body
-echo '{"leaderID": "OyEvHA1q"}' > $TEMP_JSON_INPUT
+echo '{"leaderID": "3bUEKIFd"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicPromotePartyLeader \
     --namespace $AB_NAMESPACE \
-    --partyId 'UMlrgHPC' \
+    --partyId '4mprbW6k' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 79 'PublicPromotePartyLeader' test.out
@@ -832,18 +832,18 @@ $CLI_EXE \
     --sn session \
     --op PublicGetPartyPassword \
     --namespace $AB_NAMESPACE \
-    --partyId 'eMhTzL11' \
+    --partyId 'TcrDluFM' \
     > test.out 2>&1
 eval_tap $? 80 'PublicGetPartyPassword' test.out
 
 #- 81 PublicUpdatePartyPassword
 # body param: body
-echo '{"newPassword": "1V0aaJyN"}' > $TEMP_JSON_INPUT
+echo '{"newPassword": "V7LXtleL"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicUpdatePartyPassword \
     --namespace $AB_NAMESPACE \
-    --partyId 'vCwPf6yh' \
+    --partyId 'nwCAmJ2b' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 81 'PublicUpdatePartyPassword' test.out
@@ -853,44 +853,44 @@ $CLI_EXE \
     --sn session \
     --op PublicReadPartySessionStorage \
     --namespace $AB_NAMESPACE \
-    --partyId 'l4S40oHv' \
+    --partyId 'YymFJBJz' \
     > test.out 2>&1
 eval_tap $? 82 'PublicReadPartySessionStorage' test.out
 
 #- 83 PublicUpdateInsertPartySessionStorage
 # body param: body
-echo '{"484GfaT7": {}, "Y87t2CGV": {}, "VlYekQuB": {}}' > $TEMP_JSON_INPUT
+echo '{"JjboykjL": {}, "ERsyDbjp": {}, "qmkUVNyN": {}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicUpdateInsertPartySessionStorage \
     --namespace $AB_NAMESPACE \
-    --partyId 'AwH2hBZU' \
-    --userId '6Hak7q2w' \
+    --partyId 'p3AWJWIA' \
+    --userId '0HIsf0mP' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 83 'PublicUpdateInsertPartySessionStorage' test.out
 
 #- 84 PublicUpdateInsertPartySessionStorageReserved
 # body param: body
-echo '{"qMsxN6t8": {}, "sndNDxwa": {}, "3JPlsOJw": {}}' > $TEMP_JSON_INPUT
+echo '{"USKxmark": {}, "mNOGcfGh": {}, "uLNexlVh": {}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicUpdateInsertPartySessionStorageReserved \
     --namespace $AB_NAMESPACE \
-    --partyId '6JdSZUQN' \
-    --userId 'Qs8V7oyF' \
+    --partyId 'Rduex3Ax' \
+    --userId 'vpiw9Z8M' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 84 'PublicUpdateInsertPartySessionStorageReserved' test.out
 
 #- 85 PublicPartyJoin
 # body param: body
-echo '{"password": "eCMdzmOG"}' > $TEMP_JSON_INPUT
+echo '{"password": "s8RWuP3L"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicPartyJoin \
     --namespace $AB_NAMESPACE \
-    --partyId 'Alut1Qqv' \
+    --partyId '6tAjFxXy' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 85 'PublicPartyJoin' test.out
@@ -900,7 +900,7 @@ $CLI_EXE \
     --sn session \
     --op PublicPartyLeave \
     --namespace $AB_NAMESPACE \
-    --partyId 'SMaO3mRA' \
+    --partyId 'rPEczZVE' \
     > test.out 2>&1
 eval_tap $? 86 'PublicPartyLeave' test.out
 
@@ -909,7 +909,7 @@ $CLI_EXE \
     --sn session \
     --op PublicPartyReject \
     --namespace $AB_NAMESPACE \
-    --partyId 'fiJ8NDB1' \
+    --partyId 'gssB7VkQ' \
     > test.out 2>&1
 eval_tap $? 87 'PublicPartyReject' test.out
 
@@ -918,8 +918,8 @@ $CLI_EXE \
     --sn session \
     --op PublicPartyCancel \
     --namespace $AB_NAMESPACE \
-    --partyId 'SU3jPGkA' \
-    --userId 'qeUiqUBB' \
+    --partyId 'zYqWt9FI' \
+    --userId 'qdZSwmR5' \
     > test.out 2>&1
 eval_tap $? 88 'PublicPartyCancel' test.out
 
@@ -928,14 +928,14 @@ $CLI_EXE \
     --sn session \
     --op PublicPartyKick \
     --namespace $AB_NAMESPACE \
-    --partyId '4hPOTxOX' \
-    --userId 'ncnPSZls' \
+    --partyId 'IMIk7k34' \
+    --userId 'd1oOm2IE' \
     > test.out 2>&1
 eval_tap $? 89 'PublicPartyKick' test.out
 
 #- 90 PublicCreateParty
 # body param: body
-echo '{"attributes": {"EEFxdaLI": {}, "yhAXH9Cn": {}, "aCkalQz3": {}}, "configurationName": "cjjxB2cw", "inactiveTimeout": 52, "inviteTimeout": 99, "joinability": "CLOSED", "maxPlayers": 75, "members": [{"ID": "gT9YrCph", "PlatformID": "Q4OaD7uW", "PlatformUserID": "awQXGBGo"}, {"ID": "8ZBgH2ay", "PlatformID": "XKDX6rJX", "PlatformUserID": "VF0wVXOP"}, {"ID": "DM4vNoJ6", "PlatformID": "WsfStXlW", "PlatformUserID": "jy2PA2VO"}], "minPlayers": 97, "password": "O9Fa5hGy", "textChat": false, "type": "NONE"}' > $TEMP_JSON_INPUT
+echo '{"attributes": {"clSWH9AB": {}, "NNKETDLV": {}, "eTEoabc9": {}}, "configurationName": "FECWc002", "inactiveTimeout": 86, "inviteTimeout": 0, "joinability": "FRIENDS_OF_FRIENDS", "maxPlayers": 37, "members": [{"ID": "YlyBHC95", "PlatformID": "lcRA6U0v", "PlatformUserID": "Iu8MJMKO"}, {"ID": "YXcBV85I", "PlatformID": "6g5QCXiE", "PlatformUserID": "uyMgWeC4"}, {"ID": "TwtoTwcb", "PlatformID": "IUv1jSQf", "PlatformUserID": "ClzlO5Xc"}], "minPlayers": 33, "password": "aF75ybrG", "textChat": false, "type": "P2P"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicCreateParty \
@@ -949,7 +949,7 @@ $CLI_EXE \
     --sn session \
     --op PublicGetRecentPlayer \
     --namespace $AB_NAMESPACE \
-    --limit '72' \
+    --limit '14' \
     > test.out 2>&1
 eval_tap $? 91 'PublicGetRecentPlayer' test.out
 
@@ -958,38 +958,38 @@ $CLI_EXE \
     --sn session \
     --op PublicGetRecentTeamPlayer \
     --namespace $AB_NAMESPACE \
-    --limit '42' \
+    --limit '64' \
     > test.out 2>&1
 eval_tap $? 92 'PublicGetRecentTeamPlayer' test.out
 
 #- 93 PublicUpdateInsertSessionStorageLeader
 # body param: body
-echo '{"MVRmqCZB": {}, "wSuLs4nQ": {}, "3tYIgNsW": {}}' > $TEMP_JSON_INPUT
+echo '{"gQRloIW8": {}, "iDkyhlfi": {}, "Va9c1wuB": {}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicUpdateInsertSessionStorageLeader \
     --namespace $AB_NAMESPACE \
-    --sessionId 'ybVcEVJc' \
+    --sessionId 'm9uoyrh3' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 93 'PublicUpdateInsertSessionStorageLeader' test.out
 
 #- 94 PublicUpdateInsertSessionStorage
 # body param: body
-echo '{"lljOdr2c": {}, "biR5SSxe": {}, "PZzhQT8N": {}}' > $TEMP_JSON_INPUT
+echo '{"wjEgynBe": {}, "FHrAFFL1": {}, "CMKsz9Le": {}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicUpdateInsertSessionStorage \
     --namespace $AB_NAMESPACE \
-    --sessionId 'HcHvKkIE' \
-    --userId '1tBFuLps' \
+    --sessionId 'i6dTJYfT' \
+    --userId 'FJSsLgi5' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 94 'PublicUpdateInsertSessionStorage' test.out
 
 #- 95 PublicGetBulkPlayerCurrentPlatform
 # body param: body
-echo '{"userIDs": ["dkrzmEOF", "9mfbFlAx", "VmOOaDzZ"]}' > $TEMP_JSON_INPUT
+echo '{"userIDs": ["SnStexzU", "g6qvHKoP", "NYlY1RtP"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicGetBulkPlayerCurrentPlatform \
@@ -1008,7 +1008,7 @@ eval_tap $? 96 'PublicGetPlayerAttributes' test.out
 
 #- 97 PublicStorePlayerAttributes
 # body param: body
-echo '{"crossplayEnabled": true, "currentPlatform": "WtTrXm5q", "data": {"YmqrhzMA": {}, "7gJV0I7P": {}, "yaj6NQhN": {}}, "platforms": [{"name": "X5BTDuLs", "userID": "gvmJOy0c"}, {"name": "pn5dd9R7", "userID": "O0HgTT3C"}, {"name": "ZVUNeurS", "userID": "GomuhXnM"}], "roles": ["Xnhw8FEP", "BVVaNxuk", "BEDF86e1"], "simultaneousPlatform": "qOpHzl70"}' > $TEMP_JSON_INPUT
+echo '{"crossplayEnabled": true, "currentPlatform": "JEfeaPor", "data": {"IsbpMzfj": {}, "IC8WKpNl": {}, "q3C6IV2p": {}}, "platforms": [{"name": "lz7hWzjv", "userID": "eaclDtI9"}, {"name": "3pll7zbf", "userID": "0kP2eKKx"}, {"name": "vx9c9KY5", "userID": "0GAXPS96"}], "roles": ["IMPwtcXQ", "JrT2EkfH", "F5RqL1Yf"], "simultaneousPlatform": "tjUJWW8i"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicStorePlayerAttributes \
@@ -1030,9 +1030,9 @@ $CLI_EXE \
     --sn session \
     --op PublicQueryMyGameSessions \
     --namespace $AB_NAMESPACE \
-    --order 'l6EGtNzx' \
-    --orderBy 'UdVx16wn' \
-    --status 'M8QZp2wq' \
+    --order 'lplh0s2a' \
+    --orderBy 'idt3RbeN' \
+    --status '8yyBiIbW' \
     > test.out 2>&1
 eval_tap $? 99 'PublicQueryMyGameSessions' test.out
 
@@ -1041,58 +1041,58 @@ $CLI_EXE \
     --sn session \
     --op PublicQueryMyParties \
     --namespace $AB_NAMESPACE \
-    --order 'QjXRbl6W' \
-    --orderBy 'R5vZT8HD' \
-    --status 'oP1JwpQs' \
+    --order 'tVGcSoyX' \
+    --orderBy 'ZU0WtfzA' \
+    --status 'K3tAH4r0' \
     > test.out 2>&1
 eval_tap $? 100 'PublicQueryMyParties' test.out
 
 #- 101 PublicReplaceSessionStorageLeaderV2
 # body param: body
-echo '{"cH1sXt3h": {}, "yFIGkGNU": {}, "95H1AQ7g": {}}' > $TEMP_JSON_INPUT
+echo '{"D76yTIcU": {}, "vC2IeTRa": {}, "X9NBefTm": {}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicReplaceSessionStorageLeaderV2 \
     --namespace $AB_NAMESPACE \
-    --sessionId 'T3boS06k' \
+    --sessionId 'dDle05OI' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 101 'PublicReplaceSessionStorageLeaderV2' test.out
 
 #- 102 PublicUpdateInsertSessionStorageLeaderV2
 # body param: body
-echo '{"pYMNBW8Y": {}, "MNLS8NVf": {}, "Fl87fEPb": {}}' > $TEMP_JSON_INPUT
+echo '{"XtnJJNZA": {}, "ORRC07R2": {}, "lRYu4v6O": {}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicUpdateInsertSessionStorageLeaderV2 \
     --namespace $AB_NAMESPACE \
-    --sessionId 'qZ5b2K26' \
+    --sessionId 'VbPzjIWJ' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 102 'PublicUpdateInsertSessionStorageLeaderV2' test.out
 
 #- 103 PublicReplaceSessionStorageUserV2
 # body param: body
-echo '{"OHi5O7dx": {}, "LDf4Dwfk": {}, "pjUbbipp": {}}' > $TEMP_JSON_INPUT
+echo '{"Fuy46G8w": {}, "Ea55u1ur": {}, "fUtCvCe5": {}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicReplaceSessionStorageUserV2 \
     --namespace $AB_NAMESPACE \
-    --sessionId 'Vrdo43j4' \
-    --userId 'kj0qWrls' \
+    --sessionId 'DGfJJbe4' \
+    --userId 'IstmhHvM' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 103 'PublicReplaceSessionStorageUserV2' test.out
 
 #- 104 PublicUpdateInsertSessionStorageUserV2
 # body param: body
-echo '{"dEGTqvDA": {}, "UNSmFmUj": {}, "jNOPuUd7": {}}' > $TEMP_JSON_INPUT
+echo '{"0MWDa3Sr": {}, "0pzxaI6a": {}, "BYdOwNEv": {}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn session \
     --op PublicUpdateInsertSessionStorageUserV2 \
     --namespace $AB_NAMESPACE \
-    --sessionId 'uhTME2L1' \
-    --userId 'Z7u7X5qj' \
+    --sessionId '8smTTvhC' \
+    --userId 'xXK4lFVy' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 104 'PublicUpdateInsertSessionStorageUserV2' test.out

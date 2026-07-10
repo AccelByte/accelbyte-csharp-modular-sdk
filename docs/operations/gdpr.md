@@ -16,9 +16,6 @@
 | `/gdpr/public/namespaces/{namespace}/users/{userId}/deletions` | POST | PublicSubmitUserAccountDeletionRequest | [PublicSubmitUserAccountDeletionRequest](../../apis/AccelByte.Sdk.Api.Gdpr/Operation/DataDeletion/PublicSubmitUserAccountDeletionRequest.cs) | [PublicSubmitUserAccountDeletionRequest](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Gdpr/DataDeletion/PublicSubmitUserAccountDeletionRequest.cs) |
 | `/gdpr/public/namespaces/{namespace}/users/{userId}/deletions` | DELETE | PublicCancelUserAccountDeletionRequest | [PublicCancelUserAccountDeletionRequest](../../apis/AccelByte.Sdk.Api.Gdpr/Operation/DataDeletion/PublicCancelUserAccountDeletionRequest.cs) | [PublicCancelUserAccountDeletionRequest](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Gdpr/DataDeletion/PublicCancelUserAccountDeletionRequest.cs) |
 | `/gdpr/public/namespaces/{namespace}/users/{userId}/deletions/status` | GET | PublicGetUserAccountDeletionStatus | [PublicGetUserAccountDeletionStatus](../../apis/AccelByte.Sdk.Api.Gdpr/Operation/DataDeletion/PublicGetUserAccountDeletionStatus.cs) | [PublicGetUserAccountDeletionStatus](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Gdpr/DataDeletion/PublicGetUserAccountDeletionStatus.cs) |
-| `/gdpr/public/users/me/deletions` | POST | PublicSubmitMyAccountDeletionRequest | [PublicSubmitMyAccountDeletionRequest](../../apis/AccelByte.Sdk.Api.Gdpr/Operation/DataDeletion/PublicSubmitMyAccountDeletionRequest.cs) | [PublicSubmitMyAccountDeletionRequest](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Gdpr/DataDeletion/PublicSubmitMyAccountDeletionRequest.cs) |
-| `/gdpr/public/users/me/deletions` | DELETE | PublicCancelMyAccountDeletionRequest | [PublicCancelMyAccountDeletionRequest](../../apis/AccelByte.Sdk.Api.Gdpr/Operation/DataDeletion/PublicCancelMyAccountDeletionRequest.cs) | [PublicCancelMyAccountDeletionRequest](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Gdpr/DataDeletion/PublicCancelMyAccountDeletionRequest.cs) |
-| `/gdpr/public/users/me/deletions/status` | GET | PublicGetMyAccountDeletionStatus | [PublicGetMyAccountDeletionStatus](../../apis/AccelByte.Sdk.Api.Gdpr/Operation/DataDeletion/PublicGetMyAccountDeletionStatus.cs) | [PublicGetMyAccountDeletionStatus](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Gdpr/DataDeletion/PublicGetMyAccountDeletionStatus.cs) |
 
 ### Configuration Wrapper:  [Configuration](../../apis/AccelByte.Sdk.Api.Gdpr/Wrapper/Configuration.cs)
 | Endpoint | Method | ID | Class | Example |
@@ -62,6 +59,23 @@
 |---|---|---|---|---|
 | `/gdpr/admin/namespaces/{namespace}/users/platforms/closure/histories` | GET | AdminGetUserPlatformAccountClosureHistories | [AdminGetUserPlatformAccountClosureHistories](../../apis/AccelByte.Sdk.Api.Gdpr/Operation/PlatformAccountClosureHistory/AdminGetUserPlatformAccountClosureHistories.cs) | [AdminGetUserPlatformAccountClosureHistories](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Gdpr/PlatformAccountClosureHistory/AdminGetUserPlatformAccountClosureHistories.cs) |
 
+### Data Deletion - Headless Wrapper:  [DataDeletionHeadless](../../apis/AccelByte.Sdk.Api.Gdpr/Wrapper/DataDeletionHeadless.cs)
+| Endpoint | Method | ID | Class | Example |
+|---|---|---|---|---|
+| `/gdpr/public/users/me/deletions` | POST | PublicSubmitMyAccountDeletionRequest | [PublicSubmitMyAccountDeletionRequest](../../apis/AccelByte.Sdk.Api.Gdpr/Operation/DataDeletionHeadless/PublicSubmitMyAccountDeletionRequest.cs) | [PublicSubmitMyAccountDeletionRequest](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Gdpr/DataDeletionHeadless/PublicSubmitMyAccountDeletionRequest.cs) |
+| `/gdpr/public/users/me/deletions` | DELETE | PublicCancelMyAccountDeletionRequest | [PublicCancelMyAccountDeletionRequest](../../apis/AccelByte.Sdk.Api.Gdpr/Operation/DataDeletionHeadless/PublicCancelMyAccountDeletionRequest.cs) | [PublicCancelMyAccountDeletionRequest](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Gdpr/DataDeletionHeadless/PublicCancelMyAccountDeletionRequest.cs) |
+| `/gdpr/public/users/me/deletions/status` | GET | PublicGetMyAccountDeletionStatus | [PublicGetMyAccountDeletionStatus](../../apis/AccelByte.Sdk.Api.Gdpr/Operation/DataDeletionHeadless/PublicGetMyAccountDeletionStatus.cs) | [PublicGetMyAccountDeletionStatus](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Gdpr/DataDeletionHeadless/PublicGetMyAccountDeletionStatus.cs) |
+| `/gdpr/public/users/me/headless/deletions` | POST | PublicSubmitMyHeadlessDeletionRequest | [PublicSubmitMyHeadlessDeletionRequest](../../apis/AccelByte.Sdk.Api.Gdpr/Operation/DataDeletionHeadless/PublicSubmitMyHeadlessDeletionRequest.cs) | [PublicSubmitMyHeadlessDeletionRequest](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Gdpr/DataDeletionHeadless/PublicSubmitMyHeadlessDeletionRequest.cs) |
+
+### Data Retrieval - Headless Wrapper:  [DataRetrievalHeadless](../../apis/AccelByte.Sdk.Api.Gdpr/Wrapper/DataRetrievalHeadless.cs)
+| Endpoint | Method | ID | Class | Example |
+|---|---|---|---|---|
+| `/gdpr/public/users/me/headless/requests` | POST | PublicSubmitMyHeadlessPersonalDataRequest | [PublicSubmitMyHeadlessPersonalDataRequest](../../apis/AccelByte.Sdk.Api.Gdpr/Operation/DataRetrievalHeadless/PublicSubmitMyHeadlessPersonalDataRequest.cs) | [PublicSubmitMyHeadlessPersonalDataRequest](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Gdpr/DataRetrievalHeadless/PublicSubmitMyHeadlessPersonalDataRequest.cs) |
+| `/gdpr/public/users/me/headless/requests/{requestDate}/generate` | POST | PublicGenerateMyHeadlessPersonalDataURL | [PublicGenerateMyHeadlessPersonalDataURL](../../apis/AccelByte.Sdk.Api.Gdpr/Operation/DataRetrievalHeadless/PublicGenerateMyHeadlessPersonalDataURL.cs) | [PublicGenerateMyHeadlessPersonalDataURL](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Gdpr/DataRetrievalHeadless/PublicGenerateMyHeadlessPersonalDataURL.cs) |
+| `/gdpr/public/users/me/requests` | GET | PublicGetMyPersonalDataRequests | [PublicGetMyPersonalDataRequests](../../apis/AccelByte.Sdk.Api.Gdpr/Operation/DataRetrievalHeadless/PublicGetMyPersonalDataRequests.cs) | [PublicGetMyPersonalDataRequests](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Gdpr/DataRetrievalHeadless/PublicGetMyPersonalDataRequests.cs) |
+| `/gdpr/public/users/me/requests` | POST | PublicSubmitMyPersonalDataRequest | [PublicSubmitMyPersonalDataRequest](../../apis/AccelByte.Sdk.Api.Gdpr/Operation/DataRetrievalHeadless/PublicSubmitMyPersonalDataRequest.cs) | [PublicSubmitMyPersonalDataRequest](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Gdpr/DataRetrievalHeadless/PublicSubmitMyPersonalDataRequest.cs) |
+| `/gdpr/public/users/me/requests/{requestDate}` | DELETE | PublicCancelMyPersonalDataRequest | [PublicCancelMyPersonalDataRequest](../../apis/AccelByte.Sdk.Api.Gdpr/Operation/DataRetrievalHeadless/PublicCancelMyPersonalDataRequest.cs) | [PublicCancelMyPersonalDataRequest](../../samples/AccelByte.Sdk.Sample.Cli/ApiCommand/Gdpr/DataRetrievalHeadless/PublicCancelMyPersonalDataRequest.cs) |
+
 ### Data Deletion (S2S) Wrapper:  [DataDeletionS2S](../../apis/AccelByte.Sdk.Api.Gdpr/Wrapper/DataDeletionS2S.cs)
 | Endpoint | Method | ID | Class | Example |
 |---|---|---|---|---|
@@ -98,6 +112,14 @@
 |---|---|---|---|---|
 
 ### Platform Account Closure History Wrapper:  [PlatformAccountClosureHistory](../../apis/AccelByte.Sdk.Api.Gdpr/Wrapper/PlatformAccountClosureHistory.cs)
+| Endpoint | Method | ID | Class | Example |
+|---|---|---|---|---|
+
+### Data Deletion - Headless Wrapper:  [DataDeletionHeadless](../../apis/AccelByte.Sdk.Api.Gdpr/Wrapper/DataDeletionHeadless.cs)
+| Endpoint | Method | ID | Class | Example |
+|---|---|---|---|---|
+
+### Data Retrieval - Headless Wrapper:  [DataRetrievalHeadless](../../apis/AccelByte.Sdk.Api.Gdpr/Wrapper/DataRetrievalHeadless.cs)
 | Endpoint | Method | ID | Class | Example |
 |---|---|---|---|---|
 

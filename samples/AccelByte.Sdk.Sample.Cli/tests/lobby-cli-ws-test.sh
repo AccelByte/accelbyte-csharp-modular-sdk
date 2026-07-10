@@ -53,7 +53,7 @@ export AB_BASE_URL="http://127.0.0.1:8000"      # Switch to mock websocket serve
 
 #- 2 AcceptFriendsNotif
 # echo "Testing 'AcceptFriendsNotif'"
-printf 'type: acceptFriendsNotif\nfriendId: GR2tAFMz' > $TEMP_FILE_UPLOAD
+printf 'type: acceptFriendsNotif\nfriendId: yg6txyKW' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -64,7 +64,7 @@ eval_tap $? 2 'AcceptFriendsNotif' test.out
 
 #- 3 AcceptFriendsRequest
 # echo "Testing 'AcceptFriendsRequest'"
-printf 'type: acceptFriendsRequest\nid: l9yXbS71\nfriendId: jX5QOnQy' > $TEMP_FILE_UPLOAD
+printf 'type: acceptFriendsRequest\nid: TgSuaZCU\nfriendId: R3DgVJVs' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -75,7 +75,7 @@ eval_tap $? 3 'AcceptFriendsRequest' test.out
 
 #- 4 AcceptFriendsResponse
 # echo "Testing 'AcceptFriendsResponse'"
-printf 'type: acceptFriendsResponse\nid: JYlu2oGE\ncode: 9' > $TEMP_FILE_UPLOAD
+printf 'type: acceptFriendsResponse\nid: JRoUUiQB\ncode: 82' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -86,7 +86,7 @@ eval_tap $? 4 'AcceptFriendsResponse' test.out
 
 #- 5 BlockPlayerNotif
 # echo "Testing 'BlockPlayerNotif'"
-printf 'type: blockPlayerNotif\nblockedUserId: KE3eVl6H\nuserId: OLHzpdXg' > $TEMP_FILE_UPLOAD
+printf 'type: blockPlayerNotif\nblockedUserId: od0rrHJs\nuserId: oiv6pQa1' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -97,7 +97,7 @@ eval_tap $? 5 'BlockPlayerNotif' test.out
 
 #- 6 BlockPlayerRequest
 # echo "Testing 'BlockPlayerRequest'"
-printf 'type: blockPlayerRequest\nid: emCzlWMN\nblockUserId: SyXY08Ws\nnamespace: EOQ0Zqv8' > $TEMP_FILE_UPLOAD
+printf 'type: blockPlayerRequest\nid: UyiqYqR8\nblockUserId: IAIje42W\nnamespace: s22u8EkA' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -108,7 +108,7 @@ eval_tap $? 6 'BlockPlayerRequest' test.out
 
 #- 7 BlockPlayerResponse
 # echo "Testing 'BlockPlayerResponse'"
-printf 'type: blockPlayerResponse\nid: E4iAjS36\nblockUserId: F0cAtjmB\ncode: 33\nnamespace: VA6vgpyo' > $TEMP_FILE_UPLOAD
+printf 'type: blockPlayerResponse\nid: p6wUJ3x2\nblockUserId: 6kEbElHh\ncode: 80\nnamespace: UtqSUgG3' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -119,7 +119,7 @@ eval_tap $? 7 'BlockPlayerResponse' test.out
 
 #- 8 CancelFriendsNotif
 # echo "Testing 'CancelFriendsNotif'"
-printf 'type: cancelFriendsNotif\nuserId: flboMid1' > $TEMP_FILE_UPLOAD
+printf 'type: cancelFriendsNotif\nuserId: qKnjaRYK' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -130,7 +130,7 @@ eval_tap $? 8 'CancelFriendsNotif' test.out
 
 #- 9 CancelFriendsRequest
 # echo "Testing 'CancelFriendsRequest'"
-printf 'type: cancelFriendsRequest\nid: L50cIpc9\nfriendId: RX7emzEE' > $TEMP_FILE_UPLOAD
+printf 'type: cancelFriendsRequest\nid: SzB2TsRi\nfriendId: LDQGZhIb' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -141,7 +141,7 @@ eval_tap $? 9 'CancelFriendsRequest' test.out
 
 #- 10 CancelFriendsResponse
 # echo "Testing 'CancelFriendsResponse'"
-printf 'type: cancelFriendsResponse\nid: WASwBntL\ncode: 45' > $TEMP_FILE_UPLOAD
+printf 'type: cancelFriendsResponse\nid: lyJJ8QzW\ncode: 5' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -152,7 +152,7 @@ eval_tap $? 10 'CancelFriendsResponse' test.out
 
 #- 11 CancelMatchmakingRequest
 # echo "Testing 'CancelMatchmakingRequest'"
-printf 'type: cancelMatchmakingRequest\nid: 4yzbNome\ngameMode: dpYyKVmb\nisTempParty: False' > $TEMP_FILE_UPLOAD
+printf 'type: cancelMatchmakingRequest\nid: OnolZBeE\ngameMode: RuGg9Uz6\nisTempParty: False' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -163,7 +163,7 @@ eval_tap $? 11 'CancelMatchmakingRequest' test.out
 
 #- 12 CancelMatchmakingResponse
 # echo "Testing 'CancelMatchmakingResponse'"
-printf 'type: cancelMatchmakingResponse\nid: wnPRMRyI\ncode: 41' > $TEMP_FILE_UPLOAD
+printf 'type: cancelMatchmakingResponse\nid: BqPJuQ3q\ncode: 14' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -174,7 +174,7 @@ eval_tap $? 12 'CancelMatchmakingResponse' test.out
 
 #- 13 ChannelChatNotif
 # echo "Testing 'ChannelChatNotif'"
-printf 'type: channelChatNotif\nchannelSlug: QlLfjb6S\nfrom: yMZtmwW7\npayload: 8ObjpMYx\nsentAt: 1999-07-28T00:00:00Z' > $TEMP_FILE_UPLOAD
+printf 'type: channelChatNotif\nchannelSlug: RdWvtSBy\nfrom: GZlNzrhI\npayload: MBBoBPyz\nsentAt: 1989-01-05T00:00:00Z' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -185,7 +185,7 @@ eval_tap $? 13 'ChannelChatNotif' test.out
 
 #- 14 ClientResetRequest
 # echo "Testing 'ClientResetRequest'"
-printf 'type: clientResetRequest\nnamespace: ru7ASBAJ\nuserId: JhABwmOL' > $TEMP_FILE_UPLOAD
+printf 'type: clientResetRequest\nnamespace: q3QDBiZ3\nuserId: 2clmUBI6' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -196,7 +196,7 @@ eval_tap $? 14 'ClientResetRequest' test.out
 
 #- 15 ConnectNotif
 # echo "Testing 'ConnectNotif'"
-printf 'type: connectNotif\nlobbySessionID: 2sdHUhRi' > $TEMP_FILE_UPLOAD
+printf 'type: connectNotif\nlobbySessionID: aU5WLXUA' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -207,7 +207,7 @@ eval_tap $? 15 'ConnectNotif' test.out
 
 #- 16 DisconnectNotif
 # echo "Testing 'DisconnectNotif'"
-printf 'type: disconnectNotif\nconnectionId: dmUeiVfk\nnamespace: DBBLc3zy' > $TEMP_FILE_UPLOAD
+printf 'type: disconnectNotif\nconnectionId: 8yhfnMlc\nnamespace: 420aZeEI' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -218,7 +218,7 @@ eval_tap $? 16 'DisconnectNotif' test.out
 
 #- 17 DsNotif
 # echo "Testing 'DsNotif'"
-printf 'type: dsNotif\nalternateIps: [ZBraRcZy,dX8kmNZx,eYfpLXI2]\ncustomAttribute: bxYTNxlT\ndeployment: QfOEbRdW\ngameVersion: erAVZmjO\nimageVersion: VP1ybZ8q\nip: 5OkYxkIh\nisOK: False\nisOverrideGameVersion: False\nlastUpdate: vX1S9CXt\nmatchId: r3psJLZt\nmessage: 7Akqzsus\nnamespace: O3AMpC94\npodName: QIHnqLYO\nport: 87\nports: {"WtsGyEVU":50,"akHF9ml7":7,"vTZTCak9":57}\nprotocol: 2BkIXjHX\nprovider: IJ4teoNE\nregion: tnSkq49T\nsessionId: S4Lo1I2W\nstatus: 9Y8EhEF9' > $TEMP_FILE_UPLOAD
+printf 'type: dsNotif\nalternateIps: [Kx4OMQYf,sN1fhJLQ,NZILD70n]\ncustomAttribute: k9B9gS1A\ndeployment: SCo6jCPS\ngameVersion: Yaa9v4OQ\nimageVersion: EiV3MF5l\nip: 22zHzHQq\nisOK: True\nisOverrideGameVersion: False\nlastUpdate: zsdGY1gZ\nmatchId: OcihUwPi\nmessage: 74rGiHKM\nnamespace: AxANANpx\npodName: vULTeqDt\nport: 58\nports: {"VDcWF71U":38,"9LG2LWBW":55,"nBTmioYN":63}\nprotocol: 5xD9y46V\nprovider: 3vxn1T7L\nregion: LZOx7ufc\nsessionId: JBSQ3Y75\nstatus: 8EQBOsMK' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -229,7 +229,7 @@ eval_tap $? 17 'DsNotif' test.out
 
 #- 18 ErrorNotif
 # echo "Testing 'ErrorNotif'"
-printf 'type: errorNotif\nmessage: rfqwWfT8' > $TEMP_FILE_UPLOAD
+printf 'type: errorNotif\nmessage: aFB4BszQ' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -240,7 +240,7 @@ eval_tap $? 18 'ErrorNotif' test.out
 
 #- 19 ExitAllChannel
 # echo "Testing 'ExitAllChannel'"
-printf 'type: exitAllChannel\nnamespace: E3I1rYGs\nuserId: EmS33xJm' > $TEMP_FILE_UPLOAD
+printf 'type: exitAllChannel\nnamespace: E3M9BwKw\nuserId: HXe6f7eR' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -251,7 +251,7 @@ eval_tap $? 19 'ExitAllChannel' test.out
 
 #- 20 FriendsStatusRequest
 # echo "Testing 'FriendsStatusRequest'"
-printf 'type: friendsStatusRequest\nid: mrKPbsQb' > $TEMP_FILE_UPLOAD
+printf 'type: friendsStatusRequest\nid: 9Hr39wNV' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -262,7 +262,7 @@ eval_tap $? 20 'FriendsStatusRequest' test.out
 
 #- 21 FriendsStatusResponse
 # echo "Testing 'FriendsStatusResponse'"
-printf 'type: friendsStatusResponse\nid: OqVynUEb\nactivity: [98nbZDjo,BfqYDkkF,wUsGIjFD]\navailability: [EEpTO6K4,dLKTDUVH,4fXZvQz9]\ncode: 3\nfriendIds: [7ILQyxv7,jLZs714u,600YvSLk]\nlastSeenAt: [1997-12-29T00:00:00Z,1997-01-28T00:00:00Z,1983-01-12T00:00:00Z]' > $TEMP_FILE_UPLOAD
+printf 'type: friendsStatusResponse\nid: BVR8R1Qq\nactivity: [r4vDOEpi,bH75QQSw,2llABfmR]\navailability: [H3umzzv7,Eb9ntrfZ,8SIOQVBo]\ncode: 3\nfriendIds: [rF95ZXEC,eTbDMUPx,dJ7E2oYG]\nlastSeenAt: [1979-08-16T00:00:00Z,1973-01-09T00:00:00Z,1972-10-20T00:00:00Z]' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -273,7 +273,7 @@ eval_tap $? 21 'FriendsStatusResponse' test.out
 
 #- 22 GetAllSessionAttributeRequest
 # echo "Testing 'GetAllSessionAttributeRequest'"
-printf 'type: getAllSessionAttributeRequest\nid: EDvEuAkO' > $TEMP_FILE_UPLOAD
+printf 'type: getAllSessionAttributeRequest\nid: 4Na4NWMZ' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -284,7 +284,7 @@ eval_tap $? 22 'GetAllSessionAttributeRequest' test.out
 
 #- 23 GetAllSessionAttributeResponse
 # echo "Testing 'GetAllSessionAttributeResponse'"
-printf 'type: getAllSessionAttributeResponse\nid: d1utqJ1r\nattributes: {"NQ21n2Ig":"zsb58zQ0","URXhe2mF":"6c55vAOU","jCf0Z1Ii":"jV3FBrva"}\ncode: 20' > $TEMP_FILE_UPLOAD
+printf 'type: getAllSessionAttributeResponse\nid: eHkptNVL\nattributes: {"fwi1zHYZ":"CG5ahmcP","WW8O6Zmk":"kKGHLtf3","1gmE4HqC":"sdL5QvX0"}\ncode: 55' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -295,7 +295,7 @@ eval_tap $? 23 'GetAllSessionAttributeResponse' test.out
 
 #- 24 GetFriendshipStatusRequest
 # echo "Testing 'GetFriendshipStatusRequest'"
-printf 'type: getFriendshipStatusRequest\nid: bWURc0fi\nfriendId: IjV5WSYq' > $TEMP_FILE_UPLOAD
+printf 'type: getFriendshipStatusRequest\nid: coOVFwIp\nfriendId: vukNye5B' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -306,7 +306,7 @@ eval_tap $? 24 'GetFriendshipStatusRequest' test.out
 
 #- 25 GetFriendshipStatusResponse
 # echo "Testing 'GetFriendshipStatusResponse'"
-printf 'type: getFriendshipStatusResponse\nid: cBzoVdBQ\ncode: 41\nfriendshipStatus: bWWGwXza' > $TEMP_FILE_UPLOAD
+printf 'type: getFriendshipStatusResponse\nid: LW6djzMc\ncode: 79\nfriendshipStatus: Vb1plW70' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -317,7 +317,7 @@ eval_tap $? 25 'GetFriendshipStatusResponse' test.out
 
 #- 26 GetSessionAttributeRequest
 # echo "Testing 'GetSessionAttributeRequest'"
-printf 'type: getSessionAttributeRequest\nid: v0YIeUjY\nkey: 1lvZaDK9' > $TEMP_FILE_UPLOAD
+printf 'type: getSessionAttributeRequest\nid: 8boFDpKd\nkey: xg3suf4m' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -328,7 +328,7 @@ eval_tap $? 26 'GetSessionAttributeRequest' test.out
 
 #- 27 GetSessionAttributeResponse
 # echo "Testing 'GetSessionAttributeResponse'"
-printf 'type: getSessionAttributeResponse\nid: FmGTMTEA\ncode: 19\nvalue: uIwyZ84D' > $TEMP_FILE_UPLOAD
+printf 'type: getSessionAttributeResponse\nid: npFZX1V3\ncode: 35\nvalue: rzicLyIH' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -350,7 +350,7 @@ eval_tap $? 28 'Heartbeat' test.out
 
 #- 29 JoinDefaultChannelRequest
 # echo "Testing 'JoinDefaultChannelRequest'"
-printf 'type: joinDefaultChannelRequest\nid: qdguI4XL' > $TEMP_FILE_UPLOAD
+printf 'type: joinDefaultChannelRequest\nid: hXo6MHGR' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -361,7 +361,7 @@ eval_tap $? 29 'JoinDefaultChannelRequest' test.out
 
 #- 30 JoinDefaultChannelResponse
 # echo "Testing 'JoinDefaultChannelResponse'"
-printf 'type: joinDefaultChannelResponse\nid: eHLxjgYC\nchannelSlug: ijEz68TY\ncode: 14' > $TEMP_FILE_UPLOAD
+printf 'type: joinDefaultChannelResponse\nid: fDkZ4UHy\nchannelSlug: fCJa4wTI\ncode: 64' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -372,7 +372,7 @@ eval_tap $? 30 'JoinDefaultChannelResponse' test.out
 
 #- 31 ListIncomingFriendsRequest
 # echo "Testing 'ListIncomingFriendsRequest'"
-printf 'type: listIncomingFriendsRequest\nid: xRFFg6Jz' > $TEMP_FILE_UPLOAD
+printf 'type: listIncomingFriendsRequest\nid: 4i0EYbhl' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -383,7 +383,7 @@ eval_tap $? 31 'ListIncomingFriendsRequest' test.out
 
 #- 32 ListIncomingFriendsResponse
 # echo "Testing 'ListIncomingFriendsResponse'"
-printf 'type: listIncomingFriendsResponse\nid: p90HbcG0\ncode: 49\nuserIds: [6kucIvy2,7nvkWYoT,WZlUA8Tb]' > $TEMP_FILE_UPLOAD
+printf 'type: listIncomingFriendsResponse\nid: liEPmx5D\ncode: 27\nuserIds: [t8AWzpUd,LN8NJND8,vqVxnVRr]' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -394,7 +394,7 @@ eval_tap $? 32 'ListIncomingFriendsResponse' test.out
 
 #- 33 ListOfFriendsRequest
 # echo "Testing 'ListOfFriendsRequest'"
-printf 'type: listOfFriendsRequest\nid: dz47CkjV\nfriendId: BjJTrFl3' > $TEMP_FILE_UPLOAD
+printf 'type: listOfFriendsRequest\nid: QGJz0QJY\nfriendId: FnyMNs4u' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -405,7 +405,7 @@ eval_tap $? 33 'ListOfFriendsRequest' test.out
 
 #- 34 ListOfFriendsResponse
 # echo "Testing 'ListOfFriendsResponse'"
-printf 'type: listOfFriendsResponse\nid: s7a4WC7t\ncode: 100\nfriendIds: [GMxzdWvQ,xTnqG6E7,j4oSwSjR]' > $TEMP_FILE_UPLOAD
+printf 'type: listOfFriendsResponse\nid: 15rBJj7R\ncode: 79\nfriendIds: [ukefcPgT,05acqHqt,zT89GgCl]' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -416,7 +416,7 @@ eval_tap $? 34 'ListOfFriendsResponse' test.out
 
 #- 35 ListOnlineFriendsRequest
 # echo "Testing 'ListOnlineFriendsRequest'"
-printf 'type: listOnlineFriendsRequest\nid: vtecCS4K' > $TEMP_FILE_UPLOAD
+printf 'type: listOnlineFriendsRequest\nid: NFSqpntK' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -427,7 +427,7 @@ eval_tap $? 35 'ListOnlineFriendsRequest' test.out
 
 #- 36 ListOutgoingFriendsRequest
 # echo "Testing 'ListOutgoingFriendsRequest'"
-printf 'type: listOutgoingFriendsRequest\nid: kzzOt92Q' > $TEMP_FILE_UPLOAD
+printf 'type: listOutgoingFriendsRequest\nid: V8aBCW2N' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -438,7 +438,7 @@ eval_tap $? 36 'ListOutgoingFriendsRequest' test.out
 
 #- 37 ListOutgoingFriendsResponse
 # echo "Testing 'ListOutgoingFriendsResponse'"
-printf 'type: listOutgoingFriendsResponse\nid: boyvvOd7\ncode: 98\nfriendIds: [xvQkbKPy,O5RkZBAN,8lY8mzGz]' > $TEMP_FILE_UPLOAD
+printf 'type: listOutgoingFriendsResponse\nid: iIZsLOQL\ncode: 7\nfriendIds: [cfFeDaPB,4rzgXLOe,EZmhuVRB]' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -449,7 +449,7 @@ eval_tap $? 37 'ListOutgoingFriendsResponse' test.out
 
 #- 38 MatchmakingNotif
 # echo "Testing 'MatchmakingNotif'"
-printf 'type: matchmakingNotif\ncounterPartyMember: [543ekZ3t,YlAkI7hS,4z3kqpDp]\nmatchId: rV617tPS\nmessage: eHHITil9\npartyMember: [V4GbcQ97,zIp6lB6I,J7yGCpNn]\nreadyDuration: 7\nstatus: ntO8T4g5' > $TEMP_FILE_UPLOAD
+printf 'type: matchmakingNotif\ncounterPartyMember: [4mbCVvsi,PMKCCGfy,9zAyJjA4]\nmatchId: hYTWylMV\nmessage: 6GFj5LyX\npartyMember: [oHYuvI42,MHC57m1Y,6vzXj5hD]\nreadyDuration: 49\nstatus: QAvctXnu' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -460,7 +460,7 @@ eval_tap $? 38 'MatchmakingNotif' test.out
 
 #- 39 MessageNotif
 # echo "Testing 'MessageNotif'"
-printf 'type: messageNotif\nid: jHMq6sPX\nfrom: O5t7mG6s\npayload: 1eFqHMhY\nsentAt: 1972-05-30T00:00:00Z\nto: HiVzOdLf\ntopic: 3NZfbDJ0' > $TEMP_FILE_UPLOAD
+printf 'type: messageNotif\nid: EN3L3ZSp\nfrom: 5fM8PU3L\npayload: HZUOY6VP\nsentAt: 1991-02-21T00:00:00Z\nto: PINfa1rM\ntopic: Jji0uxFH' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -471,7 +471,7 @@ eval_tap $? 39 'MessageNotif' test.out
 
 #- 40 MessageSessionNotif
 # echo "Testing 'MessageSessionNotif'"
-printf 'type: messageSessionNotif\nid: WG6xzWU8\nfrom: rqywDKsG\npayload: 9h6yyQcu\nsentAt: 1978-07-01T00:00:00Z\nto: lT5K51gP\ntopic: 9jXflNP3' > $TEMP_FILE_UPLOAD
+printf 'type: messageSessionNotif\nid: OyRMaAiL\nfrom: ZOAxfCu4\npayload: YEb88MVO\nsentAt: 1979-01-17T00:00:00Z\nto: B1Kqfsal\ntopic: neq5M4Yi' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -482,7 +482,7 @@ eval_tap $? 40 'MessageSessionNotif' test.out
 
 #- 41 OfflineNotificationRequest
 # echo "Testing 'OfflineNotificationRequest'"
-printf 'type: offlineNotificationRequest\nid: OSjUGnOg' > $TEMP_FILE_UPLOAD
+printf 'type: offlineNotificationRequest\nid: eCj635Lv' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -493,7 +493,7 @@ eval_tap $? 41 'OfflineNotificationRequest' test.out
 
 #- 42 OfflineNotificationResponse
 # echo "Testing 'OfflineNotificationResponse'"
-printf 'type: offlineNotificationResponse\nid: qCFUA83r\ncode: 70' > $TEMP_FILE_UPLOAD
+printf 'type: offlineNotificationResponse\nid: Zx98vTeY\ncode: 56' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -504,7 +504,7 @@ eval_tap $? 42 'OfflineNotificationResponse' test.out
 
 #- 43 OnlineFriends
 # echo "Testing 'OnlineFriends'"
-printf 'type: onlineFriends\nid: 2s8TFt4A\ncode: 52\nonlineFriendIds: [J93qgjUu,A1ZYCnrE,o9vKsPda]' > $TEMP_FILE_UPLOAD
+printf 'type: onlineFriends\nid: CTTGbtww\ncode: 62\nonlineFriendIds: [LRACzTSj,S4QAIOin,laOaVIlI]' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -515,7 +515,7 @@ eval_tap $? 43 'OnlineFriends' test.out
 
 #- 44 PartyChatNotif
 # echo "Testing 'PartyChatNotif'"
-printf 'type: partyChatNotif\nid: x8tO4O55\nfrom: XMG7gIBo\npayload: DuYa7LPZ\nreceivedAt: 1977-05-10T00:00:00Z\nto: D9klOjlz' > $TEMP_FILE_UPLOAD
+printf 'type: partyChatNotif\nid: c4LGhhnn\nfrom: BFSDM6OM\npayload: n9YvJaUu\nreceivedAt: 1972-02-25T00:00:00Z\nto: xMNoy2ND' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -526,7 +526,7 @@ eval_tap $? 44 'PartyChatNotif' test.out
 
 #- 45 PartyChatRequest
 # echo "Testing 'PartyChatRequest'"
-printf 'type: partyChatRequest\nid: ixKDOhQ8\nfrom: 9CSDxJsF\npayload: VIif4tTO\nreceivedAt: 1973-07-12T00:00:00Z\nto: VAJ72QmH' > $TEMP_FILE_UPLOAD
+printf 'type: partyChatRequest\nid: NGRPuH0P\nfrom: 86mpyOhH\npayload: Y93omix6\nreceivedAt: 1976-04-20T00:00:00Z\nto: gflpStDq' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -537,7 +537,7 @@ eval_tap $? 45 'PartyChatRequest' test.out
 
 #- 46 PartyChatResponse
 # echo "Testing 'PartyChatResponse'"
-printf 'type: partyChatResponse\nid: 2D9P4JNN\ncode: 93' > $TEMP_FILE_UPLOAD
+printf 'type: partyChatResponse\nid: 53QpTDm2\ncode: 16' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -548,7 +548,7 @@ eval_tap $? 46 'PartyChatResponse' test.out
 
 #- 47 PartyCreateRequest
 # echo "Testing 'PartyCreateRequest'"
-printf 'type: partyCreateRequest\nid: Ka1zqgNz' > $TEMP_FILE_UPLOAD
+printf 'type: partyCreateRequest\nid: Pblia301' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -559,7 +559,7 @@ eval_tap $? 47 'PartyCreateRequest' test.out
 
 #- 48 PartyCreateResponse
 # echo "Testing 'PartyCreateResponse'"
-printf 'type: partyCreateResponse\nid: rRDTocWy\ncode: 48\ninvitationToken: BF6HGssm\ninvitees: Nq1fViiy\nleaderId: KJpPMF86\nmembers: krsp61eD\npartyId: Atg2K1Dk' > $TEMP_FILE_UPLOAD
+printf 'type: partyCreateResponse\nid: pyfMi3nN\ncode: 34\ninvitationToken: 3p8tbNtZ\ninvitees: exGpJiNo\nleaderId: FFTSwees\nmembers: 5KrYqiEL\npartyId: medVnNx2' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -570,7 +570,7 @@ eval_tap $? 48 'PartyCreateResponse' test.out
 
 #- 49 PartyDataUpdateNotif
 # echo "Testing 'PartyDataUpdateNotif'"
-printf 'type: partyDataUpdateNotif\ncustomAttributes: {"QvTKz2Oq":{},"Wm9x5Mfe":{},"DdErjZ2t":{}}\ninvitees: [0UtBTQ1t,xWPHNXKi,vKpEXUyj]\nleader: RfztLiYp\nmembers: [AXL1psim,UooeTjji,DHsvbRYd]\nnamespace: rFkTOSTI\npartyId: mggQOPHm\nupdatedAt: 1988-03-03T00:00:00Z' > $TEMP_FILE_UPLOAD
+printf 'type: partyDataUpdateNotif\ncustomAttributes: {"t4ys2MmS":{},"r6dysqL9":{},"9iGSLJoO":{}}\ninvitees: [rUt00Aln,81JhhtFl,5UA3donE]\nleader: x5co3luF\nmembers: [iMH4I6Jk,Jc6obFT4,gxEGdoVB]\nnamespace: RdsXKF40\npartyId: O7r1BSA7\nupdatedAt: 1981-05-07T00:00:00Z' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -581,7 +581,7 @@ eval_tap $? 49 'PartyDataUpdateNotif' test.out
 
 #- 50 PartyGetInvitedNotif
 # echo "Testing 'PartyGetInvitedNotif'"
-printf 'type: partyGetInvitedNotif\nfrom: fIQDsQqQ\ninvitationToken: fcNafaDp\npartyId: xdZIPGDH' > $TEMP_FILE_UPLOAD
+printf 'type: partyGetInvitedNotif\nfrom: 2suLbwMi\ninvitationToken: iXzrmRQp\npartyId: ZeGtXCCu' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -592,7 +592,7 @@ eval_tap $? 50 'PartyGetInvitedNotif' test.out
 
 #- 51 PartyInfoRequest
 # echo "Testing 'PartyInfoRequest'"
-printf 'type: partyInfoRequest\nid: 800Z5b4I' > $TEMP_FILE_UPLOAD
+printf 'type: partyInfoRequest\nid: J9vXnOPU' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -603,7 +603,7 @@ eval_tap $? 51 'PartyInfoRequest' test.out
 
 #- 52 PartyInfoResponse
 # echo "Testing 'PartyInfoResponse'"
-printf 'type: partyInfoResponse\nid: GDTF6jzV\ncode: 52\ncustomAttributes: {"sBhTcQUz":{},"kcjc423S":{},"Kq6zabUc":{}}\ninvitationToken: HHHztWVn\ninvitees: l5NGhVoG\nleaderId: LeNvecPQ\nmembers: fo3Jod4A\npartyId: sk4HiP7x' > $TEMP_FILE_UPLOAD
+printf 'type: partyInfoResponse\nid: WeWCrMt1\ncode: 22\ncustomAttributes: {"Ix502VXK":{},"H3KDbuTd":{},"YyIHBrrx":{}}\ninvitationToken: Wl88Hrej\ninvitees: L9HMMfto\nleaderId: chTMyi42\nmembers: 1ghFTRGl\npartyId: o7qYIeyq' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -614,7 +614,7 @@ eval_tap $? 52 'PartyInfoResponse' test.out
 
 #- 53 PartyInviteNotif
 # echo "Testing 'PartyInviteNotif'"
-printf 'type: partyInviteNotif\ninviteeId: IKvSEUNW\ninviterId: sRH2t2DD' > $TEMP_FILE_UPLOAD
+printf 'type: partyInviteNotif\ninviteeId: EFN3megJ\ninviterId: Tc6oaLvU' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -625,7 +625,7 @@ eval_tap $? 53 'PartyInviteNotif' test.out
 
 #- 54 PartyInviteRequest
 # echo "Testing 'PartyInviteRequest'"
-printf 'type: partyInviteRequest\nid: j163D2li\nfriendId: Cg2KNyCT' > $TEMP_FILE_UPLOAD
+printf 'type: partyInviteRequest\nid: 1Sf2ngjr\nfriendId: Jd3xff26' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -636,7 +636,7 @@ eval_tap $? 54 'PartyInviteRequest' test.out
 
 #- 55 PartyInviteResponse
 # echo "Testing 'PartyInviteResponse'"
-printf 'type: partyInviteResponse\nid: BEVuCNsp\ncode: 18' > $TEMP_FILE_UPLOAD
+printf 'type: partyInviteResponse\nid: AIL2yhxl\ncode: 1' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -647,7 +647,7 @@ eval_tap $? 55 'PartyInviteResponse' test.out
 
 #- 56 PartyJoinNotif
 # echo "Testing 'PartyJoinNotif'"
-printf 'type: partyJoinNotif\nuserId: ynmdhytN' > $TEMP_FILE_UPLOAD
+printf 'type: partyJoinNotif\nuserId: 3lRx5512' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -658,7 +658,7 @@ eval_tap $? 56 'PartyJoinNotif' test.out
 
 #- 57 PartyJoinRequest
 # echo "Testing 'PartyJoinRequest'"
-printf 'type: partyJoinRequest\nid: YeaSqafa\ninvitationToken: saOmITO7\npartyId: OvqbjsAA' > $TEMP_FILE_UPLOAD
+printf 'type: partyJoinRequest\nid: zjolvC7n\ninvitationToken: oYgOlCXW\npartyId: RXwyii3T' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -669,7 +669,7 @@ eval_tap $? 57 'PartyJoinRequest' test.out
 
 #- 58 PartyJoinResponse
 # echo "Testing 'PartyJoinResponse'"
-printf 'type: partyJoinResponse\nid: DSKgErOD\ncode: 34\ninvitationToken: yhWDeM4s\ninvitees: fc1Yxezg\nleaderId: F4e25Qgh\nmembers: G2MImg3u\npartyId: htup0qLP' > $TEMP_FILE_UPLOAD
+printf 'type: partyJoinResponse\nid: K8xWr4ay\ncode: 87\ninvitationToken: 4GbBQcN4\ninvitees: vXCTKg28\nleaderId: ANA8vRV3\nmembers: vgG1ZhiP\npartyId: cvutkPe0' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -680,7 +680,7 @@ eval_tap $? 58 'PartyJoinResponse' test.out
 
 #- 59 PartyKickNotif
 # echo "Testing 'PartyKickNotif'"
-printf 'type: partyKickNotif\nleaderId: 1w6ZIQuV\npartyId: TMyh0HEY\nuserId: 7UxtC85m' > $TEMP_FILE_UPLOAD
+printf 'type: partyKickNotif\nleaderId: WQT6YfEb\npartyId: G6nd3AuI\nuserId: X3pgagVM' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -691,7 +691,7 @@ eval_tap $? 59 'PartyKickNotif' test.out
 
 #- 60 PartyKickRequest
 # echo "Testing 'PartyKickRequest'"
-printf 'type: partyKickRequest\nid: wlLvhqXy\nmemberId: xEc2DpbM' > $TEMP_FILE_UPLOAD
+printf 'type: partyKickRequest\nid: ts8ZhgCq\nmemberId: zMDs9xz9' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -702,7 +702,7 @@ eval_tap $? 60 'PartyKickRequest' test.out
 
 #- 61 PartyKickResponse
 # echo "Testing 'PartyKickResponse'"
-printf 'type: partyKickResponse\nid: NKV2jbP7\ncode: 5' > $TEMP_FILE_UPLOAD
+printf 'type: partyKickResponse\nid: QTHccOW9\ncode: 44' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -713,7 +713,7 @@ eval_tap $? 61 'PartyKickResponse' test.out
 
 #- 62 PartyLeaveNotif
 # echo "Testing 'PartyLeaveNotif'"
-printf 'type: partyLeaveNotif\nleaderId: KEU5QMV7\nuserId: HQiz8e3H' > $TEMP_FILE_UPLOAD
+printf 'type: partyLeaveNotif\nleaderId: 4wE4p4AJ\nuserId: hqDb4BCy' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -724,7 +724,7 @@ eval_tap $? 62 'PartyLeaveNotif' test.out
 
 #- 63 PartyLeaveRequest
 # echo "Testing 'PartyLeaveRequest'"
-printf 'type: partyLeaveRequest\nid: oWG6eU8b\nignoreUserRegistry: True' > $TEMP_FILE_UPLOAD
+printf 'type: partyLeaveRequest\nid: QJxzEmVP\nignoreUserRegistry: False' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -735,7 +735,7 @@ eval_tap $? 63 'PartyLeaveRequest' test.out
 
 #- 64 PartyLeaveResponse
 # echo "Testing 'PartyLeaveResponse'"
-printf 'type: partyLeaveResponse\nid: qz6LR6gS\ncode: 32' > $TEMP_FILE_UPLOAD
+printf 'type: partyLeaveResponse\nid: VC3xmA8D\ncode: 95' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -746,7 +746,7 @@ eval_tap $? 64 'PartyLeaveResponse' test.out
 
 #- 65 PartyPromoteLeaderRequest
 # echo "Testing 'PartyPromoteLeaderRequest'"
-printf 'type: partyPromoteLeaderRequest\nid: 6RsX2hxt\nnewLeaderUserId: EzZlTd4J' > $TEMP_FILE_UPLOAD
+printf 'type: partyPromoteLeaderRequest\nid: EOcy98fj\nnewLeaderUserId: fV0MvS3E' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -757,7 +757,7 @@ eval_tap $? 65 'PartyPromoteLeaderRequest' test.out
 
 #- 66 PartyPromoteLeaderResponse
 # echo "Testing 'PartyPromoteLeaderResponse'"
-printf 'type: partyPromoteLeaderResponse\nid: j8muBNTR\ncode: 72\ninvitationToken: 3y6fB2n7\ninvitees: Nu8qA4Lg\nleaderId: mM6bsksB\nmembers: x9ntCS64\npartyId: 9zgpSQ8k' > $TEMP_FILE_UPLOAD
+printf 'type: partyPromoteLeaderResponse\nid: HDG0FijQ\ncode: 60\ninvitationToken: j2LJzD91\ninvitees: StZVPRyb\nleaderId: iz53mNjF\nmembers: PNaSHAlY\npartyId: g6OGM3Or' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -768,7 +768,7 @@ eval_tap $? 66 'PartyPromoteLeaderResponse' test.out
 
 #- 67 PartyRejectNotif
 # echo "Testing 'PartyRejectNotif'"
-printf 'type: partyRejectNotif\nleaderId: YoVWMIvw\npartyId: 0uSu74IJ\nuserId: l7agWg6K' > $TEMP_FILE_UPLOAD
+printf 'type: partyRejectNotif\nleaderId: qVxOEEC6\npartyId: JcrECsnl\nuserId: JcBVvZn0' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -779,7 +779,7 @@ eval_tap $? 67 'PartyRejectNotif' test.out
 
 #- 68 PartyRejectRequest
 # echo "Testing 'PartyRejectRequest'"
-printf 'type: partyRejectRequest\nid: N9LG4UwB\ninvitationToken: hxkk8gUK\npartyId: iJSu786G' > $TEMP_FILE_UPLOAD
+printf 'type: partyRejectRequest\nid: ZJhM8YLD\ninvitationToken: jxpUvNtG\npartyId: m7pMJk9i' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -790,7 +790,7 @@ eval_tap $? 68 'PartyRejectRequest' test.out
 
 #- 69 PartyRejectResponse
 # echo "Testing 'PartyRejectResponse'"
-printf 'type: partyRejectResponse\nid: uFKQAe1f\ncode: 38\npartyId: crZV8Oq2' > $TEMP_FILE_UPLOAD
+printf 'type: partyRejectResponse\nid: MTadv6p1\ncode: 66\npartyId: FRb6t8v8' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -801,7 +801,7 @@ eval_tap $? 69 'PartyRejectResponse' test.out
 
 #- 70 PersonalChatHistoryRequest
 # echo "Testing 'PersonalChatHistoryRequest'"
-printf 'type: personalChatHistoryRequest\nid: YmCDWsnC\nfriendId: l1bwRAQf' > $TEMP_FILE_UPLOAD
+printf 'type: personalChatHistoryRequest\nid: n1GAU0zt\nfriendId: 18ul95eT' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -812,7 +812,7 @@ eval_tap $? 70 'PersonalChatHistoryRequest' test.out
 
 #- 71 PersonalChatHistoryResponse
 # echo "Testing 'PersonalChatHistoryResponse'"
-printf 'type: personalChatHistoryResponse\nid: 3ghIrG1B\nchat: bZHVPT4U\ncode: 29\nfriendId: rgVzWH1B' > $TEMP_FILE_UPLOAD
+printf 'type: personalChatHistoryResponse\nid: 2ILWsvDn\nchat: l7IuKYwA\ncode: 100\nfriendId: wR746b0Y' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -823,7 +823,7 @@ eval_tap $? 71 'PersonalChatHistoryResponse' test.out
 
 #- 72 PersonalChatNotif
 # echo "Testing 'PersonalChatNotif'"
-printf 'type: personalChatNotif\nid: dMy4nZ2s\nfrom: N4yPYgg6\npayload: TQqZciOM\nreceivedAt: 1992-03-07T00:00:00Z\nto: bsVmbs9d' > $TEMP_FILE_UPLOAD
+printf 'type: personalChatNotif\nid: XAy8aup6\nfrom: N1k0efKM\npayload: TIo45wYD\nreceivedAt: 1975-01-18T00:00:00Z\nto: jX7QDpNH' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -834,7 +834,7 @@ eval_tap $? 72 'PersonalChatNotif' test.out
 
 #- 73 PersonalChatRequest
 # echo "Testing 'PersonalChatRequest'"
-printf 'type: personalChatRequest\nid: KvOvXk6z\nfrom: VBmGtkBF\npayload: CLOb9Lfc\nreceivedAt: 1991-12-06T00:00:00Z\nto: I2koDm58' > $TEMP_FILE_UPLOAD
+printf 'type: personalChatRequest\nid: r66N2Gxn\nfrom: wndO4k5Q\npayload: qy93ncp9\nreceivedAt: 1983-01-22T00:00:00Z\nto: PFXGWd8x' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -845,7 +845,7 @@ eval_tap $? 73 'PersonalChatRequest' test.out
 
 #- 74 PersonalChatResponse
 # echo "Testing 'PersonalChatResponse'"
-printf 'type: personalChatResponse\nid: zYEIMABD\ncode: 30' > $TEMP_FILE_UPLOAD
+printf 'type: personalChatResponse\nid: DXjHMkUv\ncode: 97' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -856,7 +856,7 @@ eval_tap $? 74 'PersonalChatResponse' test.out
 
 #- 75 RefreshTokenRequest
 # echo "Testing 'RefreshTokenRequest'"
-printf 'type: refreshTokenRequest\nid: b1TEoCR5\ntoken: adPnYvYh' > $TEMP_FILE_UPLOAD
+printf 'type: refreshTokenRequest\nid: OCEC7i3t\ntoken: nqwIwZJn' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -867,7 +867,7 @@ eval_tap $? 75 'RefreshTokenRequest' test.out
 
 #- 76 RefreshTokenResponse
 # echo "Testing 'RefreshTokenResponse'"
-printf 'type: refreshTokenResponse\nid: En91MhYl\ncode: 75' > $TEMP_FILE_UPLOAD
+printf 'type: refreshTokenResponse\nid: aJJKxLZd\ncode: 59' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -878,7 +878,7 @@ eval_tap $? 76 'RefreshTokenResponse' test.out
 
 #- 77 RejectFriendsNotif
 # echo "Testing 'RejectFriendsNotif'"
-printf 'type: rejectFriendsNotif\nuserId: OvuthJGz' > $TEMP_FILE_UPLOAD
+printf 'type: rejectFriendsNotif\nuserId: UKAXpWGh' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -889,7 +889,7 @@ eval_tap $? 77 'RejectFriendsNotif' test.out
 
 #- 78 RejectFriendsRequest
 # echo "Testing 'RejectFriendsRequest'"
-printf 'type: rejectFriendsRequest\nid: MsaYRVDO\nfriendId: G2mIKgbE' > $TEMP_FILE_UPLOAD
+printf 'type: rejectFriendsRequest\nid: 1QIGoUbc\nfriendId: H0CDb8vh' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -900,7 +900,7 @@ eval_tap $? 78 'RejectFriendsRequest' test.out
 
 #- 79 RejectFriendsResponse
 # echo "Testing 'RejectFriendsResponse'"
-printf 'type: rejectFriendsResponse\nid: DByXRqlH\ncode: 72' > $TEMP_FILE_UPLOAD
+printf 'type: rejectFriendsResponse\nid: AJ2zSs6y\ncode: 69' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -911,7 +911,7 @@ eval_tap $? 79 'RejectFriendsResponse' test.out
 
 #- 80 RematchmakingNotif
 # echo "Testing 'RematchmakingNotif'"
-printf 'type: rematchmakingNotif\nbanDuration: 53' > $TEMP_FILE_UPLOAD
+printf 'type: rematchmakingNotif\nbanDuration: 96' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -922,7 +922,7 @@ eval_tap $? 80 'RematchmakingNotif' test.out
 
 #- 81 RequestFriendsNotif
 # echo "Testing 'RequestFriendsNotif'"
-printf 'type: requestFriendsNotif\nfriendId: ppMB1E1B' > $TEMP_FILE_UPLOAD
+printf 'type: requestFriendsNotif\nfriendId: AyfDYCFk' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -933,7 +933,7 @@ eval_tap $? 81 'RequestFriendsNotif' test.out
 
 #- 82 RequestFriendsRequest
 # echo "Testing 'RequestFriendsRequest'"
-printf 'type: requestFriendsRequest\nid: ydOoXdmF\nfriendId: 4KG4USj6' > $TEMP_FILE_UPLOAD
+printf 'type: requestFriendsRequest\nid: 3kFsSlFy\nfriendId: ODqAMs5P' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -944,7 +944,7 @@ eval_tap $? 82 'RequestFriendsRequest' test.out
 
 #- 83 RequestFriendsResponse
 # echo "Testing 'RequestFriendsResponse'"
-printf 'type: requestFriendsResponse\nid: oaSjt6c0\ncode: 46' > $TEMP_FILE_UPLOAD
+printf 'type: requestFriendsResponse\nid: PduDwfpk\ncode: 50' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -955,7 +955,7 @@ eval_tap $? 83 'RequestFriendsResponse' test.out
 
 #- 84 SendChannelChatRequest
 # echo "Testing 'SendChannelChatRequest'"
-printf 'type: sendChannelChatRequest\nid: mMLwMWKQ\nchannelSlug: L5SwjPlg\npayload: Nfz0PqTm' > $TEMP_FILE_UPLOAD
+printf 'type: sendChannelChatRequest\nid: hcEUEbeZ\nchannelSlug: PPUjTdoZ\npayload: OeKDlGG1' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -966,7 +966,7 @@ eval_tap $? 84 'SendChannelChatRequest' test.out
 
 #- 85 SendChannelChatResponse
 # echo "Testing 'SendChannelChatResponse'"
-printf 'type: sendChannelChatResponse\nid: MwjZDE9N\ncode: 2' > $TEMP_FILE_UPLOAD
+printf 'type: sendChannelChatResponse\nid: TjllF7vV\ncode: 99' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -977,7 +977,7 @@ eval_tap $? 85 'SendChannelChatResponse' test.out
 
 #- 86 SetReadyConsentNotif
 # echo "Testing 'SetReadyConsentNotif'"
-printf 'type: setReadyConsentNotif\nmatchId: lsgJCLog\nuserId: 6VY3el8h' > $TEMP_FILE_UPLOAD
+printf 'type: setReadyConsentNotif\nmatchId: eM13Pfne\nuserId: XLCMPoMi' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -988,7 +988,7 @@ eval_tap $? 86 'SetReadyConsentNotif' test.out
 
 #- 87 SetReadyConsentRequest
 # echo "Testing 'SetReadyConsentRequest'"
-printf 'type: setReadyConsentRequest\nid: GWmUaChd\nmatchId: HQqDk6X4' > $TEMP_FILE_UPLOAD
+printf 'type: setReadyConsentRequest\nid: sosJiHOg\nmatchId: hJOJmC72' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -999,7 +999,7 @@ eval_tap $? 87 'SetReadyConsentRequest' test.out
 
 #- 88 SetReadyConsentResponse
 # echo "Testing 'SetReadyConsentResponse'"
-printf 'type: setReadyConsentResponse\nid: IBUdIwjk\ncode: 55' > $TEMP_FILE_UPLOAD
+printf 'type: setReadyConsentResponse\nid: gxdHiCv0\ncode: 8' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -1010,7 +1010,7 @@ eval_tap $? 88 'SetReadyConsentResponse' test.out
 
 #- 89 SetSessionAttributeRequest
 # echo "Testing 'SetSessionAttributeRequest'"
-printf 'type: setSessionAttributeRequest\nid: g12WmkGE\nkey: Yy0QKV7t\nnamespace: JtxJlT3R\nvalue: mRhHTAQF' > $TEMP_FILE_UPLOAD
+printf 'type: setSessionAttributeRequest\nid: dmW1qi4u\nkey: cvVYqesH\nnamespace: Ob76ZW73\nvalue: jjGDsr2z' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -1021,7 +1021,7 @@ eval_tap $? 89 'SetSessionAttributeRequest' test.out
 
 #- 90 SetSessionAttributeResponse
 # echo "Testing 'SetSessionAttributeResponse'"
-printf 'type: setSessionAttributeResponse\nid: OWagtQQc\ncode: 69' > $TEMP_FILE_UPLOAD
+printf 'type: setSessionAttributeResponse\nid: HsyTQkmx\ncode: 62' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -1032,7 +1032,7 @@ eval_tap $? 90 'SetSessionAttributeResponse' test.out
 
 #- 91 SetUserStatusRequest
 # echo "Testing 'SetUserStatusRequest'"
-printf 'type: setUserStatusRequest\nid: man7MZoT\nactivity: WK7mxN26\navailability: 51' > $TEMP_FILE_UPLOAD
+printf 'type: setUserStatusRequest\nid: GUQNrVEf\nactivity: DR6wwAov\navailability: 63' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -1043,7 +1043,7 @@ eval_tap $? 91 'SetUserStatusRequest' test.out
 
 #- 92 SetUserStatusResponse
 # echo "Testing 'SetUserStatusResponse'"
-printf 'type: setUserStatusResponse\nid: HYhdVlBP\ncode: 16' > $TEMP_FILE_UPLOAD
+printf 'type: setUserStatusResponse\nid: FT7VhJZc\ncode: 31' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -1054,7 +1054,7 @@ eval_tap $? 92 'SetUserStatusResponse' test.out
 
 #- 93 ShutdownNotif
 # echo "Testing 'ShutdownNotif'"
-printf 'type: shutdownNotif\nmessage: 5L6zuUou' > $TEMP_FILE_UPLOAD
+printf 'type: shutdownNotif\nmessage: yxCgzEXl' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -1065,7 +1065,7 @@ eval_tap $? 93 'ShutdownNotif' test.out
 
 #- 94 SignalingP2PNotif
 # echo "Testing 'SignalingP2PNotif'"
-printf 'type: signalingP2PNotif\ndestinationId: bYVR2ONF\nmessage: INtO08a0' > $TEMP_FILE_UPLOAD
+printf 'type: signalingP2PNotif\ndestinationId: GaxFrhHO\nmessage: X5QZpelg' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -1076,7 +1076,7 @@ eval_tap $? 94 'SignalingP2PNotif' test.out
 
 #- 95 StartMatchmakingRequest
 # echo "Testing 'StartMatchmakingRequest'"
-printf 'type: startMatchmakingRequest\nid: Hg2ShboA\nextraAttributes: N4uI9nmo\ngameMode: XBRGQDrD\npartyAttributes: {"CuSGQsjl":{},"DrbO76LW":{},"vdn8vdfJ":{}}\npriority: 57\ntempParty: 0AVxBTgz' > $TEMP_FILE_UPLOAD
+printf 'type: startMatchmakingRequest\nid: GvowYtgf\nextraAttributes: 1BcRe9h5\ngameMode: QQo5nsF3\npartyAttributes: {"k4X4M02g":{},"HWQ44KiY":{},"UsVQcAwj":{}}\npriority: 3\ntempParty: AFCAxgEF' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -1087,7 +1087,7 @@ eval_tap $? 95 'StartMatchmakingRequest' test.out
 
 #- 96 StartMatchmakingResponse
 # echo "Testing 'StartMatchmakingResponse'"
-printf 'type: startMatchmakingResponse\nid: U1Tx30gZ\ncode: 32' > $TEMP_FILE_UPLOAD
+printf 'type: startMatchmakingResponse\nid: FCxpflTt\ncode: 83' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -1098,7 +1098,7 @@ eval_tap $? 96 'StartMatchmakingResponse' test.out
 
 #- 97 UnblockPlayerNotif
 # echo "Testing 'UnblockPlayerNotif'"
-printf 'type: unblockPlayerNotif\nunblockedUserId: pPK3D6BC\nuserId: q1lbBSfs' > $TEMP_FILE_UPLOAD
+printf 'type: unblockPlayerNotif\nunblockedUserId: ZbPMndE2\nuserId: O4rsGoB0' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -1109,7 +1109,7 @@ eval_tap $? 97 'UnblockPlayerNotif' test.out
 
 #- 98 UnblockPlayerRequest
 # echo "Testing 'UnblockPlayerRequest'"
-printf 'type: unblockPlayerRequest\nid: w16J2Dv8\nnamespace: 3vNnc4vT\nunblockedUserId: ts6OdNzG' > $TEMP_FILE_UPLOAD
+printf 'type: unblockPlayerRequest\nid: ou4vGhzS\nnamespace: ewGBVzZ7\nunblockedUserId: C1VV4TN5' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -1120,7 +1120,7 @@ eval_tap $? 98 'UnblockPlayerRequest' test.out
 
 #- 99 UnblockPlayerResponse
 # echo "Testing 'UnblockPlayerResponse'"
-printf 'type: unblockPlayerResponse\nid: SuWxFNPd\ncode: 74\nnamespace: nwJWI4RA\nunblockedUserId: zvijsElc' > $TEMP_FILE_UPLOAD
+printf 'type: unblockPlayerResponse\nid: fWTUwkfl\ncode: 84\nnamespace: 2gyc9dDX\nunblockedUserId: brDxG56W' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -1131,7 +1131,7 @@ eval_tap $? 99 'UnblockPlayerResponse' test.out
 
 #- 100 UnfriendNotif
 # echo "Testing 'UnfriendNotif'"
-printf 'type: unfriendNotif\nfriendId: nQEzLGHl' > $TEMP_FILE_UPLOAD
+printf 'type: unfriendNotif\nfriendId: fLs8FZ41' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -1142,7 +1142,7 @@ eval_tap $? 100 'UnfriendNotif' test.out
 
 #- 101 UnfriendRequest
 # echo "Testing 'UnfriendRequest'"
-printf 'type: unfriendRequest\nid: VhpEWlmP\nfriendId: 1XOhK24V' > $TEMP_FILE_UPLOAD
+printf 'type: unfriendRequest\nid: nNFDVQua\nfriendId: N2c9inbT' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -1153,7 +1153,7 @@ eval_tap $? 101 'UnfriendRequest' test.out
 
 #- 102 UnfriendResponse
 # echo "Testing 'UnfriendResponse'"
-printf 'type: unfriendResponse\nid: v3XwemYa\ncode: 72' > $TEMP_FILE_UPLOAD
+printf 'type: unfriendResponse\nid: 94RwmRJO\ncode: 24' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -1175,7 +1175,7 @@ eval_tap $? 103 'UserBannedNotification' test.out
 
 #- 104 UserMetricRequest
 # echo "Testing 'UserMetricRequest'"
-printf 'type: userMetricRequest\nid: Evre09T3' > $TEMP_FILE_UPLOAD
+printf 'type: userMetricRequest\nid: 8qHJddT6' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -1186,7 +1186,7 @@ eval_tap $? 104 'UserMetricRequest' test.out
 
 #- 105 UserMetricResponse
 # echo "Testing 'UserMetricResponse'"
-printf 'type: userMetricResponse\nid: S3Vp9Ooo\ncode: 28\nplayerCount: 1' > $TEMP_FILE_UPLOAD
+printf 'type: userMetricResponse\nid: IRUZZT1d\ncode: 35\nplayerCount: 50' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \
@@ -1197,7 +1197,7 @@ eval_tap $? 105 'UserMetricResponse' test.out
 
 #- 106 UserStatusNotif
 # echo "Testing 'UserStatusNotif'"
-printf 'type: userStatusNotif\nactivity: WDKGvBoW\navailability: 1\nlastSeenAt: 1980-04-06T00:00:00Z\nuserId: 1fS78lee' > $TEMP_FILE_UPLOAD
+printf 'type: userStatusNotif\nactivity: hOnRibhW\navailability: 40\nlastSeenAt: 1975-01-16T00:00:00Z\nuserId: wcU6G9HR' > $TEMP_FILE_UPLOAD
 $CLI_EXE \
     --ws \
     --sn $SERVICE_NAME \

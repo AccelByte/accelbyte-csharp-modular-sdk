@@ -204,6 +204,76 @@ namespace AccelByte.Sdk.Api.Challenge.Wrapper
                 response.ThrowHttpExceptionIfError();
             }
         }
+
+        public class AdminMoveGoalToSlotBuilderCompat : AdminMoveGoalToSlot.AdminMoveGoalToSlotAbstractBuilder<AdminMoveGoalToSlotBuilderCompat>
+        {
+            internal AdminMoveGoalToSlotBuilderCompat() : base() { }
+
+            internal AdminMoveGoalToSlotBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public void Execute(
+                ModelMoveGoalToSlotRequest body,
+                string challengeCode,
+                string code,
+                string namespace_
+            )
+            {
+                var response = InternalExecute(
+                    body,
+                    challengeCode,
+                    code,
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+            }
+            public async Task ExecuteAsync(
+                ModelMoveGoalToSlotRequest body,
+                string challengeCode,
+                string code,
+                string namespace_
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    body,
+                    challengeCode,
+                    code,
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+            }
+        }
+
+        public class AdminGetChallengeSlotsBuilderCompat : AdminGetChallengeSlots.AdminGetChallengeSlotsAbstractBuilder<AdminGetChallengeSlotsBuilderCompat>
+        {
+            internal AdminGetChallengeSlotsBuilderCompat() : base() { }
+
+            internal AdminGetChallengeSlotsBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public AccelByte.Sdk.Api.Challenge.Model.ModelGetSlotsResponse? Execute(
+                string challengeCode,
+                string namespace_
+            )
+            {
+                var response = InternalExecute(
+                    challengeCode,
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<AccelByte.Sdk.Api.Challenge.Model.ModelGetSlotsResponse?> ExecuteAsync(
+                string challengeCode,
+                string namespace_
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    challengeCode,
+                    namespace_
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
         #endregion
 
         #region Operation Builders
@@ -244,6 +314,22 @@ namespace AccelByte.Sdk.Api.Challenge.Wrapper
             get
             {
                 var opBuilder = new AdminDeleteGoalBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public AdminMoveGoalToSlotBuilderCompat AdminMoveGoalToSlotOp
+        {
+            get
+            {
+                var opBuilder = new AdminMoveGoalToSlotBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public AdminGetChallengeSlotsBuilderCompat AdminGetChallengeSlotsOp
+        {
+            get
+            {
+                var opBuilder = new AdminGetChallengeSlotsBuilderCompat(_sdk);
                 return opBuilder;
             }
         }

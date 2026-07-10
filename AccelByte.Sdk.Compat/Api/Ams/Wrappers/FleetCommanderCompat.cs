@@ -49,11 +49,11 @@ namespace AccelByte.Sdk.Api.Ams.Wrapper
             }
         }
 
-        public class Func1BuilderCompat : Func1.Func1AbstractBuilder<Func1BuilderCompat>
+        public class VersionInfoBuilderCompat : VersionInfo.VersionInfoAbstractBuilder<VersionInfoBuilderCompat>
         {
-            internal Func1BuilderCompat() : base() { }
+            internal VersionInfoBuilderCompat() : base() { }
 
-            internal Func1BuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+            internal VersionInfoBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
             public void Execute(
             )
@@ -103,11 +103,11 @@ namespace AccelByte.Sdk.Api.Ams.Wrapper
                 return opBuilder;
             }
         }
-        public Func1BuilderCompat Func1Op
+        public VersionInfoBuilderCompat VersionInfoOp
         {
             get
             {
-                var opBuilder = new Func1BuilderCompat(_sdk);
+                var opBuilder = new VersionInfoBuilderCompat(_sdk);
                 return opBuilder;
             }
         }

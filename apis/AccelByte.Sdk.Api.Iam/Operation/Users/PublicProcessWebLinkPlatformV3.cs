@@ -23,8 +23,8 @@ namespace AccelByte.Sdk.Api.Iam.Operation
     /// <summary>
     /// PublicProcessWebLinkPlatformV3
     ///
-    /// Processes third party account link and returns the link status directly instead of redirecting to the original page.
-    /// The param **state** comes from the response of `/users/me/platforms/{platformId}/web/link`
+    /// Completes the third party account link and returns the link status directly instead of redirecting to the **redirectUri** defined when calling the `GET /users/me/platforms/{platformId}/web/link` endpoint.
+    /// 
     /// Supported platforms:
     /// - ps4web
     /// - xblweb
@@ -38,6 +38,10 @@ namespace AccelByte.Sdk.Api.Iam.Operation
     /// - discord
     /// - amazon
     /// - oculusweb
+    /// 
+    /// ## New API version
+    /// 
+    /// This API remains fully functional, but `POST /users/me/platforms/{platformId}/web/reauth/process` is recommended for new integrations.
     /// </summary>
     public class PublicProcessWebLinkPlatformV3 : AccelByte.Sdk.Core.Operation
     {
@@ -267,18 +271,22 @@ namespace AccelByte.Sdk.Api.Iam.Operation
         #endregion
 
         #region Response Part        
-        public class Response : ApiResponse<Model.ModelLinkRequest>
+        public class Response : ApiResponse<Model.ModelReAuthRequest>
         {
 
             public RestErrorResponse? Error400 { get; set; } = null;
+
+            public RestErrorResponse? Error500 { get; set; } = null;
 
 
             protected override string GetFullOperationId() => "Iam::Users::PublicProcessWebLinkPlatformV3";
         }
 
-        public class Response<T1> : ApiResponse<Model.ModelLinkRequest<T1>>
+        public class Response<T1> : ApiResponse<Model.ModelReAuthRequest<T1>>
         {
             public RestErrorResponse? Error400 { get; set; } = null;
+
+            public RestErrorResponse? Error500 { get; set; } = null;
 
 
             protected override string GetFullOperationId() => "Iam::Users::PublicProcessWebLinkPlatformV3";
@@ -329,7 +337,7 @@ namespace AccelByte.Sdk.Api.Iam.Operation
             else if ((code == (HttpStatusCode)201) || (code == (HttpStatusCode)202) || (code == (HttpStatusCode)200))
             {
                 response.Payload = payload.ReadToString();
-                response.Data = JsonSerializer.Deserialize<Model.ModelLinkRequest>(response.Payload, ResponseJsonOptions);
+                response.Data = JsonSerializer.Deserialize<Model.ModelReAuthRequest>(response.Payload, ResponseJsonOptions);
                 response.IsSuccess = true;
             }
             else if (code == (HttpStatusCode)400)
@@ -337,6 +345,12 @@ namespace AccelByte.Sdk.Api.Iam.Operation
                 response.Payload = payload.ReadToString();
                 response.Error400 = JsonSerializer.Deserialize<RestErrorResponse>(response.Payload, ResponseJsonOptions);
                 response.Error = response.Error400!.TranslateToApiError();
+            }
+            else if (code == (HttpStatusCode)500)
+            {
+                response.Payload = payload.ReadToString();
+                response.Error500 = JsonSerializer.Deserialize<RestErrorResponse>(response.Payload, ResponseJsonOptions);
+                response.Error = response.Error500!.TranslateToApiError();
             }
 
             return response;
@@ -357,7 +371,7 @@ namespace AccelByte.Sdk.Api.Iam.Operation
             else if ((code == (HttpStatusCode)201) || (code == (HttpStatusCode)202) || (code == (HttpStatusCode)200))
             {
                 response.Payload = payload.ReadToString();
-                response.Data = JsonSerializer.Deserialize<Model.ModelLinkRequest<T1>>(response.Payload, ResponseJsonOptions);
+                response.Data = JsonSerializer.Deserialize<Model.ModelReAuthRequest<T1>>(response.Payload, ResponseJsonOptions);
                 response.IsSuccess = true;
             }
             else if (code == (HttpStatusCode)400)
@@ -365,6 +379,12 @@ namespace AccelByte.Sdk.Api.Iam.Operation
                 response.Payload = payload.ReadToString();
                 response.Error400 = JsonSerializer.Deserialize<RestErrorResponse>(response.Payload, ResponseJsonOptions);
                 response.Error = response.Error400!.TranslateToApiError();
+            }
+            else if (code == (HttpStatusCode)500)
+            {
+                response.Payload = payload.ReadToString();
+                response.Error500 = JsonSerializer.Deserialize<RestErrorResponse>(response.Payload, ResponseJsonOptions);
+                response.Error = response.Error500!.TranslateToApiError();
             }
 
             return response;

@@ -97,6 +97,7 @@ namespace AccelByte.Sdk.Api.Iam
         public static readonly ApiError Error10237 = new ApiError("10237", "display name not allowed to update");
         public static readonly ApiError Error10238 = new ApiError("10238", "country not allowed to update");
         public static readonly ApiError Error10240 = new ApiError("10240", "namespace is not game namespace");
+        public static readonly ApiError Error10249 = new ApiError("10249", "platform re-authentication failed");
         public static readonly ApiError Error10364 = new ApiError("10364", "client exists");
         public static readonly ApiError Error10365 = new ApiError("10365", "client not found");
         public static readonly ApiError Error10456 = new ApiError("10456", "role not found");

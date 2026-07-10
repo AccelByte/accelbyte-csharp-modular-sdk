@@ -35,6 +35,8 @@ namespace AccelByte.Sdk.Api.Leaderboard.Operation
         public interface IGetAllTimeLeaderboardRankingAdminV3Builder
         {
 
+            bool? IncludeHiddenUsers { get; }
+
             long? Limit { get; }
 
             long? Offset { get; }
@@ -49,6 +51,8 @@ namespace AccelByte.Sdk.Api.Leaderboard.Operation
             : OperationBuilder<TImpl>, IGetAllTimeLeaderboardRankingAdminV3Builder
             where TImpl : GetAllTimeLeaderboardRankingAdminV3AbstractBuilder<TImpl>
         {
+
+            public bool? IncludeHiddenUsers { get; set; }
 
             public long? Limit { get; set; }
 
@@ -65,6 +69,12 @@ namespace AccelByte.Sdk.Api.Leaderboard.Operation
                 _Sdk = sdk;
             }
 
+
+            public TImpl SetIncludeHiddenUsers(bool _includeHiddenUsers)
+            {
+                IncludeHiddenUsers = _includeHiddenUsers;
+                return (TImpl)this;
+            }
 
             public TImpl SetLimit(long _limit)
             {
@@ -173,6 +183,7 @@ namespace AccelByte.Sdk.Api.Leaderboard.Operation
             PathParams["leaderboardCode"] = leaderboardCode;
             PathParams["namespace"] = namespace_;
 
+            if (builder.IncludeHiddenUsers != null) QueryParams["includeHiddenUsers"] = Convert.ToString(builder.IncludeHiddenUsers)!;
             if (builder.Limit != null) QueryParams["limit"] = Convert.ToString(builder.Limit)!;
             if (builder.Offset != null) QueryParams["offset"] = Convert.ToString(builder.Offset)!;
 
@@ -208,6 +219,7 @@ namespace AccelByte.Sdk.Api.Leaderboard.Operation
         public GetAllTimeLeaderboardRankingAdminV3(
             string leaderboardCode,
             string namespace_,
+            bool? includeHiddenUsers,
             long? limit,
             long? offset
         )
@@ -215,6 +227,7 @@ namespace AccelByte.Sdk.Api.Leaderboard.Operation
             PathParams["leaderboardCode"] = leaderboardCode;
             PathParams["namespace"] = namespace_;
 
+            if (includeHiddenUsers != null) QueryParams["includeHiddenUsers"] = Convert.ToString(includeHiddenUsers)!;
             if (limit != null) QueryParams["limit"] = Convert.ToString(limit)!;
             if (offset != null) QueryParams["offset"] = Convert.ToString(offset)!;
 

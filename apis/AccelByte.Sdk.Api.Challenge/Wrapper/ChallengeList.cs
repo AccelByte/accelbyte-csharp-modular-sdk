@@ -34,11 +34,11 @@ namespace AccelByte.Sdk.Api.Challenge.Wrapper
         }
 
         #region Operation Builders
-        public GetChallenges.GetChallengesBuilder GetChallengesOp
+        public PublicGetChallenges.PublicGetChallengesBuilder PublicGetChallengesOp
         {
             get
             {
-                var opBuilder = new Operation.GetChallenges.GetChallengesBuilder(_sdk);
+                var opBuilder = new Operation.PublicGetChallenges.PublicGetChallengesBuilder(_sdk);
                 if (_CustomBasePath != "")
                     return opBuilder.UseCustomBasePath(_CustomBasePath);
                 else
@@ -58,7 +58,7 @@ namespace AccelByte.Sdk.Api.Challenge.Wrapper
         }
         #endregion
 
-        public GetChallenges.Response GetChallenges(GetChallenges input)
+        public PublicGetChallenges.Response PublicGetChallenges(PublicGetChallenges input)
         {
             var response = _sdk.RunRequest(input);
             return input.ParseResponse(
@@ -66,7 +66,7 @@ namespace AccelByte.Sdk.Api.Challenge.Wrapper
                     response.ContentType,
                     response.Payload);
         }
-        public async Task<GetChallenges.Response> GetChallengesAsync(GetChallenges input)
+        public async Task<PublicGetChallenges.Response> PublicGetChallengesAsync(PublicGetChallenges input)
         {
             var response = await _sdk.RunRequestAsync(input);
             return input.ParseResponse(

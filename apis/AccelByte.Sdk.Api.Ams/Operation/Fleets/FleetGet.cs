@@ -33,6 +33,8 @@ namespace AccelByte.Sdk.Api.Ams.Operation
         public interface IFleetGetBuilder
         {
 
+            bool? IncludeInactiveRegions { get; }
+
 
 
 
@@ -43,6 +45,8 @@ namespace AccelByte.Sdk.Api.Ams.Operation
             : OperationBuilder<TImpl>, IFleetGetBuilder
             where TImpl : FleetGetAbstractBuilder<TImpl>
         {
+
+            public bool? IncludeInactiveRegions { get; set; }
 
 
 
@@ -55,6 +59,12 @@ namespace AccelByte.Sdk.Api.Ams.Operation
                 _Sdk = sdk;
             }
 
+
+            public TImpl SetIncludeInactiveRegions(bool _includeInactiveRegions)
+            {
+                IncludeInactiveRegions = _includeInactiveRegions;
+                return (TImpl)this;
+            }
 
 
 
@@ -151,6 +161,7 @@ namespace AccelByte.Sdk.Api.Ams.Operation
             PathParams["fleetID"] = fleetID;
             PathParams["namespace"] = namespace_;
 
+            if (builder.IncludeInactiveRegions != null) QueryParams["includeInactiveRegions"] = Convert.ToString(builder.IncludeInactiveRegions)!;
 
 
 
@@ -183,12 +194,14 @@ namespace AccelByte.Sdk.Api.Ams.Operation
 
         public FleetGet(
             string fleetID,
-            string namespace_
+            string namespace_,
+            bool? includeInactiveRegions
         )
         {
             PathParams["fleetID"] = fleetID;
             PathParams["namespace"] = namespace_;
 
+            if (includeInactiveRegions != null) QueryParams["includeInactiveRegions"] = Convert.ToString(includeInactiveRegions)!;
 
 
 

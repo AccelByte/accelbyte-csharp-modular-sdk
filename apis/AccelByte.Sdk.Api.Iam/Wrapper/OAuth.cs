@@ -59,11 +59,11 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
             }
         }
         [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
-        public PlatformTokenRequestHandler.PlatformTokenRequestHandlerBuilder PlatformTokenRequestHandlerOp
+        public NamespaceScopedPlatformTokenGrant.NamespaceScopedPlatformTokenGrantBuilder NamespaceScopedPlatformTokenGrantOp
         {
             get
             {
-                var opBuilder = new Operation.PlatformTokenRequestHandler.PlatformTokenRequestHandlerBuilder(_sdk);
+                var opBuilder = new Operation.NamespaceScopedPlatformTokenGrant.NamespaceScopedPlatformTokenGrantBuilder(_sdk);
                 if (_CustomBasePath != "")
                     return opBuilder.UseCustomBasePath(_CustomBasePath);
                 else
@@ -184,7 +184,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
 #pragma warning restore ab_deprecated_operation
 #pragma warning disable ab_deprecated_operation
         [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
-        public PlatformTokenRequestHandler.Response PlatformTokenRequestHandler(PlatformTokenRequestHandler input)
+        public NamespaceScopedPlatformTokenGrant.Response NamespaceScopedPlatformTokenGrant(NamespaceScopedPlatformTokenGrant input)
         {
             var response = _sdk.RunRequest(input);
             return input.ParseResponse(
@@ -192,7 +192,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                     response.ContentType,
                     response.Payload);
         }
-        public async Task<PlatformTokenRequestHandler.Response> PlatformTokenRequestHandlerAsync(PlatformTokenRequestHandler input)
+        public async Task<NamespaceScopedPlatformTokenGrant.Response> NamespaceScopedPlatformTokenGrantAsync(NamespaceScopedPlatformTokenGrant input)
         {
             var response = await _sdk.RunRequestAsync(input);
             return input.ParseResponse(

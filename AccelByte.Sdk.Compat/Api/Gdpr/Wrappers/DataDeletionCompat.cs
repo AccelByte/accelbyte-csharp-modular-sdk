@@ -246,84 +246,6 @@ namespace AccelByte.Sdk.Api.Gdpr.Wrapper
                 return response.Data;
             }
         }
-
-        public class PublicSubmitMyAccountDeletionRequestBuilderCompat : PublicSubmitMyAccountDeletionRequest.PublicSubmitMyAccountDeletionRequestAbstractBuilder<PublicSubmitMyAccountDeletionRequestBuilderCompat>
-        {
-            internal PublicSubmitMyAccountDeletionRequestBuilderCompat() : base() { }
-
-            internal PublicSubmitMyAccountDeletionRequestBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
-
-            public AccelByte.Sdk.Api.Gdpr.Model.ModelsRequestDeleteResponse? Execute(
-                string platformId,
-                string platformToken
-            )
-            {
-                var response = InternalExecute(
-                    platformId,
-                    platformToken
-                );
-                response.ThrowHttpExceptionIfError();
-                return response.Data;
-            }
-            public async Task<AccelByte.Sdk.Api.Gdpr.Model.ModelsRequestDeleteResponse?> ExecuteAsync(
-                string platformId,
-                string platformToken
-            )
-            {
-                var response = await InternalExecuteAsync(
-                    platformId,
-                    platformToken
-                );
-                response.ThrowHttpExceptionIfError();
-                return response.Data;
-            }
-        }
-
-        public class PublicCancelMyAccountDeletionRequestBuilderCompat : PublicCancelMyAccountDeletionRequest.PublicCancelMyAccountDeletionRequestAbstractBuilder<PublicCancelMyAccountDeletionRequestBuilderCompat>
-        {
-            internal PublicCancelMyAccountDeletionRequestBuilderCompat() : base() { }
-
-            internal PublicCancelMyAccountDeletionRequestBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
-
-            public void Execute(
-            )
-            {
-                var response = InternalExecute(
-                );
-                response.ThrowHttpExceptionIfError();
-            }
-            public async Task ExecuteAsync(
-            )
-            {
-                var response = await InternalExecuteAsync(
-                );
-                response.ThrowHttpExceptionIfError();
-            }
-        }
-
-        public class PublicGetMyAccountDeletionStatusBuilderCompat : PublicGetMyAccountDeletionStatus.PublicGetMyAccountDeletionStatusAbstractBuilder<PublicGetMyAccountDeletionStatusBuilderCompat>
-        {
-            internal PublicGetMyAccountDeletionStatusBuilderCompat() : base() { }
-
-            internal PublicGetMyAccountDeletionStatusBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
-
-            public AccelByte.Sdk.Api.Gdpr.Model.ModelsDeletionStatus? Execute(
-            )
-            {
-                var response = InternalExecute(
-                );
-                response.ThrowHttpExceptionIfError();
-                return response.Data;
-            }
-            public async Task<AccelByte.Sdk.Api.Gdpr.Model.ModelsDeletionStatus?> ExecuteAsync(
-            )
-            {
-                var response = await InternalExecuteAsync(
-                );
-                response.ThrowHttpExceptionIfError();
-                return response.Data;
-            }
-        }
         #endregion
 
         #region Operation Builders
@@ -380,30 +302,6 @@ namespace AccelByte.Sdk.Api.Gdpr.Wrapper
             get
             {
                 var opBuilder = new PublicGetUserAccountDeletionStatusBuilderCompat(_sdk);
-                return opBuilder;
-            }
-        }
-        public PublicSubmitMyAccountDeletionRequestBuilderCompat PublicSubmitMyAccountDeletionRequestOp
-        {
-            get
-            {
-                var opBuilder = new PublicSubmitMyAccountDeletionRequestBuilderCompat(_sdk);
-                return opBuilder;
-            }
-        }
-        public PublicCancelMyAccountDeletionRequestBuilderCompat PublicCancelMyAccountDeletionRequestOp
-        {
-            get
-            {
-                var opBuilder = new PublicCancelMyAccountDeletionRequestBuilderCompat(_sdk);
-                return opBuilder;
-            }
-        }
-        public PublicGetMyAccountDeletionStatusBuilderCompat PublicGetMyAccountDeletionStatusOp
-        {
-            get
-            {
-                var opBuilder = new PublicGetMyAccountDeletionStatusBuilderCompat(_sdk);
                 return opBuilder;
             }
         }

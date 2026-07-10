@@ -128,9 +128,9 @@ $CLI_EXE \
     --sn social \
     --op GetGlobalStatItems \
     --namespace $AB_NAMESPACE \
-    --limit '13' \
-    --offset '62' \
-    --statCodes 'LQ1MHA72' \
+    --limit '99' \
+    --offset '73' \
+    --statCodes 'jIs2yIag' \
     > test.out 2>&1
 eval_tap $? 26 'GetGlobalStatItems' test.out
 
@@ -139,7 +139,7 @@ $CLI_EXE \
     --sn social \
     --op GetGlobalStatItemByStatCode \
     --namespace $AB_NAMESPACE \
-    --statCode 'xk0FmMWI' \
+    --statCode '6Us3EiXc' \
     > test.out 2>&1
 eval_tap $? 27 'GetGlobalStatItemByStatCode' test.out
 
@@ -148,18 +148,18 @@ $CLI_EXE \
     --sn social \
     --op GetStatCycles \
     --namespace $AB_NAMESPACE \
-    --cycleType 'DAILY' \
-    --limit '92' \
-    --name 'Ca1EDZaP' \
-    --offset '93' \
-    --sortBy 'SlZBqwHH' \
-    --status 'INIT' \
+    --cycleType 'WEEKLY' \
+    --limit '89' \
+    --name 'jO4BQJpo' \
+    --offset '64' \
+    --sortBy 'ZoOyC68v' \
+    --status 'STOPPED' \
     > test.out 2>&1
 eval_tap $? 28 'GetStatCycles' test.out
 
 #- 29 CreateStatCycle
 # body param: body
-echo '{"cycleType": "ANNUALLY", "description": "BvSdQC7l", "end": "1985-05-28T00:00:00Z", "id": "xHgGXb7T", "name": "VTGFOPqS", "resetDate": 13, "resetDay": 73, "resetMonth": 45, "resetTime": "S3xmuj20", "seasonPeriod": 77, "start": "1977-05-27T00:00:00Z"}' > $TEMP_JSON_INPUT
+echo '{"cycleType": "ANNUALLY", "description": "Rf1cRT2U", "end": "1985-11-28T00:00:00Z", "id": "1jBMbluW", "name": "uOQs2laf", "resetDate": 4, "resetDay": 49, "resetMonth": 100, "resetTime": "NWB8eQqX", "seasonPeriod": 78, "start": "1983-11-25T00:00:00Z"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op CreateStatCycle \
@@ -170,7 +170,7 @@ eval_tap $? 29 'CreateStatCycle' test.out
 
 #- 30 BulkGetStatCycle
 # body param: body
-echo '{"cycleIds": ["efzf7TNA", "D79LAwsL", "Ya0jY2Ax"]}' > $TEMP_JSON_INPUT
+echo '{"cycleIds": ["VcrAytbl", "UaAlCA60", "P2U1tNpz"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkGetStatCycle \
@@ -203,18 +203,18 @@ eval_tap $? 32 'ImportStatCycle' test.out
 $CLI_EXE \
     --sn social \
     --op GetStatCycle \
-    --cycleId 'vVrXr0BF' \
+    --cycleId 'pq90tqWl' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 33 'GetStatCycle' test.out
 
 #- 34 UpdateStatCycle
 # body param: body
-echo '{"cycleType": "MONTHLY", "description": "uIkvStB1", "end": "1979-04-15T00:00:00Z", "name": "yfQBjaFH", "resetDate": 75, "resetDay": 73, "resetMonth": 46, "resetTime": "5fSY7S73", "seasonPeriod": 71, "start": "1984-11-27T00:00:00Z"}' > $TEMP_JSON_INPUT
+echo '{"cycleType": "MONTHLY", "description": "f9HIZ99A", "end": "1977-04-20T00:00:00Z", "name": "RLE73YG4", "resetDate": 42, "resetDay": 16, "resetMonth": 86, "resetTime": "GNyxs2Ey", "seasonPeriod": 29, "start": "1977-05-02T00:00:00Z"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op UpdateStatCycle \
-    --cycleId '3PZpafp5' \
+    --cycleId 'MKp5vLke' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -224,7 +224,7 @@ eval_tap $? 34 'UpdateStatCycle' test.out
 $CLI_EXE \
     --sn social \
     --op DeleteStatCycle \
-    --cycleId 'LeJ6Rj95' \
+    --cycleId 'iEJtM9o3' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 35 'DeleteStatCycle' test.out
@@ -233,18 +233,18 @@ eval_tap $? 35 'DeleteStatCycle' test.out
 $CLI_EXE \
     --sn social \
     --op ResetStatCycle \
-    --cycleId 'elrVE807' \
+    --cycleId 'BmsW37gH' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 36 'ResetStatCycle' test.out
 
 #- 37 BulkAddStats
 # body param: body
-echo '{"statCodes": ["cxjLV8UB", "vYeGjnNs", "h2RwR8fo"]}' > $TEMP_JSON_INPUT
+echo '{"statCodes": ["bZPHdJnr", "2kLs04JV", "aHERQh6S"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkAddStats \
-    --cycleId 'd3re2G7q' \
+    --cycleId 'WKXfrvJE' \
     --namespace $AB_NAMESPACE \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
@@ -254,7 +254,7 @@ eval_tap $? 37 'BulkAddStats' test.out
 $CLI_EXE \
     --sn social \
     --op StopStatCycle \
-    --cycleId 'xDQhQW36' \
+    --cycleId 'Oerjir6B' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 38 'StopStatCycle' test.out
@@ -264,14 +264,14 @@ $CLI_EXE \
     --sn social \
     --op BulkFetchStatItems \
     --namespace $AB_NAMESPACE \
-    --statCode 'HS430lR3' \
-    --userIds 'fvqxNqkH' \
+    --statCode 'Spdl1zoO' \
+    --userIds 'Q78nEpkr' \
     > test.out 2>&1
 eval_tap $? 39 'BulkFetchStatItems' test.out
 
 #- 40 BulkIncUserStatItem
 # body param: body
-echo '[{"inc": 0.2573617890606107, "statCode": "nJTmqLGh", "userId": "HX5tk178"}, {"inc": 0.4839017955630671, "statCode": "wE2dkdZu", "userId": "IiyJriFa"}, {"inc": 0.766292407275271, "statCode": "iYsFWROf", "userId": "SajGdbiz"}]' > $TEMP_JSON_INPUT
+echo '[{"inc": 0.6427590774410126, "statCode": "jBRr6Yx8", "userId": "92nTN85F"}, {"inc": 0.4660128869670346, "statCode": "v08oUWHQ", "userId": "HzZriyIt"}, {"inc": 0.7235523377412835, "statCode": "2JEMJjp7", "userId": "y1Z0sI1j"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkIncUserStatItem \
@@ -282,7 +282,7 @@ eval_tap $? 40 'BulkIncUserStatItem' test.out
 
 #- 41 BulkIncUserStatItemValue
 # body param: body
-echo '[{"inc": 0.2359615384890149, "statCode": "Ycd1zG0s", "userId": "UMxLeJGX"}, {"inc": 0.24163407937192982, "statCode": "GYshJs5V", "userId": "AD6vC9ad"}, {"inc": 0.8703490778100227, "statCode": "wKQnlIgw", "userId": "7jnvyLZu"}]' > $TEMP_JSON_INPUT
+echo '[{"inc": 0.010064494514104516, "statCode": "VzsaFKTJ", "userId": "rBm2tuRu"}, {"inc": 0.6502520333903847, "statCode": "8yAN6YDf", "userId": "UxVWcshp"}, {"inc": 0.5803170995118291, "statCode": "GMyOnSOD", "userId": "ukMQraLp"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkIncUserStatItemValue \
@@ -296,14 +296,14 @@ $CLI_EXE \
     --sn social \
     --op BulkFetchOrDefaultStatItems \
     --namespace $AB_NAMESPACE \
-    --statCode 'X5AhlB9R' \
-    --userIds '["hA1E8mCC", "glFpXs7E", "H7IAAH8g"]' \
+    --statCode 'kfczdV9N' \
+    --userIds '["8rMEqSU2", "cbt1f3H8", "a75mu3F5"]' \
     > test.out 2>&1
 eval_tap $? 42 'BulkFetchOrDefaultStatItems' test.out
 
 #- 43 BulkResetUserStatItem
 # body param: body
-echo '[{"statCode": "Ymfr0vxi", "userId": "hXZzZ2qT"}, {"statCode": "Lp6EPKsZ", "userId": "rZuuS1l5"}, {"statCode": "mI8BZSkU", "userId": "5wfTub4k"}]' > $TEMP_JSON_INPUT
+echo '[{"statCode": "IhpeqdX5", "userId": "2B0qFYFX"}, {"statCode": "tR4eejz9", "userId": "ZEthCGTq"}, {"statCode": "emoU5WBh", "userId": "5xY2VZSq"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkResetUserStatItem \
@@ -317,17 +317,17 @@ $CLI_EXE \
     --sn social \
     --op GetStats \
     --namespace $AB_NAMESPACE \
-    --cycleIds 'qHWP39UT' \
+    --cycleIds 'sAJuMiiw' \
     --isGlobal 'true' \
     --isPublic 'true' \
-    --limit '82' \
-    --offset '80' \
+    --limit '74' \
+    --offset '15' \
     > test.out 2>&1
 eval_tap $? 44 'GetStats' test.out
 
 #- 45 CreateStat
 # body param: body
-echo '{"capCycleOverride": true, "cycleIds": ["YyOVeG7B", "nZki7SXh", "rvjmwwMJ"], "cycleOverrides": [{"cycleId": "xAsrxa9a", "maximum": 0.2277951422626372, "minimum": 0.3296526854451637}, {"cycleId": "tRgyfs3K", "maximum": 0.8887548237368024, "minimum": 0.9246186617023985}, {"cycleId": "CKgbcuvD", "maximum": 0.5770312240526156, "minimum": 0.8918963082765716}], "defaultValue": 0.35354104896258776, "description": "NGwYB3da", "globalAggregationMethod": "LAST", "ignoreAdditionalDataOnValueRejected": false, "incrementOnly": false, "isPublic": false, "maximum": 0.8855505722377888, "minimum": 0.338716998737015, "name": "F5GbbmRw", "setAsGlobal": true, "setBy": "CLIENT", "statCode": "Qp9bx8St", "tags": ["UaSrBF1C", "UyHklRMC", "qwNqs2U8"], "visibility": "SERVERONLY"}' > $TEMP_JSON_INPUT
+echo '{"capCycleOverride": true, "cycleIds": ["J1OEycJx", "ZUgvpef7", "0mvettmN"], "cycleOverrides": [{"cycleId": "7kVwcqMc", "maximum": 0.061845286855442105, "minimum": 0.9432752776126869}, {"cycleId": "0G4oGh0l", "maximum": 0.07067357014744968, "minimum": 0.5073675870970239}, {"cycleId": "Q1eH6tVK", "maximum": 0.7919586361656371, "minimum": 0.9480770598852601}], "defaultValue": 0.22491672986977607, "description": "hzJIacp2", "globalAggregationMethod": "TOTAL", "ignoreAdditionalDataOnValueRejected": true, "incrementOnly": false, "isPublic": true, "maximum": 0.9556505209646795, "minimum": 0.6236996384752547, "name": "DzE1tYEm", "setAsGlobal": false, "setBy": "SERVER", "statCode": "gFei9uuB", "tags": ["nNLHlV9F", "Ql1t6AwS", "qxE2kTBq"], "visibility": "SHOWALL"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op CreateStat \
@@ -361,11 +361,11 @@ $CLI_EXE \
     --sn social \
     --op QueryStats \
     --namespace $AB_NAMESPACE \
-    --isGlobal 'true' \
+    --isGlobal 'false' \
     --isPublic 'false' \
-    --limit '25' \
-    --offset '20' \
-    --keyword 'gnaL7RYc' \
+    --limit '4' \
+    --offset '81' \
+    --keyword 'uhpdNBQE' \
     > test.out 2>&1
 eval_tap $? 48 'QueryStats' test.out
 
@@ -374,7 +374,7 @@ $CLI_EXE \
     --sn social \
     --op GetStat \
     --namespace $AB_NAMESPACE \
-    --statCode 'pJt7ZjjK' \
+    --statCode '0w2mHDia' \
     > test.out 2>&1
 eval_tap $? 49 'GetStat' test.out
 
@@ -383,18 +383,18 @@ $CLI_EXE \
     --sn social \
     --op DeleteStat \
     --namespace $AB_NAMESPACE \
-    --statCode 'dKaHcNl9' \
+    --statCode 'TVbr8fkv' \
     > test.out 2>&1
 eval_tap $? 50 'DeleteStat' test.out
 
 #- 51 UpdateStat
 # body param: body
-echo '{"capCycleOverride": true, "cycleIds": ["G83pP8KU", "2zusEcWh", "AJh7h3qv"], "cycleOverrides": [{"cycleId": "Sgu0tzyx", "maximum": 0.6771585140020401, "minimum": 0.9822329686527673}, {"cycleId": "HqQkSMTK", "maximum": 0.9535049834636872, "minimum": 0.49379019338997643}, {"cycleId": "50BPoqQ3", "maximum": 0.09354421085239928, "minimum": 0.23247744428328343}], "defaultValue": 0.4199468473075203, "description": "RmuJfvXu", "globalAggregationMethod": "MAX", "ignoreAdditionalDataOnValueRejected": false, "incrementOnly": false, "isPublic": true, "maximum": 0.5216447216945137, "minimum": 0.5525604054857248, "name": "UF9iuk0M", "setAsGlobal": false, "setBy": "CLIENT", "tags": ["RLEWc5t4", "5C09716Y", "cOcqtak3"], "visibility": "SHOWALL"}' > $TEMP_JSON_INPUT
+echo '{"capCycleOverride": false, "cycleIds": ["6DtnfYXt", "pOOU4rJd", "qno2rglD"], "cycleOverrides": [{"cycleId": "ZIfi0ZIh", "maximum": 0.5953301437541756, "minimum": 0.4247254782324573}, {"cycleId": "s5z9FxJf", "maximum": 0.09373211129216064, "minimum": 0.24062628429048738}, {"cycleId": "xOJlZXpu", "maximum": 0.7008608812758016, "minimum": 0.16938884464239745}], "defaultValue": 0.5606143153807572, "description": "MA7YLWIz", "globalAggregationMethod": "LAST", "ignoreAdditionalDataOnValueRejected": false, "incrementOnly": false, "isPublic": true, "maximum": 0.8807519332510887, "minimum": 0.20268110724927157, "name": "McSfZYMr", "setAsGlobal": true, "setBy": "CLIENT", "tags": ["Oz5Lpyds", "AqDUEYWb", "0UxJSoQk"], "visibility": "SHOWALL"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op UpdateStat \
     --namespace $AB_NAMESPACE \
-    --statCode '9TU5XJ79' \
+    --statCode 'e8gUwEvt' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 51 'UpdateStat' test.out
@@ -404,10 +404,10 @@ $CLI_EXE \
     --sn social \
     --op GetStatItems \
     --namespace $AB_NAMESPACE \
-    --statCode 'YusudIM1' \
-    --limit '79' \
-    --offset '25' \
-    --sortBy 'FAMPt3ZN' \
+    --statCode 'xnobTJ1a' \
+    --limit '82' \
+    --offset '71' \
+    --sortBy 'MbzeeB2U' \
     > test.out 2>&1
 eval_tap $? 52 'GetStatItems' test.out
 
@@ -416,7 +416,7 @@ $CLI_EXE \
     --sn social \
     --op DeleteTiedStat \
     --namespace $AB_NAMESPACE \
-    --statCode 'DKKckkcL' \
+    --statCode 'JW8e4Fg0' \
     > test.out 2>&1
 eval_tap $? 53 'DeleteTiedStat' test.out
 
@@ -424,14 +424,14 @@ eval_tap $? 53 'DeleteTiedStat' test.out
 $CLI_EXE \
     --sn social \
     --op GetUserStatCycleItems \
-    --cycleId 'NYy2V4A0' \
+    --cycleId 'hSHMF37u' \
     --namespace $AB_NAMESPACE \
-    --userId 'Ph1HXeyW' \
+    --userId 'HETPBnAL' \
     --isPublic 'true' \
-    --limit '19' \
-    --offset '74' \
-    --sortBy '0jrimFAt' \
-    --statCodes 'tatAUHLw' \
+    --limit '79' \
+    --offset '33' \
+    --sortBy 'dOiBCKgG' \
+    --statCodes '3XSL5z9Q' \
     > test.out 2>&1
 eval_tap $? 54 'GetUserStatCycleItems' test.out
 
@@ -440,60 +440,60 @@ $CLI_EXE \
     --sn social \
     --op GetUserStatItems \
     --namespace $AB_NAMESPACE \
-    --userId 'padnkPJe' \
+    --userId 'hQCIm4LE' \
     --isPublic 'false' \
-    --limit '82' \
-    --offset '6' \
-    --sortBy 'O2fCLdlj' \
-    --statCodes 'O6It8kYJ' \
-    --tags 'JjNVOfg0' \
+    --limit '52' \
+    --offset '24' \
+    --sortBy 'TfoQvgRY' \
+    --statCodes 'd67TiSvb' \
+    --tags 'o6GIS9hP' \
     > test.out 2>&1
 eval_tap $? 55 'GetUserStatItems' test.out
 
 #- 56 BulkCreateUserStatItems
 # body param: body
-echo '[{"statCode": "TVa3tp0i"}, {"statCode": "TQd3gcrk"}, {"statCode": "l8ALWnCm"}]' > $TEMP_JSON_INPUT
+echo '[{"statCode": "t2lq8bYd"}, {"statCode": "rloyaLP4"}, {"statCode": "dUJvcO50"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkCreateUserStatItems \
     --namespace $AB_NAMESPACE \
-    --userId 'Hji4i8Lg' \
+    --userId '5RtVV80Z' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 56 'BulkCreateUserStatItems' test.out
 
 #- 57 BulkIncUserStatItem1
 # body param: body
-echo '[{"inc": 0.1279415493835364, "statCode": "DX5L2gKm"}, {"inc": 0.2608431606970337, "statCode": "FVLkAsDG"}, {"inc": 0.4020823850559664, "statCode": "ZPV1BQ18"}]' > $TEMP_JSON_INPUT
+echo '[{"inc": 0.15345492906675573, "statCode": "uDd4Gcmw"}, {"inc": 0.125185062686604, "statCode": "vSBpw8Lv"}, {"inc": 0.7130393703605784, "statCode": "evrkzPMi"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkIncUserStatItem1 \
     --namespace $AB_NAMESPACE \
-    --userId 'IaJsp6kM' \
+    --userId 'BlgnR1Mn' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 57 'BulkIncUserStatItem1' test.out
 
 #- 58 BulkIncUserStatItemValue1
 # body param: body
-echo '[{"inc": 0.2548502062934591, "statCode": "xHAJmivi"}, {"inc": 0.37428285435998543, "statCode": "coh9jXBe"}, {"inc": 0.7558151642828997, "statCode": "r3nlrlGm"}]' > $TEMP_JSON_INPUT
+echo '[{"inc": 0.3464920837887816, "statCode": "rsFlJOgp"}, {"inc": 0.9805292297194195, "statCode": "mwbudYAS"}, {"inc": 0.2591999499415676, "statCode": "F6WhtPpL"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkIncUserStatItemValue1 \
     --namespace $AB_NAMESPACE \
-    --userId '0xWIpLqs' \
+    --userId 'xa3ozcfq' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 58 'BulkIncUserStatItemValue1' test.out
 
 #- 59 BulkResetUserStatItem1
 # body param: body
-echo '[{"statCode": "BAMAKaDc"}, {"statCode": "wPtLYeTp"}, {"statCode": "jZhc9he8"}]' > $TEMP_JSON_INPUT
+echo '[{"statCode": "4KVadMyQ"}, {"statCode": "gtek9k0N"}, {"statCode": "8iJeuY1V"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkResetUserStatItem1 \
     --namespace $AB_NAMESPACE \
-    --userId 'Y3FmBtIE' \
+    --userId 'IWIT8mMv' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 59 'BulkResetUserStatItem1' test.out
@@ -503,8 +503,8 @@ $CLI_EXE \
     --sn social \
     --op CreateUserStatItem \
     --namespace $AB_NAMESPACE \
-    --statCode 'BSN6ZQyG' \
-    --userId 'lxQDx1Vr' \
+    --statCode 'erOzmIXG' \
+    --userId '0xK4QjUv' \
     > test.out 2>&1
 eval_tap $? 60 'CreateUserStatItem' test.out
 
@@ -513,34 +513,34 @@ $CLI_EXE \
     --sn social \
     --op DeleteUserStatItems \
     --namespace $AB_NAMESPACE \
-    --statCode '1GnlYSkQ' \
-    --userId 'nBpef4kP' \
+    --statCode 'wc1tQADU' \
+    --userId 'FG3KOgSx' \
     > test.out 2>&1
 eval_tap $? 61 'DeleteUserStatItems' test.out
 
 #- 62 IncUserStatItemValue
 # body param: body
-echo '{"inc": 0.320243852988616}' > $TEMP_JSON_INPUT
+echo '{"inc": 0.4588021345494986}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op IncUserStatItemValue \
     --namespace $AB_NAMESPACE \
-    --statCode 'wlLLIb9G' \
-    --userId '4tyCpVYB' \
+    --statCode 'JAhDFIqx' \
+    --userId 'YDY8duOJ' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 62 'IncUserStatItemValue' test.out
 
 #- 63 ResetUserStatItemValue
 # body param: body
-echo '{"additionalData": {"6iK12tNG": {}, "gNVIB90o": {}, "TsTDXu8N": {}}}' > $TEMP_JSON_INPUT
+echo '{"additionalData": {"94D4hUTy": {}, "wuNeTD0c": {}, "F8Wp8pGg": {}}}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op ResetUserStatItemValue \
     --namespace $AB_NAMESPACE \
-    --statCode 'OSqvyzlq' \
-    --userId 'bBdlgakS' \
-    --additionalKey 'eIn8V1Fl' \
+    --statCode 'KtPjQrzR' \
+    --userId 'SCVsqRfP' \
+    --additionalKey 'aPfuSeow' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 63 'ResetUserStatItemValue' test.out
@@ -550,9 +550,9 @@ $CLI_EXE \
     --sn social \
     --op GetGlobalStatItems1 \
     --namespace $AB_NAMESPACE \
-    --limit '50' \
-    --offset '87' \
-    --statCodes 'He9oAfpT' \
+    --limit '51' \
+    --offset '57' \
+    --statCodes 'IdtOKEmw' \
     > test.out 2>&1
 eval_tap $? 64 'GetGlobalStatItems1' test.out
 
@@ -561,7 +561,7 @@ $CLI_EXE \
     --sn social \
     --op GetGlobalStatItemByStatCode1 \
     --namespace $AB_NAMESPACE \
-    --statCode 'dWYEpf2w' \
+    --statCode 'GUSNHHlb' \
     > test.out 2>&1
 eval_tap $? 65 'GetGlobalStatItemByStatCode1' test.out
 
@@ -570,18 +570,18 @@ $CLI_EXE \
     --sn social \
     --op GetStatCycles1 \
     --namespace $AB_NAMESPACE \
-    --cycleType 'WEEKLY' \
-    --limit '65' \
-    --name 's77wpUa3' \
-    --offset '17' \
-    --sortBy '7tPgCJsl' \
+    --cycleType 'ANNUALLY' \
+    --limit '67' \
+    --name 'Ur9a137w' \
+    --offset '71' \
+    --sortBy '3D3GDwjm' \
     --status 'INIT' \
     > test.out 2>&1
 eval_tap $? 66 'GetStatCycles1' test.out
 
 #- 67 BulkGetStatCycle1
 # body param: body
-echo '{"cycleIds": ["Hqe9WTdm", "UervIbfq", "bjI1jade"]}' > $TEMP_JSON_INPUT
+echo '{"cycleIds": ["9UCwGOUs", "CywhjHcL", "XO8evl3T"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkGetStatCycle1 \
@@ -594,7 +594,7 @@ eval_tap $? 67 'BulkGetStatCycle1' test.out
 $CLI_EXE \
     --sn social \
     --op GetStatCycle1 \
-    --cycleId 'urfVSpLS' \
+    --cycleId 'plPyybbA' \
     --namespace $AB_NAMESPACE \
     > test.out 2>&1
 eval_tap $? 68 'GetStatCycle1' test.out
@@ -604,14 +604,14 @@ $CLI_EXE \
     --sn social \
     --op BulkFetchStatItems1 \
     --namespace $AB_NAMESPACE \
-    --statCode 'k4HBhjuv' \
-    --userIds '12mTaDOo' \
+    --statCode 'Z1Bnj5hd' \
+    --userIds 'ynMJztcq' \
     > test.out 2>&1
 eval_tap $? 69 'BulkFetchStatItems1' test.out
 
 #- 70 PublicBulkIncUserStatItem
 # body param: body
-echo '[{"inc": 0.6075680557528689, "statCode": "XH4tPswG", "userId": "vKRiznFa"}, {"inc": 0.6670300605237388, "statCode": "n9gcSnHG", "userId": "OZPjTPhz"}, {"inc": 0.42143616551900265, "statCode": "QdicQvZI", "userId": "8UiGsgWg"}]' > $TEMP_JSON_INPUT
+echo '[{"inc": 0.8420392255735718, "statCode": "d4O2ZyH2", "userId": "czJ1eHtR"}, {"inc": 0.7560022215303606, "statCode": "dAxdesUo", "userId": "9J4zhTlA"}, {"inc": 0.4160090353430558, "statCode": "WZcbkvGq", "userId": "qtyTj6Np"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op PublicBulkIncUserStatItem \
@@ -622,7 +622,7 @@ eval_tap $? 70 'PublicBulkIncUserStatItem' test.out
 
 #- 71 PublicBulkIncUserStatItemValue
 # body param: body
-echo '[{"inc": 0.31208924122526993, "statCode": "E2u2V3Vb", "userId": "4yfV7xIS"}, {"inc": 0.6008261349254108, "statCode": "h7GAZ9bM", "userId": "6FA5X2G3"}, {"inc": 0.5840558422395374, "statCode": "xmX2TwpR", "userId": "rnlCJPpx"}]' > $TEMP_JSON_INPUT
+echo '[{"inc": 0.4188473765994256, "statCode": "643bOmWi", "userId": "0k0cXUgi"}, {"inc": 0.7729825709200888, "statCode": "pEItWD8h", "userId": "MZbkw8IC"}, {"inc": 0.6165439146840097, "statCode": "zxAtdYZd", "userId": "dR2uIRGX"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op PublicBulkIncUserStatItemValue \
@@ -633,7 +633,7 @@ eval_tap $? 71 'PublicBulkIncUserStatItemValue' test.out
 
 #- 72 BulkResetUserStatItem2
 # body param: body
-echo '[{"statCode": "aE0qxOnW", "userId": "fjbkVroT"}, {"statCode": "NZXy6Af3", "userId": "MxKbx6id"}, {"statCode": "uVRJKjFl", "userId": "uPfI4O56"}]' > $TEMP_JSON_INPUT
+echo '[{"statCode": "mApGF3T5", "userId": "ctXG6yfK"}, {"statCode": "1lWSYJx2", "userId": "HkXRC39w"}, {"statCode": "AzGsTiVW", "userId": "GOoUpnaM"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkResetUserStatItem2 \
@@ -644,7 +644,7 @@ eval_tap $? 72 'BulkResetUserStatItem2' test.out
 
 #- 73 CreateStat1
 # body param: body
-echo '{"capCycleOverride": false, "cycleIds": ["4c3hS0eO", "khM6OcHV", "AYNgqwxZ"], "cycleOverrides": [{"cycleId": "vZRp1lbf", "maximum": 0.5534270800901724, "minimum": 0.7865685144360003}, {"cycleId": "R9QGbBs1", "maximum": 0.6615391461925104, "minimum": 0.36549754426718284}, {"cycleId": "XpAbex8X", "maximum": 0.006306006862518032, "minimum": 0.05344650565749076}], "defaultValue": 0.8928296564136995, "description": "zgfZvlJh", "globalAggregationMethod": "MIN", "ignoreAdditionalDataOnValueRejected": true, "incrementOnly": false, "isPublic": true, "maximum": 0.5667045921408814, "minimum": 0.0841971523299766, "name": "tJeJfASz", "setAsGlobal": false, "setBy": "CLIENT", "statCode": "25wIjYXS", "tags": ["crlgCEXE", "PtKa1rHX", "wUPD8aE9"], "visibility": "SHOWALL"}' > $TEMP_JSON_INPUT
+echo '{"capCycleOverride": false, "cycleIds": ["QLXaDqfN", "eZ3GxoXx", "AptrXJW1"], "cycleOverrides": [{"cycleId": "29YWYlYn", "maximum": 0.9337246199522374, "minimum": 0.33790239899603003}, {"cycleId": "EvGrKY6c", "maximum": 0.050621891218009085, "minimum": 0.9928601355229352}, {"cycleId": "wbRSaOg3", "maximum": 0.11242245477892543, "minimum": 0.9821916603429082}], "defaultValue": 0.38032632479845774, "description": "HSS5fozA", "globalAggregationMethod": "TOTAL", "ignoreAdditionalDataOnValueRejected": true, "incrementOnly": false, "isPublic": false, "maximum": 0.05017070881301999, "minimum": 0.9563164802567449, "name": "GxvJ5T9E", "setAsGlobal": true, "setBy": "SERVER", "statCode": "osmwOpqs", "tags": ["bKnts4iM", "C0qfNcpw", "13lmLKI5"], "visibility": "SERVERONLY"}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op CreateStat1 \
@@ -657,12 +657,12 @@ eval_tap $? 73 'CreateStat1' test.out
 $CLI_EXE \
     --sn social \
     --op PublicListMyStatCycleItems \
-    --cycleId 'xfwmdCem' \
+    --cycleId 'GFirSN8J' \
     --namespace $AB_NAMESPACE \
-    --limit '63' \
-    --offset '26' \
-    --sortBy 'qosmM3EE' \
-    --statCodes '["XY00IBEP", "yQJL773B", "1YPo6fEb"]' \
+    --limit '9' \
+    --offset '48' \
+    --sortBy 'OLLzKbU6' \
+    --statCodes '["GbLO4Lzg", "ZT88k222", "N0SkUHNy"]' \
     > test.out 2>&1
 eval_tap $? 74 'PublicListMyStatCycleItems' test.out
 
@@ -671,11 +671,11 @@ $CLI_EXE \
     --sn social \
     --op PublicListMyStatItems \
     --namespace $AB_NAMESPACE \
-    --limit '7' \
-    --offset '23' \
-    --sortBy 'tZ4SLD0U' \
-    --statCodes '["TXcczEIt", "wskbTaLn", "ZPVcmchD"]' \
-    --tags '["HGccsQuY", "kAtHdrFG", "WgZegIqJ"]' \
+    --limit '31' \
+    --offset '49' \
+    --sortBy '4oODAV5b' \
+    --statCodes '["mt6iEXRj", "Nsanmv05", "zJWfTYms"]' \
+    --tags '["6o7ywUZO", "XEosuy4O", "0UGdgpxs"]' \
     > test.out 2>&1
 eval_tap $? 75 'PublicListMyStatItems' test.out
 
@@ -684,9 +684,9 @@ $CLI_EXE \
     --sn social \
     --op PublicListAllMyStatItems \
     --namespace $AB_NAMESPACE \
-    --additionalKey 'BpCy3oWa' \
-    --statCodes '["Q66cXouY", "yZPPXiEX", "rTkuAIR5"]' \
-    --tags '["9AGIJ6In", "bqV0UUWp", "ZwHshXuT"]' \
+    --additionalKey 'dbFmYVF6' \
+    --statCodes '["wYku3vpu", "yguEbQME", "3TEoRPFW"]' \
+    --tags '["3DCRQevD", "GVigVFNE", "rud2n3dD"]' \
     > test.out 2>&1
 eval_tap $? 76 'PublicListAllMyStatItems' test.out
 
@@ -694,13 +694,13 @@ eval_tap $? 76 'PublicListAllMyStatItems' test.out
 $CLI_EXE \
     --sn social \
     --op GetUserStatCycleItems1 \
-    --cycleId 'fUbXNvjq' \
+    --cycleId 'ZcjuiO5y' \
     --namespace $AB_NAMESPACE \
-    --userId 'tRqGa96x' \
-    --limit '97' \
-    --offset '86' \
-    --sortBy '3SyI8638' \
-    --statCodes '6Cz6P8pu' \
+    --userId '37Roo0zA' \
+    --limit '94' \
+    --offset '25' \
+    --sortBy 'Nw25AORV' \
+    --statCodes 'n6rDPkmk' \
     > test.out 2>&1
 eval_tap $? 77 'GetUserStatCycleItems1' test.out
 
@@ -709,23 +709,23 @@ $CLI_EXE \
     --sn social \
     --op PublicQueryUserStatItems1 \
     --namespace $AB_NAMESPACE \
-    --userId 'j3gGWuAs' \
-    --limit '57' \
-    --offset '8' \
-    --sortBy 'TAZtemSI' \
-    --statCodes 'HOIOLXhD' \
-    --tags 'Wcp4MrJd' \
+    --userId 'vCoYvvTB' \
+    --limit '8' \
+    --offset '57' \
+    --sortBy 'k6Nw1zdw' \
+    --statCodes 'YjNrGnGl' \
+    --tags 'tcdykDJF' \
     > test.out 2>&1
 eval_tap $? 78 'PublicQueryUserStatItems1' test.out
 
 #- 79 PublicBulkCreateUserStatItems
 # body param: body
-echo '[{"statCode": "nmFQuqNK"}, {"statCode": "xOcKb1nN"}, {"statCode": "RVa9HGjP"}]' > $TEMP_JSON_INPUT
+echo '[{"statCode": "eFvx1U5O"}, {"statCode": "y2lmxumO"}, {"statCode": "J1INecSv"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op PublicBulkCreateUserStatItems \
     --namespace $AB_NAMESPACE \
-    --userId 'GARjm2D7' \
+    --userId 'hjPtloNE' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 79 'PublicBulkCreateUserStatItems' test.out
@@ -735,45 +735,45 @@ $CLI_EXE \
     --sn social \
     --op PublicQueryUserStatItems \
     --namespace $AB_NAMESPACE \
-    --userId 'PjBsJiaW' \
-    --additionalKey '8rTcGdht' \
-    --statCodes '["tvr3BJj0", "wLttNQxv", "J3Wf61Al"]' \
-    --tags '["zENtMc8Q", "B6mm901N", "elWk3AFb"]' \
+    --userId 'BB0Fho2r' \
+    --additionalKey 'aQaPIuRU' \
+    --statCodes '["nRqYSms5", "qRgn14Ru", "Xu12kD6B"]' \
+    --tags '["junRUGkA", "Z5oNHWmV", "DuXEN2Gv"]' \
     > test.out 2>&1
 eval_tap $? 80 'PublicQueryUserStatItems' test.out
 
 #- 81 PublicBulkIncUserStatItem1
 # body param: body
-echo '[{"inc": 0.561989108782698, "statCode": "vXeBjaqv"}, {"inc": 0.33876091008652465, "statCode": "2gvTkqku"}, {"inc": 0.76874883578383, "statCode": "46ymAemH"}]' > $TEMP_JSON_INPUT
+echo '[{"inc": 0.9464950707083716, "statCode": "JmqwzJ4K"}, {"inc": 0.9534537482639033, "statCode": "xnDzWFKq"}, {"inc": 0.3002191925026383, "statCode": "T6lH8Haq"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op PublicBulkIncUserStatItem1 \
     --namespace $AB_NAMESPACE \
-    --userId 'kcBHVolu' \
+    --userId 'V3bOOhoY' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 81 'PublicBulkIncUserStatItem1' test.out
 
 #- 82 BulkIncUserStatItemValue2
 # body param: body
-echo '[{"inc": 0.02950651910391544, "statCode": "ZxJ2eLwg"}, {"inc": 0.637888811395268, "statCode": "8jDDGh6T"}, {"inc": 0.26820643560461843, "statCode": "C3fx2Cri"}]' > $TEMP_JSON_INPUT
+echo '[{"inc": 0.8406182930695989, "statCode": "AnYDg8pN"}, {"inc": 0.9686477452761519, "statCode": "Xx12lD3J"}, {"inc": 0.8237362825435703, "statCode": "jDsbbV15"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkIncUserStatItemValue2 \
     --namespace $AB_NAMESPACE \
-    --userId 'VVYz1p1D' \
+    --userId 'V24OtT8b' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 82 'BulkIncUserStatItemValue2' test.out
 
 #- 83 BulkResetUserStatItem3
 # body param: body
-echo '[{"statCode": "lpuEekr6"}, {"statCode": "P3XqikCj"}, {"statCode": "evhr694x"}]' > $TEMP_JSON_INPUT
+echo '[{"statCode": "QT3W1O78"}, {"statCode": "nbJjo1CV"}, {"statCode": "MJglJdI6"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkResetUserStatItem3 \
     --namespace $AB_NAMESPACE \
-    --userId 'QiP67HXr' \
+    --userId 'XSm0Kj7N' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 83 'BulkResetUserStatItem3' test.out
@@ -783,8 +783,8 @@ $CLI_EXE \
     --sn social \
     --op PublicCreateUserStatItem \
     --namespace $AB_NAMESPACE \
-    --statCode '9jv67PBT' \
-    --userId 'TroguDb5' \
+    --statCode 'e4EkDtuk' \
+    --userId 'htJeWX7b' \
     > test.out 2>&1
 eval_tap $? 84 'PublicCreateUserStatItem' test.out
 
@@ -793,33 +793,33 @@ $CLI_EXE \
     --sn social \
     --op DeleteUserStatItems1 \
     --namespace $AB_NAMESPACE \
-    --statCode '2DXv2Rxu' \
-    --userId '7pNpxI68' \
+    --statCode 'x5JDbf3V' \
+    --userId 'D4oD26hd' \
     > test.out 2>&1
 eval_tap $? 85 'DeleteUserStatItems1' test.out
 
 #- 86 PublicIncUserStatItem
 # body param: body
-echo '{"inc": 0.6514265419371635}' > $TEMP_JSON_INPUT
+echo '{"inc": 0.09853529044181086}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op PublicIncUserStatItem \
     --namespace $AB_NAMESPACE \
-    --statCode 'Aj9gBzeR' \
-    --userId 'skAVj8xA' \
+    --statCode 'f6U4oqIq' \
+    --userId 'iZS3JOEg' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 86 'PublicIncUserStatItem' test.out
 
 #- 87 PublicIncUserStatItemValue
 # body param: body
-echo '{"inc": 0.6431110158803046}' > $TEMP_JSON_INPUT
+echo '{"inc": 0.16282225282357887}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op PublicIncUserStatItemValue \
     --namespace $AB_NAMESPACE \
-    --statCode 'sd3GSyQM' \
-    --userId 'AJoVQ8O4' \
+    --statCode 'rFVldJiJ' \
+    --userId 'uzkXzYyH' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 87 'PublicIncUserStatItemValue' test.out
@@ -829,14 +829,14 @@ $CLI_EXE \
     --sn social \
     --op ResetUserStatItemValue1 \
     --namespace $AB_NAMESPACE \
-    --statCode '7BKiguCH' \
-    --userId 'LihsYx2y' \
+    --statCode 't5TR0ogt' \
+    --userId 'HSTt3V02' \
     > test.out 2>&1
 eval_tap $? 88 'ResetUserStatItemValue1' test.out
 
 #- 89 BulkUpdateUserStatItemV2
 # body param: body
-echo '[{"additionalData": {"DtTK9hUw": {}, "reYSLosl": {}, "YQH8y9ov": {}}, "additionalKey": "L4rNnK08", "requestId": "GO8cf3sM", "statCode": "CNs66Gd9", "updateStrategy": "MIN", "userId": "owdUvpgr", "value": 0.053197796539112385}, {"additionalData": {"uNsnOjsz": {}, "sbKX0Kz5": {}, "brRHe0uS": {}}, "additionalKey": "AqBYOAO7", "requestId": "I0qs257V", "statCode": "MVg0eDX9", "updateStrategy": "OVERRIDE", "userId": "7mQTk0Fi", "value": 0.8633456150349058}, {"additionalData": {"FtciXj8j": {}, "T0zsN9JQ": {}, "HmX5Y6VC": {}}, "additionalKey": "RPlxrpWj", "requestId": "KAChFjph", "statCode": "3AJXifbu", "updateStrategy": "MIN", "userId": "9VPw34rk", "value": 0.32967113245384694}]' > $TEMP_JSON_INPUT
+echo '[{"additionalData": {"iY3tz6ph": {}, "CePDUdyI": {}, "ZTkNhtKh": {}}, "additionalKey": "iR5aSjef", "requestId": "KUtasdv6", "statCode": "64xWOwuf", "updateStrategy": "MAX", "userId": "nfWOFs7t", "value": 0.7589914149947864}, {"additionalData": {"KLOw5n8x": {}, "oxxPWEuU": {}, "5qhe3Jki": {}}, "additionalKey": "R1VQuUfn", "requestId": "uaDmt5Vy", "statCode": "qKYTgYl3", "updateStrategy": "INCREMENT", "userId": "RiMeh0pc", "value": 0.40196048378181226}, {"additionalData": {"2cVdehjX": {}, "KvJucqxB": {}, "pINLxn1x": {}}, "additionalKey": "u48nFdgX", "requestId": "d7ADlbRr", "statCode": "hdIerATJ", "updateStrategy": "MIN", "userId": "Ssd0RSyh", "value": 0.21029277598246054}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkUpdateUserStatItemV2 \
@@ -850,9 +850,9 @@ $CLI_EXE \
     --sn social \
     --op BulkFetchOrDefaultStatItems1 \
     --namespace $AB_NAMESPACE \
-    --additionalKey 'ZTztqAIi' \
-    --statCode 'cvq0Z0k3' \
-    --userIds '["3wJPLoJ2", "6wQPNVBe", "rTxn7rEl"]' \
+    --additionalKey 'nr6d1wYf' \
+    --statCode 'Y3eNk23L' \
+    --userIds '["aVfvkf7Z", "cqmO6JQg", "9LrD1EtO"]' \
     > test.out 2>&1
 eval_tap $? 90 'BulkFetchOrDefaultStatItems1' test.out
 
@@ -861,48 +861,48 @@ $CLI_EXE \
     --sn social \
     --op AdminListUsersStatItems \
     --namespace $AB_NAMESPACE \
-    --userId 'wfwmQgrC' \
-    --additionalKey 'YvZ7VRcW' \
-    --statCodes '["8QYl9tvs", "em0182Kp", "lywJKb8L"]' \
-    --tags '["Ce0o3ed5", "PH9PBTRC", "ZDj0Uv20"]' \
+    --userId 'TMLzzCJv' \
+    --additionalKey '0ArWaUW8' \
+    --statCodes '["LJIqpMtE", "w3d2H8HA", "f8zjiejG"]' \
+    --tags '["BtFkIxUV", "teZSg1EQ", "TAxHLHQo"]' \
     > test.out 2>&1
 eval_tap $? 91 'AdminListUsersStatItems' test.out
 
 #- 92 BulkUpdateUserStatItem
 # body param: body
-echo '[{"additionalData": {"jIKfJokn": {}, "QlNaaA55": {}, "f3RFxM49": {}}, "requestId": "wRydPmRv", "statCode": "fUK27zdH", "updateStrategy": "OVERRIDE", "value": 0.890817170451192}, {"additionalData": {"As1eACSE": {}, "pwTHBS14": {}, "5pZT7ezg": {}}, "requestId": "7pMIvDXe", "statCode": "yH8nqtJi", "updateStrategy": "MAX", "value": 0.8097965120333883}, {"additionalData": {"REFkjHNf": {}, "imm4DJg9": {}, "mJvgQNO6": {}}, "requestId": "euuFc0Ox", "statCode": "4ypOffNB", "updateStrategy": "MIN", "value": 0.763645625904556}]' > $TEMP_JSON_INPUT
+echo '[{"additionalData": {"ttq0E9DY": {}, "g7x0zOEl": {}, "lgxTmA5W": {}}, "requestId": "M85yPA6K", "statCode": "b7IOOj08", "updateStrategy": "MAX", "value": 0.42148389810952436}, {"additionalData": {"da2XdQYC": {}, "6j9R8BQa": {}, "VvI4bL5c": {}}, "requestId": "yn14m02a", "statCode": "u6lYzhXe", "updateStrategy": "INCREMENT", "value": 0.6401281793189172}, {"additionalData": {"lEJauoxG": {}, "qzPEjWL4": {}, "fhVHDx3L": {}}, "requestId": "WAAZJDXR", "statCode": "aMqEBShx", "updateStrategy": "MIN", "value": 0.03830405050042596}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkUpdateUserStatItem \
     --namespace $AB_NAMESPACE \
-    --userId 'YYK0w6Oe' \
-    --additionalKey '28FMLCDj' \
+    --userId 'IZT6D2tF' \
+    --additionalKey 'z9dni1Gq' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 92 'BulkUpdateUserStatItem' test.out
 
 #- 93 BulkGetOrDefaultByUserId
 # body param: body
-echo '{"statCodes": ["3OhDTOwh", "TXnxeBTP", "Wt6rnKdD"]}' > $TEMP_JSON_INPUT
+echo '{"statCodes": ["WiTG77aq", "dTnsVEMB", "FSGxKL7o"]}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkGetOrDefaultByUserId \
     --namespace $AB_NAMESPACE \
-    --userId 'swH8C0ud' \
-    --additionalKey 'xXTeMxA1' \
+    --userId 'FyeinwR9' \
+    --additionalKey 'NDD5PKWw' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 93 'BulkGetOrDefaultByUserId' test.out
 
 #- 94 BulkResetUserStatItemValues
 # body param: body
-echo '[{"additionalData": {"x9V8Gndf": {}, "Bn2DcswP": {}, "mwahi8BY": {}}, "statCode": "m78qPddF"}, {"additionalData": {"8Hh57aRA": {}, "RaDnmuZb": {}, "YIr78FA2": {}}, "statCode": "mhd1FEUi"}, {"additionalData": {"zVJgtBQW": {}, "ZqDJcLAG": {}, "YKtxsgQ3": {}}, "statCode": "K1GR75yk"}]' > $TEMP_JSON_INPUT
+echo '[{"additionalData": {"dcbYDsSA": {}, "OWodWJVc": {}, "6OJqp9wW": {}}, "statCode": "qu5VqsKb"}, {"additionalData": {"VfEj4QkG": {}, "aJRRf4dD": {}, "KROhi0nL": {}}, "statCode": "k7i0AweT"}, {"additionalData": {"6PnIghAP": {}, "YP00pjHy": {}, "OKlJ1Prb": {}}, "statCode": "BtbfNidK"}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkResetUserStatItemValues \
     --namespace $AB_NAMESPACE \
-    --userId 'xjPNxWFi' \
-    --additionalKey 'labvdHBe' \
+    --userId '0Yp8xil5' \
+    --additionalKey 'LYHrfs00' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 94 'BulkResetUserStatItemValues' test.out
@@ -912,29 +912,29 @@ $CLI_EXE \
     --sn social \
     --op DeleteUserStatItems2 \
     --namespace $AB_NAMESPACE \
-    --statCode 'T4cfDEzg' \
-    --userId 'h3BijT9t' \
-    --additionalKey 'W5srN3Pw' \
+    --statCode 'UeAAiM8G' \
+    --userId 'qEQMFbPO' \
+    --additionalKey '6RmaEIc5' \
     > test.out 2>&1
 eval_tap $? 95 'DeleteUserStatItems2' test.out
 
 #- 96 UpdateUserStatItemValue
 # body param: body
-echo '{"additionalData": {"VzBSGw8G": {}, "RHZkS9ea": {}, "UODWQzDd": {}}, "updateStrategy": "INCREMENT", "value": 0.7737926592558054}' > $TEMP_JSON_INPUT
+echo '{"additionalData": {"BdMYmSbV": {}, "CznctQee": {}, "czGYncNC": {}}, "updateStrategy": "OVERRIDE", "value": 0.000651300604928795}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op UpdateUserStatItemValue \
     --namespace $AB_NAMESPACE \
-    --statCode 'XWJdMZUa' \
-    --userId 'qBkUwopz' \
-    --additionalKey 'hWQLZhrX' \
+    --statCode 'pfL74nwb' \
+    --userId 'BpxBoOp5' \
+    --additionalKey 'MjOCR26o' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 96 'UpdateUserStatItemValue' test.out
 
 #- 97 BulkUpdateUserStatItem1
 # body param: body
-echo '[{"additionalData": {"YJQlvMK0": {}, "GpBfwfEE": {}, "6bfhxXtM": {}}, "additionalKey": "MAf9RPQ3", "requestId": "OQwBxmWh", "statCode": "5gESnIwf", "updateStrategy": "MAX", "userId": "PBoAYPwD", "value": 0.11025050841139727}, {"additionalData": {"v3k7F00G": {}, "XlR2jmFL": {}, "l2dHsQr1": {}}, "additionalKey": "4g1SCq70", "requestId": "ZEghn3bD", "statCode": "81Z4wLT4", "updateStrategy": "OVERRIDE", "userId": "DDXk0m8m", "value": 0.4408511215435347}, {"additionalData": {"Fcrq2SFR": {}, "rVoFjLl3": {}, "Eg6PWKC0": {}}, "additionalKey": "7KkJjm0F", "requestId": "ljOyd7hg", "statCode": "qmevBfEJ", "updateStrategy": "INCREMENT", "userId": "e0iQFaaQ", "value": 0.7147247780542131}]' > $TEMP_JSON_INPUT
+echo '[{"additionalData": {"8xjpXSnD": {}, "Jz2UHwzt": {}, "CiEiLEBC": {}}, "additionalKey": "FztcpIOj", "requestId": "jfGhvKic", "statCode": "SJrdP9jV", "updateStrategy": "INCREMENT", "userId": "dJpy2NVC", "value": 0.8514524079660162}, {"additionalData": {"RC28aNGO": {}, "7B4w34x8": {}, "JEmK63v2": {}}, "additionalKey": "hnEmh0ER", "requestId": "TIqItOAE", "statCode": "r1SKspdh", "updateStrategy": "INCREMENT", "userId": "wAzVR2pH", "value": 0.7525250545346992}, {"additionalData": {"0E6jxilQ": {}, "1OeTdHhu": {}, "xZ5gUJex": {}}, "additionalKey": "habeM5Kp", "requestId": "NlJV41WW", "statCode": "eKPuGz4R", "updateStrategy": "INCREMENT", "userId": "2nXhyUbT", "value": 0.7123360251634646}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkUpdateUserStatItem1 \
@@ -948,36 +948,36 @@ $CLI_EXE \
     --sn social \
     --op PublicQueryUserStatItems2 \
     --namespace $AB_NAMESPACE \
-    --userId 'VgfAiIv1' \
-    --additionalKey 'jxrCCdmc' \
-    --statCodes '["uk3GXdUz", "UMlTY8GS", "dAo47XQq"]' \
-    --tags '["tibhf943", "Ybui5ljg", "8TGVJwCu"]' \
+    --userId 'umkLjGx9' \
+    --additionalKey 'mop1gqrq' \
+    --statCodes '["y9ogXuWz", "oGiwz071", "XIKvwkqa"]' \
+    --tags '["tQyBacPs", "GjnERle7", "LfwVUbXp"]' \
     > test.out 2>&1
 eval_tap $? 98 'PublicQueryUserStatItems2' test.out
 
 #- 99 BulkUpdateUserStatItem2
 # body param: body
-echo '[{"additionalData": {"sREypPp2": {}, "njuiORfW": {}, "4gK1MzY3": {}}, "requestId": "JDGCwgc0", "statCode": "VYyouF7D", "updateStrategy": "MAX", "value": 0.6071968742777545}, {"additionalData": {"6k677p9x": {}, "ed8UauBl": {}, "uAdXjV2r": {}}, "requestId": "WUBea9n4", "statCode": "6iL4YrIH", "updateStrategy": "MIN", "value": 0.7005028697055725}, {"additionalData": {"N0IlHKUq": {}, "resNSMDx": {}, "iAbSbeB8": {}}, "requestId": "SURHFJdn", "statCode": "MWHrHpft", "updateStrategy": "MIN", "value": 0.8014933679359871}]' > $TEMP_JSON_INPUT
+echo '[{"additionalData": {"cZ8qUcAe": {}, "7EK8P0nb": {}, "DaqNcCwS": {}}, "requestId": "oheiepHD", "statCode": "DU6EIxkn", "updateStrategy": "MAX", "value": 0.7383305661827434}, {"additionalData": {"UXIoDvFM": {}, "HXPR0tfb": {}, "VAQQGS7A": {}}, "requestId": "bETzJb7T", "statCode": "JU8v1EDM", "updateStrategy": "OVERRIDE", "value": 0.9254083513345699}, {"additionalData": {"vQQ1m0B1": {}, "nrQgCKLY": {}, "Z0FAPy3F": {}}, "requestId": "FBfvxuFZ", "statCode": "adpiIINz", "updateStrategy": "MAX", "value": 0.1988792184762631}]' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op BulkUpdateUserStatItem2 \
     --namespace $AB_NAMESPACE \
-    --userId 'rRL7rXLs' \
-    --additionalKey 'EHDQEI6h' \
+    --userId 'NUPfPjNQ' \
+    --additionalKey 'OeoagoWu' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 99 'BulkUpdateUserStatItem2' test.out
 
 #- 100 UpdateUserStatItemValue1
 # body param: body
-echo '{"additionalData": {"4czPxsJ0": {}, "5SrKQogu": {}, "VprYe8Je": {}}, "updateStrategy": "INCREMENT", "value": 0.6942299122471691}' > $TEMP_JSON_INPUT
+echo '{"additionalData": {"W0Ma3Ce1": {}, "1N4Wiriu": {}, "Ct5OKHfE": {}}, "updateStrategy": "MAX", "value": 0.37921441114280285}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn social \
     --op UpdateUserStatItemValue1 \
     --namespace $AB_NAMESPACE \
-    --statCode 'LHDUqGUW' \
-    --userId '9Y7jBeTq' \
-    --additionalKey 'JAxCLoM1' \
+    --statCode '2uGoFpKy' \
+    --userId 'uwzoWxYX' \
+    --additionalKey 'dejnh2Xl' \
     --reqfile $TEMP_JSON_INPUT \
     > test.out 2>&1
 eval_tap $? 100 'UpdateUserStatItemValue1' test.out

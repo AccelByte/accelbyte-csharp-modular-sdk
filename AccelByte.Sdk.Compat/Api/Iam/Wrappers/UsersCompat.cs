@@ -4484,7 +4484,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
 
             internal PublicGetAsyncStatusBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
-            public AccelByte.Sdk.Api.Iam.Model.ModelLinkRequest? Execute(
+            public AccelByte.Sdk.Api.Iam.Model.ModelReAuthRequest? Execute(
                 string namespace_,
                 string requestId
             )
@@ -4496,7 +4496,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                 response.ThrowHttpExceptionIfError();
                 return response.Data;
             }
-            public async Task<AccelByte.Sdk.Api.Iam.Model.ModelLinkRequest?> ExecuteAsync(
+            public async Task<AccelByte.Sdk.Api.Iam.Model.ModelReAuthRequest?> ExecuteAsync(
                 string namespace_,
                 string requestId
             )
@@ -4509,7 +4509,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                 return response.Data;
             }
 
-            public AccelByte.Sdk.Api.Iam.Model.ModelLinkRequest<T1>? Execute<T1>(
+            public AccelByte.Sdk.Api.Iam.Model.ModelReAuthRequest<T1>? Execute<T1>(
                 string namespace_,
                 string requestId
             )
@@ -4521,7 +4521,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                 response.ThrowHttpExceptionIfError();
                 return response.Data;
             }
-            public async Task<AccelByte.Sdk.Api.Iam.Model.ModelLinkRequest<T1>?> ExecuteAsync<T1>(
+            public async Task<AccelByte.Sdk.Api.Iam.Model.ModelReAuthRequest<T1>?> ExecuteAsync<T1>(
                 string namespace_,
                 string requestId
             )
@@ -5311,7 +5311,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
 
             internal PublicProcessWebLinkPlatformV3BuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
-            public AccelByte.Sdk.Api.Iam.Model.ModelLinkRequest? Execute(
+            public AccelByte.Sdk.Api.Iam.Model.ModelReAuthRequest? Execute(
                 string state,
                 string namespace_,
                 string platformId
@@ -5325,7 +5325,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                 response.ThrowHttpExceptionIfError();
                 return response.Data;
             }
-            public async Task<AccelByte.Sdk.Api.Iam.Model.ModelLinkRequest?> ExecuteAsync(
+            public async Task<AccelByte.Sdk.Api.Iam.Model.ModelReAuthRequest?> ExecuteAsync(
                 string state,
                 string namespace_,
                 string platformId
@@ -5340,7 +5340,7 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                 return response.Data;
             }
 
-            public AccelByte.Sdk.Api.Iam.Model.ModelLinkRequest<T1>? Execute<T1>(
+            public AccelByte.Sdk.Api.Iam.Model.ModelReAuthRequest<T1>? Execute<T1>(
                 string state,
                 string namespace_,
                 string platformId
@@ -5354,13 +5354,121 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
                 response.ThrowHttpExceptionIfError();
                 return response.Data;
             }
-            public async Task<AccelByte.Sdk.Api.Iam.Model.ModelLinkRequest<T1>?> ExecuteAsync<T1>(
+            public async Task<AccelByte.Sdk.Api.Iam.Model.ModelReAuthRequest<T1>?> ExecuteAsync<T1>(
                 string state,
                 string namespace_,
                 string platformId
             )
             {
                 var response = await InternalExecuteAsync<T1>(
+                    state,
+                    namespace_,
+                    platformId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
+
+        public class PublicWebReauthPlatformBuilderCompat : PublicWebReauthPlatform.PublicWebReauthPlatformAbstractBuilder<PublicWebReauthPlatformBuilderCompat>
+        {
+            internal PublicWebReauthPlatformBuilderCompat() : base() { }
+
+            internal PublicWebReauthPlatformBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public AccelByte.Sdk.Api.Iam.Model.ModelWebLinkingResponse? Execute(
+                string namespace_,
+                string platformId,
+                string operation
+            )
+            {
+                var response = InternalExecute(
+                    namespace_,
+                    platformId,
+                    operation
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<AccelByte.Sdk.Api.Iam.Model.ModelWebLinkingResponse?> ExecuteAsync(
+                string namespace_,
+                string platformId,
+                string operation
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    namespace_,
+                    platformId,
+                    operation
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
+
+        public class PublicWebReauthPlatformEstablishBuilderCompat : PublicWebReauthPlatformEstablish.PublicWebReauthPlatformEstablishAbstractBuilder<PublicWebReauthPlatformEstablishBuilderCompat>
+        {
+            internal PublicWebReauthPlatformEstablishBuilderCompat() : base() { }
+
+            internal PublicWebReauthPlatformEstablishBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public string Execute(
+                string namespace_,
+                string platformId,
+                string state
+            )
+            {
+                var response = InternalExecute(
+                    namespace_,
+                    platformId,
+                    state
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<string> ExecuteAsync(
+                string namespace_,
+                string platformId,
+                string state
+            )
+            {
+                var response = await InternalExecuteAsync(
+                    namespace_,
+                    platformId,
+                    state
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+        }
+
+        public class PublicWebReauthPlatformProcessBuilderCompat : PublicWebReauthPlatformProcess.PublicWebReauthPlatformProcessAbstractBuilder<PublicWebReauthPlatformProcessBuilderCompat>
+        {
+            internal PublicWebReauthPlatformProcessBuilderCompat() : base() { }
+
+            internal PublicWebReauthPlatformProcessBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+
+            public AccelByte.Sdk.Api.Iam.Model.ModelWebReauthProcessResponse? Execute(
+                string state,
+                string namespace_,
+                string platformId
+            )
+            {
+                var response = InternalExecute(
+                    state,
+                    namespace_,
+                    platformId
+                );
+                response.ThrowHttpExceptionIfError();
+                return response.Data;
+            }
+            public async Task<AccelByte.Sdk.Api.Iam.Model.ModelWebReauthProcessResponse?> ExecuteAsync(
+                string state,
+                string namespace_,
+                string platformId
+            )
+            {
+                var response = await InternalExecuteAsync(
                     state,
                     namespace_,
                     platformId
@@ -7366,6 +7474,30 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
             get
             {
                 var opBuilder = new PublicProcessWebLinkPlatformV3BuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public PublicWebReauthPlatformBuilderCompat PublicWebReauthPlatformOp
+        {
+            get
+            {
+                var opBuilder = new PublicWebReauthPlatformBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public PublicWebReauthPlatformEstablishBuilderCompat PublicWebReauthPlatformEstablishOp
+        {
+            get
+            {
+                var opBuilder = new PublicWebReauthPlatformEstablishBuilderCompat(_sdk);
+                return opBuilder;
+            }
+        }
+        public PublicWebReauthPlatformProcessBuilderCompat PublicWebReauthPlatformProcessOp
+        {
+            get
+            {
+                var opBuilder = new PublicWebReauthPlatformProcessBuilderCompat(_sdk);
                 return opBuilder;
             }
         }

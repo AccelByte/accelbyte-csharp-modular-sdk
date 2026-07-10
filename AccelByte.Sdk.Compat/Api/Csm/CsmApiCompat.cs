@@ -213,6 +213,39 @@ namespace AccelByte.Sdk.Api.Csm
         }
         private Wrapper.NotificationSubscriptionV3Compat? _NotificationSubscriptionV3Compat = null;
 
+        public Wrapper.AppV4Compat AppV4
+        {
+            get
+            {
+                if (_AppV4Compat == null)
+                    _AppV4Compat = new Wrapper.AppV4Compat(_Sdk);
+                return _AppV4Compat;
+            }
+        }
+        private Wrapper.AppV4Compat? _AppV4Compat = null;
+
+        public Wrapper.AppStatusProgressV4Compat AppStatusProgressV4
+        {
+            get
+            {
+                if (_AppStatusProgressV4Compat == null)
+                    _AppStatusProgressV4Compat = new Wrapper.AppStatusProgressV4Compat(_Sdk);
+                return _AppStatusProgressV4Compat;
+            }
+        }
+        private Wrapper.AppStatusProgressV4Compat? _AppStatusProgressV4Compat = null;
+
+        public Wrapper.AppV5Compat AppV5
+        {
+            get
+            {
+                if (_AppV5Compat == null)
+                    _AppV5Compat = new Wrapper.AppV5Compat(_Sdk);
+                return _AppV5Compat;
+            }
+        }
+        private Wrapper.AppV5Compat? _AppV5Compat = null;
+
         internal CsmApiCompat(IAccelByteSdk sdk)
         {
             _Sdk = sdk;

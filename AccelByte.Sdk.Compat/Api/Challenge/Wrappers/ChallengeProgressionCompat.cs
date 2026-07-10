@@ -93,11 +93,11 @@ namespace AccelByte.Sdk.Api.Challenge.Wrapper
             }
         }
 
-        public class EvaluateMyProgressBuilderCompat : EvaluateMyProgress.EvaluateMyProgressAbstractBuilder<EvaluateMyProgressBuilderCompat>
+        public class PublicEvaluateMyProgressBuilderCompat : PublicEvaluateMyProgress.PublicEvaluateMyProgressAbstractBuilder<PublicEvaluateMyProgressBuilderCompat>
         {
-            internal EvaluateMyProgressBuilderCompat() : base() { }
+            internal PublicEvaluateMyProgressBuilderCompat() : base() { }
 
-            internal EvaluateMyProgressBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+            internal PublicEvaluateMyProgressBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
             public void Execute(
                 string namespace_
@@ -205,11 +205,11 @@ namespace AccelByte.Sdk.Api.Challenge.Wrapper
                 return opBuilder;
             }
         }
-        public EvaluateMyProgressBuilderCompat EvaluateMyProgressOp
+        public PublicEvaluateMyProgressBuilderCompat PublicEvaluateMyProgressOp
         {
             get
             {
-                var opBuilder = new EvaluateMyProgressBuilderCompat(_sdk);
+                var opBuilder = new PublicEvaluateMyProgressBuilderCompat(_sdk);
                 return opBuilder;
             }
         }

@@ -111,39 +111,6 @@ namespace AccelByte.Sdk.Api.Gdpr.Wrapper
                     return opBuilder;
             }
         }
-        public PublicSubmitMyAccountDeletionRequest.PublicSubmitMyAccountDeletionRequestBuilder PublicSubmitMyAccountDeletionRequestOp
-        {
-            get
-            {
-                var opBuilder = new Operation.PublicSubmitMyAccountDeletionRequest.PublicSubmitMyAccountDeletionRequestBuilder(_sdk);
-                if (_CustomBasePath != "")
-                    return opBuilder.UseCustomBasePath(_CustomBasePath);
-                else
-                    return opBuilder;
-            }
-        }
-        public PublicCancelMyAccountDeletionRequest.PublicCancelMyAccountDeletionRequestBuilder PublicCancelMyAccountDeletionRequestOp
-        {
-            get
-            {
-                var opBuilder = new Operation.PublicCancelMyAccountDeletionRequest.PublicCancelMyAccountDeletionRequestBuilder(_sdk);
-                if (_CustomBasePath != "")
-                    return opBuilder.UseCustomBasePath(_CustomBasePath);
-                else
-                    return opBuilder;
-            }
-        }
-        public PublicGetMyAccountDeletionStatus.PublicGetMyAccountDeletionStatusBuilder PublicGetMyAccountDeletionStatusOp
-        {
-            get
-            {
-                var opBuilder = new Operation.PublicGetMyAccountDeletionStatus.PublicGetMyAccountDeletionStatusBuilder(_sdk);
-                if (_CustomBasePath != "")
-                    return opBuilder.UseCustomBasePath(_CustomBasePath);
-                else
-                    return opBuilder;
-            }
-        }
         #endregion
 
         public AdminGetListDeletionDataRequest.Response AdminGetListDeletionDataRequest(AdminGetListDeletionDataRequest input)
@@ -251,54 +218,6 @@ namespace AccelByte.Sdk.Api.Gdpr.Wrapper
                     response.Payload);
         }
         public async Task<PublicGetUserAccountDeletionStatus.Response> PublicGetUserAccountDeletionStatusAsync(PublicGetUserAccountDeletionStatus input)
-        {
-            var response = await _sdk.RunRequestAsync(input);
-            return input.ParseResponse(
-                    response.Code,
-                    response.ContentType,
-                    response.Payload);
-        }
-        public PublicSubmitMyAccountDeletionRequest.Response PublicSubmitMyAccountDeletionRequest(PublicSubmitMyAccountDeletionRequest input)
-        {
-            var response = _sdk.RunRequest(input);
-            return input.ParseResponse(
-                    response.Code,
-                    response.ContentType,
-                    response.Payload);
-        }
-        public async Task<PublicSubmitMyAccountDeletionRequest.Response> PublicSubmitMyAccountDeletionRequestAsync(PublicSubmitMyAccountDeletionRequest input)
-        {
-            var response = await _sdk.RunRequestAsync(input);
-            return input.ParseResponse(
-                    response.Code,
-                    response.ContentType,
-                    response.Payload);
-        }
-        public PublicCancelMyAccountDeletionRequest.Response PublicCancelMyAccountDeletionRequest(PublicCancelMyAccountDeletionRequest input)
-        {
-            var response = _sdk.RunRequest(input);
-            return input.ParseResponse(
-                    response.Code,
-                    response.ContentType,
-                    response.Payload);
-        }
-        public async Task<PublicCancelMyAccountDeletionRequest.Response> PublicCancelMyAccountDeletionRequestAsync(PublicCancelMyAccountDeletionRequest input)
-        {
-            var response = await _sdk.RunRequestAsync(input);
-            return input.ParseResponse(
-                    response.Code,
-                    response.ContentType,
-                    response.Payload);
-        }
-        public PublicGetMyAccountDeletionStatus.Response PublicGetMyAccountDeletionStatus(PublicGetMyAccountDeletionStatus input)
-        {
-            var response = _sdk.RunRequest(input);
-            return input.ParseResponse(
-                    response.Code,
-                    response.ContentType,
-                    response.Payload);
-        }
-        public async Task<PublicGetMyAccountDeletionStatus.Response> PublicGetMyAccountDeletionStatusAsync(PublicGetMyAccountDeletionStatus input)
         {
             var response = await _sdk.RunRequestAsync(input);
             return input.ParseResponse(

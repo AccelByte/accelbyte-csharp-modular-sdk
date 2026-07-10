@@ -56,6 +56,7 @@ namespace AccelByte.Sdk.Api.Csm.Wrapper
                     return opBuilder;
             }
         }
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public CreateAppV2.CreateAppV2Builder CreateAppV2Op
         {
             get
@@ -178,6 +179,8 @@ namespace AccelByte.Sdk.Api.Csm.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning disable ab_deprecated_operation
+        [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
         public CreateAppV2.Response CreateAppV2(CreateAppV2 input)
         {
             var response = _sdk.RunRequest(input);
@@ -194,6 +197,7 @@ namespace AccelByte.Sdk.Api.Csm.Wrapper
                     response.ContentType,
                     response.Payload);
         }
+#pragma warning restore ab_deprecated_operation
         public DeleteAppV2.Response DeleteAppV2(DeleteAppV2 input)
         {
             var response = _sdk.RunRequest(input);

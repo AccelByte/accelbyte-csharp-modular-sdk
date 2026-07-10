@@ -61,7 +61,7 @@ eval_tap $? 2 'AdminGetConfiguration' test.out
 
 #- 3 AdminUpdateConfiguration
 # body param: body
-echo '{"enabled": false, "maxConcurrency": 64, "maxLoginRate": 13, "minActivationPeriodInSecond": 51, "playerPollingTimeInSecond": 6, "playerReconnectGracePeriodInSecond": 28, "queueReconnectGracePeriodInSecond": 14, "safetyMarginPercentage": 24}' > $TEMP_JSON_INPUT
+echo '{"enabled": false, "maxConcurrency": 32, "maxLoginRate": 56, "minActivationPeriodInSecond": 68, "playerPollingTimeInSecond": 73, "playerReconnectGracePeriodInSecond": 53, "queueReconnectGracePeriodInSecond": 68, "safetyMarginPercentage": 85}' > $TEMP_JSON_INPUT
 $CLI_EXE \
     --sn loginqueue \
     --op AdminUpdateConfiguration \

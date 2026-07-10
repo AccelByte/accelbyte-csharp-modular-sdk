@@ -92,11 +92,11 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
         }
 
         [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
-        public class PlatformTokenRequestHandlerBuilderCompat : PlatformTokenRequestHandler.PlatformTokenRequestHandlerAbstractBuilder<PlatformTokenRequestHandlerBuilderCompat>
+        public class NamespaceScopedPlatformTokenGrantBuilderCompat : NamespaceScopedPlatformTokenGrant.NamespaceScopedPlatformTokenGrantAbstractBuilder<NamespaceScopedPlatformTokenGrantBuilderCompat>
         {
-            internal PlatformTokenRequestHandlerBuilderCompat() : base() { }
+            internal NamespaceScopedPlatformTokenGrantBuilderCompat() : base() { }
 
-            internal PlatformTokenRequestHandlerBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
+            internal NamespaceScopedPlatformTokenGrantBuilderCompat(IAccelByteSdk sdk) : base(sdk) { }
 
             [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
             public AccelByte.Sdk.Api.Iam.Model.OauthmodelTokenResponse? Execute(
@@ -320,11 +320,11 @@ namespace AccelByte.Sdk.Api.Iam.Wrapper
             }
         }
         [Obsolete(DiagnosticId = "ab_deprecated_operation_wrapper")]
-        public PlatformTokenRequestHandlerBuilderCompat PlatformTokenRequestHandlerOp
+        public NamespaceScopedPlatformTokenGrantBuilderCompat NamespaceScopedPlatformTokenGrantOp
         {
             get
             {
-                var opBuilder = new PlatformTokenRequestHandlerBuilderCompat(_sdk);
+                var opBuilder = new NamespaceScopedPlatformTokenGrantBuilderCompat(_sdk);
                 return opBuilder;
             }
         }
