@@ -1,8 +1,17 @@
 # AccelByte Modular .NET (C#) SDK
 
+> [!IMPORTANT]
+> **This repository is scheduled to be archived.**
+>
+> The AccelByte .NET (C#) SDK is being consolidated into a single, centralized repository: [AccelByte/accelbyte-csharp-sdk](https://github.com/AccelByte/accelbyte-csharp-sdk). The modular SDK there starts at version **1.0.0**, and all future development and releases will happen in that repository.
+>
+> If your project depends on this SDK, please plan to migrate to [accelbyte-csharp-sdk](https://github.com/AccelByte/accelbyte-csharp-sdk). A migration guide will be published soon and linked here.
+>
+> After archival, this repository will become read-only and will no longer receive updates, fixes, or new AGS releases.
+
 A software development kit (SDK) for interacting with AccelByte Gaming Services (AGS) written in C#.
 
-This is the **modular** AccelByte .NET SDK ([accelbyte-csharp-modular-sdk](https://github.com/AccelByte/accelbyte-csharp-modular-sdk)), the successor to the legacy [accelbyte-csharp-sdk](https://github.com/AccelByte/accelbyte-csharp-sdk) (monolithic SDK).
+This is the **modular** AccelByte .NET SDK ([accelbyte-csharp-modular-sdk](https://github.com/AccelByte/accelbyte-csharp-modular-sdk)), the successor to the legacy monolithic SDK, which is now being replaced by the centralized [accelbyte-csharp-sdk](https://github.com/AccelByte/accelbyte-csharp-sdk).
 
 Key advantages over the monolithic SDK:
 
